@@ -13,7 +13,7 @@ Audio (.mp3 shoutcasts) is recorded as skipped without downloading.
 Usage: python -I pipeline.py [--out .] [--limit N] [--cap-gb 2] [--pause 3] [--retry-errors]
                              [--list URL-or-file] [--dll path] [--7z path]
 """
-import argparse, datetime, hashlib, html, json, re, shutil, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
+import argparse, datetime, hashlib, html, json, os, re, shutil, stat, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 LIST = "https://tribesarchive.org/download/tribesarchive-t1-files.txt"
@@ -44,10 +44,15 @@ def extract(seven, archive, into):
             out = into / f"x{depth}-{n}"
             p = subprocess.run([seven, "x", "-y", "-bd", "-o" + str(out), str(a)], capture_output=True, text=True, errors="replace")
             if p.returncode: notes.append(f"7z exit {p.returncode} on {a.name}: " + (p.stderr.strip().splitlines() or ["?"])[-1][:200])
-            if a != archive: a.unlink()
+            if a != archive: os.chmod(a, stat.S_IWRITE); a.unlink()  # extracted, so maybe read-only
             found += [q for q in out.rglob("*") if q.is_file() and q.suffix.lower() in ARCHIVES]
         if not (todo := found): break
     return notes
+
+def remove(folder):
+    """Delete the work folder; files extracted from rars can be read-only, which rmtree can't delete on Windows."""
+    def writable(func, path, exc): os.chmod(path, stat.S_IWRITE); func(path)
+    if folder.exists(): shutil.rmtree(folder, onexc=writable)
 
 def rec_links(site, url, name, demos, pause):
     """Some listed archives are gone (404) while the site still serves their recordings under demos-recs/<md5>/.
@@ -89,7 +94,7 @@ def main():
     a = ap.parse_args()
     out = Path(a.out); facts_dir = out / "facts"; work = out / "work"; manifest = out / "manifest.jsonl"
     facts_dir.mkdir(parents=True, exist_ok=True)
-    shutil.rmtree(work, ignore_errors=True)  # a run stopped mid-archive leaves its files here
+    remove(work)  # a run stopped mid-archive leaves its files here
 
     if re.match(r"https?://", a.list):
         with fetch(a.list) as r: text = r.read().decode("utf-8")
@@ -146,7 +151,7 @@ def main():
             except Exception as e:  # recorded, the run goes on; --retry-errors tries again
                 row["status"] = "error"; row["error"] = f"{type(e).__name__}: {e}"[:300]
             finally:
-                shutil.rmtree(work, ignore_errors=True)
+                remove(work)
         with open(manifest, "a", encoding="utf-8") as f: f.write(json.dumps(row, ensure_ascii=False) + "\n")
         recs = row.get("recs", [])
         print(f"[{archives}] {row['status']}: {name} ({row.get('bytes', 0) / 2**20:.1f} MB, {len(recs)} recs, "

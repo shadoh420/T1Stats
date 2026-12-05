@@ -16,7 +16,9 @@ def recording(pov):
 def zipped(files):
     buf = io.BytesIO()
     with zipfile.ZipFile(buf, "w") as z:
-        for name, data in files.items(): z.writestr(name, data)
+        for name, data in files.items():
+            info = zipfile.ZipInfo(name); info.external_attr = 1  # DOS read-only: 7-Zip keeps it, as from a rar
+            z.writestr(info, data)
     return buf.getvalue()
 
 class Quiet(http.server.SimpleHTTPRequestHandler):
