@@ -168,6 +168,38 @@ for m in kept:
             m.setdefault("rated", {})[k] = (team, performance(mode, rows) * m["ms"] / on_team)
 def display(k): return players[k]["names"].most_common(1)[0][0]
 
+# Clans: a tag (as review.py reads tags: "[E5]", "NOVA|", "|5150|") worn by 2+ players on one team plays as the clan, and
+# the team's result is the clan's. Worn by 2+ on both teams (a clan split up in a pub) isn't a clan game for either.
+CLAN_GAMES = 3  # clan games before a tag gets a page
+tags_cache = {}
+def tags(name): return tags_cache.setdefault(name, r["tags_of"](name))
+def clan_teams(m):  # tag -> (team, names wearing it there)
+    sides = collections.defaultdict(lambda: collections.defaultdict(set))
+    for row in m["rows"]:
+        if person(row["Name"]) is not None:
+            for t in tags(row["Name"]): sides[t][row["Team"]].add(row["Name"])
+    out = {}
+    for t, by_team in sides.items():
+        worn = [(team, ns) for team, ns in by_team.items() if len(ns) >= 2]
+        if len(worn) == 1: out[t] = worn[0]
+    return out
+def result(m, team):
+    if len(m["scores"]) != 2 or str(team) not in m["scores"]: return ""
+    a = m["scores"][str(team)]; b = next(v for kk, v in m["scores"].items() if kk != str(team))
+    return "W" if a > b else "L" if a < b else "T"
+clan_games = collections.defaultdict(list)  # tag -> [(match, team, result, names)]
+for m in kept:
+    for t, (team, ns) in clan_teams(m).items(): clan_games[t].append((m, team, result(m, team), ns))
+clans = {t: g for t, g in clan_games.items() if len(g) >= CLAN_GAMES}
+spelled = collections.defaultdict(collections.Counter)  # tag -> how names write it, brackets and all ("[E5]", "=X=")
+player_clans = collections.defaultdict(collections.Counter)  # person -> tag -> clan games
+for t, g in clans.items():
+    for m, team, res, ns in g:
+        for n in ns:
+            if hit := re.search(r"[^\w\s]*" + re.escape(t) + r"[^\w\s]*", n, re.I): spelled[t][hit.group(0)] += 1
+        for k in {person(n) for n in ns}: player_clans[k][t] += 1
+def clan_name(t): return spelled[t].most_common(1)[0][0] if spelled[t] else t
+
 # Ratings, part 2: Glicko-2 (Glickman, "Example of the Glicko-2 system"), one pool per mod and mode ("Base CTF", "TR
 # Team Rabbit"), a calendar month per rating period. As in QLStats, every player meets every player of the other team
 # (not teammates): the higher performance wins, within 5% is a draw, and each pairing is weighted so a game counts once.
@@ -263,7 +295,7 @@ def page(title, body, depth):
     return (f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
             f'<title>{esc(title)} · Tribes 1 stats</title><link rel="stylesheet" href="{up}stats.css"></head><body>'
             f'<header><a class="logo" href="{up}index.html">Tribes 1 stats</a><a href="{up}players.html">Players</a>'
-            f'<a href="{up}matches.html">Matches</a><a href="{up}servers.html">Servers</a><a href="{up}mods.html">Mods</a><a href="{up}ratings.html">Ratings</a><a href="{up}ratings-25.html">Ratings 25+</a><a href="{up}{"../" if STATS else ""}{REVIEW + "/" if REVIEW else ""}index.html">Help sort who\'s who</a></header>'
+            f'<a href="{up}matches.html">Matches</a><a href="{up}clans.html">Clans</a><a href="{up}servers.html">Servers</a><a href="{up}mods.html">Mods</a><a href="{up}ratings.html">Ratings</a><a href="{up}ratings-25.html">Ratings 25+</a><a href="{up}{"../" if STATS else ""}{REVIEW + "/" if REVIEW else ""}index.html">Help sort who\'s who</a></header>'
             f'<main>{body}</main><script src="{up}sort.js" defer></script></body></html>\n')
 def name_html(n, depth):
     k = person(n); text = f'<span class="name">{esc(n)}</span>'
@@ -273,6 +305,7 @@ def server_id(host): return hashlib.sha1(host.encode("utf-8")).hexdigest()[:10]
 def server_html(host, depth):
     return f'<a href="{"../" * depth}s/{server_id(host)}.html">{esc(host) or "?"}</a>'
 def mod_html(mod, depth): return f'<a href="{"../" * depth}mod/{server_id(mod)}.html">{esc(mod)}</a>'
+def clan_html(t, depth): return f'<a href="{"../" * depth}c/{server_id(t)}.html">{esc(clan_name(t))}</a>'
 def pool_html(pool, depth): return mod_html(pool_mod[pool], depth) + " " + esc(pool[len(pool_mod[pool]) + 1:])
 def ym(month): return f"{month // 12}-{month % 12 + 1:02d}"
 MIN_RATED = 10  # rated games in a pool before a player is ranked in it
@@ -310,7 +343,7 @@ def result_of(m):  # the winner in bold
 
 out = SITE / STATS if STATS else SITE
 if SITE.exists(): shutil.rmtree(SITE)
-(out / "m").mkdir(parents=True); (out / "p").mkdir(); (out / "s").mkdir(); (out / "mod").mkdir()
+(out / "m").mkdir(parents=True); (out / "p").mkdir(); (out / "s").mkdir(); (out / "mod").mkdir(); (out / "c").mkdir()
 shutil.copy(here / "stats.css", out / "stats.css"); shutil.copy(here / "sort.js", out / "sort.js"); shutil.copy(here / "flags.js", out / "flags.js")
 for f in ("index.html", "candidates.json", "decisions.jsonl"):
     if (here / f).exists(): (SITE / REVIEW).mkdir(parents=True, exist_ok=True); shutil.copy(here / f, SITE / REVIEW / f)
@@ -369,6 +402,9 @@ for k, pl in players.items():
             '<p class="muted">"confirmed": someone who knows said so; "assumed": the computer joined them because every name is '
             'tied by a strong clue. A name that isn\'t this player? Flag it above. Also see the <a href="../' + ("../" if STATS else "")
             + (REVIEW + "/" if REVIEW else "") + 'index.html">review page</a>.</p>' + report]
+    if player_clans[k]:
+        body.append("<h2>Clans</h2><p>" + ", ".join(f'{clan_html(t, 1)} <span class="muted">({c} game{"s" * (c != 1)})</span>'
+                                                   for t, c in player_clans[k].most_common()) + "</p>")
     if groupmates[k]:
         body.append("<h2>Maybe also</h2><p>Names that look alike, not answered yet: "
                     + ", ".join(name_html(x, 1) for x in sorted(groupmates[k])) + "</p>")
@@ -456,6 +492,48 @@ for mod, ms in by_mod.items():
     + "".join(f'<tr><td>{mod_html(mod, 0)}</td><td>{len(ms)}</td><td>{server_people(ms)}</td>'
               f'<td>{esc(collections.Counter(m["mission"] for m in ms).most_common(1)[0][0])}</td></tr>'
               for mod, ms in sorted(by_mod.items(), key=lambda x: (-len(x[1]), x[0].lower()))) + "</table></div>", 0), encoding="utf-8")
+WORD = {"W": "Won", "L": "Lost", "T": "Tied", "": "–"}
+def wlt_cells(c): return f'<td>{c["W"]}</td><td>{c["L"]}</td><td>{c["T"]}</td>'
+for t, g in clans.items():
+    g = sorted(g, key=lambda x: x[0]["date"] or "0", reverse=True)
+    c = collections.Counter(res for _, _, res, _ in g)
+    who = collections.defaultdict(lambda: {"games": collections.Counter(), "names": collections.Counter()})
+    bymod = collections.defaultdict(collections.Counter)
+    for m, team, res, ns in g:
+        bymod[m["mod"]].update({"games": 1, res: 1})
+        for n in ns: who[person(n)]["names"][n] += 1
+        for k in {person(n) for n in ns}: who[k]["games"].update({"games": 1, res: 1})
+    dates = sorted(m["date"] for m, *_ in g if m["date"])
+    body = [f'<h1>{esc(clan_name(t))}</h1><p class="lead">{len(g)} clan game{"s" * (len(g) != 1)} · {c["W"]} won, {c["L"]} lost, '
+            f'{c["T"]} tied · {len(who)} members' + (f' · {dates[0][:4]}–{dates[-1][:4]}' if dates else "") + "</p>"
+            '<p class="muted">A clan game: 2 or more players wearing the tag on one team (not both). Members: everyone who '
+            'wore it in one. <a href="../clans.html">All clans</a>.</p>',
+            '<h2>Members</h2><div class="tw"><table class="data"><tr><th>Player</th><th>Games</th><th>Won</th><th>Lost</th>'
+            '<th>Tied</th><th>As</th></tr>' + "".join(
+                f'<tr><td>{name_html(display(k), 1)}</td><td>{w["games"]["games"]}</td>{wlt_cells(w["games"])}'
+                f'<td>{", ".join(esc(n) for n, _ in w["names"].most_common())}</td></tr>'
+                for k, w in sorted(who.items(), key=lambda x: (-x[1]["games"]["games"], display(x[0]).lower()))) + "</table></div>",
+            '<h2>By mod</h2><div class="tw"><table class="data"><tr><th>Mod</th><th>Games</th><th>Won</th><th>Lost</th><th>Tied</th></tr>'
+            + "".join(f'<tr><td>{mod_html(mod, 1)}</td><td>{x["games"]}</td>{wlt_cells(x)}</tr>'
+                      for mod, x in sorted(bymod.items(), key=lambda x: -x[1]["games"])) + "</table></div>",
+            '<h2>Games</h2><div class="tw"><table class="data"><tr><th>Game</th><th>Date</th><th>Map</th><th>Mod</th><th>Server</th>'
+            '<th>Clan</th><th>Result</th><th>Clan players</th></tr>' + "".join(
+                f'<tr><td><a href="../m/{m["id"]}.html">{esc(title_of(m))}</a></td><td>{m["date"]}</td><td>{esc(m["mission"])}</td>'
+                f'<td>{mod_html(m["mod"], 1)}</td><td>{server_html(m["host"], 1)}</td>'
+                f'<td><span class="{ {"W": "won", "L": "lost"}.get(res, "muted") }">{WORD[res]}</span></td><td>{result_of(m)}</td><td>{len(ns)}</td></tr>'
+                for m, team, res, ns in g) + "</table></div>"]
+    (out / "c" / f"{server_id(t)}.html").write_text(page(clan_name(t), "".join(body), 1), encoding="utf-8")
+def clan_members(t): return len({person(n) for *_, ns in clans[t] for n in ns})
+def win_pct(c): return f'{100 * c["W"] / n:.0f}' if (n := c["W"] + c["L"] + c["T"]) else "–"  # ties count as games
+(out / "clans.html").write_text(page("Clans", f"<h1>Clans</h1><p>{len(clans)} clans with {CLAN_GAMES}+ clan games: games where 2 or "
+    "more players on one team wore the tag (and not 2 or more on the other team too). The team's result is the clan's. Tags "
+    "are read as on the review page, so a tag spelled two ways may show as two clans.</p>"
+    '<div class="tw"><table class="data"><tr><th>Clan</th><th>Games</th><th>Won</th><th>Lost</th><th>Tied</th><th>Win %</th>'
+    '<th>Members</th><th>Last seen</th></tr>' + "".join(
+        f'<tr><td>{clan_html(t, 0)}</td><td>{len(g)}</td>{wlt_cells(c)}<td>{pct}</td><td>{clan_members(t)}</td>'
+        f'<td>{max((m["date"] for m, *_ in g if m["date"]), default="")}</td></tr>'
+        for t, g in sorted(clans.items(), key=lambda x: (-len(x[1]), clan_name(x[0]).lower()))
+        for c in [collections.Counter(x[2] for x in g)] for pct in [win_pct(c)]) + "</table></div>", 0), encoding="utf-8")
 rated_n = collections.Counter(m["pool"] for ms in periods.values() for m in ms)
 weights = ", ".join(f"{w} kill {v}" for w, v in KILL_WEIGHT.items())
 (out / "ratings.html").write_text(page("Ratings", "<h1>Ratings</h1>"

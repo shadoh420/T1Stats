@@ -81,6 +81,16 @@ class BuildTest(unittest.TestCase):
         self.assertEqual(re.findall(r'html">(\w+)</a></td><td>1</td>', (self.out / "mods.html").read_text(encoding="utf-8")), ["Base", "TR"])
         self.assertEqual(len(list((self.out / "mod").glob("*.html"))), 2)
 
+    def test_clans(self):  # 2+ wearing a tag on one team is a clan game; on both teams, it's nobody's
+        m = {"rows": [row("[E5] Ann", 0), row("[E5] Bo", 0), row("[NOVA]Cy", 1), row("[NoVA]Dee", 1), row("[E5] Eve", 1), row("x|Fay", 0)],
+             "scores": {"0": 2, "1": 1}}
+        teams = self.g["clan_teams"](m)
+        self.assertEqual((teams["e5"], teams["nova"]), ((0, {"[E5] Ann", "[E5] Bo"}), (1, {"[NOVA]Cy", "[NoVA]Dee"})))
+        self.assertEqual((self.g["result"](m, 0), self.g["result"](m, 1)), ("W", "L"))
+        m["rows"] += [row("[E5] Gus", 1)]
+        self.assertNotIn("e5", self.g["clan_teams"](m))
+        self.assertIn('href="clans.html"', (self.out / "clans.html").read_text(encoding="utf-8"))
+
     def test_glicko2(self):  # Glickman's worked example: 1464.06, 151.52, 0.05999 (his steps are rounded; unrounded it's 1464.05)
         r, rd, vol = self.g["glicko2"](1500, 200, 0.06, [(1400, 30, 1), (1550, 100, 0), (1700, 300, 0)])
         self.assertAlmostEqual(r, 1464.06, delta=0.015); self.assertAlmostEqual(rd, 151.52, delta=0.01); self.assertAlmostEqual(vol, 0.05999, delta=1e-5)
