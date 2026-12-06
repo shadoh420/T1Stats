@@ -29,5 +29,8 @@ Rebuilt by pipeline.py from manifest.jsonl after each run. `--retry-errors` trie
 | DX2011 routes.zip | HTTPError: HTTP Error 404: Not Found | [link](https://files.tribesarchive.org/tribes-1/demos-archive/4eac9ddac21e2edab1973791b45ab82d/DX2011%20routes.zip) |
 | DriForce routes.zip | HTTPError: HTTP Error 404: Not Found | [link](https://files.tribesarchive.org/tribes-1/demos-archive/d198bb5090add4bf1767f2e90476810e/DriForce%20routes.zip) |
 | Dueling - Doc - Bohica #2.ZIP | HTTPError: HTTP Error 404: Not Found | [link](https://files.tribesarchive.org/tribes-1/demos-archive/a9d2b18a918de81852031b5c6e464d03/Dueling%20-%20Doc%20-%20Bohica%20%232.ZIP) |
+| Fire_Tribes_repacked.zip | HTTPError: HTTP Error 404: Not Found | [link](https://files.tribesarchive.org/tribes-1/demos-archive/65d5eca27c939aacee287f13dbb0c87b/Fire_Tribes_repacked.zip) |
+| KoV_vs_dot_SH_Dutch.zip | HTTPError: HTTP Error 404: Not Found | [link](https://files.tribesarchive.org/tribes-1/demos-archive/4dc981f9a439c2b19257520b455273fb/KoV_vs_dot_SH_Dutch.zip) |
+| Mirage routes.zip | HTTPError: HTTP Error 404: Not Found | [link](https://files.tribesarchive.org/tribes-1/demos-archive/fdfb2a2646923b346af145cd3b373082/Mirage%20routes.zip) |
 
-25 failed.
+28 failed.
