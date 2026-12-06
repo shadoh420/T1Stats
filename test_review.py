@@ -98,17 +98,20 @@ class ReviewTest(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertEqual((sorted(self.g["keys"](name)), sorted(self.g["tags_of"](name))), (keys, tags))
 
-    def test_joined_tags(self):  # the side of "|" or "^" that more names share is the clan (counts as if from other names)
-        starts, ends = self.g["join_starts"], self.g["join_ends"]
-        starts["nova"].update({"bridude", "wc", "bounty"}); ends["virus"].update({"epic", "kaoz"})
-        ends["rt"].update({"skully", "freak", "gargan"}); starts["skully"].update({"rt", "urt"})
+    def test_joined_tags(self):  # of two parts split by "|" or "^": a tag learned from teammates, else the part with more partners
+        partners, learned = self.g["partners"], self.g["learned_words"]
+        partners.update({"nova": {"bridude", "wc", "bounty"}, "virus": {"epic", "kaoz"}, "rt": {"skully", "freak", "gargan"},
+                         "skully": {"rt", "urt"}, "carn0va": {"5150", "x"}, "dabomb": {"5150", "w", "z"}})
+        learned.add("5150")  # every player on the team wears |5150|
+        team = self.g["team_parts"]; learned.add("wc"); team["NoVA|WC"] = {"nova"}  # beside NOVA|BriDuDE|, though |WC| is a clan
         try:
             for name, keys, tags in [("NOVA|BriDuDE|", ["bridude"], ["nova"]), ("NoVA|WC", [], ["nova"]),
-                                     ("Epic^virus", ["epic"], ["virus"]), ("Skully|RT", ["skully"], ["rt"])]:
+                                     ("Epic^virus", ["epic"], ["virus"]), ("Skully|RT", ["skully"], ["rt"]),
+                                     ("|5150|DaBomb", ["dabomb"], ["5150"]), ("carn0va|5150|", ["carn0va"], ["5150"])]:
                 with self.subTest(name=name):
                     self.assertEqual((sorted(self.g["keys"](name)), sorted(self.g["tags_of"](name))), (keys, tags))
         finally:
-            for d in (starts, ends): d.clear()
+            partners.clear(); learned.difference_update({"5150", "wc"}); team.pop("NoVA|WC")
 
     def test_answers(self):
         answer, done, suggest = self.g["answer"], self.g["done"], self.g["suggest"]

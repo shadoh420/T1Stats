@@ -8,7 +8,8 @@ Clan tags:
   MIN_TEAMS (demo, team) rosters, and needs a letter or digit or 2+ symbols (Crayons "())name))>", Arrows "--name-->");
 - learned from one demo: two names playing at the same time that share a start or end with 3+ letters or digits and
   punctuation ("-K2-Gangstah-elm" / "-K2-Gangstah-hjO");
-- joined tags: of a name's two parts joined by "|" or "^", the side more names share ("NOVA|WC", "Epic^virus");
+- joined tags: of a name's two parts split by "|" or "^", the part the player's teammates also wore, else a tag learned
+  from teams, else the part paired with more names ("NoVA|WC", "|5150|DaBomb", "carn0va|5150|", "Epic^virus");
 - unlearned symbol tags: 2+ bracket, arrow or line characters at either end (supporting evidence only);
 - bracket-like groups anywhere: [..] (..) {..} <..> =..= |..|;
 - a short pipe tag at either end, joined by a space or punctuation: "E|C-Army", "Fury E|C";
@@ -126,30 +127,38 @@ def themes_of(name): return sorted(t for t in themes if unsuffix(name).endswith(
 starts = sorted((t for k, t in learned if k == "start"), key=len, reverse=True)
 ends = sorted((t for k, t in learned if k == "end"), key=len, reverse=True)
 
-# Joined tags: a name that is two parts joined by "|" or "^" ("NOVA|BriDuDE|", "NoVA|WC", "Epic^virus", "Skully|RT"). The
-# clan is the side more names share: "NOVA|" starts 6 different names, "|WC" ends 1 (Charles, 2026-12-06); "|RT" ends 5,
-# "Skully|" starts 3. Counted over every name, not only teammates, so a clan seen in one demo is found too.
-JOIN_START = re.compile(r"\s*([0-9A-Za-z]{2,8})[|^](?![|^])(.*[0-9A-Za-z].*)")
-JOIN_END = re.compile(r"(.*[0-9A-Za-z].*?)(?<![|^])[|^]([0-9A-Za-z]{2,8})\|?\s*")
-join_starts, join_ends = collections.defaultdict(set), collections.defaultdict(set)
+# Joined tags: a name of two parts split by "|" or "^", however wrapped ("NOVA|BriDuDE|", "|5150|DaBomb", "carn0va|5150|",
+# "Epic^virus", "Skully|RT"). A part learned from teammates above is the clan ("|5150|": every player on the team wears
+# it); otherwise the part paired with more different names: "NOVA" with 6, "BriDuDE" with 1 (Charles, 2026-12-06); "RT"
+# with 5, "Skully" with 3. Counted over every name, not only teammates, so a clan seen in one demo is found too.
+SEP = re.compile(r"[|^]+")
+def join_parts(name):
+    parts = [p.strip() for p in SEP.split(name) if p.strip()]
+    if len(parts) != 2 or PIPE.search(name) or any(len(re.findall(r"[0-9A-Za-z]", p)) < 2 for p in parts): return None
+    return None if {p.lower() for p in parts} & STATUS else parts  # "Sharp|sitting" is an away note
+partners = collections.defaultdict(set)
 for n in {unsuffix(n) for d in demos for n, _, _ in d[2]}:
-    if (m := JOIN_START.fullmatch(n)) and m.group(2).strip(" |").lower() not in STATUS:
-        join_starts[m.group(1).lower()].add(m.group(2).strip(" |").lower())
-    if (m := JOIN_END.fullmatch(n)) and m.group(2).lower() not in STATUS:
-        join_ends[m.group(2).lower()].add(m.group(1).strip(" |").lower())
+    if ps := join_parts(n): partners[ps[0].lower()].add(ps[1].lower()); partners[ps[1].lower()].add(ps[0].lower())
+learned_words = {t.strip(" |^").lower() for _, t in learned}
+# First of all, a part the player's own teammates wore in the same match: "NoVA|WC" played beside "NOVA|BriDuDE|", so
+# NOVA is that player's clan, though |WC| is a bigger clan elsewhere.
+team_parts = collections.defaultdict(set)
+for demo, n, team, ns in rosters:
+    worn = collections.Counter(p.lower() for x in ns for p in (join_parts(x) or []))
+    for x in ns:
+        team_parts[x].update(p.lower() for p in (join_parts(x) or []) if worn[p.lower()] >= 2)
 def joined_tag(name):
-    """(tag as written, the rest) when one side of a joined name is a clan by that count, else None."""
-    s, e = JOIN_START.fullmatch(name), JOIN_END.fullmatch(name)
-    ns = len(join_starts[s.group(1).lower()]) if s else 0
-    ne = len(join_ends[e.group(2).lower()]) if e else 0
-    if ns >= 2 and ns > ne: return name[:s.start(2)], s.group(2)
-    if ne >= 2 and ne > ns: return name[e.end(1):], e.group(1)
+    """(tag, the rest) when one part of a joined name is a clan by that rule, else None."""
+    if not (ps := join_parts(name)): return None
+    score = [(p.lower() in team_parts[name], p.lower() in learned_words, len(partners[p.lower()])) for p in ps]
+    for i in (0, 1):
+        if score[i] > score[1 - i] and (score[i][0] or score[i][1] or score[i][2] >= 2): return ps[i], ps[1 - i]
     return None
 
 def strip_tags(name):
     name, changed = unsuffix(name), True
     joined = joined_tag(name)
-    if joined: name = joined[1].strip(" |")
+    if joined: name = joined[1]
     found = {m.group(0) for m in PIPE.finditer(name)}  # before learned tags, which may hold half of one ("|C")
     if joined: found.add(joined[0])
     if found: name = PIPE.sub(" ", name).strip(" -_.")
