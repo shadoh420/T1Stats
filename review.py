@@ -222,6 +222,65 @@ def verdict(ns):
 def label(ns):
     return max((k for n in ns for k in keys(n)), key=lambda k: (sum(k in keys(n) for n in ns), -len(k)))
 
+# Your answers, decisions.jsonl (written by review_server.py, or by hand for aliases no name rule finds). One JSON per
+# line: {"people": [[name, ...], ...], "by": ..., "at": ..., "note": ...}. Names in one list are one person; names in
+# different lists of the same line are different people; names left out stay undecided. A later line overrides an
+# earlier one for the same pair. Names are exact: never trimmed ("TSI[tm] " and "TSI[tm]" are two names).
+DECISIONS = Path(os.environ.get("DECISIONS") or here / "decisions.jsonl")
+decided = {}  # (a, b) sorted -> "same" | "different"
+for line in DECISIONS.read_text(encoding="utf-8").splitlines() if DECISIONS.exists() else []:
+    if not line.strip(): continue
+    people = [sorted(set(p)) for p in json.loads(line)["people"]]
+    for i, person in enumerate(people):
+        for p in itertools.combinations(person, 2): decided[p] = "same"
+        for other in people[i + 1:]:
+            for a, b in itertools.product(person, other):
+                if a != b: decided[tuple(sorted((a, b)))] = "different"
+person = {}  # "same" answers joined: A=B and B=C make A=C
+def person_of(x):
+    while person.setdefault(x, x) != x: x = person[x]
+    return x
+for (a, b), v in decided.items():
+    if v == "same": person[person_of(a)] = person_of(b)
+def answer(p): return decided.get(p) or ("same" if person_of(p[0]) == person_of(p[1]) else None)
+# Contradictions to sort out by hand: answered different but joined through other "same" answers, or answered same
+# though both names were on a server at the same time.
+conflicts = sorted([(p, "answered different, but joined by other same answers") for p, v in decided.items()
+                    if v == "different" and person_of(p[0]) == person_of(p[1])]
+                   + [(p, f"answered same, but together in {len(overlap[p])} demos") for p, v in decided.items()
+                      if v == "same" and overlap[p]])
+def done(ns): return all(answer(p) for p in itertools.combinations(ns, 2))
+
+def evidence(p):
+    bits = []
+    if renames[p]: bits.append(f"renamed {renames[p]}x")
+    if reconnect[p]: bits.append(f"reconnect in {len(reconnect[p])} demos {sorted(reconnect[p])[:3]}")
+    if overlap[p]:
+        obs = sum(any(d in names[n]["observer"] for n in p) for d in overlap[p])
+        bits.append(f"together in {len(overlap[p])} demos {sorted(overlap[p])[:3]}" + (f", one only observing in {obs}" if obs else ""))
+    if p in same_tag: bits.append(same_label(p))
+    if p in switch:
+        bits.append(f"clan switch: {len(switched[switch[p]])} players under both "
+                    + " and ".join("/".join(sorted(t)) for t in sorted(switch[p], key=sorted)))
+    return "; ".join(bits)
+
+def suggest(ns):
+    """The page's first guess at who is who: answers and same / likely-same evidence join names, unless that would put
+    two names answered different, or seen together, in one person."""
+    root = {n: n for n in ns}
+    def top(x):
+        while root[x] != x: x = root[x]
+        return x
+    apart = {p for p in itertools.combinations(ns, 2) if answer(p) == "different" or overlap[p]}
+    for p in itertools.combinations(ns, 2):
+        if answer(p) == "same" or (answer(p) is None and strength(p) in ("same", "likely same")):
+            ra, rb = top(p[0]), top(p[1])
+            if ra != rb and not any(tuple(sorted((x, y))) in apart for x in ns if top(x) == ra for y in ns if top(y) == rb):
+                root[ra] = rb
+    people = collections.defaultdict(list)
+    for n in ns: people[top(n)].append(n)
+    return sorted(people.values(), key=lambda g: ns.index(g[0]))
+
 ORDER = {"mixed": 0, "different": 1, "likely same": 2, "open": 3, "same": 4}
 cands.sort(key=lambda ns: (ORDER[verdict(ns)[0]], -sum(len(names[n]["demos"]) for n in ns)))
 counts = collections.Counter(verdict(ns)[0] for ns in cands)
@@ -231,27 +290,21 @@ out = ["# Duplicate-name review", "", "Built by review.py from facts/. Candidate
        f"{len(names)} distinct names in {len(demos)} demos; {sum(1 for n in names if n not in group_of)} too short to key.",
        f"{len(learned)} clan tags learned from {len(rosters)} team rosters (seen on {MIN_TEAMS}+ demos).",
        f"{len(cands)} candidate groups ({sum(map(len, cands))} names): {dict(counts)}.",
-       f"Name pairs in them: {dict(pair_counts)}.", ""]
+       f"Name pairs in them: {dict(pair_counts)}.",
+       f"Answered: {sum(map(done, cands))} groups fully, from {len(decided)} answered pairs in {DECISIONS.name}.", ""]
+if conflicts:
+    out += ["## Conflicting answers", "", "Fix these in decisions.jsonl (a later line overrides an earlier one).", ""]
+    out += [f"- `{a}` / `{b}`: {why}" for (a, b), why in conflicts] + [""]
 for ns in cands:
     v, same, diff, total = verdict(ns)
-    out.append(f"## `{label(ns)}`: {v} ({same} same, {diff} different, of {total} pairs)")
+    out.append(f"## `{label(ns)}`: {v} ({same} same, {diff} different, of {total} pairs)" + (" (answered)" if done(ns) else ""))
     tag_sets = [tags_of(n) for n in ns]
     for n, ts in zip(ns, tag_sets):
         r = names[n]
         out.append(f"- `{n}`: {len(r['demos'])} demos, {r['ms'] / 60000:.0f} min, tags {sorted(ts) or '-'}"
                    + (f", theme {themes_of(n)}" if themes_of(n) else ""))
     for p in itertools.combinations(ns, 2):
-        bits = []
-        if renames[p]: bits.append(f"renamed {renames[p]}x")
-        if reconnect[p]: bits.append(f"reconnect in {len(reconnect[p])} demos {sorted(reconnect[p])[:3]}")
-        if overlap[p]:
-            obs = sum(any(d in names[n]["observer"] for n in p) for d in overlap[p])
-            bits.append(f"together in {len(overlap[p])} demos {sorted(overlap[p])[:3]}" + (f", one only observing in {obs}" if obs else ""))
-        if p in same_tag: bits.append(same_label(p))
-        if p in switch:
-            bits.append(f"clan switch: {len(switched[switch[p]])} players under both "
-                        + " and ".join("/".join(sorted(t)) for t in sorted(switch[p], key=sorted)))
-        if bits: out.append(f"  - `{p[0]}` / `{p[1]}`: " + "; ".join(bits))
+        if e := evidence(p): out.append(f"  - `{p[0]}` / `{p[1]}`: " + e)
     shared_tags = set.intersection(*tag_sets); shared_hosts = set.intersection(*(names[n]["hosts"] for n in ns))
     if shared_tags: out.append(f"  - shared tags: {sorted(shared_tags)}")
     if shared_hosts: out.append(f"  - shared servers: {len(shared_hosts)} ({sorted(shared_hosts)[:2]})")
@@ -264,4 +317,15 @@ out += ["", "## Learned name themes", "", "A shared ending with no tag, a possib
 for t in sorted(themes, key=lambda t: -len(theme_seen[t])):
     out.append(f"- `{t}`: {len(theme_seen[t])} demos, {len(theme_members[t])} members, e.g. {sorted(theme_members[t])[:4]}")
 Path(os.environ.get("OUT") or here / "duplicates.md").write_text("\n".join(out) + "\n", encoding="utf-8")
+
+# candidates.json for the review page (review_server.py serves it; not committed: rebuild it with review.py).
+page = {"decisions": DECISIONS.name, "conflicts": [{"a": a, "b": b, "why": why} for (a, b), why in conflicts], "groups": []}
+for ns in cands:
+    pairs = [{"a": p[0], "b": p[1], "evidence": evidence(p), "together": bool(overlap[p]), "answer": answer(p)}
+             for p in itertools.combinations(ns, 2) if evidence(p) or answer(p)]
+    page["groups"].append({"label": label(ns), "verdict": verdict(ns)[0], "done": done(ns), "suggest": suggest(ns), "pairs": pairs,
+                           "names": [{"name": n, "demos": len(names[n]["demos"]), "minutes": round(names[n]["ms"] / 60000),
+                                      "tags": sorted(tags_of(n)), "themes": themes_of(n)} for n in ns]})
+target = Path(os.environ.get("CANDIDATES") or here / "candidates.json")
+tmp = target.with_suffix(".tmp"); tmp.write_text(json.dumps(page, ensure_ascii=False), encoding="utf-8"); tmp.replace(target)
 print("\n".join(out[:7]))
