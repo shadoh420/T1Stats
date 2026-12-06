@@ -351,22 +351,36 @@ files = sorted(ANSWERS.glob("*.jsonl")) + ([DECISIONS] if DECISIONS.exists() els
 reviewers = collections.defaultdict(dict)  # pair -> person -> their latest answer
 for d in sorted((d for f in files for d in read_lines(f)), key=lambda d: str(d.get("at", ""))):
     for p, v in pairs_of(d["people"]): reviewers[p][str(d.get("by", ""))] = v
+# One exception: on a tie, a split by Gotchyawallet wins ("Believe wallet over me for those types of splits", Charles,
+# 2026-12-06, on Ares: Gotchyawallet split "(HPB) Ares" and "=SH>Ares" off, shadoh said all one person).
+TRUSTED_SPLITS = {"Gotchyawallet"}
 decided = {}  # (a, b) sorted -> "same" | "different", by majority
 for p, r in reviewers.items():
     votes = collections.Counter(r.values())
     if votes["same"] != votes["different"]: decided[p] = votes.most_common(1)[0][0]
+    elif any(r.get(who) == "different" for who in TRUSTED_SPLITS): decided[p] = "different"
 disagree = sorted((p, ", ".join(f"{who or '?'}: {v}" for who, v in sorted(r.items())))
                   for p, r in reviewers.items() if len(set(r.values())) > 1)
 person = {}  # "same" answers joined: A=B and B=C make A=C
 def person_of(x):
     while person.setdefault(x, x) != x: x = person[x]
     return x
+# A trusted split also holds against a chain of "same" answers through names the splitter wasn't asked about
+# (shadoh's Ares list had BOAT-ares, which Gotchyawallet's didn't): the "same" that would rejoin them is skipped.
+split = collections.defaultdict(set)
 for (a, b), v in decided.items():
-    if v == "same": person[person_of(a)] = person_of(b)
+    if v == "different" and any(reviewers[(a, b)].get(who) == "different" for who in TRUSTED_SPLITS):
+        split[a].add(b); split[b].add(a)
+names_of, skipped = {}, []  # root -> its names; "same" answers left out
+for (a, b), v in sorted(decided.items()):
+    if v != "same" or (ra := person_of(a)) == (rb := person_of(b)): continue
+    A, B = names_of.pop(ra, {ra}), names_of.get(rb, {rb})
+    if any(split[x] & B for x in A): names_of[ra] = A; skipped.append(((a, b), "answered same, but that rejoins names Gotchyawallet split; left apart")); continue
+    person[ra] = rb; names_of[rb] = A | B
 def answer(p): return decided.get(p) or ("same" if person_of(p[0]) == person_of(p[1]) else None)
 # Contradictions to fix by hand: answered different, but joined through other "same" answers.
-conflicts = sorted((p, "answered different, but joined by other same answers") for p, v in decided.items()
-                   if v == "different" and person_of(p[0]) == person_of(p[1]))
+conflicts = sorted([(p, "answered different, but joined by other same answers") for p, v in decided.items()
+                    if v == "different" and person_of(p[0]) == person_of(p[1])] + skipped)
 # Worth a second look, but can be right (a second client, a long X / X.N overlap): answered same, though together.
 recheck = sorted((p, f"answered same, but together for {together_min(p)} min in {len(overlap[p])} demos, {activity(p)}") for p, v in decided.items()
                  if v == "same" and overlap[p])
@@ -436,10 +450,11 @@ out = ["# Duplicate-name review", "", "Built by review.py from facts/. Candidate
        f"(from {ANSWERS.name}/ and {DECISIONS.name}; everyone counts the same).",
        f"Assumed one person: {len(auto)} groups nobody has answered, every name tied by a clue, none playing at the same time.", ""]
 if disagree:
-    out += ["## People disagree", "", "The majority decides; a tie stays undecided. More answers settle it.", ""]
+    out += ["## People disagree", "", "The majority decides; a tie stays undecided, unless Gotchyawallet split the names. "
+            "More answers settle it.", ""]
     out += [f"- `{a}` / `{b}`: {who}" for (a, b), who in disagree] + [""]
 if conflicts:
-    out += ["## Conflicting answers", "", "Answered different, but joined by other \"same\" answers: one of them is wrong.", ""]
+    out += ["## Conflicting answers", "", "Answered different, but joined by other \"same\" answers: one of them is wrong. A \"same\" that would rejoin names Gotchyawallet split is left out and listed here.", ""]
     out += [f"- `{a}` / `{b}`: {why}" for (a, b), why in conflicts] + [""]
 if recheck:
     out += ["## Review later", "", "Answered same, though both names played at the same time: an impostor, or a second client.", ""]
