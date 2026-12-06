@@ -58,6 +58,8 @@ FRIENDS = {  # answers/ files downloaded from the online page
     "dan.jsonl": [{"people": [["F"], ["G"]], "by": "dan", "at": "2026-11-30T00:00:00Z"}],  # sides with bob, earlier
     "cat.jsonl": [{"people": [["J", "K"]], "unsure": ["L"], "by": "cat", "at": "2026-12-03T00:00:00Z"}],  # L: not sure
     "eve.jsonl": [{"people": [["Uma", "[X]Uma"]], "unsure": ["Uma[Y]"], "by": "eve"}],  # part of a group in the demo
+    "wallet.jsonl": [{"people": [["H", "Hx"], ["I"]], "by": "Gotchyawallet", "at": "2026-12-06T06:00:00Z"},  # a pub split:
+                     {"people": [["N"], ["O"]], "by": "Gotchyawallet", "at": "2026-12-08T00:00:00Z"}],  # only "same" counts
 }
 
 def span(slot, name, a, b, team=0): return [{"Type": "join", "Client": slot, "Player": name, "Team": team, "Ms": a * 1000},
@@ -166,6 +168,7 @@ class ReviewTest(unittest.TestCase):
                                               (("F", "G"), "ann: same, bob: different, dan: different")])
         self.assertEqual(answer(("J", "K")), "same")
         self.assertIsNone(answer(("J", "L")))  # "not sure" leaves L open for someone else
+        self.assertEqual((answer(("H", "Hx")), answer(("H", "I")), answer(("N", "O"))), ("same", None, "different"))
         self.assertFalse(self.g["done"](["J", "K", "L"]))
 
 class ServerTest(unittest.TestCase):
