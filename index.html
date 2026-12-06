@@ -193,8 +193,8 @@ function show(reset) {
 
   const idx = new Map(g.names.map((n, i) => [n.name, i]));
   for (const p of g.pairs) if (p.together && people[idx.get(p.a)] >= 0 && people[idx.get(p.a)] === people[idx.get(p.b)])
-    box.append(el("div", {className: "warn"}, `Careful: these two were both playing on teams at the same time for ${p.together} min, so they're probably two people: `,
-      nameEl(p.a), " and ", nameEl(p.b)));
+    box.append(el("div", {className: "warn"}, "Careful: ", nameEl(p.a), " and ", nameEl(p.b),
+      ` were both playing on teams at the same time for ${p.together} min, ${p.playing || ""}.`));
 
   const clues = g.pairs.filter(p => p.evidence || p.answer);
   if (clues.length) box.append(el("div", {className: "muted", textContent: "Clues:"}), el("ul", {className: "clues"},

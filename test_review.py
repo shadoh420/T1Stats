@@ -66,6 +66,9 @@ DEMO = {"Duration": 1_200_000, "Matches": [], "Players": [], "Events":  # one de
         span(1, "Zed", 0, 600) + span(2, "Zed.1", 500, 1200)            # crashed, rejoined as Zed.1: 100 s overlap
         + span(3, "[A]Kilo", 0, 600) + span(4, "[B]Kilo", 560, 1200)    # left 40 s after a new name joined
         + span(5, "Moe", 0, 1200) + span(6, "[X]Moe", 60, 1200)         # both playing for 19 minutes
+        + [{"Type": "kill", "Player": "Moe", "Other": "[X]Moe", "Ms": 300_000},  # and fighting: Moe killed [X]Moe
+           {"Type": "grab", "Player": "Moe", "Team": 0, "Ms": 400_000},
+           {"Type": "kill", "Player": "Moe", "Other": "Zed", "Ms": 30_000}]   # before [X]Moe joined: not counted
         + span(7, "Pip", 0, 1200) + span(8, "[X]Pip", 300, 360)         # on together for a minute: says nothing
         + span(9, "Rex", 0, 1200) + span(10, "[X]Rex", 60, 1200, -1)    # one only watching: says nothing
         + span(11, "Ivy", 0, 1200) + span(12, "[X]Ivy", 60, 1200, -1)   # watched, then joined a team at 600 s:
@@ -114,6 +117,14 @@ class ReviewTest(unittest.TestCase):
         self.assertEqual((strength(("Pip", "[X]Pip")), together(("Pip", "[X]Pip"))), ("open", 0))
         self.assertEqual((strength(("Rex", "[X]Rex")), together(("Rex", "[X]Rex"))), ("open", 0))
         self.assertEqual((strength(("Ivy", "[X]Ivy")), together(("Ivy", "[X]Ivy"))), ("different", 10))
+
+    def test_what_they_did_together(self):
+        activity = self.g["activity"]
+        self.assertEqual(activity(("Moe", "[X]Moe")), "on the same team; Moe had 1 kill, 0 deaths, 1 flag touch; "
+                         "[X]Moe had 0 kills, 1 death, 0 flag touches; Moe killed [X]Moe 1 time")
+        self.assertEqual(activity(("Ivy", "[X]Ivy")), "on opposite teams; Ivy did nothing recorded (no kills, deaths or "
+                         "flag touches): maybe away; [X]Ivy did nothing recorded (no kills, deaths or flag touches): maybe away")
+        self.assertEqual(activity(("Pip", "[X]Pip")), "")
 
     def test_assumed_one_person(self):
         assumed, answer = self.g["assumed"], self.g["answer"]

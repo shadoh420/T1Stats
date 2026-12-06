@@ -61,11 +61,11 @@ for p in sorted(FACTS.glob("*.json")):
         slot, ms, team = e.get("Client"), e["Ms"], -1
         if slot in on:
             n, team, since = on.pop(slot)
-            if team >= 0: play.append((n, since, ms))
+            if team >= 0: play.append((n, team, since, ms))
         if e["Type"] != "leave": on[slot] = (e["Player"], e.get("Team", team), ms)
     for n, team, since in on.values():
-        if team >= 0: play.append((n, since, max(end, since)))
-    demos.append((demo, f.get("Host") or "?", spans, renames, play))
+        if team >= 0: play.append((n, team, since, max(end, since)))
+    demos.append((demo, f.get("Host") or "?", spans, renames, play, p))
     for n, m in enumerate(f["Matches"]):
         teams = collections.defaultdict(set)
         for pl in m["Players"]:
@@ -173,7 +173,7 @@ def tags_of(name):
 
 # Groups: names sharing any key (union-find).
 names = collections.defaultdict(lambda: {"demos": set(), "ms": 0, "hosts": set()})
-for demo, host, spans, _, _ in demos:
+for demo, host, spans, *_ in demos:
     for n, a, b in spans:
         r = names[n]; r["demos"].add(demo); r["ms"] += b - a; r["hosts"].add(host)
 parent = {}
@@ -193,8 +193,8 @@ cands = [sorted(v) for v in groups.values() if len(v) > 1]
 RECONNECT_MS = 300_000  # X beside the server's X.N: a crash and rejoin unless longer (=RENO=.1 / .2: 15 min, namesakes)
 REJOIN_MS = 90_000      # other names: the earlier one left within this of the later one joining
 renames = collections.Counter(); overlap = collections.defaultdict(set); reconnect = collections.defaultdict(set)
-rejoin = collections.defaultdict(set); together_ms = collections.Counter()
-for demo, host, spans, rn, play in demos:
+rejoin = collections.defaultdict(set); together_ms = collections.Counter(); windows = collections.defaultdict(list)
+for demo, host, spans, rn, play, path in demos:
     for old, new in rn: renames[tuple(sorted((old, new)))] += 1
     long = set()
     for (n1, a1, b1), (n2, a2, b2) in itertools.combinations(spans, 2):
@@ -209,9 +209,43 @@ for demo, host, spans, rn, play in demos:
         else: long.add(pair)
     # Only time both were on a team counts: a watcher beside a player says nothing (Charles, 2026-12-06).
     for pair in long:
-        ov = sum(max(0, min(b1, b2) - max(a1, a2)) for n1, a1, b1 in play if n1 == pair[0] for n2, a2, b2 in play if n2 == pair[1])
-        if ov >= REJOIN_MS: overlap[pair].add(demo); together_ms[pair] += ov
+        ws = [(path, max(a1, a2), min(b1, b2), t1, t2) for n1, t1, a1, b1 in play if n1 == pair[0]
+              for n2, t2, a2, b2 in play if n2 == pair[1] and min(b1, b2) > max(a1, a2)]
+        ov = sum(b - a for _, a, b, _, _ in ws)
+        if ov >= REJOIN_MS: overlap[pair].add(demo); together_ms[pair] += ov; windows[pair] += ws
 def together_min(p): return max(1, round(together_ms[p] / 60000)) if overlap[p] else 0
+
+# What each name did while both were playing (Charles: "both played at the same time tells me nothing"): their teams,
+# kills, deaths and flag touches, and kills between the two. A name with none of those may have been away.
+detail = collections.defaultdict(lambda: {"teams": set(), "did": collections.Counter(), "killed": collections.Counter()})
+by_path = collections.defaultdict(list)
+for pair, ws in windows.items():
+    for path, a, b, t1, t2 in ws: by_path[path].append((pair, a, b, t1, t2))
+for path, ws in by_path.items():
+    events = json.loads(path.read_text(encoding="utf-8"))["Events"]
+    for pair, a, b, t1, t2 in ws:
+        d = detail[pair]; d["teams"].add("the same team" if t1 == t2 else "opposite teams")
+        for e in events:
+            if not a <= e["Ms"] <= b: continue
+            t, who, other = e["Type"], e.get("Player"), e.get("Other")
+            for n in pair:
+                if t == "kill" and who == n: d["did"][(n, "kills")] += 1
+                if (t in ("kill", "teamkill") and other == n) or (t in ("suicide", "death") and who == n): d["did"][(n, "deaths")] += 1
+                if t in ("grab", "cap", "return") and who == n: d["did"][(n, "flag")] += 1
+            if t in ("kill", "teamkill") and who in pair and other in pair and who != other: d["killed"][(who, other)] += 1
+def plural(k, word): return f"{k} {word}" + ("s" if k != 1 else "")
+def activity(p):
+    """What the two names did in the minutes both were playing, in plain words."""
+    if not overlap[p]: return ""
+    d, out = detail[p], []
+    for n in p:
+        k, de, fl = (d["did"][(n, x)] for x in ("kills", "deaths", "flag"))
+        out.append(f"{n} had {plural(k, 'kill')}, {plural(de, 'death')}, {plural(fl, 'flag touch')}".replace("touchs", "touches")
+                   if k + de + fl else f"{n} did nothing recorded (no kills, deaths or flag touches): maybe away")
+    out += [f"{a} killed {b} {plural(c, 'time')}" for (a, b), c in sorted(d["killed"].items())]
+    teams = ("on opposite teams part of the time and the same team the rest" if len(d["teams"]) > 1
+             else "on " + next(iter(d["teams"])))
+    return f"{teams}; " + "; ".join(out)
 
 # Tag evidence, for two names with the same name once tags, case, spacing and punctuation are gone ("core"):
 # - same tag: the same lettered tags, so only spacing, case or the tag's position differs ("Droop[n202]" / "[n202] Droop");
@@ -286,7 +320,7 @@ def answer(p): return decided.get(p) or ("same" if person_of(p[0]) == person_of(
 conflicts = sorted((p, "answered different, but joined by other same answers") for p, v in decided.items()
                    if v == "different" and person_of(p[0]) == person_of(p[1]))
 # Worth a second look, but can be right (a second client, a long X / X.N overlap): answered same, though together.
-recheck = sorted((p, f"answered same, but together for {together_min(p)} min in {len(overlap[p])} demos") for p, v in decided.items()
+recheck = sorted((p, f"answered same, but together for {together_min(p)} min in {len(overlap[p])} demos, {activity(p)}") for p, v in decided.items()
                  if v == "same" and overlap[p])
 def done(ns): return all(answer(p) for p in itertools.combinations(ns, 2))
 # Review later: answered same, though two of the names played at the same time (an impostor using I / l / 1 lookalikes,
@@ -302,7 +336,8 @@ def evidence(p, ids=True):
     if reconnect[p]: bits.append(f"dropped and reconnected in the same game ({games(len(reconnect[p]))}){where(reconnect[p])}")
     if rejoin[p]: bits.append(f"one left within a minute or so of the other joining, maybe a reconnect under a new name "
                               f"({games(len(rejoin[p]))}){where(rejoin[p])}")
-    if overlap[p]: bits.append(f"both playing on teams at the same time for {together_min(p)} min ({games(len(overlap[p]))}){where(overlap[p])}")
+    if overlap[p]: bits.append(f"both playing on teams at the same time for {together_min(p)} min ({games(len(overlap[p]))}){where(overlap[p])}, "
+                               + activity(p))
     if p in same_tag: bits.append(same_label(p))
     if p in switch:
         a, b = sorted(switch[p], key=sorted)
@@ -385,7 +420,8 @@ Path(os.environ.get("OUT") or here / "duplicates.md").write_text("\n".join(out) 
 page = {"decisions": DECISIONS.name, "conflicts": [{"a": a, "b": b, "why": why} for (a, b), why in conflicts + disagree],
         "groups": []}
 for ns in cands:
-    pairs = [{"a": p[0], "b": p[1], "evidence": evidence(p, ids=False), "together": together_min(p), "answer": answer(p)}
+    pairs = [{"a": p[0], "b": p[1], "evidence": evidence(p, ids=False), "together": together_min(p),
+              "playing": activity(p), "answer": answer(p)}
              for p in itertools.combinations(ns, 2) if evidence(p) or answer(p)]
     page["groups"].append({"label": label(ns), "verdict": verdict(ns)[0], "done": done(ns), "auto": assumed(ns),
                            "later": any(p in later for p in itertools.combinations(ns, 2)), "suggest": suggest(ns), "pairs": pairs,
