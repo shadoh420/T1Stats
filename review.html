@@ -69,7 +69,7 @@
 </main>
 <script>
 "use strict";
-let data = null, list = [], at = 0, people = [];  // people[i]: person number of names[i] in the shown group
+let data = null, list = [], at = 0, people = [], noteText = "";  // people[i]: person number of names[i] in the shown group
 const $ = id => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
 const letter = i => i < 26 ? String.fromCharCode(65 + i) : String(i + 1);
@@ -116,7 +116,7 @@ function show(reset) {
   const box = $("group"); box.replaceChildren();
   if (!list.length) { box.append("Nothing left to review with this filter."); return; }
   const g = data.groups[list[at]];
-  if (reset !== false) people = fromPartition(g, g.suggest);
+  if (reset !== false) { people = fromPartition(g, g.suggest); noteText = ""; }
   const title = el("div", {className: "title"}, el("h2", {textContent: g.label}),
     el("span", {className: "badge", textContent: g.verdict}));
   if (g.done) title.append(el("span", {className: "badge done", textContent: "answered"}));
@@ -141,7 +141,8 @@ function show(reset) {
   if (ev.length) box.append(el("ul", {className: "evidence"}, ...ev.map(p => el("li", {}, nameEl(p.a), " / ", nameEl(p.b), ": ",
     [p.evidence, p.answer ? `you answered ${p.answer}` : ""].filter(Boolean).join("; ")))));
 
-  const note = el("input", {type: "text", id: "note", placeholder: "Note (optional): how you know"});
+  const note = el("input", {type: "text", id: "note", placeholder: "Note (optional): how you know", value: noteText});
+  note.oninput = () => { noteText = note.value; };  // kept while you change letters
   const save = el("button", {className: "primary", textContent: "Save"}); save.append(el("kbd", {textContent: "Enter"}));
   save.onclick = submit;
   const same = el("button", {textContent: "All one person"}); same.append(el("kbd", {textContent: "S"}));
@@ -155,15 +156,20 @@ function show(reset) {
 
 function move(d) { if (!list.length) return; at = (at + d + list.length) % list.length; $("status").textContent = ""; show(); }
 
+let saving = false;
 async function submit() {
+  if (saving || !list.length) return;  // one save at a time: a double press must not answer the next group too
   const g = data.groups[list[at]], partition = partitionOf(g);
   const by = $("by").value.trim(); localStorage.setItem("reviewBy", by);
-  const note = ($("note") || {}).value || "";
+  if (!by) { $("status").textContent = "Put your name in first: it's saved with each answer."; $("by").focus(); return; }
+  saving = true;
   try {
     const r = await fetch("/decide", {method: "POST", headers: {"Content-Type": "application/json"},
-                                      body: JSON.stringify({people: partition, by, note})});
+                                      body: JSON.stringify({people: partition, by, note: noteText})});
     if (!r.ok) throw new Error((await r.json()).error || r.status);
   } catch (e) { $("status").textContent = "Not saved: " + e.message; return; }
+  finally { saving = false; }
+  noteText = "";
   g.done = true; g.suggest = partition;
   $("status").textContent = `Saved ${g.label}: ${partition.length} ${partition.length === 1 ? "person" : "people"}.`;
   const i = list[at];
@@ -172,6 +178,8 @@ async function submit() {
 }
 
 document.addEventListener("keydown", e => {
+  // A held key repeats: it must not save group after group nobody looked at. Leave Ctrl/Alt/Meta keys to the browser.
+  if (e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
   if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT") { if (e.key === "Enter" && e.target.id === "note") submit(); return; }
   if (!list.length) return;
   const k = e.key.toLowerCase();

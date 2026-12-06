@@ -243,12 +243,12 @@ def person_of(x):
 for (a, b), v in decided.items():
     if v == "same": person[person_of(a)] = person_of(b)
 def answer(p): return decided.get(p) or ("same" if person_of(p[0]) == person_of(p[1]) else None)
-# Contradictions to sort out by hand: answered different but joined through other "same" answers, or answered same
-# though both names were on a server at the same time.
-conflicts = sorted([(p, "answered different, but joined by other same answers") for p, v in decided.items()
-                    if v == "different" and person_of(p[0]) == person_of(p[1])]
-                   + [(p, f"answered same, but together in {len(overlap[p])} demos") for p, v in decided.items()
-                      if v == "same" and overlap[p]])
+# Contradictions to fix by hand: answered different, but joined through other "same" answers.
+conflicts = sorted((p, "answered different, but joined by other same answers") for p, v in decided.items()
+                   if v == "different" and person_of(p[0]) == person_of(p[1]))
+# Worth a second look, but can be right (a second client, a long X / X.N overlap): answered same, though together.
+recheck = sorted((p, f"answered same, but together in {len(overlap[p])} demos") for p, v in decided.items()
+                 if v == "same" and overlap[p])
 def done(ns): return all(answer(p) for p in itertools.combinations(ns, 2))
 
 def evidence(p):
@@ -295,6 +295,9 @@ out = ["# Duplicate-name review", "", "Built by review.py from facts/. Candidate
 if conflicts:
     out += ["## Conflicting answers", "", "Fix these in decisions.jsonl (a later line overrides an earlier one).", ""]
     out += [f"- `{a}` / `{b}`: {why}" for (a, b), why in conflicts] + [""]
+if recheck:
+    out += ["## Answers to double-check", "", "Same person, though on a server together: fine for a second client.", ""]
+    out += [f"- `{a}` / `{b}`: {why}" for (a, b), why in recheck] + [""]
 for ns in cands:
     v, same, diff, total = verdict(ns)
     out.append(f"## `{label(ns)}`: {v} ({same} same, {diff} different, of {total} pairs)" + (" (answered)" if done(ns) else ""))
