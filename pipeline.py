@@ -21,6 +21,7 @@ Usage: python -I pipeline.py [--out .] [--limit N] [--cap-gb 2] [--pause 3] [--r
 The second source, the TribalWar demo archive rehosted by groove (https://twdemos.iateyourbaby.com/demos/; he agreed
 to separate batches): --list tw-list.txt, its 548 files that TribesArchive lacks or holds at another size. The listing
 quotes links with ', so names holding an apostrophe were missed at first; the last 4 lines were added by hand (2026-12-06).
+Smaller finds: --list other-list.txt, files on files.nastyhobbit.org and the Junkyard whose names nobody else has.
 """
 import argparse, datetime, hashlib, html, json, os, re, shutil, stat, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
