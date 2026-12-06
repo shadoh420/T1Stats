@@ -268,6 +268,7 @@ for (pool, month), ms in sorted(periods.items(), key=lambda x: x[0][1]):
         r, rd, vol, last = rating.get((k, pool), (*START, month - 1))
         return r, min(START[1], math.sqrt(rd * rd + (month - 1 - last) * (SCALE * vol) ** 2)), vol
     pre = {k: before(k) for m in ms for k in m["rated"]}
+    for m in ms: m["glicko_pre"] = {k: pre[k][:2] for k in m["rated"]}  # for backtest.py: ratings before the game
     results = collections.defaultdict(list); played = collections.Counter()
     for m in ms:
         for k, (team, perf) in m["rated"].items():
@@ -308,6 +309,7 @@ for m in sorted((m for ms in periods.values() for m in ms), key=lambda m: (m["da
     teams = collections.defaultdict(list)
     for k, (team, _) in m["rated"].items(): teams[str(team)].append(ts.setdefault((k, m["pool"]), [TS_MU, TS_SIGMA, 0]))
     if len(teams) != 2 or set(teams) != set(m["scores"]): continue  # no result for both teams
+    m["ts_pre"] = {k: tuple(ts[(k, m["pool"])]) for k in m["rated"]}  # for backtest.py: [mu, sigma, games] before the game
     (ta, a), (tb, b) = teams.items()
     if m["scores"][ta] < m["scores"][tb]: a, b = b, a
     trueskill(a, b, m["scores"][ta] == m["scores"][tb])
@@ -613,6 +615,13 @@ weights = ", ".join(f"{w} kill {v}" for w, v in KILL_WEIGHT.items())
     "games in that mod and mode: top 50 by Glicko-2 rating minus twice the RD, or by TrueSkill μ − 3σ.</p>" + RANK_BY
     + "".join(f'<h2>{pool_html(pool, 0)} <span class="muted">{len(ranked_in(pool, SEASONED))} player{"s" * (len(ranked_in(pool, SEASONED)) != 1)}</span></h2>' + rating_table(pool, 0, 50, SEASONED)
               for pool in sorted(rated_n, key=lambda p: -rated_n[p]) if ranked_in(pool, SEASONED)), 0), encoding="utf-8")
+# For game servers (autobalance, PLAN Phase 3): TrueSkill per pool, as of the last recorded game. backtest.py found it the
+# better predictor of who wins. Each player: [mu, sigma, games, all names (most used first)].
+pools_ts = collections.defaultdict(list)
+for (k, pool), (mu, sigma, n) in sorted(ts.items(), key=lambda x: -x[1][2]):
+    pools_ts[pool].append([round(mu, 3), round(sigma, 3), n, [x for x, _ in players[k]["names"].most_common()]])
+(out / "ratings.json").write_text(json.dumps({"model": "TrueSkill", "mu": TS_MU, "sigma": TS_SIGMA, "beta": TS_BETA, "tau": TS_TAU,
+                                              "draw": TS_DRAW, "pools": pools_ts}, ensure_ascii=False), encoding="utf-8")
 # Search: one row per player, [shown name, page, games, all names (most used first)], most games first.
 search = [[display(k), page_id(k), len(players[k]["games"]), [x for x, _ in players[k]["names"].most_common()]] for k in ranked]
 (out / "names.json").write_text(json.dumps(search, ensure_ascii=False), encoding="utf-8")

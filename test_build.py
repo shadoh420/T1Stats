@@ -114,6 +114,8 @@ class BuildTest(unittest.TestCase):
         self.assertGreater(ts[(ann, "Base CTF")][0], 25); self.assertLess(ts[(bo, "Base CTF")][0], 25)  # only who won counts
         self.assertIn('data-pick="trueskill"', (self.out / "ratings.html").read_text(encoding="utf-8"))
         self.assertIn("25+ games", (self.out / "ratings-25.html").read_text(encoding="utf-8"))
+        seed = json.loads((self.out / "ratings.json").read_text(encoding="utf-8"))  # for servers: every name of each player
+        self.assertIn(["Ann", "Ann.x"], [sorted(p[3]) for p in seed["pools"]["Base CTF"]])
 
     def test_ratings(self):
         rating, ann = self.g["rating"], self.g["person"]("Ann")
