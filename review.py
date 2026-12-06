@@ -55,8 +55,17 @@ for p in sorted(FACTS.glob("*.json")):
         if e["Type"] != "leave": open_[slot] = (e["Player"], ms)
         if e["Type"] == "rename": renames.append((e["Other"], e["Player"]))
     for slot, (n, since) in open_.items(): spans.append((n, since, max(end, since)))
-    observers = {pl["Name"] for pl in f["Players"] if set(pl["Teams"]) <= {-1}}
-    demos.append((demo, f.get("Host") or "?", spans, renames, observers))
+    # Playing spans: on a team (0+), not watching (-1). Only these count as two names playing at the same time.
+    play, on = [], {}  # on: slot -> (name, team, since)
+    for e in sorted((e for e in f["Events"] if e["Type"] in ("join", "leave", "rename", "team")), key=lambda e: e["Ms"]):
+        slot, ms, team = e.get("Client"), e["Ms"], -1
+        if slot in on:
+            n, team, since = on.pop(slot)
+            if team >= 0: play.append((n, since, ms))
+        if e["Type"] != "leave": on[slot] = (e["Player"], e.get("Team", team), ms)
+    for n, team, since in on.values():
+        if team >= 0: play.append((n, since, max(end, since)))
+    demos.append((demo, f.get("Host") or "?", spans, renames, play))
     for n, m in enumerate(f["Matches"]):
         teams = collections.defaultdict(set)
         for pl in m["Players"]:
@@ -163,11 +172,10 @@ def tags_of(name):
     return found | {words[i].lower() for i in bare_tags(words, seps)}
 
 # Groups: names sharing any key (union-find).
-names = collections.defaultdict(lambda: {"demos": set(), "ms": 0, "hosts": set(), "observer": set()})
-for demo, host, spans, _, observers in demos:
+names = collections.defaultdict(lambda: {"demos": set(), "ms": 0, "hosts": set()})
+for demo, host, spans, _, _ in demos:
     for n, a, b in spans:
         r = names[n]; r["demos"].add(demo); r["ms"] += b - a; r["hosts"].add(host)
-        if n in observers: r["observer"].add(demo)
 parent = {}
 def find(x):
     while parent.setdefault(x, x) != x: x = parent[x]
@@ -186,8 +194,9 @@ RECONNECT_MS = 300_000  # X beside the server's X.N: a crash and rejoin unless l
 REJOIN_MS = 90_000      # other names: the earlier one left within this of the later one joining
 renames = collections.Counter(); overlap = collections.defaultdict(set); reconnect = collections.defaultdict(set)
 rejoin = collections.defaultdict(set); together_ms = collections.Counter()
-for demo, host, spans, rn, observers in demos:
+for demo, host, spans, rn, play in demos:
     for old, new in rn: renames[tuple(sorted((old, new)))] += 1
+    long = set()
     for (n1, a1, b1), (n2, a2, b2) in itertools.combinations(spans, 2):
         if n1 == n2 or n1 not in group_of or group_of.get(n2) != group_of[n1]: continue
         ov = min(b1, b2) - max(a1, a2)
@@ -197,7 +206,11 @@ for demo, host, spans, rn, observers in demos:
         if unsuffix(n1) == unsuffix(n2) and ov < RECONNECT_MS: reconnect[pair].add(demo)
         elif ov < REJOIN_MS:  # too short to call playing together
             if staggered: rejoin[pair].add(demo)
-        else: overlap[pair].add(demo); together_ms[pair] += ov
+        else: long.add(pair)
+    # Only time both were on a team counts: a watcher beside a player says nothing (Charles, 2026-12-06).
+    for pair in long:
+        ov = sum(max(0, min(b1, b2) - max(a1, a2)) for n1, a1, b1 in play if n1 == pair[0] for n2, a2, b2 in play if n2 == pair[1])
+        if ov >= REJOIN_MS: overlap[pair].add(demo); together_ms[pair] += ov
 def together_min(p): return max(1, round(together_ms[p] / 60000)) if overlap[p] else 0
 
 # Tag evidence, for two names with the same name once tags, case, spacing and punctuation are gone ("core"):
@@ -286,10 +299,7 @@ def evidence(p, ids=True):
     if reconnect[p]: bits.append(f"dropped and reconnected in the same game ({games(len(reconnect[p]))}){where(reconnect[p])}")
     if rejoin[p]: bits.append(f"one left within a minute or so of the other joining, maybe a reconnect under a new name "
                               f"({games(len(rejoin[p]))}){where(rejoin[p])}")
-    if overlap[p]:
-        obs = sum(any(d in names[n]["observer"] for n in p) for d in overlap[p])
-        bits.append(f"on the server at the same time for {together_min(p)} min ({games(len(overlap[p]))}){where(overlap[p])}"
-                    + (f", one was only watching in {obs}" if obs else ""))
+    if overlap[p]: bits.append(f"both playing on teams at the same time for {together_min(p)} min ({games(len(overlap[p]))}){where(overlap[p])}")
     if p in same_tag: bits.append(same_label(p))
     if p in switch:
         a, b = sorted(switch[p], key=sorted)

@@ -59,13 +59,16 @@ FRIENDS = {  # answers/ files downloaded from the online page
     "cat.jsonl": [{"people": [["J", "K"]], "unsure": ["L"], "by": "cat", "at": "2026-12-03T00:00:00Z"}],  # L: not sure
 }
 
-def span(slot, name, a, b): return [{"Type": "join", "Client": slot, "Player": name, "Ms": a * 1000},
-                                    {"Type": "leave", "Client": slot, "Player": name, "Ms": b * 1000}]
+def span(slot, name, a, b, team=0): return [{"Type": "join", "Client": slot, "Player": name, "Team": team, "Ms": a * 1000},
+                                            {"Type": "leave", "Client": slot, "Player": name, "Ms": b * 1000}]
 DEMO = {"Duration": 1_200_000, "Matches": [], "Players": [], "Events":  # one demo, no teams: nothing learned from it
         span(1, "Zed", 0, 600) + span(2, "Zed.1", 500, 1200)            # crashed, rejoined as Zed.1: 100 s overlap
         + span(3, "[A]Kilo", 0, 600) + span(4, "[B]Kilo", 560, 1200)    # left 40 s after a new name joined
         + span(5, "Moe", 0, 1200) + span(6, "[X]Moe", 60, 1200)         # both playing for 19 minutes
-        + span(7, "Pip", 0, 1200) + span(8, "[X]Pip", 300, 360)}        # on together for a minute: says nothing
+        + span(7, "Pip", 0, 1200) + span(8, "[X]Pip", 300, 360)         # on together for a minute: says nothing
+        + span(9, "Rex", 0, 1200) + span(10, "[X]Rex", 60, 1200, -1)    # one only watching: says nothing
+        + span(11, "Ivy", 0, 1200) + span(12, "[X]Ivy", 60, 1200, -1)   # watched, then joined a team at 600 s:
+        + [{"Type": "team", "Client": 12, "Player": "[X]Ivy", "Team": 1, "Ms": 600_000}]}  # 10 minutes playing
 
 class ReviewTest(unittest.TestCase):
     @classmethod
@@ -107,6 +110,8 @@ class ReviewTest(unittest.TestCase):
         self.assertEqual((strength(("[A]Kilo", "[B]Kilo")), together(("[A]Kilo", "[B]Kilo"))), ("likely same", 0))
         self.assertEqual((strength(("Moe", "[X]Moe")), together(("Moe", "[X]Moe"))), ("different", 19))
         self.assertEqual((strength(("Pip", "[X]Pip")), together(("Pip", "[X]Pip"))), ("open", 0))
+        self.assertEqual((strength(("Rex", "[X]Rex")), together(("Rex", "[X]Rex"))), ("open", 0))
+        self.assertEqual((strength(("Ivy", "[X]Ivy")), together(("Ivy", "[X]Ivy"))), ("different", 10))
 
     def test_friends_answers(self):
         answer = self.g["answer"]
