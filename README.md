@@ -51,4 +51,7 @@ alike in the game's font).
   clan switches), learns clan tags and name themes, and applies the answers. Writes `duplicates.md` (the full list)
   and `candidates.json` (what the page shows). It never merges anything on its own.
 - `index.html`: the review page. `review_server.py`: the same page on your own PC, saving answers straight to the repo.
-- `test_pipeline.py`, `test_review.py`: checks, run with `python -m unittest`.
+- `build.py`: the stats site (`python -I build.py` writes `site/`, with the stats pages in `site/stats/` and the review
+  page at the root). Names count as one player when answered same or assumed one person; one game recorded by several
+  people counts once; matches with fewer than two players on teams are left out. `stats.css`: its look.
+- `test_pipeline.py`, `test_review.py`, `test_build.py`: checks, run with `python -m unittest`.

@@ -1,0 +1,77 @@
+"""build.py on a tiny facts folder: names joined by answers, one game recorded twice counted once, bots and practice left
+out, names escaped. Run: python -I -m unittest discover -s . -p "test_build.py"
+"""
+import io, json, os, re, runpy, tempfile, unittest
+from contextlib import redirect_stdout
+from pathlib import Path
+
+def row(name, team, kills=0, deaths=0, caps=0):
+    return {"Name": name, "Team": team, "TeamMs": {str(team): 600_000}, "Kills": kills, "Deaths": deaths, "Caps": caps, "Score": kills}
+def joins(*names): return [{"Type": "join", "Client": i, "Player": n, "Team": 0, "Ms": 0} for i, n in enumerate(names)]
+KILLS = [("Ann", "Bo", "Disc"), ("Bo", "Ann", "Chaingun"), ("Ann", "<b>Evil", "Disc"), ("Duck-3", "Bo", "Disc"),
+         ("Ann", "Bo", "Grenade"), ("<b>Evil", "Ann", "Disc"), ("Ann", "Bo", "Disc"), ("Bo", "Duck-3", "Disc"), ("Ann", "<b>Evil", "Mortar")]
+def kills(n): return [{"Type": "kill", "Player": a, "Other": b, "Detail": w, "Match": 0, "Ms": 1000 * i} for i, (a, b, w) in enumerate(KILLS[:n])]
+GAME = [row("Ann", 0, 5, 2, 1), row("Duck-3", 0, 1, 1), row("Bo", 1, 2, 4), row("<b>Evil", 1, 1, 2)]
+FACTS = {
+    "aaaaaaaaaaaa": {"Recorder": "Ann", "Host": "Server A", "TeamNames": ["Blood Eagle", "Diamond Sword"],  # all 9 kills
+                     "Events": joins("Ann", "Duck-3", "Bo", "<b>Evil") + kills(9),
+                     "Matches": [{"Mission": "Raindance", "Scores": {"0": 3, "1": 1}, "Players": GAME}]},
+    "bbbbbbbbbbbb": {"Recorder": "Bo", "Host": "Server A", "TeamNames": ["Blood Eagle", "Diamond Sword"],  # the same game, joined late
+                     "Events": joins("Ann", "Duck-3", "Bo", "<b>Evil") + kills(8),
+                     "Matches": [{"Mission": "Raindance", "Scores": {"0": 3, "1": 1}, "Players": GAME}]},
+    "cccccccccccc": {"Host": "Server B", "TeamNames": ["Blood Eagle", "Diamond Sword"],
+                     "Events": joins("Ann.x", "Bo2", "Solo"),
+                     "Matches": [{"Mission": "Bridge", "Scores": {"0": 0, "1": 2}, "Players": [row("Ann.x", 0, 3, 1), row("Bo2", 1, 1, 3)]},
+                                 {"Mission": "Practice", "Players": [row("Solo", 0, 0, 0)]}]},  # one player: left out
+}
+ANSWERS = [{"people": [["Ann", "Ann.x"]], "by": "me"}, {"people": [["Bo"], ["Bo2"]], "by": "me"}]
+
+class BuildTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.tmp = tempfile.TemporaryDirectory(); tmp = Path(cls.tmp.name)
+        (tmp / "facts").mkdir(); (tmp / "answers").mkdir()
+        for stem, f in FACTS.items(): (tmp / "facts" / f"{stem}.json").write_text(json.dumps(f), encoding="utf-8")
+        (tmp / "decisions.jsonl").write_text("".join(json.dumps(a) + "\n" for a in ANSWERS), encoding="utf-8")
+        env = {"FACTS": tmp / "facts", "MANIFEST": tmp / "none.jsonl", "SITE": tmp / "site", "DECISIONS": tmp / "decisions.jsonl", "ANSWERS": tmp / "answers"}
+        os.environ.update({k: str(v) for k, v in env.items()})
+        try:
+            with redirect_stdout(io.StringIO()): cls.g = runpy.run_path(str(Path(__file__).with_name("build.py")))
+        finally:
+            for k in env: del os.environ[k]
+        cls.out = tmp / "site" / "stats"
+
+    @classmethod
+    def tearDownClass(cls): cls.tmp.cleanup()
+
+    def player(self, name):
+        pl = self.g["players"][self.g["person"](name)]
+        return pl, (self.out / "p" / f"{self.g['page_id'](self.g['person'](name))}.html").read_text(encoding="utf-8")
+
+    def test_games(self):
+        kept = self.g["kept"]
+        self.assertEqual(sorted(m["id"] for m in kept), ["aaaaaaaaaaaa-0", "cccccccccccc-0"])  # the copy with more kills, no practice
+        self.assertEqual([c["id"] for c in kept[0]["copies"]], ["bbbbbbbbbbbb-0"])
+        self.assertEqual(len(list((self.out / "m").glob("*.html"))), 2)
+
+    def test_players(self):
+        ann, page = self.player("Ann")
+        self.assertEqual((sorted(ann["names"]), len(ann["games"]), ann["tot"]["Kills"], ann["tot"]["Caps"]), (["Ann", "Ann.x"], 2, 8, 1))
+        self.assertEqual(dict(ann["wlt"]), {"W": 1, "L": 1})
+        self.assertIn("confirmed", page)
+        self.assertNotEqual(self.g["person"]("Bo"), self.g["person"]("Bo2"))  # answered different
+        self.assertNotIn(None, self.g["players"])  # no bot page
+        self.assertEqual(len(list((self.out / "p").glob("*.html"))), 4)  # Ann, Bo, Bo2, <b>Evil
+
+    def test_escaped(self):
+        page = (self.out / "m" / "aaaaaaaaaaaa-0.html").read_text(encoding="utf-8")
+        self.assertNotIn("<b>Evil", page); self.assertIn("&lt;b&gt;Evil", page)
+        self.assertIn("Duck-3</span> <span class=\"muted\">(bot)", page)
+        names = dict(json.loads((self.out / "names.json").read_text(encoding="utf-8")))
+        self.assertEqual(names["Ann"], names["Ann.x"])
+        for p in self.out.rglob("*.html"):  # every link inside the site points at a page that exists
+            for href in re.findall(r'href="([^"#:]+)"', p.read_text(encoding="utf-8")):
+                with self.subTest(page=p.name, href=href): self.assertTrue((p.parent / href).resolve().exists())
+
+if __name__ == "__main__":
+    unittest.main()
