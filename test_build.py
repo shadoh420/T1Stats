@@ -67,6 +67,7 @@ class BuildTest(unittest.TestCase):
     def test_mods(self):
         mod_of = self.g["mod_of"]
         self.assertEqual(mod_of("bwadmin base", "CTF", "Raindance"), "Base")  # admin add-ons don't count
+        self.assertEqual(mod_of("turretcredit base", "CTF", "Raindance"), "Base")
         self.assertEqual(mod_of("base", "LT Maps", "HildebrandLT"), "LT")
         self.assertEqual(mod_of("base", "CTF", "StonehengeLT"), "LT")
         self.assertEqual(mod_of("ixadmin base", "TRabbit", "Timberline"), "TR")

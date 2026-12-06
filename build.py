@@ -27,7 +27,8 @@ STAT = ["Kills", "Deaths", "Suicides", "TeamKills", "Caps", "Grabs", "Returns", 
 # Base is only the physics: LT and TR run on base but are mods of their own (Charles, 2026-12-06). LT games are on
 # "LT Maps" missions (names end in LT); TR games are on TRabbit missions.
 UTILITY = {"base", "bwadmin", "ixadmin", "admincon", "dkadmin", "zfree_admin", "admin", "modmgt", "pskin", "fstat", "stats",
-           "teamplay", "stupasuite", "permaban", "tkpunish", "spoonbot_05i", "(vx4a)"}
+           "teamplay", "stupasuite", "permaban", "tkpunish", "spoonbot_05i", "(vx4a)",
+           "turretcredit"}  # an add-on, not a mod (Charles, 2026-12-06); InEyes is a real mod
 MOD_NAMES = {"renegades": "Renegades", "renegades_mod": "Renegades", "eliterenegades": "Elite Renegades",
              "renegadesclassic": "Renegades Classic", "renclassic": "Renegades Classic",
              "ultra_renegades3_league15": "Ultra Renegades", "ultra_renegadesvx": "Ultra Renegades",
