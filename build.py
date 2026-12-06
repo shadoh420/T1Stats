@@ -265,14 +265,15 @@ def mod_html(mod, depth): return f'<a href="{"../" * depth}mod/{server_id(mod)}.
 def pool_html(pool, depth): return mod_html(pool_mod[pool], depth) + " " + esc(pool[len(pool_mod[pool]) + 1:])
 def ym(month): return f"{month // 12}-{month % 12 + 1:02d}"
 MIN_RATED = 10  # rated games in a pool before a player is ranked in it
+SEASONED = 25  # the stricter list on its own page: fewer players, but every rating rests on a real record
 def rated_games(k, mod): return sum(h[3] for h in history[(k, mod)])
 def peak(k, mod): return max(history[(k, mod)], key=lambda h: h[1])
-def ranked_in(mod):  # by rating minus twice the RD: a high rating from a few games doesn't top the list
-    return sorted((k for (k, md) in rating if md == mod and rated_games(k, md) >= MIN_RATED),
+def ranked_in(mod, least=MIN_RATED):  # by rating minus twice the RD: a high rating from a few games doesn't top the list
+    return sorted((k for (k, md) in rating if md == mod and rated_games(k, md) >= least),
                   key=lambda k: -(rating[(k, mod)][0] - 2 * rating[(k, mod)][1]))
-def rating_table(mod, depth, limit):  # both rankings; the "Rank by" switch shows one (Glicko-2 without script)
-    who = ranked_in(mod)[:limit]
-    by_ts = sorted((k for (k, md) in ts if md == mod and ts[(k, md)][2] >= MIN_RATED), key=lambda k: -ts_skill(k, mod))[:limit]
+def rating_table(mod, depth, limit, least=MIN_RATED):  # both rankings; the "Rank by" switch shows one (Glicko-2 without script)
+    who = ranked_in(mod, least)[:limit]
+    by_ts = sorted((k for (k, md) in ts if md == mod and ts[(k, md)][2] >= least), key=lambda k: -ts_skill(k, mod))[:limit]
     return ('<div class="tw by-glicko"><table class="data"><tr><th>#</th><th>Player</th><th>Rating</th><th>RD</th><th>Peak</th><th>Rated games</th>'
             '<th>Last rated</th></tr>' + "".join(
                 f'<tr><td>{i}</td><td>{name_html(display(k), depth)}</td><td>{rating[(k, mod)][0]:.0f}</td><td>{rating[(k, mod)][1]:.0f}</td>'
@@ -453,9 +454,15 @@ weights = ", ".join(f"{w} kill {v}" for w, v in KILL_WEIGHT.items())
     f"by μ − 3σ, among players with {MIN_RATED}+ games that had a result.</p>"
     f'<p class="muted">{sum(rated_n.values()):,} of {len(kept):,} games rated; the rest have no date, are shorter than 10 '
     "minutes, or are a mode not rated yet (C&amp;H, D&amp;D and others). Only recorded games count, and recordings are a "
-    "small, uneven sample of what was played.</p>" + RANK_BY
+    "small, uneven sample of what was played.</p>"
+    f'<p>Top 10 with {MIN_RATED}+ games below; <a href="ratings-25.html">top 50 with {SEASONED}+ games</a> on its own page.</p>' + RANK_BY
     + "".join(f'<h2>{pool_html(pool, 0)} <span class="muted">{rated_n[pool]} rated games</span></h2>' + rating_table(pool, 0, 10)
               for pool in sorted(rated_n, key=lambda p: -rated_n[p]) if ranked_in(pool)), 0), encoding="utf-8")
+(out / "ratings-25.html").write_text(page(f"Ratings, {SEASONED}+ games", f"<h1>Ratings: {SEASONED}+ games</h1>"
+    f'<p>The same ratings as on the <a href="ratings.html">Ratings page</a>, listing only players with {SEASONED} or more rated '
+    "games in that mod and mode: top 50 by Glicko-2 rating minus twice the RD, or by TrueSkill μ − 3σ.</p>" + RANK_BY
+    + "".join(f'<h2>{pool_html(pool, 0)} <span class="muted">{len(ranked_in(pool, SEASONED))} player{"s" * (len(ranked_in(pool, SEASONED)) != 1)}</span></h2>' + rating_table(pool, 0, 50, SEASONED)
+              for pool in sorted(rated_n, key=lambda p: -rated_n[p]) if ranked_in(pool, SEASONED)), 0), encoding="utf-8")
 # Search: one row per player, [shown name, page, games, all names (most used first)], most games first.
 search = [[display(k), page_id(k), len(players[k]["games"]), [x for x, _ in players[k]["names"].most_common()]] for k in ranked]
 (out / "names.json").write_text(json.dumps(search, ensure_ascii=False), encoding="utf-8")
