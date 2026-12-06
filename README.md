@@ -18,7 +18,7 @@ Historical Tribes 1 stats from the demos on [TribesArchive](https://tribesarchiv
 - `review_server.py` + `review.html`: the review page. Each group's names get letters (same letter, same person),
   pre-filled from the evidence; Enter saves, S all one person, D all different, arrows skip. Answers are appended to
   `decisions.jsonl`, which `review.py` applies on its next run (a later answer replaces an earlier one; conflicts are
-  listed). Add aliases no name rule finds by hand, as one line: `{"people": [["av0n`", "justin`"]], "by": ..., "note": ...}`.
+  listed). Add aliases no name rule finds by hand, as one line: ``{"people": [["av0n`", "justin`"]], "by": "...", "note": "..."}``.
 
 ```
 python -I review.py
