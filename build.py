@@ -215,7 +215,7 @@ def page(title, body, depth):
             f'<title>{esc(title)} · Tribes 1 stats</title><link rel="stylesheet" href="{up}stats.css"></head><body>'
             f'<header><a class="logo" href="{up}index.html">Tribes 1 stats</a><a href="{up}players.html">Players</a>'
             f'<a href="{up}matches.html">Matches</a><a href="{up}servers.html">Servers</a><a href="{up}mods.html">Mods</a><a href="{up}ratings.html">Ratings</a><a href="{up}{"../" if STATS else ""}{REVIEW + "/" if REVIEW else ""}index.html">Help sort who\'s who</a></header>'
-            f'<main>{body}</main></body></html>\n')
+            f'<main>{body}</main><script src="{up}sort.js" defer></script></body></html>\n')
 def name_html(n, depth):
     k = person(n); text = f'<span class="name">{esc(n)}</span>'
     if k is not None and k in players: return f'<a href="{"../" * depth}p/{page_id(k)}.html">{text}</a>'
@@ -249,7 +249,7 @@ def result_of(m):  # the winner in bold
 out = SITE / STATS if STATS else SITE
 if SITE.exists(): shutil.rmtree(SITE)
 (out / "m").mkdir(parents=True); (out / "p").mkdir(); (out / "s").mkdir(); (out / "mod").mkdir()
-shutil.copy(here / "stats.css", out / "stats.css")
+shutil.copy(here / "stats.css", out / "stats.css"); shutil.copy(here / "sort.js", out / "sort.js")
 for f in ("index.html", "candidates.json", "decisions.jsonl"):
     if (here / f).exists(): (SITE / REVIEW).mkdir(parents=True, exist_ok=True); shutil.copy(here / f, SITE / REVIEW / f)
 

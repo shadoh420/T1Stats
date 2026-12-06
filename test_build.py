@@ -102,6 +102,7 @@ class BuildTest(unittest.TestCase):
 
     def test_match_page(self):
         page = (self.out / "m" / "aaaaaaaaaaaa-0.html").read_text(encoding="utf-8")
+        self.assertIn('<script src="../sort.js" defer></script>', page); self.assertTrue((self.out / "sort.js").exists())
         self.assertIn('Blood Eagle <span class="won">Won 3–1</span>', page)
         self.assertIn('Diamond Sword <span class="lost">Lost 1–3</span>', page)
         self.assertIn('<tr class="total"><td>Team total</td><td>6</td><td>3</td>', page)  # Ann 5+1, Duck-3 1+1... kills 6, deaths 3

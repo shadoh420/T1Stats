@@ -21,3 +21,5 @@ table.kv th { font-size: 14px; padding-right: 16px; }
 input[type=search] { font: inherit; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; width: min(420px, 100%); }
 tr.total td { font-weight: 600; border-top: 2px solid var(--line); }
 .won { color: #2e8b57; font-size: .8em; } .lost { color: #c0392b; font-size: .8em; }
+th.sortable { cursor: pointer; user-select: none; } th.sortable:hover { color: var(--accent); }
+th[data-dir=asc]::after { content: " \25B2"; font-size: .7em; } th[data-dir=desc]::after { content: " \25BC"; font-size: .7em; }
