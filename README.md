@@ -11,6 +11,9 @@ Historical Tribes 1 stats from the demos on [TribesArchive](https://tribesarchiv
 - `manifest.jsonl`: one line per archive: URL, MD5/SHA-256, status, and each recording's hash, status and parser
   version. A retried URL gets a new line; its last line counts.
 - `failed.md`: the files that still fail (the error and a link), rebuilt after each run.
+- `review.py`: groups player names that may be one person (clan tags, spacing, case stripped) with the evidence for
+  each pair (reconnects, playing at the same time, clan switches), plus learned clan tags and name themes. Writes
+  `duplicates.md`; merges nothing. `test_review.py` pins its tag rules.
 
 ```
 python -I pipeline.py --limit 50

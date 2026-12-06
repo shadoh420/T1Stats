@@ -1,0 +1,267 @@
+"""Duplicate-name review on facts/ (T1DemoStuff PLAN.md, "Duplicate names"). Writes duplicates.md; merges nothing.
+
+Usage: python -I review.py   (FACTS=<dir> OUT=<file.md> to review another set)
+
+Clan tags:
+- learned from teams: teammates in a match whose names share the same characters at the start or the end
+  ("-mL- crisis", "-mL- danger"), up to a space or punctuation, are wearing a tag; a tag must be seen on at least
+  MIN_TEAMS (demo, team) rosters, and needs a letter or digit or 2+ symbols (Crayons "())name))>", Arrows "--name-->");
+- unlearned symbol tags: 2+ bracket, arrow or line characters at either end (supporting evidence only);
+- bracket-like groups anywhere: [..] (..) {..} <..> =..= |..|;
+- a short pipe tag at either end, joined by a space or punctuation: "E|C-Army", "Fury E|C";
+- dot tags ("...", ".:.") count as symbol tags; any run of 3+ dots is the same tag.
+Name themes (Sticks "AgnoStick", Fish "SwordFish"): a capitalised 4+ letter ending shared by teammates on MIN_TEAMS
+demos. Reported as possible clans; never stripped or used as a key.
+Keys: a name without its learned tags and bracket groups, split into words on spaces, underscores and punctuation,
+lowercased and joined; also joined without a first or last word that looks like an unlearned bare tag ("420 shadoh",
+"sDt evolvo", "Elixir WR"): at most 5 characters, shorter than the rest, and digits, all capitals or a capital
+after its first letter, so "Slick Rick" keeps "Rick". Names sharing any key are one candidate group.
+Evidence, from each demo's slot-keyed roster events:
+- strong same: a reconnect, X beside the server's X.N for under a minute (or a rename, which T1 doesn't send);
+- strong different: both names on the server at the same time (at least 1 s overlap, a minute for X and X.N);
+- likely same: the same name once tags, case and spacing are gone, and either a shared tag (only spacing, case or
+  the tag's position differs) or a clan switch (MIN_SWITCH+ players seen under the same two tag sets);
+- supporting: shared clan tag, shared server.
+"""
+import collections, itertools, json, os, re
+from pathlib import Path
+
+here = Path(__file__).resolve().parent
+MIN_TEAMS = 2
+DECOR = set("()[]{}<>-=~*#|/\\:;^+.")  # "." for dot tags: "...", ".:." (Choontak, 2026-12-05)
+# A short tag with a pipe inside at either end, joined to the name: "E|C-Army", "Fury E|C". Not "SlotR|NuTz" (the
+# pipe joins two words) or "E|Cacophobia" (no separator after the tag, so the tag and name can't be told apart).
+# Capitals and digits only, so "td|E-RoCk" is the tag "td" and the name "E-RoCk".
+PIPE = re.compile(r"^\s*([0-9A-Z]{1,3}\*?\|[0-9A-Z]{1,3})(?=[^0-9A-Za-z|])|(?<=[^0-9A-Za-z|])([0-9A-Z]{1,3}\*?\|[0-9A-Z]{1,3})\s*$")  # and HF*|T
+# Wrapped tags at either end: -W-, -TnT-, ^iG^, ^SC^, *IDK*.
+WRAP = re.compile(r"^\s*([-^*?])[^\s\-^*?]{1,6}\1|([-^*?])[^\s\-^*?]{1,6}\2\s*$")  # and ?E?
+# Away notes, not names: "Sharp|sitting", "ranus|laptop".
+STATUS = {"afk", "away", "brb", "busy", "idle", "laptop", "sitting", "sleeping", "work", "phone", "eating"}
+TAG_GROUP = re.compile(r"\[[^\]]*\]|\([^)]*\)|\{[^}]*\}|<[^>]*>|-=[^=]+=-|=[^=]+=|\|[^|]+\|")  # -=VuP=-
+def unsuffix(name): return re.sub(r"\.\d+$", "", name)  # the server's duplicate-name suffix
+
+# Pass 1: presence spans per demo, and each match's teams.
+demos, rosters = [], []
+FACTS = Path(os.environ.get("FACTS") or here / "facts")  # FACTS=<dir> OUT=<file.md> to review another set
+for p in sorted(FACTS.glob("*.json")):
+    f = json.loads(p.read_text(encoding="utf-8"))
+    demo, end = p.stem[:12], f.get("Duration") or 0
+    spans, open_, renames = [], {}, []
+    for e in sorted((e for e in f["Events"] if e["Type"] in ("join", "leave", "rename")), key=lambda e: e["Ms"]):
+        slot, ms = e.get("Client"), e["Ms"]
+        if e["Type"] != "join" and slot in open_:
+            n, since = open_.pop(slot); spans.append((n, since, ms))
+        if e["Type"] != "leave": open_[slot] = (e["Player"], ms)
+        if e["Type"] == "rename": renames.append((e["Other"], e["Player"]))
+    for slot, (n, since) in open_.items(): spans.append((n, since, max(end, since)))
+    observers = {pl["Name"] for pl in f["Players"] if set(pl["Teams"]) <= {-1}}
+    demos.append((demo, f.get("Host") or "?", spans, renames, observers))
+    for n, m in enumerate(f["Matches"]):
+        teams = collections.defaultdict(set)
+        for pl in m["Players"]:
+            if pl["Team"] >= 0: teams[pl["Team"]].add(unsuffix(pl["Name"]))
+        rosters += [(demo, n, t, sorted(v)) for t, v in teams.items() if len(v) > 1]
+
+# Learned tags: the shared start or end of two teammates' names, cut back to a space or punctuation.
+def common_start(a, b):
+    i = 0
+    while i < min(len(a), len(b)) and a[i] == b[i]: i += 1
+    cut = a[:i]
+    while cut and cut[-1].isalnum(): cut = cut[:-1]
+    # symbol-only tags too, from 2 characters: Crayons "())name))>", Arrows "--name-->"
+    return cut if re.search(r"[0-9A-Za-z]", cut) or len(cut.strip()) >= 2 else ""
+seen_on = collections.defaultdict(set); members = collections.defaultdict(set)
+for demo, n, team, ns in rosters:
+    found = set()
+    for a, b in itertools.combinations(ns, 2):
+        s = common_start(a, b)
+        if s: found.add(("start", s))
+        e = common_start(a[::-1], b[::-1])[::-1]
+        if e: found.add(("end", e))
+    for kind, t in found:
+        who = [x for x in ns if (x.startswith(t) if kind == "start" else x.endswith(t))]
+        if len(who) >= 2: seen_on[(kind, t)].add((demo, team)); members[(kind, t)].update(who)
+learned = {k for k, v in seen_on.items() if len({d for d, _ in v}) >= MIN_TEAMS}
+
+# Name themes: clans with no tag, only a shared ending (Sticks "AgnoStick", "PessimiStick"; Fish "SwordFish"). A
+# capitalised word of 4+ letters that teammates' names end in, joined or not. Only reported: names keep it.
+theme_seen = collections.defaultdict(set); theme_members = collections.defaultdict(set)
+for demo, n, team, ns in rosters:
+    found = set()
+    for a, b in itertools.combinations(ns, 2):
+        i = 0
+        while i < min(len(a), len(b)) and a[-1 - i] == b[-1 - i]: i += 1
+        if m := re.search(r"[A-Z][a-z]{3,}$", a[len(a) - i:]): found.add(m.group(0))
+    for t in found:
+        who = [x for x in ns if x.endswith(t)]
+        if len(who) >= 2: theme_seen[t].add(demo); theme_members[t].update(who)
+themes = {t for t, v in theme_seen.items() if len(v) >= MIN_TEAMS}
+def themes_of(name): return sorted(t for t in themes if unsuffix(name).endswith(t))
+starts = sorted((t for k, t in learned if k == "start"), key=len, reverse=True)
+ends = sorted((t for k, t in learned if k == "end"), key=len, reverse=True)
+
+def strip_tags(name):
+    name, changed = unsuffix(name), True
+    found = {m.group(0) for m in PIPE.finditer(name)}  # before learned tags, which may hold half of one ("|C")
+    if found: name = PIPE.sub(" ", name).strip(" -_.")
+    while changed:
+        changed = False
+        for t in starts:
+            if name.startswith(t) and len(name) > len(t): found.add(t.strip()); name = name[len(t):]; changed = True; break
+        for t in ends:
+            if name.endswith(t) and len(name) > len(t): found.add(t.strip()); name = name[:-len(t)]; changed = True; break
+    # Unlearned symbol tags at either end, 2+ bracket, arrow or line characters ("())", "))>", "-->").
+    for m in (re.match(r"\s*([^0-9A-Za-z\s]{2,})", name), re.search(r"([^0-9A-Za-z\s]{2,})\s*$", name)):
+        if m and set(m.group(1)) <= DECOR: found.add(m.group(1))
+    groups = [m.group(0) for m in WRAP.finditer(name)]
+    rest = WRAP.sub(" ", name)
+    groups += TAG_GROUP.findall(rest)
+    rest = TAG_GROUP.sub(" ", rest)
+    # A symbol run that is the edge of a lettered group ("=-" of "-=VuP=-") isn't a tag of its own.
+    found = {t for t in found if re.search(r"[0-9A-Za-z]", t) or not any(t.strip(" *") in g for g in groups)}
+    if not re.search(r"[0-9A-Za-z]", rest): return name, {norm_tag(t) for t in found if t.strip()}  # the brackets hold the name
+    return rest, {norm_tag(t) for t in found | set(groups) if t.strip() and t.strip() not in ("()", "[]", "{}", "<>")}
+
+# One spelling per tag, so "[n202]" at the start and "[n202]" at the end, or "[pEw]" and "[pew]", compare equal.
+def norm_tag(t):  # and any run of 3+ dots is one dot tag: "Racerboy......." and "Darknight....."
+    t = re.sub(r"\.{3,}", "...", t.strip()).replace("*|", "|")  # HF*|T is HF|T with a rank star
+    return t.strip("[](){}<>=|-^* ").lower() or t.lower()
+
+# A bare word that looks like a tag: digits, all capitals ("RT", "TF"), or a capital after the first letter ("sDt").
+def tag_like(w): return bool(re.search(r"\d", w) or (w.isupper() and w.isalpha()) or re.search(r"[A-Z]", w[1:]))
+
+def split_words(text):
+    """Words and the separators between them, without a trailing away note."""
+    parts = re.split(r"([^0-9A-Za-z$]+)", text.strip())  # "$" is a letter: Insane Stylez "i$: Apollo"
+    words, seps = parts[::2], parts[1::2]
+    if words and not words[0]: words, seps = words[1:], seps[1:]
+    if words and not words[-1]: words, seps = words[:-1], seps[:-1]
+    if len(words) > 1 and words[-1].lower() in STATUS: words, seps = words[:-1], seps[:-1]
+    return words, seps
+
+def bare_tags(words, seps):
+    """Indexes of end words that are probably unbracketed tags ("sDt evolvo", "SlotR|NuTz", "zX-Shallah"): at most
+    5 characters, shorter than the rest, and joined by punctuation or tag-like. Not a letter of a spaced-out name."""
+    out = []
+    if len(words) > 1:
+        for i, keep, sep, near in ((0, words[1:], seps[0], words[1]), (len(words) - 1, words[:-1], seps[-1], words[-2])):
+            w = words[i]
+            if len(w) == 1 and len(near) == 1: continue  # "K e L o"
+            if len(w) <= 5 and len(w) < len("".join(keep)) and (tag_like(w) or sep.strip()): out.append(i)
+    return out
+
+def keys(name):
+    words, seps = split_words(strip_tags(name)[0])
+    out = {"".join(words).lower()}
+    for i in bare_tags(words, seps): out.add("".join(w for j, w in enumerate(words) if j != i).lower())
+    return {k.replace("$", "") for k in out if len(k.replace("$", "")) >= 3}  # "$" only counts in tags: $$MoNeY$$ is money
+
+def tags_of(name):
+    rest, found = strip_tags(name)
+    words, seps = split_words(rest)
+    return found | {words[i].lower() for i in bare_tags(words, seps)}
+
+# Groups: names sharing any key (union-find).
+names = collections.defaultdict(lambda: {"demos": set(), "ms": 0, "hosts": set(), "observer": set()})
+for demo, host, spans, _, observers in demos:
+    for n, a, b in spans:
+        r = names[n]; r["demos"].add(demo); r["ms"] += b - a; r["hosts"].add(host)
+        if n in observers: r["observer"].add(demo)
+parent = {}
+def find(x):
+    while parent.setdefault(x, x) != x: x = parent[x]
+    return x
+for n in names:
+    for k in keys(n): parent[find(("n", n))] = find(("k", k))
+group_of = {n: find(("n", n)) for n in names if keys(n)}
+groups = collections.defaultdict(list)
+for n, g in group_of.items(): groups[g].append(n)
+cands = [sorted(v) for v in groups.values() if len(v) > 1]
+
+# Evidence per pair inside a group.
+renames = collections.Counter(); overlap = collections.defaultdict(set); reconnect = collections.defaultdict(set)
+for demo, host, spans, rn, observers in demos:
+    for old, new in rn: renames[tuple(sorted((old, new)))] += 1
+    for (n1, a1, b1), (n2, a2, b2) in itertools.combinations(spans, 2):
+        if n1 == n2 or n1 not in group_of or group_of.get(n2) != group_of[n1]: continue
+        ov = min(b1, b2) - max(a1, a2)
+        if ov < 1000: continue
+        pair = tuple(sorted((n1, n2)))
+        (reconnect if unsuffix(n1) == unsuffix(n2) and ov < 60000 else overlap)[pair].add(demo)
+
+# Tag evidence, for two names with the same name once tags, case, spacing and punctuation are gone ("core"):
+# - same tag: the same lettered tags, so only spacing, case or the tag's position differs ("Droop[n202]" / "[n202] Droop");
+# - clan switch: no shared tag, and at least MIN_SWITCH players appear under the same two tag sets
+#   ("*IDK* BADBOY" / "[BOs]BADBOY" beside AOL Sucks, ELMEJOR, ...): a clan that changed its tag.
+# Compared on lettered tags only: symbol decorations ("->" / "-->") don't make two names differ.
+MIN_SWITCH = 2
+# The same tags, none included: names that differ only in spacing, case or punctuation ("K e L o" / "KeLo").
+def core(n): return min(keys(n), key=len)
+tagset = {n: frozenset(t for t in tags_of(n) if re.search(r"[0-9a-z]", t)) for n in group_of}
+same_tag, switch_of, switched = set(), {}, collections.defaultdict(set)
+for ns in cands:
+    for p in itertools.combinations(ns, 2):
+        a, b = p
+        if core(a) != core(b): continue
+        if tagset[a] == tagset[b]: same_tag.add(p)
+        elif tagset[a] and tagset[b] and not tagset[a] & tagset[b]:
+            switch_of[p] = frozenset((tagset[a], tagset[b])); switched[switch_of[p]].add(core(a))
+switch = {p: k for p, k in switch_of.items() if len(switched[k]) >= MIN_SWITCH}
+def same_label(p): return "same tag, only spacing, case or its position differs" if tagset[p[0]] else "only spacing, case or punctuation differs"
+
+def strength(p):
+    s, d = bool(renames[p] or reconnect[p]), bool(overlap[p])
+    return "mixed" if s and d else "same" if s else "different" if d else "likely same" if p in same_tag or p in switch else "open"
+
+def verdict(ns):
+    pairs = list(itertools.combinations(ns, 2)); kinds = collections.Counter(map(strength, pairs))
+    same, diff, likely = kinds["same"] + kinds["mixed"], kinds["different"] + kinds["mixed"], kinds["likely same"]
+    v = "mixed" if same and diff else "same" if same else "different" if diff else "likely same" if likely else "open"
+    return v, same, diff, len(pairs)
+
+def label(ns):
+    return max((k for n in ns for k in keys(n)), key=lambda k: (sum(k in keys(n) for n in ns), -len(k)))
+
+ORDER = {"mixed": 0, "different": 1, "likely same": 2, "open": 3, "same": 4}
+cands.sort(key=lambda ns: (ORDER[verdict(ns)[0]], -sum(len(names[n]["demos"]) for n in ns)))
+counts = collections.Counter(verdict(ns)[0] for ns in cands)
+pair_counts = collections.Counter(strength(p) for ns in cands for p in itertools.combinations(ns, 2))
+
+out = ["# Duplicate-name review", "", "Built by review.py from facts/. Candidates only: nothing is merged.", "",
+       f"{len(names)} distinct names in {len(demos)} demos; {sum(1 for n in names if n not in group_of)} too short to key.",
+       f"{len(learned)} clan tags learned from {len(rosters)} team rosters (seen on {MIN_TEAMS}+ demos).",
+       f"{len(cands)} candidate groups ({sum(map(len, cands))} names): {dict(counts)}.",
+       f"Name pairs in them: {dict(pair_counts)}.", ""]
+for ns in cands:
+    v, same, diff, total = verdict(ns)
+    out.append(f"## `{label(ns)}`: {v} ({same} same, {diff} different, of {total} pairs)")
+    tag_sets = [tags_of(n) for n in ns]
+    for n, ts in zip(ns, tag_sets):
+        r = names[n]
+        out.append(f"- `{n}`: {len(r['demos'])} demos, {r['ms'] / 60000:.0f} min, tags {sorted(ts) or '-'}"
+                   + (f", theme {themes_of(n)}" if themes_of(n) else ""))
+    for p in itertools.combinations(ns, 2):
+        bits = []
+        if renames[p]: bits.append(f"renamed {renames[p]}x")
+        if reconnect[p]: bits.append(f"reconnect in {len(reconnect[p])} demos {sorted(reconnect[p])[:3]}")
+        if overlap[p]:
+            obs = sum(any(d in names[n]["observer"] for n in p) for d in overlap[p])
+            bits.append(f"together in {len(overlap[p])} demos {sorted(overlap[p])[:3]}" + (f", one only observing in {obs}" if obs else ""))
+        if p in same_tag: bits.append(same_label(p))
+        if p in switch:
+            bits.append(f"clan switch: {len(switched[switch[p]])} players under both "
+                        + " and ".join("/".join(sorted(t)) for t in sorted(switch[p], key=sorted)))
+        if bits: out.append(f"  - `{p[0]}` / `{p[1]}`: " + "; ".join(bits))
+    shared_tags = set.intersection(*tag_sets); shared_hosts = set.intersection(*(names[n]["hosts"] for n in ns))
+    if shared_tags: out.append(f"  - shared tags: {sorted(shared_tags)}")
+    if shared_hosts: out.append(f"  - shared servers: {len(shared_hosts)} ({sorted(shared_hosts)[:2]})")
+    out.append("")
+out += ["## Learned clan tags", "", "Tag, where it sits, demos, members seen.", ""]
+for (kind, t) in sorted(learned, key=lambda k: -len({d for d, _ in seen_on[k]})):
+    out.append(f"- `{t}` ({kind}): {len({d for d, _ in seen_on[(kind, t)]})} demos, {len(members[(kind, t)])} members, "
+               f"e.g. {sorted(members[(kind, t)])[:3]}")
+out += ["", "## Learned name themes", "", "A shared ending with no tag, a possible clan to name by hand: theme, demos, members seen.", ""]
+for t in sorted(themes, key=lambda t: -len(theme_seen[t])):
+    out.append(f"- `{t}`: {len(theme_seen[t])} demos, {len(theme_members[t])} members, e.g. {sorted(theme_members[t])[:4]}")
+Path(os.environ.get("OUT") or here / "duplicates.md").write_text("\n".join(out) + "\n", encoding="utf-8")
+print("\n".join(out[:7]))
