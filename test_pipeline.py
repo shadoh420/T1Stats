@@ -40,7 +40,8 @@ class PipelineTest(unittest.TestCase):
                 (site / path).mkdir(parents=True, exist_ok=True); (site / path / "index.html").write_text(html, encoding="utf-8")
             try:
                 a, b, c, d = (recording(n) for n in (2048, 2049, 2050, 2051))
-                put("demos-archive", "match one.zip", zipped({"a.rec": a, "inner/more.zip": zipped({"a copy.rec": a, "b.rec": b})}))
+                put("demos-archive", "match one.zip", zipped({"a.rec": a, "inner/more.zip": zipped({"a copy.rec": a, "b.rec": b}),
+                                                              "readme.txt": b"skipped", "notes": b"tried, not a recording"}))
                 put("demos-archive", "bad.rec", b, md5="0" * 32)
                 put("demos-archive", "cast.mp3", b"ID3")
                 gone = put("demos-archive", "gone & lost.zip", None, md5="1" * 32)
@@ -58,6 +59,7 @@ class PipelineTest(unittest.TestCase):
                                  [("match one.zip", "ok"), ("bad.rec", "error"), ("cast.mp3", "skipped"), ("gone & lost.zip", "ok")], rows)
                 self.assertEqual(sorted(r["status"] for r in rows[0]["recs"]), ["duplicate", "ok", "ok"])
                 self.assertTrue(all(r["parser"] for r in rows[0]["recs"] if r["status"] == "ok"))
+                self.assertEqual([Path(p).name for p in rows[0]["not_recs"]], ["notes"])
                 self.assertIn("MD5", rows[1]["error"])
                 self.assertEqual(rows[3]["from"], [c_link])  # not the other demo page's recording
                 self.assertEqual([r["sha256"] for r in rows[3]["recs"]], [hashlib.sha256(c).hexdigest()])

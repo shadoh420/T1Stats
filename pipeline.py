@@ -7,7 +7,11 @@ duplicate), delete the files, and append a line to manifest.jsonl. The disk hold
 
 A listed archive that is gone (404) falls back to its recordings' own links on the site's demo pages (rec_links).
 
-Resumable: a URL with a manifest line is skipped; --retry-errors tries failed ones again (a URL's last line counts).
+Every extracted file that isn't an archive or a known non-demo type is tried: some recordings have no .rec extension.
+One of those that doesn't parse, or has no players, is listed under not_recs rather than failing the archive.
+
+Resumable: a URL with a manifest line is skipped; --retry-errors tries failed ones, and archives that gave no
+recordings, again (a URL's last line counts).
 Audio (.mp3 shoutcasts) is recorded as skipped without downloading.
 
 Usage: python -I pipeline.py [--out .] [--limit N] [--cap-gb 2] [--pause 3] [--retry-errors]
@@ -20,6 +24,9 @@ LIST = "https://tribesarchive.org/download/tribesarchive-t1-files.txt"
 SITE = "https://tribesarchive.org"
 AGENT = "t1-stats-pipeline"
 ARCHIVES = {".zip", ".rar", ".7z"}
+# Not recordings. Anything else extracted is tried: some recordings have no .rec extension ("0wNaGe", "AJvsFTM").
+OTHER = {".txt", ".nfo", ".doc", ".rtf", ".htm", ".html", ".url", ".ini", ".cfg", ".cs", ".dll", ".exe", ".bat", ".jpg",
+         ".jpeg", ".gif", ".png", ".bmp", ".ico", ".wav", ".mp3", ".vol", ".mis", ".dts", ".ted", ".bik", ".avi", ".mpg"}
 here = Path(__file__).resolve().parent
 
 def fetch(url, timeout=120):
@@ -80,6 +87,8 @@ def facts_for(dll, rec, facts_dir):
         lines = [l.strip() for l in p.stderr.splitlines() if l.strip() and not l.strip().startswith("at ")]
         return entry | {"status": "error", "error": (lines or ["?"])[0][:300]}
     facts = json.loads(p.stdout)  # refuse to save anything that doesn't parse
+    if rec.suffix.lower() != ".rec" and not facts.get("Players"):  # a file that only happens to parse
+        return entry | {"status": "error", "error": "no players"}
     tmp = target.with_suffix(".tmp"); tmp.write_text(p.stdout, encoding="utf-8"); tmp.replace(target)
     return entry | {"status": "ok", "parser": facts.get("Parser"), "warning": facts.get("Warning")}
 
@@ -105,8 +114,8 @@ def main():
     done = {}
     if manifest.exists():
         for line in manifest.read_text(encoding="utf-8").splitlines():
-            row = json.loads(line); done[row["url"]] = row["status"]
-    todo = [u for u in urls if u not in done or (a.retry_errors and done[u] == "error")]
+            row = json.loads(line); done[row["url"]] = "empty" if row.get("note") == "no recordings" else row["status"]
+    todo = [u for u in urls if u not in done or (a.retry_errors and done[u] in ("error", "empty"))]
     print(f"{len(urls)} in the list, {len(urls) - len(todo)} done, {len(todo)} to go", flush=True)
 
     downloaded = archives = 0; demos = {}
@@ -142,8 +151,14 @@ def main():
                         md5, _, size = download(link, work / f"r{n}" / urllib.parse.unquote(link.rsplit("/", 1)[-1]))
                         downloaded += size; row["bytes"] += size
                         if md5 != link.rsplit("/", 2)[-2]: raise ValueError(f"MD5 {md5} doesn't match {link}")
-                recs = sorted(p for p in work.rglob("*") if p.is_file() and p.suffix.lower() == ".rec")
-                row["recs"] = [{"path": str(p.relative_to(work))} | facts_for(a.dll, p, facts_dir) for p in recs]
+                found = sorted(p for p in work.rglob("*") if p.is_file() and p.suffix.lower() not in ARCHIVES | OTHER)
+                row["recs"], others = [], []
+                for p in found:
+                    r = {"path": str(p.relative_to(work))} | facts_for(a.dll, p, facts_dir)
+                    if r["status"] == "error" and p.suffix.lower() != ".rec": others.append(r["path"])  # not a recording
+                    else: row["recs"].append(r)
+                if others: row["not_recs"] = others
+                recs = row["recs"]
                 # An error: a recording that failed, or an archive 7-Zip couldn't read that gave no recordings.
                 failed = any(r["status"] == "error" for r in row["recs"]) or (not recs and "notes" in row)
                 row["status"] = "error" if failed else "ok"
