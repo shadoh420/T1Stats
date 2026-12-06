@@ -32,5 +32,7 @@ Rebuilt by pipeline.py from manifest.jsonl after each run. `--retry-errors` trie
 | Fire_Tribes_repacked.zip | HTTPError: HTTP Error 404: Not Found | [link](https://files.tribesarchive.org/tribes-1/demos-archive/65d5eca27c939aacee287f13dbb0c87b/Fire_Tribes_repacked.zip) |
 | KoV_vs_dot_SH_Dutch.zip | HTTPError: HTTP Error 404: Not Found | [link](https://files.tribesarchive.org/tribes-1/demos-archive/4dc981f9a439c2b19257520b455273fb/KoV_vs_dot_SH_Dutch.zip) |
 | Mirage routes.zip | HTTPError: HTTP Error 404: Not Found | [link](https://files.tribesarchive.org/tribes-1/demos-archive/fdfb2a2646923b346af145cd3b373082/Mirage%20routes.zip) |
+| Mudvania routes.zip | HTTPError: HTTP Error 404: Not Found | [link](https://files.tribesarchive.org/tribes-1/demos-archive/4011631659323c8872767812b060d024/Mudvania%20routes.zip) |
+| OC3 The Stuffs OC3 routes.zip | HTTPError: HTTP Error 404: Not Found | [link](https://files.tribesarchive.org/tribes-1/demos-archive/84ce4f3b2e7e7c919d86d2d343b1add6/OC3%20The%20Stuffs%20OC3%20routes.zip) |
 
-28 failed.
+30 failed.
