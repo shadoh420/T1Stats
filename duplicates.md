@@ -4,734 +4,34 @@ Built by review.py from facts/. Candidates only: nothing is merged.
 
 19690 distinct names in 3287 demos; 403 too short to key.
 720 clan tags learned from 6920 team rosters (seen on 2+ demos).
-3226 candidate groups (11240 names): {'mixed': 9, 'different': 42, 'likely same': 1462, 'open': 1373, 'same': 340}.
-Name pairs in them: {'open': 16898, 'likely same': 5419, 'different': 494, 'same': 383}.
-Answered: 84 groups fully, from 2550 answered pairs (0 yours in decisions.jsonl, the rest from answers/).
+3226 candidate groups (11240 names): {'mixed': 7, 'different': 31, 'likely same': 1466, 'open': 1373, 'same': 349}.
+Name pairs in them: {'likely same': 5797, 'open': 16898, 'different': 99, 'same': 400}.
+Answered: 88 groups fully, from 2713 answered pairs (from answers/ and decisions.jsonl; everyone counts the same).
 
 ## Answers to double-check
 
 Same person, though on a server together: fine for a second client.
 
-- `$G$-DaWar-}H{` / `' * ' DaWar`: answered same, but together in 1 demos
-- `*F-Aurora*` / `[OCA]Aurora`: answered same, but together in 2 demos
-- `:[Breaker]:` / `[RZA]-BreaKer`: answered same, but together in 1 demos
-- `=BL=C.AnGeL` / `Green|CAnGeL`: answered same, but together in 6 demos
-- `Achilles[AH]` / `Achilles[AH].1`: answered same, but together in 1 demos
-- `Anemix[tm]` / `Anemix[tm] `: answered same, but together in 3 demos
-- `Anemix[tm]` / `Anemix[tm]          `: answered same, but together in 3 demos
-- `Anemix[tm]` / `Anemix[tm]          `: answered same, but together in 3 demos
-- `Anemix[tm] ` / `Anemix[tm]          `: answered same, but together in 3 demos
-- `Anemix[tm] ` / `Anemix[tm]          `: answered same, but together in 3 demos
-- `Anemix[tm]          ` / `Anemix[tm]          `: answered same, but together in 3 demos
-- `Blazore-0` / `Blazore-1`: answered same, but together in 1 demos
-- `Blazore-0` / `Blazore-2`: answered same, but together in 1 demos
-- `Blazore-0` / `Blazore-3`: answered same, but together in 1 demos
-- `Blazore-0` / `Blazore-4`: answered same, but together in 1 demos
-- `Blazore-0` / `Blazore-5`: answered same, but together in 1 demos
-- `Blazore-1` / `Blazore-2`: answered same, but together in 1 demos
-- `Blazore-1` / `Blazore-3`: answered same, but together in 1 demos
-- `Blazore-1` / `Blazore-4`: answered same, but together in 1 demos
-- `Blazore-1` / `Blazore-5`: answered same, but together in 1 demos
-- `Blazore-10` / `Blazore-11`: answered same, but together in 1 demos
-- `Blazore-10` / `Blazore-12`: answered same, but together in 1 demos
-- `Blazore-10` / `Blazore-13`: answered same, but together in 1 demos
-- `Blazore-10` / `Blazore-14`: answered same, but together in 1 demos
-- `Blazore-10` / `Blazore-15`: answered same, but together in 1 demos
-- `Blazore-10` / `Blazore-16`: answered same, but together in 1 demos
-- `Blazore-10` / `Blazore-17`: answered same, but together in 1 demos
-- `Blazore-10` / `Blazore-18`: answered same, but together in 1 demos
-- `Blazore-10` / `Blazore-19`: answered same, but together in 1 demos
-- `Blazore-10` / `Blazore-20`: answered same, but together in 1 demos
-- `Blazore-10` / `Blazore-21`: answered same, but together in 1 demos
-- `Blazore-10` / `Blazore-22`: answered same, but together in 1 demos
-- `Blazore-10` / `Blazore-23`: answered same, but together in 1 demos
-- `Blazore-10` / `Blazore-24`: answered same, but together in 1 demos
-- `Blazore-10` / `Blazore-25`: answered same, but together in 1 demos
-- `Blazore-10` / `Blazore-26`: answered same, but together in 1 demos
-- `Blazore-10` / `Blazore-6`: answered same, but together in 1 demos
-- `Blazore-10` / `Blazore-7`: answered same, but together in 1 demos
-- `Blazore-10` / `Blazore-8`: answered same, but together in 1 demos
-- `Blazore-10` / `Blazore-9`: answered same, but together in 1 demos
-- `Blazore-11` / `Blazore-12`: answered same, but together in 1 demos
-- `Blazore-11` / `Blazore-13`: answered same, but together in 1 demos
-- `Blazore-11` / `Blazore-14`: answered same, but together in 1 demos
-- `Blazore-11` / `Blazore-15`: answered same, but together in 1 demos
-- `Blazore-11` / `Blazore-16`: answered same, but together in 1 demos
-- `Blazore-11` / `Blazore-17`: answered same, but together in 1 demos
-- `Blazore-11` / `Blazore-18`: answered same, but together in 1 demos
-- `Blazore-11` / `Blazore-19`: answered same, but together in 1 demos
-- `Blazore-11` / `Blazore-20`: answered same, but together in 1 demos
-- `Blazore-11` / `Blazore-21`: answered same, but together in 1 demos
-- `Blazore-11` / `Blazore-22`: answered same, but together in 1 demos
-- `Blazore-11` / `Blazore-23`: answered same, but together in 1 demos
-- `Blazore-11` / `Blazore-24`: answered same, but together in 1 demos
-- `Blazore-11` / `Blazore-25`: answered same, but together in 1 demos
-- `Blazore-11` / `Blazore-26`: answered same, but together in 1 demos
-- `Blazore-11` / `Blazore-6`: answered same, but together in 1 demos
-- `Blazore-11` / `Blazore-7`: answered same, but together in 1 demos
-- `Blazore-11` / `Blazore-8`: answered same, but together in 1 demos
-- `Blazore-11` / `Blazore-9`: answered same, but together in 1 demos
-- `Blazore-12` / `Blazore-13`: answered same, but together in 1 demos
-- `Blazore-12` / `Blazore-14`: answered same, but together in 1 demos
-- `Blazore-12` / `Blazore-15`: answered same, but together in 1 demos
-- `Blazore-12` / `Blazore-16`: answered same, but together in 1 demos
-- `Blazore-12` / `Blazore-17`: answered same, but together in 1 demos
-- `Blazore-12` / `Blazore-18`: answered same, but together in 1 demos
-- `Blazore-12` / `Blazore-19`: answered same, but together in 1 demos
-- `Blazore-12` / `Blazore-20`: answered same, but together in 1 demos
-- `Blazore-12` / `Blazore-21`: answered same, but together in 1 demos
-- `Blazore-12` / `Blazore-22`: answered same, but together in 1 demos
-- `Blazore-12` / `Blazore-23`: answered same, but together in 1 demos
-- `Blazore-12` / `Blazore-24`: answered same, but together in 1 demos
-- `Blazore-12` / `Blazore-25`: answered same, but together in 1 demos
-- `Blazore-12` / `Blazore-26`: answered same, but together in 1 demos
-- `Blazore-12` / `Blazore-6`: answered same, but together in 1 demos
-- `Blazore-12` / `Blazore-7`: answered same, but together in 1 demos
-- `Blazore-12` / `Blazore-8`: answered same, but together in 1 demos
-- `Blazore-12` / `Blazore-9`: answered same, but together in 1 demos
-- `Blazore-13` / `Blazore-14`: answered same, but together in 1 demos
-- `Blazore-13` / `Blazore-15`: answered same, but together in 1 demos
-- `Blazore-13` / `Blazore-16`: answered same, but together in 1 demos
-- `Blazore-13` / `Blazore-17`: answered same, but together in 1 demos
-- `Blazore-13` / `Blazore-18`: answered same, but together in 1 demos
-- `Blazore-13` / `Blazore-19`: answered same, but together in 1 demos
-- `Blazore-13` / `Blazore-20`: answered same, but together in 1 demos
-- `Blazore-13` / `Blazore-21`: answered same, but together in 1 demos
-- `Blazore-13` / `Blazore-22`: answered same, but together in 1 demos
-- `Blazore-13` / `Blazore-23`: answered same, but together in 1 demos
-- `Blazore-13` / `Blazore-24`: answered same, but together in 1 demos
-- `Blazore-13` / `Blazore-25`: answered same, but together in 1 demos
-- `Blazore-13` / `Blazore-26`: answered same, but together in 1 demos
-- `Blazore-13` / `Blazore-6`: answered same, but together in 1 demos
-- `Blazore-13` / `Blazore-7`: answered same, but together in 1 demos
-- `Blazore-13` / `Blazore-8`: answered same, but together in 1 demos
-- `Blazore-13` / `Blazore-9`: answered same, but together in 1 demos
-- `Blazore-14` / `Blazore-15`: answered same, but together in 1 demos
-- `Blazore-14` / `Blazore-16`: answered same, but together in 1 demos
-- `Blazore-14` / `Blazore-17`: answered same, but together in 1 demos
-- `Blazore-14` / `Blazore-18`: answered same, but together in 1 demos
-- `Blazore-14` / `Blazore-19`: answered same, but together in 1 demos
-- `Blazore-14` / `Blazore-20`: answered same, but together in 1 demos
-- `Blazore-14` / `Blazore-21`: answered same, but together in 1 demos
-- `Blazore-14` / `Blazore-22`: answered same, but together in 1 demos
-- `Blazore-14` / `Blazore-23`: answered same, but together in 1 demos
-- `Blazore-14` / `Blazore-24`: answered same, but together in 1 demos
-- `Blazore-14` / `Blazore-25`: answered same, but together in 1 demos
-- `Blazore-14` / `Blazore-26`: answered same, but together in 1 demos
-- `Blazore-14` / `Blazore-6`: answered same, but together in 1 demos
-- `Blazore-14` / `Blazore-7`: answered same, but together in 1 demos
-- `Blazore-14` / `Blazore-8`: answered same, but together in 1 demos
-- `Blazore-14` / `Blazore-9`: answered same, but together in 1 demos
-- `Blazore-15` / `Blazore-16`: answered same, but together in 1 demos
-- `Blazore-15` / `Blazore-17`: answered same, but together in 1 demos
-- `Blazore-15` / `Blazore-18`: answered same, but together in 1 demos
-- `Blazore-15` / `Blazore-19`: answered same, but together in 1 demos
-- `Blazore-15` / `Blazore-20`: answered same, but together in 1 demos
-- `Blazore-15` / `Blazore-21`: answered same, but together in 1 demos
-- `Blazore-15` / `Blazore-22`: answered same, but together in 1 demos
-- `Blazore-15` / `Blazore-23`: answered same, but together in 1 demos
-- `Blazore-15` / `Blazore-24`: answered same, but together in 1 demos
-- `Blazore-15` / `Blazore-25`: answered same, but together in 1 demos
-- `Blazore-15` / `Blazore-26`: answered same, but together in 1 demos
-- `Blazore-15` / `Blazore-6`: answered same, but together in 1 demos
-- `Blazore-15` / `Blazore-7`: answered same, but together in 1 demos
-- `Blazore-15` / `Blazore-8`: answered same, but together in 1 demos
-- `Blazore-15` / `Blazore-9`: answered same, but together in 1 demos
-- `Blazore-16` / `Blazore-17`: answered same, but together in 1 demos
-- `Blazore-16` / `Blazore-18`: answered same, but together in 1 demos
-- `Blazore-16` / `Blazore-19`: answered same, but together in 1 demos
-- `Blazore-16` / `Blazore-20`: answered same, but together in 1 demos
-- `Blazore-16` / `Blazore-21`: answered same, but together in 1 demos
-- `Blazore-16` / `Blazore-22`: answered same, but together in 1 demos
-- `Blazore-16` / `Blazore-23`: answered same, but together in 1 demos
-- `Blazore-16` / `Blazore-24`: answered same, but together in 1 demos
-- `Blazore-16` / `Blazore-25`: answered same, but together in 1 demos
-- `Blazore-16` / `Blazore-26`: answered same, but together in 1 demos
-- `Blazore-16` / `Blazore-6`: answered same, but together in 1 demos
-- `Blazore-16` / `Blazore-7`: answered same, but together in 1 demos
-- `Blazore-16` / `Blazore-8`: answered same, but together in 1 demos
-- `Blazore-16` / `Blazore-9`: answered same, but together in 1 demos
-- `Blazore-17` / `Blazore-18`: answered same, but together in 1 demos
-- `Blazore-17` / `Blazore-19`: answered same, but together in 1 demos
-- `Blazore-17` / `Blazore-20`: answered same, but together in 1 demos
-- `Blazore-17` / `Blazore-21`: answered same, but together in 1 demos
-- `Blazore-17` / `Blazore-22`: answered same, but together in 1 demos
-- `Blazore-17` / `Blazore-23`: answered same, but together in 1 demos
-- `Blazore-17` / `Blazore-24`: answered same, but together in 1 demos
-- `Blazore-17` / `Blazore-25`: answered same, but together in 1 demos
-- `Blazore-17` / `Blazore-26`: answered same, but together in 1 demos
-- `Blazore-17` / `Blazore-6`: answered same, but together in 1 demos
-- `Blazore-17` / `Blazore-7`: answered same, but together in 1 demos
-- `Blazore-17` / `Blazore-8`: answered same, but together in 1 demos
-- `Blazore-17` / `Blazore-9`: answered same, but together in 1 demos
-- `Blazore-18` / `Blazore-19`: answered same, but together in 1 demos
-- `Blazore-18` / `Blazore-20`: answered same, but together in 1 demos
-- `Blazore-18` / `Blazore-21`: answered same, but together in 1 demos
-- `Blazore-18` / `Blazore-22`: answered same, but together in 1 demos
-- `Blazore-18` / `Blazore-23`: answered same, but together in 1 demos
-- `Blazore-18` / `Blazore-24`: answered same, but together in 1 demos
-- `Blazore-18` / `Blazore-25`: answered same, but together in 1 demos
-- `Blazore-18` / `Blazore-26`: answered same, but together in 1 demos
-- `Blazore-18` / `Blazore-6`: answered same, but together in 1 demos
-- `Blazore-18` / `Blazore-7`: answered same, but together in 1 demos
-- `Blazore-18` / `Blazore-8`: answered same, but together in 1 demos
-- `Blazore-18` / `Blazore-9`: answered same, but together in 1 demos
-- `Blazore-19` / `Blazore-20`: answered same, but together in 1 demos
-- `Blazore-19` / `Blazore-21`: answered same, but together in 1 demos
-- `Blazore-19` / `Blazore-22`: answered same, but together in 1 demos
-- `Blazore-19` / `Blazore-23`: answered same, but together in 1 demos
-- `Blazore-19` / `Blazore-24`: answered same, but together in 1 demos
-- `Blazore-19` / `Blazore-25`: answered same, but together in 1 demos
-- `Blazore-19` / `Blazore-26`: answered same, but together in 1 demos
-- `Blazore-19` / `Blazore-6`: answered same, but together in 1 demos
-- `Blazore-19` / `Blazore-7`: answered same, but together in 1 demos
-- `Blazore-19` / `Blazore-8`: answered same, but together in 1 demos
-- `Blazore-19` / `Blazore-9`: answered same, but together in 1 demos
-- `Blazore-2` / `Blazore-3`: answered same, but together in 1 demos
-- `Blazore-2` / `Blazore-4`: answered same, but together in 1 demos
-- `Blazore-2` / `Blazore-5`: answered same, but together in 1 demos
-- `Blazore-20` / `Blazore-21`: answered same, but together in 1 demos
-- `Blazore-20` / `Blazore-22`: answered same, but together in 1 demos
-- `Blazore-20` / `Blazore-23`: answered same, but together in 1 demos
-- `Blazore-20` / `Blazore-24`: answered same, but together in 1 demos
-- `Blazore-20` / `Blazore-25`: answered same, but together in 1 demos
-- `Blazore-20` / `Blazore-26`: answered same, but together in 1 demos
-- `Blazore-20` / `Blazore-6`: answered same, but together in 1 demos
-- `Blazore-20` / `Blazore-7`: answered same, but together in 1 demos
-- `Blazore-20` / `Blazore-8`: answered same, but together in 1 demos
-- `Blazore-20` / `Blazore-9`: answered same, but together in 1 demos
-- `Blazore-21` / `Blazore-22`: answered same, but together in 1 demos
-- `Blazore-21` / `Blazore-23`: answered same, but together in 1 demos
-- `Blazore-21` / `Blazore-24`: answered same, but together in 1 demos
-- `Blazore-21` / `Blazore-25`: answered same, but together in 1 demos
-- `Blazore-21` / `Blazore-26`: answered same, but together in 1 demos
-- `Blazore-21` / `Blazore-6`: answered same, but together in 1 demos
-- `Blazore-21` / `Blazore-7`: answered same, but together in 1 demos
-- `Blazore-21` / `Blazore-8`: answered same, but together in 1 demos
-- `Blazore-21` / `Blazore-9`: answered same, but together in 1 demos
-- `Blazore-22` / `Blazore-23`: answered same, but together in 1 demos
-- `Blazore-22` / `Blazore-24`: answered same, but together in 1 demos
-- `Blazore-22` / `Blazore-25`: answered same, but together in 1 demos
-- `Blazore-22` / `Blazore-26`: answered same, but together in 1 demos
-- `Blazore-22` / `Blazore-6`: answered same, but together in 1 demos
-- `Blazore-22` / `Blazore-7`: answered same, but together in 1 demos
-- `Blazore-22` / `Blazore-8`: answered same, but together in 1 demos
-- `Blazore-22` / `Blazore-9`: answered same, but together in 1 demos
-- `Blazore-23` / `Blazore-24`: answered same, but together in 1 demos
-- `Blazore-23` / `Blazore-25`: answered same, but together in 1 demos
-- `Blazore-23` / `Blazore-26`: answered same, but together in 1 demos
-- `Blazore-23` / `Blazore-6`: answered same, but together in 1 demos
-- `Blazore-23` / `Blazore-7`: answered same, but together in 1 demos
-- `Blazore-23` / `Blazore-8`: answered same, but together in 1 demos
-- `Blazore-23` / `Blazore-9`: answered same, but together in 1 demos
-- `Blazore-24` / `Blazore-25`: answered same, but together in 1 demos
-- `Blazore-24` / `Blazore-26`: answered same, but together in 1 demos
-- `Blazore-24` / `Blazore-6`: answered same, but together in 1 demos
-- `Blazore-24` / `Blazore-7`: answered same, but together in 1 demos
-- `Blazore-24` / `Blazore-8`: answered same, but together in 1 demos
-- `Blazore-24` / `Blazore-9`: answered same, but together in 1 demos
-- `Blazore-25` / `Blazore-26`: answered same, but together in 1 demos
-- `Blazore-25` / `Blazore-6`: answered same, but together in 1 demos
-- `Blazore-25` / `Blazore-7`: answered same, but together in 1 demos
-- `Blazore-25` / `Blazore-8`: answered same, but together in 1 demos
-- `Blazore-25` / `Blazore-9`: answered same, but together in 1 demos
-- `Blazore-26` / `Blazore-6`: answered same, but together in 1 demos
-- `Blazore-26` / `Blazore-7`: answered same, but together in 1 demos
-- `Blazore-26` / `Blazore-8`: answered same, but together in 1 demos
-- `Blazore-26` / `Blazore-9`: answered same, but together in 1 demos
-- `Blazore-3` / `Blazore-4`: answered same, but together in 1 demos
-- `Blazore-3` / `Blazore-5`: answered same, but together in 1 demos
-- `Blazore-4` / `Blazore-5`: answered same, but together in 1 demos
-- `Blazore-6` / `Blazore-7`: answered same, but together in 1 demos
-- `Blazore-6` / `Blazore-8`: answered same, but together in 1 demos
-- `Blazore-6` / `Blazore-9`: answered same, but together in 1 demos
-- `Blazore-7` / `Blazore-8`: answered same, but together in 1 demos
-- `Blazore-7` / `Blazore-9`: answered same, but together in 1 demos
-- `Blazore-8` / `Blazore-9`: answered same, but together in 1 demos
-- `Disc Master ` / `Disc Master          `: answered same, but together in 3 demos
-- `Disc Master ` / `Disc Master          `: answered same, but together in 3 demos
-- `Disc Master          ` / `Disc Master          `: answered same, but together in 3 demos
-- `Duck-0` / `Duck-1`: answered same, but together in 2 demos
-- `Duck-0` / `Duck-10`: answered same, but together in 2 demos
-- `Duck-0` / `Duck-11`: answered same, but together in 2 demos
-- `Duck-0` / `Duck-12`: answered same, but together in 1 demos
-- `Duck-0` / `Duck-2`: answered same, but together in 2 demos
-- `Duck-0` / `Duck-3`: answered same, but together in 2 demos
-- `Duck-0` / `Duck-4`: answered same, but together in 2 demos
-- `Duck-0` / `Duck-5`: answered same, but together in 2 demos
-- `Duck-0` / `Duck-6`: answered same, but together in 2 demos
-- `Duck-0` / `Duck-7`: answered same, but together in 2 demos
-- `Duck-0` / `Duck-8`: answered same, but together in 2 demos
-- `Duck-0` / `Duck-9`: answered same, but together in 2 demos
-- `Duck-1` / `Duck-10`: answered same, but together in 2 demos
-- `Duck-1` / `Duck-11`: answered same, but together in 2 demos
-- `Duck-1` / `Duck-12`: answered same, but together in 2 demos
-- `Duck-1` / `Duck-13`: answered same, but together in 1 demos
-- `Duck-1` / `Duck-2`: answered same, but together in 4 demos
-- `Duck-1` / `Duck-3`: answered same, but together in 4 demos
-- `Duck-1` / `Duck-4`: answered same, but together in 4 demos
-- `Duck-1` / `Duck-5`: answered same, but together in 4 demos
-- `Duck-1` / `Duck-6`: answered same, but together in 2 demos
-- `Duck-1` / `Duck-7`: answered same, but together in 2 demos
-- `Duck-1` / `Duck-8`: answered same, but together in 2 demos
-- `Duck-1` / `Duck-9`: answered same, but together in 2 demos
-- `Duck-10` / `Duck-11`: answered same, but together in 2 demos
-- `Duck-10` / `Duck-12`: answered same, but together in 2 demos
-- `Duck-10` / `Duck-13`: answered same, but together in 2 demos
-- `Duck-10` / `Duck-14`: answered same, but together in 2 demos
-- `Duck-10` / `Duck-15`: answered same, but together in 1 demos
-- `Duck-10` / `Duck-16`: answered same, but together in 1 demos
-- `Duck-10` / `Duck-17`: answered same, but together in 1 demos
-- `Duck-10` / `Duck-2`: answered same, but together in 2 demos
-- `Duck-10` / `Duck-3`: answered same, but together in 2 demos
-- `Duck-10` / `Duck-4`: answered same, but together in 2 demos
-- `Duck-10` / `Duck-5`: answered same, but together in 2 demos
-- `Duck-10` / `Duck-6`: answered same, but together in 2 demos
-- `Duck-10` / `Duck-7`: answered same, but together in 2 demos
-- `Duck-10` / `Duck-8`: answered same, but together in 2 demos
-- `Duck-10` / `Duck-9`: answered same, but together in 2 demos
-- `Duck-11` / `Duck-12`: answered same, but together in 2 demos
-- `Duck-11` / `Duck-13`: answered same, but together in 2 demos
-- `Duck-11` / `Duck-14`: answered same, but together in 2 demos
-- `Duck-11` / `Duck-15`: answered same, but together in 1 demos
-- `Duck-11` / `Duck-16`: answered same, but together in 1 demos
-- `Duck-11` / `Duck-17`: answered same, but together in 1 demos
-- `Duck-11` / `Duck-2`: answered same, but together in 2 demos
-- `Duck-11` / `Duck-3`: answered same, but together in 2 demos
-- `Duck-11` / `Duck-4`: answered same, but together in 2 demos
-- `Duck-11` / `Duck-5`: answered same, but together in 2 demos
-- `Duck-11` / `Duck-6`: answered same, but together in 2 demos
-- `Duck-11` / `Duck-7`: answered same, but together in 2 demos
-- `Duck-11` / `Duck-8`: answered same, but together in 2 demos
-- `Duck-11` / `Duck-9`: answered same, but together in 2 demos
-- `Duck-12` / `Duck-13`: answered same, but together in 2 demos
-- `Duck-12` / `Duck-14`: answered same, but together in 2 demos
-- `Duck-12` / `Duck-15`: answered same, but together in 1 demos
-- `Duck-12` / `Duck-16`: answered same, but together in 1 demos
-- `Duck-12` / `Duck-17`: answered same, but together in 1 demos
-- `Duck-12` / `Duck-2`: answered same, but together in 2 demos
-- `Duck-12` / `Duck-3`: answered same, but together in 2 demos
-- `Duck-12` / `Duck-4`: answered same, but together in 2 demos
-- `Duck-12` / `Duck-5`: answered same, but together in 2 demos
-- `Duck-12` / `Duck-6`: answered same, but together in 2 demos
-- `Duck-12` / `Duck-7`: answered same, but together in 2 demos
-- `Duck-12` / `Duck-8`: answered same, but together in 2 demos
-- `Duck-12` / `Duck-9`: answered same, but together in 2 demos
-- `Duck-13` / `Duck-14`: answered same, but together in 2 demos
-- `Duck-13` / `Duck-15`: answered same, but together in 1 demos
-- `Duck-13` / `Duck-16`: answered same, but together in 1 demos
-- `Duck-13` / `Duck-17`: answered same, but together in 1 demos
-- `Duck-13` / `Duck-18`: answered same, but together in 1 demos
-- `Duck-13` / `Duck-19`: answered same, but together in 1 demos
-- `Duck-13` / `Duck-2`: answered same, but together in 1 demos
-- `Duck-13` / `Duck-20`: answered same, but together in 1 demos
-- `Duck-13` / `Duck-3`: answered same, but together in 1 demos
-- `Duck-13` / `Duck-4`: answered same, but together in 1 demos
-- `Duck-13` / `Duck-5`: answered same, but together in 2 demos
-- `Duck-13` / `Duck-6`: answered same, but together in 2 demos
-- `Duck-13` / `Duck-7`: answered same, but together in 2 demos
-- `Duck-13` / `Duck-8`: answered same, but together in 2 demos
-- `Duck-13` / `Duck-9`: answered same, but together in 2 demos
-- `Duck-14` / `Duck-15`: answered same, but together in 1 demos
-- `Duck-14` / `Duck-16`: answered same, but together in 1 demos
-- `Duck-14` / `Duck-17`: answered same, but together in 1 demos
-- `Duck-14` / `Duck-18`: answered same, but together in 1 demos
-- `Duck-14` / `Duck-19`: answered same, but together in 1 demos
-- `Duck-14` / `Duck-20`: answered same, but together in 1 demos
-- `Duck-14` / `Duck-21`: answered same, but together in 1 demos
-- `Duck-14` / `Duck-6`: answered same, but together in 2 demos
-- `Duck-14` / `Duck-7`: answered same, but together in 2 demos
-- `Duck-14` / `Duck-8`: answered same, but together in 2 demos
-- `Duck-14` / `Duck-9`: answered same, but together in 2 demos
-- `Duck-15` / `Duck-16`: answered same, but together in 1 demos
-- `Duck-15` / `Duck-17`: answered same, but together in 1 demos
-- `Duck-15` / `Duck-18`: answered same, but together in 1 demos
-- `Duck-15` / `Duck-19`: answered same, but together in 1 demos
-- `Duck-15` / `Duck-20`: answered same, but together in 1 demos
-- `Duck-15` / `Duck-21`: answered same, but together in 1 demos
-- `Duck-15` / `Duck-7`: answered same, but together in 1 demos
-- `Duck-15` / `Duck-8`: answered same, but together in 1 demos
-- `Duck-15` / `Duck-9`: answered same, but together in 1 demos
-- `Duck-16` / `Duck-17`: answered same, but together in 1 demos
-- `Duck-16` / `Duck-18`: answered same, but together in 1 demos
-- `Duck-16` / `Duck-19`: answered same, but together in 1 demos
-- `Duck-16` / `Duck-20`: answered same, but together in 1 demos
-- `Duck-16` / `Duck-21`: answered same, but together in 1 demos
-- `Duck-16` / `Duck-8`: answered same, but together in 1 demos
-- `Duck-16` / `Duck-9`: answered same, but together in 1 demos
-- `Duck-17` / `Duck-18`: answered same, but together in 1 demos
-- `Duck-17` / `Duck-19`: answered same, but together in 1 demos
-- `Duck-17` / `Duck-20`: answered same, but together in 1 demos
-- `Duck-17` / `Duck-21`: answered same, but together in 1 demos
-- `Duck-17` / `Duck-8`: answered same, but together in 1 demos
-- `Duck-18` / `Duck-19`: answered same, but together in 1 demos
-- `Duck-18` / `Duck-20`: answered same, but together in 1 demos
-- `Duck-18` / `Duck-21`: answered same, but together in 1 demos
-- `Duck-19` / `Duck-20`: answered same, but together in 1 demos
-- `Duck-19` / `Duck-21`: answered same, but together in 1 demos
-- `Duck-2` / `Duck-3`: answered same, but together in 4 demos
-- `Duck-2` / `Duck-4`: answered same, but together in 4 demos
-- `Duck-2` / `Duck-5`: answered same, but together in 4 demos
-- `Duck-2` / `Duck-6`: answered same, but together in 2 demos
-- `Duck-2` / `Duck-7`: answered same, but together in 2 demos
-- `Duck-2` / `Duck-8`: answered same, but together in 2 demos
-- `Duck-2` / `Duck-9`: answered same, but together in 2 demos
-- `Duck-20` / `Duck-21`: answered same, but together in 1 demos
-- `Duck-3` / `Duck-4`: answered same, but together in 4 demos
-- `Duck-3` / `Duck-5`: answered same, but together in 4 demos
-- `Duck-3` / `Duck-6`: answered same, but together in 2 demos
-- `Duck-3` / `Duck-7`: answered same, but together in 2 demos
-- `Duck-3` / `Duck-8`: answered same, but together in 2 demos
-- `Duck-3` / `Duck-9`: answered same, but together in 2 demos
-- `Duck-4` / `Duck-5`: answered same, but together in 4 demos
-- `Duck-4` / `Duck-6`: answered same, but together in 2 demos
-- `Duck-4` / `Duck-7`: answered same, but together in 2 demos
-- `Duck-4` / `Duck-8`: answered same, but together in 2 demos
-- `Duck-4` / `Duck-9`: answered same, but together in 2 demos
-- `Duck-5` / `Duck-6`: answered same, but together in 2 demos
-- `Duck-5` / `Duck-7`: answered same, but together in 2 demos
-- `Duck-5` / `Duck-8`: answered same, but together in 2 demos
-- `Duck-5` / `Duck-9`: answered same, but together in 2 demos
-- `Duck-6` / `Duck-7`: answered same, but together in 2 demos
-- `Duck-6` / `Duck-8`: answered same, but together in 2 demos
-- `Duck-6` / `Duck-9`: answered same, but together in 2 demos
-- `Duck-7` / `Duck-8`: answered same, but together in 2 demos
-- `Duck-7` / `Duck-9`: answered same, but together in 2 demos
-- `Duck-8` / `Duck-9`: answered same, but together in 2 demos
-- `Funk Master Flex` / `Funk Master Flex `: answered same, but together in 3 demos
-- `Funk Master Flex` / `Funk Master Flex          `: answered same, but together in 3 demos
-- `Funk Master Flex ` / `Funk Master Flex          `: answered same, but together in 3 demos
-- `[OCA]Eurus` / `[OCA]Eurus.1`: answered same, but together in 1 demos
+- `$G$-DaWar-}H{` / `' * ' DaWar`: answered same, but together for 26 min in 1 demos
+- `*F-Aurora*` / `[OCA]Aurora`: answered same, but together for 113 min in 2 demos
+- `:[Breaker]:` / `[RZA]-BreaKer`: answered same, but together for 27 min in 1 demos
+- `=ACE= Stealth` / `[Stealth-RG-]`: answered same, but together for 34 min in 1 demos
+- `=BL=C.AnGeL` / `Green|CAnGeL`: answered same, but together for 308 min in 6 demos
+- `Anemix[tm]` / `Anemix[tm] `: answered same, but together for 69 min in 3 demos
+- `Anemix[tm]` / `Anemix[tm]          `: answered same, but together for 69 min in 3 demos
+- `Anemix[tm]` / `Anemix[tm]          `: answered same, but together for 69 min in 3 demos
+- `Anemix[tm] ` / `Anemix[tm]          `: answered same, but together for 69 min in 3 demos
+- `Anemix[tm] ` / `Anemix[tm]          `: answered same, but together for 69 min in 3 demos
+- `Anemix[tm]          ` / `Anemix[tm]          `: answered same, but together for 69 min in 3 demos
+- `Disc Master ` / `Disc Master          `: answered same, but together for 69 min in 3 demos
+- `Disc Master ` / `Disc Master          `: answered same, but together for 69 min in 3 demos
+- `Disc Master          ` / `Disc Master          `: answered same, but together for 69 min in 3 demos
+- `Funk Master Flex` / `Funk Master Flex `: answered same, but together for 69 min in 3 demos
+- `Funk Master Flex` / `Funk Master Flex          `: answered same, but together for 69 min in 3 demos
+- `Funk Master Flex ` / `Funk Master Flex          `: answered same, but together for 69 min in 3 demos
+- `[OCA]Eurus` / `[OCA]Eurus.1`: answered same, but together for 6 min in 1 demos
 
-## `rabidleper`: mixed (1 same, 1 different, of 28 pairs)
-- `*a.RabidLeper*`: 20 demos, 550 min, tags ['a.']
-- `RabidLeper`: 11 demos, 274 min, tags -
-- `RabidLeper[OxY]`: 16 demos, 560 min, tags ['oxy']
-- `RabidLeper[OxY].1`: 1 demos, 2 min, tags ['oxy']
-- `[HT]-RabidLeper`: 11 demos, 272 min, tags ['ht']
-- `[USR]RabidLeper`: 10 demos, 240 min, tags ['usr']
-- `[USR]RabidLeper.1`: 1 demos, 1 min, tags ['usr']
-- `{USR}RabidLeper`: 3 demos, 63 min, tags ['usr']
-  - `*a.RabidLeper*` / `RabidLeper[OxY]`: 6 players went from a. to oxy together (probably a clan that changed its tag)
-  - `*a.RabidLeper*` / `RabidLeper[OxY].1`: 6 players went from a. to oxy together (probably a clan that changed its tag)
-  - `*a.RabidLeper*` / `[HT]-RabidLeper`: 4 players went from a. to ht together (probably a clan that changed its tag)
-  - `RabidLeper[OxY]` / `RabidLeper[OxY].1`: in the same game at the same time (1 demo) ['531dbce8f44a']; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `RabidLeper[OxY]` / `[HT]-RabidLeper`: 2 players went from ht to oxy together (probably a clan that changed its tag)
-  - `RabidLeper[OxY].1` / `[HT]-RabidLeper`: 2 players went from ht to oxy together (probably a clan that changed its tag)
-  - `[USR]RabidLeper` / `[USR]RabidLeper.1`: dropped and reconnected in the same game (1 demo) ['2b1ec2706e57']; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `[USR]RabidLeper` / `{USR}RabidLeper`: same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `[USR]RabidLeper.1` / `{USR}RabidLeper`: same name and clan tag: only spacing, capitals or where the tag sits differ
-
-## `cyclops`: mixed (1 same, 2 different, of 21 pairs)
-- `/RV/ Cyclops`: 35 demos, 678 min, tags ['/rv/']
-- `/RV/ Cyclops.1`: 2 demos, 0 min, tags ['/rv/']
-- `;SB; Cyclops`: 1 demos, 1 min, tags ['sb']
-- `AST| Cyclops`: 11 demos, 274 min, tags ['ast']
-- `AST| Cyclops.1`: 2 demos, 4 min, tags ['ast']
-- `Cyclops`: 4 demos, 92 min, tags -
-- `Cyclops.1`: 16 demos, 303 min, tags -
-  - `/RV/ Cyclops` / `/RV/ Cyclops.1`: same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `/RV/ Cyclops` / `Cyclops.1`: in the same game at the same time (16 demos) ['08970d8b0c80', '0dc2eeb4345e', '1c4d7b39b4cd'], one was only watching in 16
-  - `/RV/ Cyclops.1` / `Cyclops.1`: in the same game at the same time (2 demos) ['0dc2eeb4345e', '459f6ecd4b1d'], one was only watching in 2
-  - `AST| Cyclops` / `AST| Cyclops.1`: dropped and reconnected in the same game (2 demos) ['3564240e1db8', '8704d97e50d0']; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `Cyclops` / `Cyclops.1`: same name: only spacing, capitals or punctuation differ
-
-## `breaker`: mixed (1 same, 1 different, of 91 pairs)
-- `''||''SN-Breaker`: 1 demos, 13 min, tags ['sn']
-- `:[Breaker]:`: 3 demos, 78 min, tags [':']
-- `<4>Breaker`: 12 demos, 345 min, tags ['4']
-- `>s<-breaker`: 1 demos, 27 min, tags ['s']
-- `BE|breaker`: 2 demos, 22 min, tags ['be']
-- `Breaker`: 1 demos, 11 min, tags -
-- `RS_Breaker`: 1 demos, 30 min, tags ['rs_']
-- `RS_Breaker.1`: 1 demos, 0 min, tags ['rs_']
-- `TsN-Breaker`: 4 demos, 147 min, tags ['tsn']
-- `TsN-Breaker|onai`: 1 demos, 46 min, tags ['onai', 'tsn']
-- `[RZA]-BreaKer`: 14 demos, 366 min, tags ['rza']
-- `[VDI]Breaker`: 23 demos, 610 min, tags ['vdi']
-- `breaker_`: 3 demos, 79 min, tags -
-- `{FSC}Breaker`: 3 demos, 42 min, tags ['fsc']
-  - `:[Breaker]:` / `Breaker`: same name: only spacing, capitals or punctuation differ
-  - `:[Breaker]:` / `[RZA]-BreaKer`: in the same game at the same time (1 demo) ['72504f137b90']
-  - `:[Breaker]:` / `breaker_`: same name: only spacing, capitals or punctuation differ
-  - `<4>Breaker` / `>s<-breaker`: 3 players went from 4 to s together (probably a clan that changed its tag)
-  - `>s<-breaker` / `BE|breaker`: 3 players went from be to s together (probably a clan that changed its tag)
-  - `>s<-breaker` / `TsN-Breaker`: 3 players went from s to tsn together (probably a clan that changed its tag)
-  - `>s<-breaker` / `[RZA]-BreaKer`: 10 players went from rza to s together (probably a clan that changed its tag)
-  - `>s<-breaker` / `[VDI]Breaker`: 2 players went from s to vdi together (probably a clan that changed its tag)
-  - `Breaker` / `breaker_`: same name: only spacing, capitals or punctuation differ
-  - `RS_Breaker` / `RS_Breaker.1`: dropped and reconnected in the same game (1 demo) ['4bfbb1b47b80']; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `RS_Breaker` / `[VDI]Breaker`: 3 players went from rs_ to vdi together (probably a clan that changed its tag)
-  - `RS_Breaker` / `{FSC}Breaker`: 2 players went from fsc to rs_ together (probably a clan that changed its tag)
-  - `RS_Breaker.1` / `[VDI]Breaker`: 3 players went from rs_ to vdi together (probably a clan that changed its tag)
-  - `RS_Breaker.1` / `{FSC}Breaker`: 2 players went from fsc to rs_ together (probably a clan that changed its tag)
-
-## `stealth`: mixed (1 same, 1 different, of 78 pairs)
-- `..::stealth`: 1 demos, 18 min, tags ['..::']
-- `=ACE= Stealth`: 34 demos, 960 min, tags ['ace']
-- `=ACE=Stealth`: 1 demos, 26 min, tags ['ace']
-- `Stealth`: 1 demos, 5 min, tags -
-- `[E5] Stealth`: 1 demos, 20 min, tags ['e5']
-- `[Stealth-56k-]`: 1 demos, 70 min, tags ['-]', '56k']
-- `[Stealth-RG-]`: 9 demos, 163 min, tags ['rg']
-- `[VvV]oo7|SteAltH`: 1 demos, 26 min, tags ['oo7', 'vvv']
-- `[WTc]Stealth`: 3 demos, 96 min, tags ['wtc']
-- `[WTc]Stealth.1`: 1 demos, 11 min, tags ['wtc']
-- `[r].stealth`: 3 demos, 72 min, tags ['r].']
-- `xtc|Stealth`: 1 demos, 3 min, tags ['xtc']
-- `|5150|Stealth`: 4 demos, 90 min, tags ['5150']
-  - `..::stealth` / `Stealth`: same name: only spacing, capitals or punctuation differ
-  - `=ACE= Stealth` / `=ACE=Stealth`: same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `=ACE= Stealth` / `[Stealth-RG-]`: in the same game at the same time (1 demo) ['192dbaa7b526']
-  - `=ACE= Stealth` / `[r].stealth`: 4 players went from ace to r]. together (probably a clan that changed its tag)
-  - `=ACE=Stealth` / `[r].stealth`: 4 players went from ace to r]. together (probably a clan that changed its tag)
-  - `[E5] Stealth` / `[Stealth-RG-]`: 3 players went from e5 to rg together (probably a clan that changed its tag)
-  - `[E5] Stealth` / `[r].stealth`: 5 players went from e5 to r]. together (probably a clan that changed its tag)
-  - `[E5] Stealth` / `|5150|Stealth`: 4 players went from 5150 to e5 together (probably a clan that changed its tag)
-  - `[Stealth-RG-]` / `|5150|Stealth`: 2 players went from 5150 to rg together (probably a clan that changed its tag)
-  - `[WTc]Stealth` / `[WTc]Stealth.1`: dropped and reconnected in the same game (1 demo) ['de393cbbc86f']; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `[r].stealth` / `|5150|Stealth`: 2 players went from 5150 to r]. together (probably a clan that changed its tag)
-
-## `killa`: mixed (2 same, 2 different, of 136 pairs)
-- `(){FtK}()KiLLa`: 1 demos, 25 min, tags ['ftk']
-- `*iW*Killa J`: 12 demos, 708 min, tags ['iw', 'j']
-- `*iW*Killa J.1`: 1 demos, 1 min, tags ['iw', 'j']
-- `=ACE= Killa J`: 16 demos, 508 min, tags ['ace', 'j']
-- `Dr. Killa J`: 1 demos, 32 min, tags ['dr.', 'j']
-- `Farmer Killa J`: 5 demos, 104 min, tags ['farmer', 'j']
-- `KILLA`: 1 demos, 33 min, tags -
-- `Killa J`: 1 demos, 42 min, tags ['j']
-- `Killa J [ETW]`: 12 demos, 299 min, tags ['etw', 'j']
-- `Killa J[.c]`: 2 demos, 59 min, tags ['.c', 'j']
-- `[AKA]*LCpl*Killa`: 1 demos, 31 min, tags ['aka', 'lcpl']
-- `[E5] Killa J`: 2 demos, 117 min, tags ['e5', 'j']
-- `[FTM]O-Killa`: 2 demos, 82 min, tags ['ftm', 'o']
-- `[FTM]O-Killa.1`: 1 demos, 2 min, tags ['ftm', 'o']
-- `[{STW}]Killa`: 1 demos, 15 min, tags ['stw']
-- `killa#1`: 1 demos, 6 min, tags ['1']
-- `killa#1.1`: 1 demos, 4 min, tags ['1']
-  - `*iW*Killa J` / `*iW*Killa J.1`: dropped and reconnected in the same game (1 demo) ['52f40665b4c8']; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `*iW*Killa J` / `[E5] Killa J`: in the same game at the same time (1 demo) ['52f40665b4c8']
-  - `[FTM]O-Killa` / `[FTM]O-Killa.1`: in the same game at the same time (1 demo) ['531dbce8f44a'], one was only watching in 1; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `killa#1` / `killa#1.1`: dropped and reconnected in the same game (1 demo) ['9eca7dc1edb4']; same name and clan tag: only spacing, capitals or where the tag sits differ
-
-## `cola`: mixed (2 same, 2 different, of 136 pairs)
-- `!S! PC Cola.ca3`: 3 demos, 92 min, tags ['!s!', 'ca3', 'pc']
-- `!S! RC Cola`: 5 demos, 221 min, tags ['!s!', 'rc']
-- `(i-PC-Cola)`: 4 demos, 99 min, tags ['i', 'pc']
-- `(i.PC-Cola)`: 3 demos, 63 min, tags ['i.', 'pc']
-- `*F-RC Cola*`: 4 demos, 121 min, tags ['f', 'rc']
-- `*F-RC Cola*.1`: 1 demos, 0 min, tags ['f', 'rc']
-- `-W- PC-Cola`: 2 demos, 41 min, tags ['pc', 'w']
-- `=-PC-Cola-=`: 1 demos, 23 min, tags ['-=', '=-', 'pc']
-- `MM|RC-Cola`: 1 demos, 23 min, tags ['mm|rc']
-- `PC-Cola`: 2 demos, 87 min, tags ['pc']
-- `PC-Cola -5-`: 2 demos, 55 min, tags ['5', 'pc']
-- `PC-Cola|NuTz|`: 1 demos, 2 min, tags ['nutz', 'pc']
-- `PC-Cola|NuTz|*`: 2 demos, 56 min, tags ['nutz', 'pc']
-- `PC-Cola|RT`: 5 demos, 173 min, tags ['pc', 'rt']
-- `RC-Cola|PuNkz`: 1 demos, 28 min, tags ['punkz', 'rc']
-- `[r].rc cola!`: 4 demos, 108 min, tags ['r].']
-- `[r].rc cola!.1`: 1 demos, 0 min, tags ['r].']
-  - `!S! PC Cola.ca3` / `!S! RC Cola`: in the same game at the same time (3 demos) ['19b668be2520', '70d9d0a76fc4', 'c52bb294221d']
-  - `(i-PC-Cola)` / `MM|RC-Cola`: in the same game at the same time (1 demo) ['80f82d7c1620']
-  - `*F-RC Cola*` / `*F-RC Cola*.1`: dropped and reconnected in the same game (1 demo) ['5b2b2ac4cc07']; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `=-PC-Cola-=` / `PC-Cola`: same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `PC-Cola|NuTz|` / `PC-Cola|NuTz|*`: same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `[r].rc cola!` / `[r].rc cola!.1`: dropped and reconnected in the same game (1 demo) ['d518a9fcd5b4']; same name and clan tag: only spacing, capitals or where the tag sits differ
-
-## `prettylady`: mixed (1 same, 1 different, of 15 pairs)
-- `SDLAN|PrettyLady`: 3 demos, 57 min, tags ['sdlan']
-- `[BOS]PrettyLady`: 1 demos, 25 min, tags ['bos']
-- `[FTMb]PrettyLady`: 1 demos, 31 min, tags ['ftmb']
-- `[OCA]PrettyLady`: 19 demos, 633 min, tags ['oca']
-- `[OCA]PrettyLady.1`: 1 demos, 4 min, tags ['oca']
-- `sLaM|PrettyLady`: 6 demos, 306 min, tags ['slam']
-  - `[OCA]PrettyLady` / `[OCA]PrettyLady.1`: dropped and reconnected in the same game (1 demo) ['ac55a67123f7']; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `[OCA]PrettyLady` / `sLaM|PrettyLady`: in the same game at the same time (6 demos) ['1fa39f91eb27', '4a1411b1b7c6', '72efc75648c2']
-
-## `blackice`: mixed (1 same, 1 different, of 10 pairs)
-- `Blackice^Virus`: 8 demos, 299 min, tags ['virus'], theme ['Virus']
-- `Blackice^Virus.1`: 1 demos, 16 min, tags ['virus'], theme ['Virus']
-- `Blackice^virus`: 1 demos, 5 min, tags ['virus']
-- `^iG^Blackice[V]`: 2 demos, 63 min, tags ['ig', 'v']
-- `|5150|Blackice`: 4 demos, 5 min, tags ['5150']
-  - `Blackice^Virus` / `Blackice^Virus.1`: dropped and reconnected in the same game (1 demo) ['a0eef6a78fc8']; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `Blackice^Virus` / `Blackice^virus`: in the same game at the same time (1 demo) ['09b655094c69']; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `Blackice^Virus.1` / `Blackice^virus`: same name and clan tag: only spacing, capitals or where the tag sits differ
-
-## `talonprime`: mixed (1 same, 1 different, of 3 pairs)
-- `TalonPrime`: 1 demos, 3 min, tags -
-- `TalonPrime.1`: 1 demos, 7 min, tags -
-- `[USA]TalonPrime`: 1 demos, 2 min, tags ['usa']
-  - `TalonPrime` / `TalonPrime.1`: dropped and reconnected in the same game (1 demo) ['03ec233922b4']; same name: only spacing, capitals or punctuation differ
-  - `TalonPrime` / `[USA]TalonPrime`: in the same game at the same time (1 demo) ['03ec233922b4'], one was only watching in 1
-  - shared servers: 1 (['  ShitHole  '])
-
-## `pubknight`: different (0 same, 5 different, of 105 pairs)
-- `*a.Pubknight*`: 82 demos, 2427 min, tags ['a.']
-- `+NC-Pubknight+`: 6 demos, 144 min, tags ['+nc']
-- `<|>Pubknight<|>`: 13 demos, 325 min, tags ['<|>']
-- `C (Pubknight)`: 11 demos, 287 min, tags ['c']
-- `Pubknight`: 2 demos, 8 min, tags -
-- `Pubknight.1`: 1 demos, 31 min, tags -
-- `Pubknight.eh?`: 9 demos, 161 min, tags ['.eh?']
-- `TsN|Pubknight`: 6 demos, 145 min, tags ['tsn']
-- `TsN|Pubknight-1`: 40 demos, 850 min, tags ['1', 'tsn']
-- `TsN|Pubknight-2`: 39 demos, 830 min, tags ['2', 'tsn']
-- `TsN|Pubknight1`: 26 demos, 777 min, tags ['tsn']
-- `TsN|Pubknight2`: 7 demos, 228 min, tags ['tsn']
-- `WSBN|Pubknight`: 11 demos, 343 min, tags ['wsbn']
-- `WSBN|Pubknight1`: 7 demos, 196 min, tags ['wsbn']
-- `WSBN|Pubknight2`: 7 demos, 187 min, tags ['wsbn']
-  - `*a.Pubknight*` / `C (Pubknight)`: 4 players went from a. to c together (probably a clan that changed its tag)
-  - `*a.Pubknight*` / `Pubknight.eh?`: 2 players went from .eh? to a. together (probably a clan that changed its tag)
-  - `*a.Pubknight*` / `TsN|Pubknight`: 2 players went from a. to tsn together (probably a clan that changed its tag)
-  - `*a.Pubknight*` / `WSBN|Pubknight`: 2 players went from a. to wsbn together (probably a clan that changed its tag)
-  - `<|>Pubknight<|>` / `Pubknight`: same name: only spacing, capitals or punctuation differ
-  - `<|>Pubknight<|>` / `Pubknight.1`: same name: only spacing, capitals or punctuation differ
-  - `<|>Pubknight<|>` / `TsN|Pubknight-2`: in the same game at the same time (1 demo) ['6589f9cea752'], one was only watching in 1
-  - `C (Pubknight)` / `Pubknight.eh?`: 2 players went from .eh? to c together (probably a clan that changed its tag)
-  - `C (Pubknight)` / `TsN|Pubknight`: 3 players went from c to tsn together (probably a clan that changed its tag)
-  - `Pubknight` / `Pubknight.1`: same name: only spacing, capitals or punctuation differ
-  - `Pubknight.eh?` / `TsN|Pubknight`: 3 players went from .eh? to tsn together (probably a clan that changed its tag)
-  - `TsN|Pubknight` / `WSBN|Pubknight`: 8 players went from tsn to wsbn together (probably a clan that changed its tag)
-  - `TsN|Pubknight-1` / `TsN|Pubknight-2`: in the same game at the same time (27 demos) ['005a0f569052', '14cca3711b0a', '166aec29f242'], one was only watching in 27
-  - `TsN|Pubknight-1` / `TsN|Pubknight2`: in the same game at the same time (5 demos) ['476875695fa8', '86d64cc5143d', 'a533a94f6327'], one was only watching in 5
-  - `TsN|Pubknight1` / `TsN|Pubknight2`: in the same game at the same time (2 demos) ['2dc1c69e172a', 'd21713ea0ae0'], one was only watching in 2
-  - `TsN|Pubknight1` / `WSBN|Pubknight1`: 8 players went from tsn to wsbn together (probably a clan that changed its tag)
-  - `TsN|Pubknight2` / `WSBN|Pubknight2`: 8 players went from tsn to wsbn together (probably a clan that changed its tag)
-  - `WSBN|Pubknight1` / `WSBN|Pubknight2`: in the same game at the same time (7 demos) ['049df5abfed7', '19b668be2520', '52f27c7930ea'], one was only watching in 7
-
-## `trolkin`: different (0 same, 1 different, of 10 pairs)
-- `*Abuse|Trolkin*`: 9 demos, 406 min, tags ['abuse']
-- `*a.Trolkin*`: 113 demos, 3162 min, tags ['a.']
-- `=USE= Trolkin`: 5 demos, 57 min, tags ['use']
-- `Trolkin[OxY]`: 25 demos, 806 min, tags ['oxy']
-- `Trolkin[OxY].1`: 1 demos, 2 min, tags ['oxy']
-  - `*Abuse|Trolkin*` / `*a.Trolkin*`: 8 players went from a. to abuse together (probably a clan that changed its tag)
-  - `*Abuse|Trolkin*` / `Trolkin[OxY]`: 3 players went from abuse to oxy together (probably a clan that changed its tag)
-  - `*Abuse|Trolkin*` / `Trolkin[OxY].1`: 3 players went from abuse to oxy together (probably a clan that changed its tag)
-  - `*a.Trolkin*` / `Trolkin[OxY]`: 6 players went from a. to oxy together (probably a clan that changed its tag)
-  - `*a.Trolkin*` / `Trolkin[OxY].1`: 6 players went from a. to oxy together (probably a clan that changed its tag)
-  - `=USE= Trolkin` / `Trolkin[OxY]`: 2 players went from oxy to use together (probably a clan that changed its tag)
-  - `=USE= Trolkin` / `Trolkin[OxY].1`: 2 players went from oxy to use together (probably a clan that changed its tag)
-  - `Trolkin[OxY]` / `Trolkin[OxY].1`: in the same game at the same time (1 demo) ['531dbce8f44a'], one was only watching in 1; same name and clan tag: only spacing, capitals or where the tag sits differ
-
-## `anemix`: different (0 same, 6 different, of 120 pairs) (answered)
-- `-W- Anemix`: 2 demos, 55 min, tags ['w']
-- `-a.Anemix-`: 3 demos, 139 min, tags ['a.']
-- `=PT=Anemix`: 1 demos, 23 min, tags ['pt']
-- `Anemix`: 10 demos, 613 min, tags -
-- `Anemix > 99%`: 6 demos, 93 min, tags ['99%']
-- `Anemix...`: 7 demos, 119 min, tags ['...']
-- `Anemix[tm]`: 18 demos, 399 min, tags ['tm']
-- `Anemix[tm] `: 3 demos, 69 min, tags ['tm']
-- `Anemix[tm]          `: 3 demos, 69 min, tags ['tm']
-- `Anemix[tm]          `: 3 demos, 69 min, tags ['tm']
-- `ReZ|Anemix`: 2 demos, 45 min, tags ['rez']
-- `Son of Anemix`: 3 demos, 68 min, tags ['son of']
-- `[E5] Anemix`: 24 demos, 545 min, tags ['e5']
-- `[KoV]Anemix`: 6 demos, 149 min, tags ['kov']
-- `b|*Anemix`: 12 demos, 283 min, tags ['b']
-- `|PE| Anemix`: 1 demos, 24 min, tags ['pe']
-  - `-W- Anemix` / `-a.Anemix-`: 3 players went from a. to w together (probably a clan that changed its tag)
-  - `-W- Anemix` / `=PT=Anemix`: 3 players went from pt to w together (probably a clan that changed its tag)
-  - `-W- Anemix` / `Anemix > 99%`: 3 players went from 99% to w together (probably a clan that changed its tag)
-  - `-W- Anemix` / `Anemix[tm]`: 4 players went from tm to w together (probably a clan that changed its tag)
-  - `-W- Anemix` / `Anemix[tm] `: 4 players went from tm to w together (probably a clan that changed its tag)
-  - `-W- Anemix` / `Anemix[tm]          `: 4 players went from tm to w together (probably a clan that changed its tag)
-  - `-W- Anemix` / `Anemix[tm]          `: 4 players went from tm to w together (probably a clan that changed its tag)
-  - `-W- Anemix` / `ReZ|Anemix`: 6 players went from rez to w together (probably a clan that changed its tag)
-  - `-W- Anemix` / `Son of Anemix`: 3 players went from son of to w together (probably a clan that changed its tag)
-  - `-W- Anemix` / `[E5] Anemix`: 6 players went from e5 to w together (probably a clan that changed its tag)
-  - `-W- Anemix` / `[KoV]Anemix`: 4 players went from kov to w together (probably a clan that changed its tag)
-  - `-W- Anemix` / `b|*Anemix`: 2 players went from b to w together (probably a clan that changed its tag)
-  - `-W- Anemix` / `|PE| Anemix`: 2 players went from pe to w together (probably a clan that changed its tag)
-  - `-a.Anemix-` / `=PT=Anemix`: 2 players went from a. to pt together (probably a clan that changed its tag)
-  - `-a.Anemix-` / `Anemix > 99%`: 3 players went from 99% to a. together (probably a clan that changed its tag)
-  - `-a.Anemix-` / `Anemix[tm]`: 5 players went from a. to tm together (probably a clan that changed its tag)
-  - `-a.Anemix-` / `Anemix[tm] `: 5 players went from a. to tm together (probably a clan that changed its tag)
-  - `-a.Anemix-` / `Anemix[tm]          `: 5 players went from a. to tm together (probably a clan that changed its tag)
-  - `-a.Anemix-` / `Anemix[tm]          `: 5 players went from a. to tm together (probably a clan that changed its tag)
-  - `-a.Anemix-` / `Son of Anemix`: 3 players went from a. to son of together (probably a clan that changed its tag)
-  - `-a.Anemix-` / `[E5] Anemix`: 5 players went from a. to e5 together (probably a clan that changed its tag)
-  - `-a.Anemix-` / `[KoV]Anemix`: 9 players went from a. to kov together (probably a clan that changed its tag)
-  - `-a.Anemix-` / `b|*Anemix`: 2 players went from a. to b together (probably a clan that changed its tag)
-  - `-a.Anemix-` / `|PE| Anemix`: 2 players went from a. to pe together (probably a clan that changed its tag)
-  - `=PT=Anemix` / `Anemix > 99%`: 2 players went from 99% to pt together (probably a clan that changed its tag)
-  - `=PT=Anemix` / `Son of Anemix`: 2 players went from pt to son of together (probably a clan that changed its tag)
-  - `Anemix` / `Anemix...`: same name: only spacing, capitals or punctuation differ
-  - `Anemix > 99%` / `Anemix[tm]`: 3 players went from 99% to tm together (probably a clan that changed its tag)
-  - `Anemix > 99%` / `Anemix[tm] `: 3 players went from 99% to tm together (probably a clan that changed its tag)
-  - `Anemix > 99%` / `Anemix[tm]          `: 3 players went from 99% to tm together (probably a clan that changed its tag)
-  - `Anemix > 99%` / `Anemix[tm]          `: 3 players went from 99% to tm together (probably a clan that changed its tag)
-  - `Anemix > 99%` / `Son of Anemix`: 2 players went from 99% to son of together (probably a clan that changed its tag)
-  - `Anemix > 99%` / `[E5] Anemix`: 3 players went from 99% to e5 together (probably a clan that changed its tag)
-  - `Anemix > 99%` / `[KoV]Anemix`: 2 players went from 99% to kov together (probably a clan that changed its tag)
-  - `Anemix > 99%` / `b|*Anemix`: 2 players went from 99% to b together (probably a clan that changed its tag)
-  - `Anemix > 99%` / `|PE| Anemix`: 2 players went from 99% to pe together (probably a clan that changed its tag)
-  - `Anemix[tm]` / `Anemix[tm] `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `Anemix[tm]` / `Anemix[tm]          `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `Anemix[tm]` / `Anemix[tm]          `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `Anemix[tm]` / `Son of Anemix`: 4 players went from son of to tm together (probably a clan that changed its tag)
-  - `Anemix[tm]` / `[E5] Anemix`: 9 players went from e5 to tm together (probably a clan that changed its tag)
-  - `Anemix[tm]` / `[KoV]Anemix`: 4 players went from kov to tm together (probably a clan that changed its tag)
-  - `Anemix[tm]` / `b|*Anemix`: 4 players went from b to tm together (probably a clan that changed its tag)
-  - `Anemix[tm]` / `|PE| Anemix`: 3 players went from pe to tm together (probably a clan that changed its tag)
-  - `Anemix[tm] ` / `Anemix[tm]          `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `Anemix[tm] ` / `Anemix[tm]          `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `Anemix[tm] ` / `Son of Anemix`: 4 players went from son of to tm together (probably a clan that changed its tag)
-  - `Anemix[tm] ` / `[E5] Anemix`: 9 players went from e5 to tm together (probably a clan that changed its tag)
-  - `Anemix[tm] ` / `[KoV]Anemix`: 4 players went from kov to tm together (probably a clan that changed its tag)
-  - `Anemix[tm] ` / `b|*Anemix`: 4 players went from b to tm together (probably a clan that changed its tag)
-  - `Anemix[tm] ` / `|PE| Anemix`: 3 players went from pe to tm together (probably a clan that changed its tag)
-  - `Anemix[tm]          ` / `Anemix[tm]          `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `Anemix[tm]          ` / `Son of Anemix`: 4 players went from son of to tm together (probably a clan that changed its tag)
-  - `Anemix[tm]          ` / `[E5] Anemix`: 9 players went from e5 to tm together (probably a clan that changed its tag)
-  - `Anemix[tm]          ` / `[KoV]Anemix`: 4 players went from kov to tm together (probably a clan that changed its tag)
-  - `Anemix[tm]          ` / `b|*Anemix`: 4 players went from b to tm together (probably a clan that changed its tag)
-  - `Anemix[tm]          ` / `|PE| Anemix`: 3 players went from pe to tm together (probably a clan that changed its tag)
-  - `Anemix[tm]          ` / `Son of Anemix`: 4 players went from son of to tm together (probably a clan that changed its tag)
-  - `Anemix[tm]          ` / `[E5] Anemix`: 9 players went from e5 to tm together (probably a clan that changed its tag)
-  - `Anemix[tm]          ` / `[KoV]Anemix`: 4 players went from kov to tm together (probably a clan that changed its tag)
-  - `Anemix[tm]          ` / `b|*Anemix`: 4 players went from b to tm together (probably a clan that changed its tag)
-  - `Anemix[tm]          ` / `|PE| Anemix`: 3 players went from pe to tm together (probably a clan that changed its tag)
-  - `ReZ|Anemix` / `[E5] Anemix`: 2 players went from e5 to rez together (probably a clan that changed its tag)
-  - `ReZ|Anemix` / `[KoV]Anemix`: 2 players went from kov to rez together (probably a clan that changed its tag)
-  - `Son of Anemix` / `[E5] Anemix`: 3 players went from e5 to son of together (probably a clan that changed its tag)
-  - `Son of Anemix` / `[KoV]Anemix`: 3 players went from kov to son of together (probably a clan that changed its tag)
-  - `Son of Anemix` / `b|*Anemix`: 4 players went from b to son of together (probably a clan that changed its tag)
-  - `Son of Anemix` / `|PE| Anemix`: 2 players went from pe to son of together (probably a clan that changed its tag)
-  - `[E5] Anemix` / `[KoV]Anemix`: 5 players went from e5 to kov together (probably a clan that changed its tag)
-  - `[E5] Anemix` / `b|*Anemix`: 2 players went from b to e5 together (probably a clan that changed its tag)
-  - `[E5] Anemix` / `|PE| Anemix`: 3 players went from e5 to pe together (probably a clan that changed its tag)
-  - `[KoV]Anemix` / `b|*Anemix`: 2 players went from b to kov together (probably a clan that changed its tag)
-  - `[KoV]Anemix` / `|PE| Anemix`: 2 players went from kov to pe together (probably a clan that changed its tag)
-  - `b|*Anemix` / `|PE| Anemix`: 3 players went from b to pe together (probably a clan that changed its tag)
-
-## `candyman`: different (0 same, 1 different, of 36 pairs) (answered)
-- `.s. CandyMan`: 1 demos, 15 min, tags ['s']
-- `CandyMan -4-`: 2 demos, 40 min, tags ['4']
-- `Candyman`: 4 demos, 123 min, tags -
-- `E|C-Candyman`: 9 demos, 253 min, tags ['e|c']
-- `[KBD] CandyMan`: 3 demos, 96 min, tags ['kbd']
-- `[ROC] Candyman`: 15 demos, 446 min, tags ['roc']
-- `[ROC]Candyman`: 4 demos, 140 min, tags ['roc']
-- `eV-Candyman`: 1 demos, 27 min, tags ['ev']
-- `{ASK}CandyMan`: 39 demos, 1063 min, tags ['ask']
-  - `.s. CandyMan` / `CandyMan -4-`: 3 players went from 4 to s together (probably a clan that changed its tag)
-  - `.s. CandyMan` / `[KBD] CandyMan`: 3 players went from kbd to s together (probably a clan that changed its tag)
-  - `.s. CandyMan` / `{ASK}CandyMan`: 2 players went from ask to s together (probably a clan that changed its tag)
-  - `CandyMan -4-` / `[KBD] CandyMan`: 2 players went from 4 to kbd together (probably a clan that changed its tag)
-  - `E|C-Candyman` / `{ASK}CandyMan`: 2 players went from ask to e|c together (probably a clan that changed its tag)
-  - `[KBD] CandyMan` / `[ROC] Candyman`: 2 players went from kbd to roc together (probably a clan that changed its tag)
-  - `[KBD] CandyMan` / `[ROC]Candyman`: 2 players went from kbd to roc together (probably a clan that changed its tag)
-  - `[KBD] CandyMan` / `{ASK}CandyMan`: 2 players went from ask to kbd together (probably a clan that changed its tag)
-  - `[ROC] Candyman` / `[ROC]Candyman`: same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `[ROC] Candyman` / `{ASK}CandyMan`: in the same game at the same time (4 demos) ['3a82f31740e8', '986bd7048a44', '9f8bcc200c8b']
-
-## `tsi`: different (0 same, 5 different, of 231 pairs)
+## `tsi`: mixed (1 same, 4 different, of 231 pairs)
 - `-7- TSI`: 2 demos, 64 min, tags ['7']
 - `-7- TSI.1`: 1 demos, 1 min, tags ['7']
 - `-Fo- TSI`: 4 demos, 89 min, tags ['fo']
@@ -813,15 +113,15 @@ Same person, though on a server together: fine for a second client.
   - `TSI > 99%` / `[KoV]TSI`: 2 players went from 99% to kov together (probably a clan that changed its tag)
   - `TSI > 99%` / `b|*TSI`: 2 players went from 99% to b together (probably a clan that changed its tag)
   - `TSI > 99%` / `|PE| TSI`: 2 players went from 99% to pe together (probably a clan that changed its tag)
-  - `TSI[tm]` / `TSI[tm] `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `TSI[tm]` / `TSI[tm]          `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `TSI[tm]` / `TSI[tm] `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `TSI[tm]` / `TSI[tm]          `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
   - `TSI[tm]` / `[E5] TSI`: 9 players went from e5 to tm together (probably a clan that changed its tag)
   - `TSI[tm]` / `[E5] TSI.1`: 9 players went from e5 to tm together (probably a clan that changed its tag)
   - `TSI[tm]` / `[E5m] TSI`: 8 players went from e5m to tm together (probably a clan that changed its tag)
   - `TSI[tm]` / `[KoV]TSI`: 4 players went from kov to tm together (probably a clan that changed its tag)
   - `TSI[tm]` / `b|*TSI`: 4 players went from b to tm together (probably a clan that changed its tag)
   - `TSI[tm]` / `|PE| TSI`: 3 players went from pe to tm together (probably a clan that changed its tag)
-  - `TSI[tm] ` / `TSI[tm]          `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `TSI[tm] ` / `TSI[tm]          `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
   - `TSI[tm] ` / `[E5] TSI`: 9 players went from e5 to tm together (probably a clan that changed its tag)
   - `TSI[tm] ` / `[E5] TSI.1`: 9 players went from e5 to tm together (probably a clan that changed its tag)
   - `TSI[tm] ` / `[E5m] TSI`: 8 players went from e5m to tm together (probably a clan that changed its tag)
@@ -834,7 +134,7 @@ Same person, though on a server together: fine for a second client.
   - `TSI[tm]          ` / `[KoV]TSI`: 4 players went from kov to tm together (probably a clan that changed its tag)
   - `TSI[tm]          ` / `b|*TSI`: 4 players went from b to tm together (probably a clan that changed its tag)
   - `TSI[tm]          ` / `|PE| TSI`: 3 players went from pe to tm together (probably a clan that changed its tag)
-  - `[E5] TSI` / `[E5] TSI.1`: in the same game at the same time (1 demo) ['8a8eaba5a922']; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `[E5] TSI` / `[E5] TSI.1`: dropped and reconnected in the same game (1 demo) ['8a8eaba5a922']; same name and clan tag: only spacing, capitals or where the tag sits differ
   - `[E5] TSI` / `[E5m] TSI`: 13 players went from e5 to e5m together (probably a clan that changed its tag)
   - `[E5] TSI` / `[KoV]TSI`: 5 players went from e5 to kov together (probably a clan that changed its tag)
   - `[E5] TSI` / `[r].TSI`: 5 players went from e5 to r]. together (probably a clan that changed its tag)
@@ -847,11 +147,322 @@ Same person, though on a server together: fine for a second client.
   - `[E5] TSI.1` / `|PE| TSI`: 3 players went from e5 to pe together (probably a clan that changed its tag)
   - `[E5m] TSI` / `[KoV]TSI`: 2 players went from e5m to kov together (probably a clan that changed its tag)
   - `[E5m] TSI` / `[r].TSI`: 4 players went from e5m to r]. together (probably a clan that changed its tag)
-  - `[KoV]TSI` / `[KoV]TSI [tm]`: in the same game at the same time (2 demos) ['91f46ae52a6a', 'dfcd557a2306']
+  - `[KoV]TSI` / `[KoV]TSI [tm]`: on the server at the same time for 46 min (2 demos) ['91f46ae52a6a', 'dfcd557a2306']
   - `[KoV]TSI` / `[r].TSI`: 2 players went from kov to r]. together (probably a clan that changed its tag)
   - `[KoV]TSI` / `b|*TSI`: 2 players went from b to kov together (probably a clan that changed its tag)
   - `[KoV]TSI` / `|PE| TSI`: 2 players went from kov to pe together (probably a clan that changed its tag)
   - `b|*TSI` / `|PE| TSI`: 3 players went from b to pe together (probably a clan that changed its tag)
+
+## `cyclops`: mixed (1 same, 1 different, of 21 pairs) (answered)
+- `/RV/ Cyclops`: 35 demos, 678 min, tags ['/rv/']
+- `/RV/ Cyclops.1`: 2 demos, 0 min, tags ['/rv/']
+- `;SB; Cyclops`: 1 demos, 1 min, tags ['sb']
+- `AST| Cyclops`: 11 demos, 274 min, tags ['ast']
+- `AST| Cyclops.1`: 2 demos, 4 min, tags ['ast']
+- `Cyclops`: 4 demos, 92 min, tags -
+- `Cyclops.1`: 16 demos, 303 min, tags -
+  - `/RV/ Cyclops` / `/RV/ Cyclops.1`: same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `/RV/ Cyclops` / `Cyclops.1`: one left within a minute or so of the other joining, maybe a reconnect under a new name (6 demos) ['1c4d7b39b4cd', '2b691195a0af', '60475b94be9d']; on the server at the same time for 301 min (16 demos) ['08970d8b0c80', '0dc2eeb4345e', '1c4d7b39b4cd'], one was only watching in 16
+  - `/RV/ Cyclops.1` / `Cyclops.1`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['0dc2eeb4345e', '459f6ecd4b1d']
+  - `AST| Cyclops` / `AST| Cyclops.1`: dropped and reconnected in the same game (2 demos) ['3564240e1db8', '8704d97e50d0']; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `Cyclops` / `Cyclops.1`: same name: only spacing, capitals or punctuation differ
+
+## `breaker`: mixed (1 same, 1 different, of 91 pairs) (answered)
+- `''||''SN-Breaker`: 1 demos, 13 min, tags ['sn']
+- `:[Breaker]:`: 3 demos, 78 min, tags [':']
+- `<4>Breaker`: 12 demos, 345 min, tags ['4']
+- `>s<-breaker`: 1 demos, 27 min, tags ['s']
+- `BE|breaker`: 2 demos, 22 min, tags ['be']
+- `Breaker`: 1 demos, 11 min, tags -
+- `RS_Breaker`: 1 demos, 30 min, tags ['rs_']
+- `RS_Breaker.1`: 1 demos, 0 min, tags ['rs_']
+- `TsN-Breaker`: 4 demos, 147 min, tags ['tsn']
+- `TsN-Breaker|onai`: 1 demos, 46 min, tags ['onai', 'tsn']
+- `[RZA]-BreaKer`: 14 demos, 366 min, tags ['rza']
+- `[VDI]Breaker`: 23 demos, 610 min, tags ['vdi']
+- `breaker_`: 3 demos, 79 min, tags -
+- `{FSC}Breaker`: 3 demos, 42 min, tags ['fsc']
+  - `:[Breaker]:` / `Breaker`: same name: only spacing, capitals or punctuation differ
+  - `:[Breaker]:` / `[RZA]-BreaKer`: on the server at the same time for 27 min (1 demo) ['72504f137b90']
+  - `:[Breaker]:` / `breaker_`: same name: only spacing, capitals or punctuation differ
+  - `<4>Breaker` / `>s<-breaker`: 3 players went from 4 to s together (probably a clan that changed its tag)
+  - `>s<-breaker` / `BE|breaker`: 3 players went from be to s together (probably a clan that changed its tag)
+  - `>s<-breaker` / `TsN-Breaker`: 3 players went from s to tsn together (probably a clan that changed its tag)
+  - `>s<-breaker` / `[RZA]-BreaKer`: 10 players went from rza to s together (probably a clan that changed its tag)
+  - `>s<-breaker` / `[VDI]Breaker`: 2 players went from s to vdi together (probably a clan that changed its tag)
+  - `Breaker` / `breaker_`: same name: only spacing, capitals or punctuation differ
+  - `RS_Breaker` / `RS_Breaker.1`: dropped and reconnected in the same game (1 demo) ['4bfbb1b47b80']; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `RS_Breaker` / `[VDI]Breaker`: 3 players went from rs_ to vdi together (probably a clan that changed its tag)
+  - `RS_Breaker` / `{FSC}Breaker`: 2 players went from fsc to rs_ together (probably a clan that changed its tag)
+  - `RS_Breaker.1` / `[VDI]Breaker`: 3 players went from rs_ to vdi together (probably a clan that changed its tag)
+  - `RS_Breaker.1` / `{FSC}Breaker`: 2 players went from fsc to rs_ together (probably a clan that changed its tag)
+
+## `stealth`: mixed (1 same, 1 different, of 78 pairs) (answered)
+- `..::stealth`: 1 demos, 18 min, tags ['..::']
+- `=ACE= Stealth`: 34 demos, 960 min, tags ['ace']
+- `=ACE=Stealth`: 1 demos, 26 min, tags ['ace']
+- `Stealth`: 1 demos, 5 min, tags -
+- `[E5] Stealth`: 1 demos, 20 min, tags ['e5']
+- `[Stealth-56k-]`: 1 demos, 70 min, tags ['-]', '56k']
+- `[Stealth-RG-]`: 9 demos, 163 min, tags ['rg']
+- `[VvV]oo7|SteAltH`: 1 demos, 26 min, tags ['oo7', 'vvv']
+- `[WTc]Stealth`: 3 demos, 96 min, tags ['wtc']
+- `[WTc]Stealth.1`: 1 demos, 11 min, tags ['wtc']
+- `[r].stealth`: 3 demos, 72 min, tags ['r].']
+- `xtc|Stealth`: 1 demos, 3 min, tags ['xtc']
+- `|5150|Stealth`: 4 demos, 90 min, tags ['5150']
+  - `..::stealth` / `Stealth`: same name: only spacing, capitals or punctuation differ
+  - `=ACE= Stealth` / `=ACE=Stealth`: same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `=ACE= Stealth` / `[Stealth-RG-]`: on the server at the same time for 34 min (1 demo) ['192dbaa7b526']
+  - `=ACE= Stealth` / `[r].stealth`: 4 players went from ace to r]. together (probably a clan that changed its tag)
+  - `=ACE=Stealth` / `[r].stealth`: 4 players went from ace to r]. together (probably a clan that changed its tag)
+  - `[E5] Stealth` / `[Stealth-RG-]`: 3 players went from e5 to rg together (probably a clan that changed its tag)
+  - `[E5] Stealth` / `[r].stealth`: 5 players went from e5 to r]. together (probably a clan that changed its tag)
+  - `[E5] Stealth` / `|5150|Stealth`: 4 players went from 5150 to e5 together (probably a clan that changed its tag)
+  - `[Stealth-RG-]` / `|5150|Stealth`: 2 players went from 5150 to rg together (probably a clan that changed its tag)
+  - `[WTc]Stealth` / `[WTc]Stealth.1`: dropped and reconnected in the same game (1 demo) ['de393cbbc86f']; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `[r].stealth` / `|5150|Stealth`: 2 players went from 5150 to r]. together (probably a clan that changed its tag)
+
+## `cola`: mixed (2 same, 2 different, of 136 pairs)
+- `!S! PC Cola.ca3`: 3 demos, 92 min, tags ['!s!', 'ca3', 'pc']
+- `!S! RC Cola`: 5 demos, 221 min, tags ['!s!', 'rc']
+- `(i-PC-Cola)`: 4 demos, 99 min, tags ['i', 'pc']
+- `(i.PC-Cola)`: 3 demos, 63 min, tags ['i.', 'pc']
+- `*F-RC Cola*`: 4 demos, 121 min, tags ['f', 'rc']
+- `*F-RC Cola*.1`: 1 demos, 0 min, tags ['f', 'rc']
+- `-W- PC-Cola`: 2 demos, 41 min, tags ['pc', 'w']
+- `=-PC-Cola-=`: 1 demos, 23 min, tags ['-=', '=-', 'pc']
+- `MM|RC-Cola`: 1 demos, 23 min, tags ['mm|rc']
+- `PC-Cola`: 2 demos, 87 min, tags ['pc']
+- `PC-Cola -5-`: 2 demos, 55 min, tags ['5', 'pc']
+- `PC-Cola|NuTz|`: 1 demos, 2 min, tags ['nutz', 'pc']
+- `PC-Cola|NuTz|*`: 2 demos, 56 min, tags ['nutz', 'pc']
+- `PC-Cola|RT`: 5 demos, 173 min, tags ['pc', 'rt']
+- `RC-Cola|PuNkz`: 1 demos, 28 min, tags ['punkz', 'rc']
+- `[r].rc cola!`: 4 demos, 108 min, tags ['r].']
+- `[r].rc cola!.1`: 1 demos, 0 min, tags ['r].']
+  - `!S! PC Cola.ca3` / `!S! RC Cola`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['c52bb294221d']; on the server at the same time for 89 min (3 demos) ['19b668be2520', '70d9d0a76fc4', 'c52bb294221d']
+  - `(i-PC-Cola)` / `MM|RC-Cola`: on the server at the same time for 22 min (1 demo) ['80f82d7c1620']
+  - `*F-RC Cola*` / `*F-RC Cola*.1`: dropped and reconnected in the same game (1 demo) ['5b2b2ac4cc07']; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `=-PC-Cola-=` / `PC-Cola`: same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `PC-Cola|NuTz|` / `PC-Cola|NuTz|*`: same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `[r].rc cola!` / `[r].rc cola!.1`: dropped and reconnected in the same game (1 demo) ['d518a9fcd5b4']; same name and clan tag: only spacing, capitals or where the tag sits differ
+
+## `prettylady`: mixed (1 same, 1 different, of 15 pairs)
+- `SDLAN|PrettyLady`: 3 demos, 57 min, tags ['sdlan']
+- `[BOS]PrettyLady`: 1 demos, 25 min, tags ['bos']
+- `[FTMb]PrettyLady`: 1 demos, 31 min, tags ['ftmb']
+- `[OCA]PrettyLady`: 19 demos, 633 min, tags ['oca']
+- `[OCA]PrettyLady.1`: 1 demos, 4 min, tags ['oca']
+- `sLaM|PrettyLady`: 6 demos, 306 min, tags ['slam']
+  - `[OCA]PrettyLady` / `[OCA]PrettyLady.1`: dropped and reconnected in the same game (1 demo) ['ac55a67123f7']; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `[OCA]PrettyLady` / `sLaM|PrettyLady`: one left within a minute or so of the other joining, maybe a reconnect under a new name (6 demos) ['1fa39f91eb27', '4a1411b1b7c6', '72efc75648c2']; on the server at the same time for 280 min (6 demos) ['1fa39f91eb27', '4a1411b1b7c6', '72efc75648c2']
+
+## `reno`: mixed (9 same, 36 different, of 45 pairs)
+- `=RENO=`: 2 demos, 43 min, tags -
+- `=RENO=.1`: 2 demos, 43 min, tags -
+- `=RENO=.2`: 2 demos, 43 min, tags -
+- `=RENO=.3`: 2 demos, 43 min, tags -
+- `=RENO=.4`: 2 demos, 43 min, tags -
+- `=RENO=.5`: 2 demos, 43 min, tags -
+- `=RENO=.6`: 2 demos, 43 min, tags -
+- `=RENO=.7`: 2 demos, 43 min, tags -
+- `=RENO=.8`: 2 demos, 43 min, tags -
+- `=RENO=.9`: 1 demos, 4 min, tags -
+  - `=RENO=` / `=RENO=.1`: on the server at the same time for 42 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=` / `=RENO=.2`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=` / `=RENO=.3`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=` / `=RENO=.4`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=` / `=RENO=.5`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=` / `=RENO=.6`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=` / `=RENO=.7`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=` / `=RENO=.8`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=` / `=RENO=.9`: dropped and reconnected in the same game (1 demo) ['8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.1` / `=RENO=.2`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.1` / `=RENO=.3`: on the server at the same time for 42 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.1` / `=RENO=.4`: on the server at the same time for 42 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.1` / `=RENO=.5`: on the server at the same time for 42 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.1` / `=RENO=.6`: on the server at the same time for 42 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.1` / `=RENO=.7`: on the server at the same time for 42 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.1` / `=RENO=.8`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.1` / `=RENO=.9`: dropped and reconnected in the same game (1 demo) ['8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.2` / `=RENO=.3`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.2` / `=RENO=.4`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.2` / `=RENO=.5`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.2` / `=RENO=.6`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.2` / `=RENO=.7`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.2` / `=RENO=.8`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.2` / `=RENO=.9`: dropped and reconnected in the same game (1 demo) ['8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.3` / `=RENO=.4`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.3` / `=RENO=.5`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.3` / `=RENO=.6`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.3` / `=RENO=.7`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.3` / `=RENO=.8`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.3` / `=RENO=.9`: dropped and reconnected in the same game (1 demo) ['8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.4` / `=RENO=.5`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.4` / `=RENO=.6`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.4` / `=RENO=.7`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.4` / `=RENO=.8`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.4` / `=RENO=.9`: dropped and reconnected in the same game (1 demo) ['8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.5` / `=RENO=.6`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.5` / `=RENO=.7`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.5` / `=RENO=.8`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.5` / `=RENO=.9`: dropped and reconnected in the same game (1 demo) ['8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.6` / `=RENO=.7`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.6` / `=RENO=.8`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.6` / `=RENO=.9`: dropped and reconnected in the same game (1 demo) ['8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.7` / `=RENO=.8`: on the server at the same time for 43 min (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.7` / `=RENO=.9`: dropped and reconnected in the same game (1 demo) ['8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - `=RENO=.8` / `=RENO=.9`: dropped and reconnected in the same game (1 demo) ['8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
+  - shared servers: 1 (["Clan_s3's tribal donut - P3"])
+
+## `pubknight`: different (0 same, 5 different, of 105 pairs)
+- `*a.Pubknight*`: 82 demos, 2427 min, tags ['a.']
+- `+NC-Pubknight+`: 6 demos, 144 min, tags ['+nc']
+- `<|>Pubknight<|>`: 13 demos, 325 min, tags ['<|>']
+- `C (Pubknight)`: 11 demos, 287 min, tags ['c']
+- `Pubknight`: 2 demos, 8 min, tags -
+- `Pubknight.1`: 1 demos, 31 min, tags -
+- `Pubknight.eh?`: 9 demos, 161 min, tags ['.eh?']
+- `TsN|Pubknight`: 6 demos, 145 min, tags ['tsn']
+- `TsN|Pubknight-1`: 40 demos, 850 min, tags ['1', 'tsn']
+- `TsN|Pubknight-2`: 39 demos, 830 min, tags ['2', 'tsn']
+- `TsN|Pubknight1`: 26 demos, 777 min, tags ['tsn']
+- `TsN|Pubknight2`: 7 demos, 228 min, tags ['tsn']
+- `WSBN|Pubknight`: 11 demos, 343 min, tags ['wsbn']
+- `WSBN|Pubknight1`: 7 demos, 196 min, tags ['wsbn']
+- `WSBN|Pubknight2`: 7 demos, 187 min, tags ['wsbn']
+  - `*a.Pubknight*` / `C (Pubknight)`: 4 players went from a. to c together (probably a clan that changed its tag)
+  - `*a.Pubknight*` / `Pubknight.eh?`: 2 players went from .eh? to a. together (probably a clan that changed its tag)
+  - `*a.Pubknight*` / `TsN|Pubknight`: 2 players went from a. to tsn together (probably a clan that changed its tag)
+  - `*a.Pubknight*` / `WSBN|Pubknight`: 2 players went from a. to wsbn together (probably a clan that changed its tag)
+  - `<|>Pubknight<|>` / `Pubknight`: same name: only spacing, capitals or punctuation differ
+  - `<|>Pubknight<|>` / `Pubknight.1`: same name: only spacing, capitals or punctuation differ
+  - `<|>Pubknight<|>` / `TsN|Pubknight-2`: on the server at the same time for 15 min (1 demo) ['6589f9cea752'], one was only watching in 1
+  - `C (Pubknight)` / `Pubknight.eh?`: 2 players went from .eh? to c together (probably a clan that changed its tag)
+  - `C (Pubknight)` / `TsN|Pubknight`: 3 players went from c to tsn together (probably a clan that changed its tag)
+  - `Pubknight` / `Pubknight.1`: same name: only spacing, capitals or punctuation differ
+  - `Pubknight.eh?` / `TsN|Pubknight`: 3 players went from .eh? to tsn together (probably a clan that changed its tag)
+  - `TsN|Pubknight` / `WSBN|Pubknight`: 8 players went from tsn to wsbn together (probably a clan that changed its tag)
+  - `TsN|Pubknight-1` / `TsN|Pubknight-2`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['1cb2a1df4451', '90ea58395fed']; on the server at the same time for 515 min (25 demos) ['005a0f569052', '14cca3711b0a', '166aec29f242'], one was only watching in 25
+  - `TsN|Pubknight-1` / `TsN|Pubknight2`: on the server at the same time for 156 min (5 demos) ['476875695fa8', '86d64cc5143d', 'a533a94f6327'], one was only watching in 5
+  - `TsN|Pubknight1` / `TsN|Pubknight2`: on the server at the same time for 71 min (2 demos) ['2dc1c69e172a', 'd21713ea0ae0'], one was only watching in 2
+  - `TsN|Pubknight1` / `WSBN|Pubknight1`: 8 players went from tsn to wsbn together (probably a clan that changed its tag)
+  - `TsN|Pubknight2` / `WSBN|Pubknight2`: 8 players went from tsn to wsbn together (probably a clan that changed its tag)
+  - `WSBN|Pubknight1` / `WSBN|Pubknight2`: on the server at the same time for 187 min (7 demos) ['049df5abfed7', '19b668be2520', '52f27c7930ea'], one was only watching in 7
+
+## `anemix`: different (0 same, 6 different, of 120 pairs) (answered)
+- `-W- Anemix`: 2 demos, 55 min, tags ['w']
+- `-a.Anemix-`: 3 demos, 139 min, tags ['a.']
+- `=PT=Anemix`: 1 demos, 23 min, tags ['pt']
+- `Anemix`: 10 demos, 613 min, tags -
+- `Anemix > 99%`: 6 demos, 93 min, tags ['99%']
+- `Anemix...`: 7 demos, 119 min, tags ['...']
+- `Anemix[tm]`: 18 demos, 399 min, tags ['tm']
+- `Anemix[tm] `: 3 demos, 69 min, tags ['tm']
+- `Anemix[tm]          `: 3 demos, 69 min, tags ['tm']
+- `Anemix[tm]          `: 3 demos, 69 min, tags ['tm']
+- `ReZ|Anemix`: 2 demos, 45 min, tags ['rez']
+- `Son of Anemix`: 3 demos, 68 min, tags ['son of']
+- `[E5] Anemix`: 24 demos, 545 min, tags ['e5']
+- `[KoV]Anemix`: 6 demos, 149 min, tags ['kov']
+- `b|*Anemix`: 12 demos, 283 min, tags ['b']
+- `|PE| Anemix`: 1 demos, 24 min, tags ['pe']
+  - `-W- Anemix` / `-a.Anemix-`: 3 players went from a. to w together (probably a clan that changed its tag)
+  - `-W- Anemix` / `=PT=Anemix`: 3 players went from pt to w together (probably a clan that changed its tag)
+  - `-W- Anemix` / `Anemix > 99%`: 3 players went from 99% to w together (probably a clan that changed its tag)
+  - `-W- Anemix` / `Anemix[tm]`: 4 players went from tm to w together (probably a clan that changed its tag)
+  - `-W- Anemix` / `Anemix[tm] `: 4 players went from tm to w together (probably a clan that changed its tag)
+  - `-W- Anemix` / `Anemix[tm]          `: 4 players went from tm to w together (probably a clan that changed its tag)
+  - `-W- Anemix` / `Anemix[tm]          `: 4 players went from tm to w together (probably a clan that changed its tag)
+  - `-W- Anemix` / `ReZ|Anemix`: 6 players went from rez to w together (probably a clan that changed its tag)
+  - `-W- Anemix` / `Son of Anemix`: 3 players went from son of to w together (probably a clan that changed its tag)
+  - `-W- Anemix` / `[E5] Anemix`: 6 players went from e5 to w together (probably a clan that changed its tag)
+  - `-W- Anemix` / `[KoV]Anemix`: 4 players went from kov to w together (probably a clan that changed its tag)
+  - `-W- Anemix` / `b|*Anemix`: 2 players went from b to w together (probably a clan that changed its tag)
+  - `-W- Anemix` / `|PE| Anemix`: 2 players went from pe to w together (probably a clan that changed its tag)
+  - `-a.Anemix-` / `=PT=Anemix`: 2 players went from a. to pt together (probably a clan that changed its tag)
+  - `-a.Anemix-` / `Anemix > 99%`: 3 players went from 99% to a. together (probably a clan that changed its tag)
+  - `-a.Anemix-` / `Anemix[tm]`: 5 players went from a. to tm together (probably a clan that changed its tag)
+  - `-a.Anemix-` / `Anemix[tm] `: 5 players went from a. to tm together (probably a clan that changed its tag)
+  - `-a.Anemix-` / `Anemix[tm]          `: 5 players went from a. to tm together (probably a clan that changed its tag)
+  - `-a.Anemix-` / `Anemix[tm]          `: 5 players went from a. to tm together (probably a clan that changed its tag)
+  - `-a.Anemix-` / `Son of Anemix`: 3 players went from a. to son of together (probably a clan that changed its tag)
+  - `-a.Anemix-` / `[E5] Anemix`: 5 players went from a. to e5 together (probably a clan that changed its tag)
+  - `-a.Anemix-` / `[KoV]Anemix`: 9 players went from a. to kov together (probably a clan that changed its tag)
+  - `-a.Anemix-` / `b|*Anemix`: 2 players went from a. to b together (probably a clan that changed its tag)
+  - `-a.Anemix-` / `|PE| Anemix`: 2 players went from a. to pe together (probably a clan that changed its tag)
+  - `=PT=Anemix` / `Anemix > 99%`: 2 players went from 99% to pt together (probably a clan that changed its tag)
+  - `=PT=Anemix` / `Son of Anemix`: 2 players went from pt to son of together (probably a clan that changed its tag)
+  - `Anemix` / `Anemix...`: same name: only spacing, capitals or punctuation differ
+  - `Anemix > 99%` / `Anemix[tm]`: 3 players went from 99% to tm together (probably a clan that changed its tag)
+  - `Anemix > 99%` / `Anemix[tm] `: 3 players went from 99% to tm together (probably a clan that changed its tag)
+  - `Anemix > 99%` / `Anemix[tm]          `: 3 players went from 99% to tm together (probably a clan that changed its tag)
+  - `Anemix > 99%` / `Anemix[tm]          `: 3 players went from 99% to tm together (probably a clan that changed its tag)
+  - `Anemix > 99%` / `Son of Anemix`: 2 players went from 99% to son of together (probably a clan that changed its tag)
+  - `Anemix > 99%` / `[E5] Anemix`: 3 players went from 99% to e5 together (probably a clan that changed its tag)
+  - `Anemix > 99%` / `[KoV]Anemix`: 2 players went from 99% to kov together (probably a clan that changed its tag)
+  - `Anemix > 99%` / `b|*Anemix`: 2 players went from 99% to b together (probably a clan that changed its tag)
+  - `Anemix > 99%` / `|PE| Anemix`: 2 players went from 99% to pe together (probably a clan that changed its tag)
+  - `Anemix[tm]` / `Anemix[tm] `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `Anemix[tm]` / `Anemix[tm]          `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `Anemix[tm]` / `Anemix[tm]          `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `Anemix[tm]` / `Son of Anemix`: 4 players went from son of to tm together (probably a clan that changed its tag)
+  - `Anemix[tm]` / `[E5] Anemix`: 9 players went from e5 to tm together (probably a clan that changed its tag)
+  - `Anemix[tm]` / `[KoV]Anemix`: 4 players went from kov to tm together (probably a clan that changed its tag)
+  - `Anemix[tm]` / `b|*Anemix`: 4 players went from b to tm together (probably a clan that changed its tag)
+  - `Anemix[tm]` / `|PE| Anemix`: 3 players went from pe to tm together (probably a clan that changed its tag)
+  - `Anemix[tm] ` / `Anemix[tm]          `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `Anemix[tm] ` / `Anemix[tm]          `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `Anemix[tm] ` / `Son of Anemix`: 4 players went from son of to tm together (probably a clan that changed its tag)
+  - `Anemix[tm] ` / `[E5] Anemix`: 9 players went from e5 to tm together (probably a clan that changed its tag)
+  - `Anemix[tm] ` / `[KoV]Anemix`: 4 players went from kov to tm together (probably a clan that changed its tag)
+  - `Anemix[tm] ` / `b|*Anemix`: 4 players went from b to tm together (probably a clan that changed its tag)
+  - `Anemix[tm] ` / `|PE| Anemix`: 3 players went from pe to tm together (probably a clan that changed its tag)
+  - `Anemix[tm]          ` / `Anemix[tm]          `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `Anemix[tm]          ` / `Son of Anemix`: 4 players went from son of to tm together (probably a clan that changed its tag)
+  - `Anemix[tm]          ` / `[E5] Anemix`: 9 players went from e5 to tm together (probably a clan that changed its tag)
+  - `Anemix[tm]          ` / `[KoV]Anemix`: 4 players went from kov to tm together (probably a clan that changed its tag)
+  - `Anemix[tm]          ` / `b|*Anemix`: 4 players went from b to tm together (probably a clan that changed its tag)
+  - `Anemix[tm]          ` / `|PE| Anemix`: 3 players went from pe to tm together (probably a clan that changed its tag)
+  - `Anemix[tm]          ` / `Son of Anemix`: 4 players went from son of to tm together (probably a clan that changed its tag)
+  - `Anemix[tm]          ` / `[E5] Anemix`: 9 players went from e5 to tm together (probably a clan that changed its tag)
+  - `Anemix[tm]          ` / `[KoV]Anemix`: 4 players went from kov to tm together (probably a clan that changed its tag)
+  - `Anemix[tm]          ` / `b|*Anemix`: 4 players went from b to tm together (probably a clan that changed its tag)
+  - `Anemix[tm]          ` / `|PE| Anemix`: 3 players went from pe to tm together (probably a clan that changed its tag)
+  - `ReZ|Anemix` / `[E5] Anemix`: 2 players went from e5 to rez together (probably a clan that changed its tag)
+  - `ReZ|Anemix` / `[KoV]Anemix`: 2 players went from kov to rez together (probably a clan that changed its tag)
+  - `Son of Anemix` / `[E5] Anemix`: 3 players went from e5 to son of together (probably a clan that changed its tag)
+  - `Son of Anemix` / `[KoV]Anemix`: 3 players went from kov to son of together (probably a clan that changed its tag)
+  - `Son of Anemix` / `b|*Anemix`: 4 players went from b to son of together (probably a clan that changed its tag)
+  - `Son of Anemix` / `|PE| Anemix`: 2 players went from pe to son of together (probably a clan that changed its tag)
+  - `[E5] Anemix` / `[KoV]Anemix`: 5 players went from e5 to kov together (probably a clan that changed its tag)
+  - `[E5] Anemix` / `b|*Anemix`: 2 players went from b to e5 together (probably a clan that changed its tag)
+  - `[E5] Anemix` / `|PE| Anemix`: 3 players went from e5 to pe together (probably a clan that changed its tag)
+  - `[KoV]Anemix` / `b|*Anemix`: 2 players went from b to kov together (probably a clan that changed its tag)
+  - `[KoV]Anemix` / `|PE| Anemix`: 2 players went from kov to pe together (probably a clan that changed its tag)
+  - `b|*Anemix` / `|PE| Anemix`: 3 players went from b to pe together (probably a clan that changed its tag)
+
+## `candyman`: different (0 same, 1 different, of 36 pairs) (answered)
+- `.s. CandyMan`: 1 demos, 15 min, tags ['s']
+- `CandyMan -4-`: 2 demos, 40 min, tags ['4']
+- `Candyman`: 4 demos, 123 min, tags -
+- `E|C-Candyman`: 9 demos, 253 min, tags ['e|c']
+- `[KBD] CandyMan`: 3 demos, 96 min, tags ['kbd']
+- `[ROC] Candyman`: 15 demos, 446 min, tags ['roc']
+- `[ROC]Candyman`: 4 demos, 140 min, tags ['roc']
+- `eV-Candyman`: 1 demos, 27 min, tags ['ev']
+- `{ASK}CandyMan`: 39 demos, 1063 min, tags ['ask']
+  - `.s. CandyMan` / `CandyMan -4-`: 3 players went from 4 to s together (probably a clan that changed its tag)
+  - `.s. CandyMan` / `[KBD] CandyMan`: 3 players went from kbd to s together (probably a clan that changed its tag)
+  - `.s. CandyMan` / `{ASK}CandyMan`: 2 players went from ask to s together (probably a clan that changed its tag)
+  - `CandyMan -4-` / `[KBD] CandyMan`: 2 players went from 4 to kbd together (probably a clan that changed its tag)
+  - `E|C-Candyman` / `{ASK}CandyMan`: 2 players went from ask to e|c together (probably a clan that changed its tag)
+  - `[KBD] CandyMan` / `[ROC] Candyman`: 2 players went from kbd to roc together (probably a clan that changed its tag)
+  - `[KBD] CandyMan` / `[ROC]Candyman`: 2 players went from kbd to roc together (probably a clan that changed its tag)
+  - `[KBD] CandyMan` / `{ASK}CandyMan`: 2 players went from ask to kbd together (probably a clan that changed its tag)
+  - `[ROC] Candyman` / `[ROC]Candyman`: same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `[ROC] Candyman` / `{ASK}CandyMan`: one left within a minute or so of the other joining, maybe a reconnect under a new name (3 demos) ['3a82f31740e8', '986bd7048a44', '9f8bcc200c8b']; on the server at the same time for 131 min (4 demos) ['3a82f31740e8', '986bd7048a44', '9f8bcc200c8b']
 
 ## `shadow`: different (0 same, 2 different, of 78 pairs)
 - `Fallen|Shadow`: 5 demos, 81 min, tags ['fallen']
@@ -876,11 +487,11 @@ Same person, though on a server together: fine for a second client.
   - `Shadow[OxY]` / `[FTM]Shadow`: 2 players went from ftm to oxy together (probably a clan that changed its tag)
   - `Shadow[OxY]` / `[POE]-Shadow`: 2 players went from oxy to poe together (probably a clan that changed its tag)
   - `Shadow[OxY]` / `[POE]-Shadow.1`: 2 players went from oxy to poe together (probably a clan that changed its tag)
-  - `Shadow[OxY]` / `{FSC}Shadow`: in the same game at the same time (2 demos) ['789dcb593cb2', '9445e73f96c0']; 2 players went from fsc to oxy together (probably a clan that changed its tag)
+  - `Shadow[OxY]` / `{FSC}Shadow`: on the server at the same time for 30 min (2 demos) ['789dcb593cb2', '9445e73f96c0']; 2 players went from fsc to oxy together (probably a clan that changed its tag)
   - `TF_Shadow` / `[FTM]Shadow`: 2 players went from ftm to tf_ together (probably a clan that changed its tag)
   - `TF_Shadow` / `[POE]-Shadow`: 2 players went from poe to tf_ together (probably a clan that changed its tag)
   - `TF_Shadow` / `[POE]-Shadow.1`: 2 players went from poe to tf_ together (probably a clan that changed its tag)
-  - `[FTM]Shadow` / `{FSC}Shadow`: in the same game at the same time (2 demos) ['789dcb593cb2', '9445e73f96c0'], one was only watching in 2
+  - `[FTM]Shadow` / `{FSC}Shadow`: on the server at the same time for 17 min (2 demos) ['789dcb593cb2', '9445e73f96c0'], one was only watching in 2
   - `[POE]-Shadow` / `[POE]-Shadow.1`: same name and clan tag: only spacing, capitals or where the tag sits differ
 
 ## `n3gative`: different (0 same, 1 different, of 66 pairs)
@@ -910,7 +521,7 @@ Same person, though on a server together: fine for a second client.
   - `Son of n3gative` / `[E5] n3gative`: 3 players went from e5 to son of together (probably a clan that changed its tag)
   - `Son of n3gative` / `[KoV]n3gative`: 3 players went from kov to son of together (probably a clan that changed its tag)
   - `Son of n3gative` / `n3gative[tm]`: 4 players went from son of to tm together (probably a clan that changed its tag)
-  - `[1L]-n3gative` / `[IL]-n3gative`: in the same game at the same time (1 demo) ['429021bf6f77']
+  - `[1L]-n3gative` / `[IL]-n3gative`: on the server at the same time for 11 min (1 demo) ['429021bf6f77']
   - `[E5] n3gative` / `[KoV]n3gative`: 5 players went from e5 to kov together (probably a clan that changed its tag)
   - `[E5] n3gative` / `n3gative[tm]`: 9 players went from e5 to tm together (probably a clan that changed its tag)
   - `[KoV]n3gative` / `n3gative[tm]`: 4 players went from kov to tm together (probably a clan that changed its tag)
@@ -965,265 +576,9 @@ Same person, though on a server together: fine for a second client.
   - `n$.Snapple` / `snapple[tm]`: 6 players went from n$. to tm together (probably a clan that changed its tag)
   - `n$.Snapple` / `snapple[tm] `: 6 players went from n$. to tm together (probably a clan that changed its tag)
   - `n$.Snapple` / `snapple[tm]          `: 6 players went from n$. to tm together (probably a clan that changed its tag)
-  - `snapple[tm]` / `snapple[tm] `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `snapple[tm]` / `snapple[tm]          `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `snapple[tm] ` / `snapple[tm]          `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
-
-## `duck`: different (0 same, 147 different, of 253 pairs) (answered)
-- `Duck`: 1 demos, 15 min, tags -
-- `Duck-0`: 2 demos, 1 min, tags ['0']
-- `Duck-1`: 4 demos, 64 min, tags ['1']
-- `Duck-10`: 2 demos, 1 min, tags ['10']
-- `Duck-11`: 2 demos, 1 min, tags ['11']
-- `Duck-12`: 2 demos, 1 min, tags ['12']
-- `Duck-13`: 2 demos, 1 min, tags ['13']
-- `Duck-14`: 2 demos, 1 min, tags ['14']
-- `Duck-15`: 1 demos, 0 min, tags ['15']
-- `Duck-16`: 1 demos, 0 min, tags ['16']
-- `Duck-17`: 1 demos, 0 min, tags ['17']
-- `Duck-18`: 1 demos, 0 min, tags ['18']
-- `Duck-19`: 1 demos, 0 min, tags ['19']
-- `Duck-2`: 4 demos, 64 min, tags ['2']
-- `Duck-20`: 1 demos, 0 min, tags ['20']
-- `Duck-21`: 1 demos, 0 min, tags ['21']
-- `Duck-3`: 4 demos, 42 min, tags ['3']
-- `Duck-4`: 4 demos, 29 min, tags ['4']
-- `Duck-5`: 4 demos, 13 min, tags ['5']
-- `Duck-6`: 2 demos, 1 min, tags ['6']
-- `Duck-7`: 2 demos, 1 min, tags ['7']
-- `Duck-8`: 2 demos, 1 min, tags ['8']
-- `Duck-9`: 2 demos, 1 min, tags ['9']
-  - `Duck-0` / `Duck-1`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 0 to 1 together (probably a clan that changed its tag)
-  - `Duck-0` / `Duck-10`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 0 to 10 together (probably a clan that changed its tag)
-  - `Duck-0` / `Duck-11`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 0 to 11 together (probably a clan that changed its tag)
-  - `Duck-0` / `Duck-12`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 0 to 12 together (probably a clan that changed its tag)
-  - `Duck-0` / `Duck-13`: 2 players went from 0 to 13 together (probably a clan that changed its tag)
-  - `Duck-0` / `Duck-14`: 2 players went from 0 to 14 together (probably a clan that changed its tag)
-  - `Duck-0` / `Duck-15`: 2 players went from 0 to 15 together (probably a clan that changed its tag)
-  - `Duck-0` / `Duck-16`: 2 players went from 0 to 16 together (probably a clan that changed its tag)
-  - `Duck-0` / `Duck-17`: 2 players went from 0 to 17 together (probably a clan that changed its tag)
-  - `Duck-0` / `Duck-18`: 2 players went from 0 to 18 together (probably a clan that changed its tag)
-  - `Duck-0` / `Duck-19`: 2 players went from 0 to 19 together (probably a clan that changed its tag)
-  - `Duck-0` / `Duck-2`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 0 to 2 together (probably a clan that changed its tag)
-  - `Duck-0` / `Duck-20`: 2 players went from 0 to 20 together (probably a clan that changed its tag)
-  - `Duck-0` / `Duck-21`: 2 players went from 0 to 21 together (probably a clan that changed its tag)
-  - `Duck-0` / `Duck-3`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 0 to 3 together (probably a clan that changed its tag)
-  - `Duck-0` / `Duck-4`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 0 to 4 together (probably a clan that changed its tag)
-  - `Duck-0` / `Duck-5`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 0 to 5 together (probably a clan that changed its tag)
-  - `Duck-0` / `Duck-6`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 0 to 6 together (probably a clan that changed its tag)
-  - `Duck-0` / `Duck-7`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 0 to 7 together (probably a clan that changed its tag)
-  - `Duck-0` / `Duck-8`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 0 to 8 together (probably a clan that changed its tag)
-  - `Duck-0` / `Duck-9`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 0 to 9 together (probably a clan that changed its tag)
-  - `Duck-1` / `Duck-10`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 1 to 10 together (probably a clan that changed its tag)
-  - `Duck-1` / `Duck-11`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 1 to 11 together (probably a clan that changed its tag)
-  - `Duck-1` / `Duck-12`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 1 to 12 together (probably a clan that changed its tag)
-  - `Duck-1` / `Duck-13`: in the same game at the same time (1 demo) ['b329603562c3'], one was only watching in 1; 2 players went from 1 to 13 together (probably a clan that changed its tag)
-  - `Duck-1` / `Duck-14`: 2 players went from 1 to 14 together (probably a clan that changed its tag)
-  - `Duck-1` / `Duck-15`: 2 players went from 1 to 15 together (probably a clan that changed its tag)
-  - `Duck-1` / `Duck-16`: 2 players went from 1 to 16 together (probably a clan that changed its tag)
-  - `Duck-1` / `Duck-17`: 2 players went from 1 to 17 together (probably a clan that changed its tag)
-  - `Duck-1` / `Duck-18`: 2 players went from 1 to 18 together (probably a clan that changed its tag)
-  - `Duck-1` / `Duck-19`: 2 players went from 1 to 19 together (probably a clan that changed its tag)
-  - `Duck-1` / `Duck-2`: in the same game at the same time (4 demos) ['165d6797398c', '84cf3ac475d7', 'b329603562c3'], one was only watching in 4; 2 players went from 1 to 2 together (probably a clan that changed its tag)
-  - `Duck-1` / `Duck-20`: 2 players went from 1 to 20 together (probably a clan that changed its tag)
-  - `Duck-1` / `Duck-21`: 2 players went from 1 to 21 together (probably a clan that changed its tag)
-  - `Duck-1` / `Duck-3`: in the same game at the same time (4 demos) ['165d6797398c', '84cf3ac475d7', 'b329603562c3'], one was only watching in 4; 2 players went from 1 to 3 together (probably a clan that changed its tag)
-  - `Duck-1` / `Duck-4`: in the same game at the same time (4 demos) ['165d6797398c', '84cf3ac475d7', 'b329603562c3'], one was only watching in 4; 2 players went from 1 to 4 together (probably a clan that changed its tag)
-  - `Duck-1` / `Duck-5`: in the same game at the same time (4 demos) ['165d6797398c', '84cf3ac475d7', 'b329603562c3'], one was only watching in 4; 2 players went from 1 to 5 together (probably a clan that changed its tag)
-  - `Duck-1` / `Duck-6`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 1 to 6 together (probably a clan that changed its tag)
-  - `Duck-1` / `Duck-7`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 1 to 7 together (probably a clan that changed its tag)
-  - `Duck-1` / `Duck-8`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 1 to 8 together (probably a clan that changed its tag)
-  - `Duck-1` / `Duck-9`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 1 to 9 together (probably a clan that changed its tag)
-  - `Duck-10` / `Duck-11`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 10 to 11 together (probably a clan that changed its tag)
-  - `Duck-10` / `Duck-12`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 10 to 12 together (probably a clan that changed its tag)
-  - `Duck-10` / `Duck-13`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 10 to 13 together (probably a clan that changed its tag)
-  - `Duck-10` / `Duck-14`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 10 to 14 together (probably a clan that changed its tag)
-  - `Duck-10` / `Duck-15`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 10 to 15 together (probably a clan that changed its tag)
-  - `Duck-10` / `Duck-16`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 10 to 16 together (probably a clan that changed its tag)
-  - `Duck-10` / `Duck-17`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 10 to 17 together (probably a clan that changed its tag)
-  - `Duck-10` / `Duck-18`: 2 players went from 10 to 18 together (probably a clan that changed its tag)
-  - `Duck-10` / `Duck-19`: 2 players went from 10 to 19 together (probably a clan that changed its tag)
-  - `Duck-10` / `Duck-2`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 10 to 2 together (probably a clan that changed its tag)
-  - `Duck-10` / `Duck-20`: 2 players went from 10 to 20 together (probably a clan that changed its tag)
-  - `Duck-10` / `Duck-21`: 2 players went from 10 to 21 together (probably a clan that changed its tag)
-  - `Duck-10` / `Duck-3`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 10 to 3 together (probably a clan that changed its tag)
-  - `Duck-10` / `Duck-4`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 10 to 4 together (probably a clan that changed its tag)
-  - `Duck-10` / `Duck-5`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 10 to 5 together (probably a clan that changed its tag)
-  - `Duck-10` / `Duck-6`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 10 to 6 together (probably a clan that changed its tag)
-  - `Duck-10` / `Duck-7`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 10 to 7 together (probably a clan that changed its tag)
-  - `Duck-10` / `Duck-8`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 10 to 8 together (probably a clan that changed its tag)
-  - `Duck-10` / `Duck-9`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 10 to 9 together (probably a clan that changed its tag)
-  - `Duck-11` / `Duck-12`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 11 to 12 together (probably a clan that changed its tag)
-  - `Duck-11` / `Duck-13`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 11 to 13 together (probably a clan that changed its tag)
-  - `Duck-11` / `Duck-14`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 11 to 14 together (probably a clan that changed its tag)
-  - `Duck-11` / `Duck-15`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 11 to 15 together (probably a clan that changed its tag)
-  - `Duck-11` / `Duck-16`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 11 to 16 together (probably a clan that changed its tag)
-  - `Duck-11` / `Duck-17`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 11 to 17 together (probably a clan that changed its tag)
-  - `Duck-11` / `Duck-18`: 2 players went from 11 to 18 together (probably a clan that changed its tag)
-  - `Duck-11` / `Duck-19`: 2 players went from 11 to 19 together (probably a clan that changed its tag)
-  - `Duck-11` / `Duck-2`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 11 to 2 together (probably a clan that changed its tag)
-  - `Duck-11` / `Duck-20`: 2 players went from 11 to 20 together (probably a clan that changed its tag)
-  - `Duck-11` / `Duck-21`: 2 players went from 11 to 21 together (probably a clan that changed its tag)
-  - `Duck-11` / `Duck-3`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 11 to 3 together (probably a clan that changed its tag)
-  - `Duck-11` / `Duck-4`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 11 to 4 together (probably a clan that changed its tag)
-  - `Duck-11` / `Duck-5`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 11 to 5 together (probably a clan that changed its tag)
-  - `Duck-11` / `Duck-6`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 11 to 6 together (probably a clan that changed its tag)
-  - `Duck-11` / `Duck-7`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 11 to 7 together (probably a clan that changed its tag)
-  - `Duck-11` / `Duck-8`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 11 to 8 together (probably a clan that changed its tag)
-  - `Duck-11` / `Duck-9`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 11 to 9 together (probably a clan that changed its tag)
-  - `Duck-12` / `Duck-13`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 12 to 13 together (probably a clan that changed its tag)
-  - `Duck-12` / `Duck-14`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 12 to 14 together (probably a clan that changed its tag)
-  - `Duck-12` / `Duck-15`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 12 to 15 together (probably a clan that changed its tag)
-  - `Duck-12` / `Duck-16`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 12 to 16 together (probably a clan that changed its tag)
-  - `Duck-12` / `Duck-17`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 12 to 17 together (probably a clan that changed its tag)
-  - `Duck-12` / `Duck-18`: 2 players went from 12 to 18 together (probably a clan that changed its tag)
-  - `Duck-12` / `Duck-19`: 2 players went from 12 to 19 together (probably a clan that changed its tag)
-  - `Duck-12` / `Duck-2`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 12 to 2 together (probably a clan that changed its tag)
-  - `Duck-12` / `Duck-20`: 2 players went from 12 to 20 together (probably a clan that changed its tag)
-  - `Duck-12` / `Duck-21`: 2 players went from 12 to 21 together (probably a clan that changed its tag)
-  - `Duck-12` / `Duck-3`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 12 to 3 together (probably a clan that changed its tag)
-  - `Duck-12` / `Duck-4`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 12 to 4 together (probably a clan that changed its tag)
-  - `Duck-12` / `Duck-5`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 12 to 5 together (probably a clan that changed its tag)
-  - `Duck-12` / `Duck-6`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 12 to 6 together (probably a clan that changed its tag)
-  - `Duck-12` / `Duck-7`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 12 to 7 together (probably a clan that changed its tag)
-  - `Duck-12` / `Duck-8`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 12 to 8 together (probably a clan that changed its tag)
-  - `Duck-12` / `Duck-9`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 12 to 9 together (probably a clan that changed its tag)
-  - `Duck-13` / `Duck-14`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 13 to 14 together (probably a clan that changed its tag)
-  - `Duck-13` / `Duck-15`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 13 to 15 together (probably a clan that changed its tag)
-  - `Duck-13` / `Duck-16`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 13 to 16 together (probably a clan that changed its tag)
-  - `Duck-13` / `Duck-17`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 13 to 17 together (probably a clan that changed its tag)
-  - `Duck-13` / `Duck-18`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 13 to 18 together (probably a clan that changed its tag)
-  - `Duck-13` / `Duck-19`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 13 to 19 together (probably a clan that changed its tag)
-  - `Duck-13` / `Duck-2`: in the same game at the same time (1 demo) ['b329603562c3'], one was only watching in 1; 2 players went from 13 to 2 together (probably a clan that changed its tag)
-  - `Duck-13` / `Duck-20`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 13 to 20 together (probably a clan that changed its tag)
-  - `Duck-13` / `Duck-21`: 2 players went from 13 to 21 together (probably a clan that changed its tag)
-  - `Duck-13` / `Duck-3`: in the same game at the same time (1 demo) ['b329603562c3'], one was only watching in 1; 2 players went from 13 to 3 together (probably a clan that changed its tag)
-  - `Duck-13` / `Duck-4`: in the same game at the same time (1 demo) ['b329603562c3'], one was only watching in 1; 2 players went from 13 to 4 together (probably a clan that changed its tag)
-  - `Duck-13` / `Duck-5`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 13 to 5 together (probably a clan that changed its tag)
-  - `Duck-13` / `Duck-6`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 13 to 6 together (probably a clan that changed its tag)
-  - `Duck-13` / `Duck-7`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 13 to 7 together (probably a clan that changed its tag)
-  - `Duck-13` / `Duck-8`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 13 to 8 together (probably a clan that changed its tag)
-  - `Duck-13` / `Duck-9`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 13 to 9 together (probably a clan that changed its tag)
-  - `Duck-14` / `Duck-15`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 14 to 15 together (probably a clan that changed its tag)
-  - `Duck-14` / `Duck-16`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 14 to 16 together (probably a clan that changed its tag)
-  - `Duck-14` / `Duck-17`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 14 to 17 together (probably a clan that changed its tag)
-  - `Duck-14` / `Duck-18`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 14 to 18 together (probably a clan that changed its tag)
-  - `Duck-14` / `Duck-19`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 14 to 19 together (probably a clan that changed its tag)
-  - `Duck-14` / `Duck-2`: 2 players went from 14 to 2 together (probably a clan that changed its tag)
-  - `Duck-14` / `Duck-20`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 14 to 20 together (probably a clan that changed its tag)
-  - `Duck-14` / `Duck-21`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 14 to 21 together (probably a clan that changed its tag)
-  - `Duck-14` / `Duck-3`: 2 players went from 14 to 3 together (probably a clan that changed its tag)
-  - `Duck-14` / `Duck-4`: 2 players went from 14 to 4 together (probably a clan that changed its tag)
-  - `Duck-14` / `Duck-5`: 2 players went from 14 to 5 together (probably a clan that changed its tag)
-  - `Duck-14` / `Duck-6`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 14 to 6 together (probably a clan that changed its tag)
-  - `Duck-14` / `Duck-7`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 14 to 7 together (probably a clan that changed its tag)
-  - `Duck-14` / `Duck-8`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 14 to 8 together (probably a clan that changed its tag)
-  - `Duck-14` / `Duck-9`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 14 to 9 together (probably a clan that changed its tag)
-  - `Duck-15` / `Duck-16`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 15 to 16 together (probably a clan that changed its tag)
-  - `Duck-15` / `Duck-17`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 15 to 17 together (probably a clan that changed its tag)
-  - `Duck-15` / `Duck-18`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 15 to 18 together (probably a clan that changed its tag)
-  - `Duck-15` / `Duck-19`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 15 to 19 together (probably a clan that changed its tag)
-  - `Duck-15` / `Duck-2`: 2 players went from 15 to 2 together (probably a clan that changed its tag)
-  - `Duck-15` / `Duck-20`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 15 to 20 together (probably a clan that changed its tag)
-  - `Duck-15` / `Duck-21`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 15 to 21 together (probably a clan that changed its tag)
-  - `Duck-15` / `Duck-3`: 2 players went from 15 to 3 together (probably a clan that changed its tag)
-  - `Duck-15` / `Duck-4`: 2 players went from 15 to 4 together (probably a clan that changed its tag)
-  - `Duck-15` / `Duck-5`: 2 players went from 15 to 5 together (probably a clan that changed its tag)
-  - `Duck-15` / `Duck-6`: 2 players went from 15 to 6 together (probably a clan that changed its tag)
-  - `Duck-15` / `Duck-7`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 15 to 7 together (probably a clan that changed its tag)
-  - `Duck-15` / `Duck-8`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 15 to 8 together (probably a clan that changed its tag)
-  - `Duck-15` / `Duck-9`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 15 to 9 together (probably a clan that changed its tag)
-  - `Duck-16` / `Duck-17`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 16 to 17 together (probably a clan that changed its tag)
-  - `Duck-16` / `Duck-18`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 16 to 18 together (probably a clan that changed its tag)
-  - `Duck-16` / `Duck-19`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 16 to 19 together (probably a clan that changed its tag)
-  - `Duck-16` / `Duck-2`: 2 players went from 16 to 2 together (probably a clan that changed its tag)
-  - `Duck-16` / `Duck-20`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 16 to 20 together (probably a clan that changed its tag)
-  - `Duck-16` / `Duck-21`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 16 to 21 together (probably a clan that changed its tag)
-  - `Duck-16` / `Duck-3`: 2 players went from 16 to 3 together (probably a clan that changed its tag)
-  - `Duck-16` / `Duck-4`: 2 players went from 16 to 4 together (probably a clan that changed its tag)
-  - `Duck-16` / `Duck-5`: 2 players went from 16 to 5 together (probably a clan that changed its tag)
-  - `Duck-16` / `Duck-6`: 2 players went from 16 to 6 together (probably a clan that changed its tag)
-  - `Duck-16` / `Duck-7`: 2 players went from 16 to 7 together (probably a clan that changed its tag)
-  - `Duck-16` / `Duck-8`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 16 to 8 together (probably a clan that changed its tag)
-  - `Duck-16` / `Duck-9`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 16 to 9 together (probably a clan that changed its tag)
-  - `Duck-17` / `Duck-18`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 17 to 18 together (probably a clan that changed its tag)
-  - `Duck-17` / `Duck-19`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 17 to 19 together (probably a clan that changed its tag)
-  - `Duck-17` / `Duck-2`: 2 players went from 17 to 2 together (probably a clan that changed its tag)
-  - `Duck-17` / `Duck-20`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 17 to 20 together (probably a clan that changed its tag)
-  - `Duck-17` / `Duck-21`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 17 to 21 together (probably a clan that changed its tag)
-  - `Duck-17` / `Duck-3`: 2 players went from 17 to 3 together (probably a clan that changed its tag)
-  - `Duck-17` / `Duck-4`: 2 players went from 17 to 4 together (probably a clan that changed its tag)
-  - `Duck-17` / `Duck-5`: 2 players went from 17 to 5 together (probably a clan that changed its tag)
-  - `Duck-17` / `Duck-6`: 2 players went from 17 to 6 together (probably a clan that changed its tag)
-  - `Duck-17` / `Duck-7`: 2 players went from 17 to 7 together (probably a clan that changed its tag)
-  - `Duck-17` / `Duck-8`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 17 to 8 together (probably a clan that changed its tag)
-  - `Duck-17` / `Duck-9`: 2 players went from 17 to 9 together (probably a clan that changed its tag)
-  - `Duck-18` / `Duck-19`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 18 to 19 together (probably a clan that changed its tag)
-  - `Duck-18` / `Duck-2`: 2 players went from 18 to 2 together (probably a clan that changed its tag)
-  - `Duck-18` / `Duck-20`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 18 to 20 together (probably a clan that changed its tag)
-  - `Duck-18` / `Duck-21`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 18 to 21 together (probably a clan that changed its tag)
-  - `Duck-18` / `Duck-3`: 2 players went from 18 to 3 together (probably a clan that changed its tag)
-  - `Duck-18` / `Duck-4`: 2 players went from 18 to 4 together (probably a clan that changed its tag)
-  - `Duck-18` / `Duck-5`: 2 players went from 18 to 5 together (probably a clan that changed its tag)
-  - `Duck-18` / `Duck-6`: 2 players went from 18 to 6 together (probably a clan that changed its tag)
-  - `Duck-18` / `Duck-7`: 2 players went from 18 to 7 together (probably a clan that changed its tag)
-  - `Duck-18` / `Duck-8`: 2 players went from 18 to 8 together (probably a clan that changed its tag)
-  - `Duck-18` / `Duck-9`: 2 players went from 18 to 9 together (probably a clan that changed its tag)
-  - `Duck-19` / `Duck-2`: 2 players went from 19 to 2 together (probably a clan that changed its tag)
-  - `Duck-19` / `Duck-20`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 19 to 20 together (probably a clan that changed its tag)
-  - `Duck-19` / `Duck-21`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 19 to 21 together (probably a clan that changed its tag)
-  - `Duck-19` / `Duck-3`: 2 players went from 19 to 3 together (probably a clan that changed its tag)
-  - `Duck-19` / `Duck-4`: 2 players went from 19 to 4 together (probably a clan that changed its tag)
-  - `Duck-19` / `Duck-5`: 2 players went from 19 to 5 together (probably a clan that changed its tag)
-  - `Duck-19` / `Duck-6`: 2 players went from 19 to 6 together (probably a clan that changed its tag)
-  - `Duck-19` / `Duck-7`: 2 players went from 19 to 7 together (probably a clan that changed its tag)
-  - `Duck-19` / `Duck-8`: 2 players went from 19 to 8 together (probably a clan that changed its tag)
-  - `Duck-19` / `Duck-9`: 2 players went from 19 to 9 together (probably a clan that changed its tag)
-  - `Duck-2` / `Duck-20`: 2 players went from 2 to 20 together (probably a clan that changed its tag)
-  - `Duck-2` / `Duck-21`: 2 players went from 2 to 21 together (probably a clan that changed its tag)
-  - `Duck-2` / `Duck-3`: in the same game at the same time (4 demos) ['165d6797398c', '84cf3ac475d7', 'b329603562c3'], one was only watching in 4; 2 players went from 2 to 3 together (probably a clan that changed its tag)
-  - `Duck-2` / `Duck-4`: in the same game at the same time (4 demos) ['165d6797398c', '84cf3ac475d7', 'b329603562c3'], one was only watching in 4; 2 players went from 2 to 4 together (probably a clan that changed its tag)
-  - `Duck-2` / `Duck-5`: in the same game at the same time (4 demos) ['165d6797398c', '84cf3ac475d7', 'b329603562c3'], one was only watching in 4; 2 players went from 2 to 5 together (probably a clan that changed its tag)
-  - `Duck-2` / `Duck-6`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 2 to 6 together (probably a clan that changed its tag)
-  - `Duck-2` / `Duck-7`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 2 to 7 together (probably a clan that changed its tag)
-  - `Duck-2` / `Duck-8`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 2 to 8 together (probably a clan that changed its tag)
-  - `Duck-2` / `Duck-9`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 2 to 9 together (probably a clan that changed its tag)
-  - `Duck-20` / `Duck-21`: in the same game at the same time (1 demo) ['84cf3ac475d7'], one was only watching in 1; 2 players went from 20 to 21 together (probably a clan that changed its tag)
-  - `Duck-20` / `Duck-3`: 2 players went from 20 to 3 together (probably a clan that changed its tag)
-  - `Duck-20` / `Duck-4`: 2 players went from 20 to 4 together (probably a clan that changed its tag)
-  - `Duck-20` / `Duck-5`: 2 players went from 20 to 5 together (probably a clan that changed its tag)
-  - `Duck-20` / `Duck-6`: 2 players went from 20 to 6 together (probably a clan that changed its tag)
-  - `Duck-20` / `Duck-7`: 2 players went from 20 to 7 together (probably a clan that changed its tag)
-  - `Duck-20` / `Duck-8`: 2 players went from 20 to 8 together (probably a clan that changed its tag)
-  - `Duck-20` / `Duck-9`: 2 players went from 20 to 9 together (probably a clan that changed its tag)
-  - `Duck-21` / `Duck-3`: 2 players went from 21 to 3 together (probably a clan that changed its tag)
-  - `Duck-21` / `Duck-4`: 2 players went from 21 to 4 together (probably a clan that changed its tag)
-  - `Duck-21` / `Duck-5`: 2 players went from 21 to 5 together (probably a clan that changed its tag)
-  - `Duck-21` / `Duck-6`: 2 players went from 21 to 6 together (probably a clan that changed its tag)
-  - `Duck-21` / `Duck-7`: 2 players went from 21 to 7 together (probably a clan that changed its tag)
-  - `Duck-21` / `Duck-8`: 2 players went from 21 to 8 together (probably a clan that changed its tag)
-  - `Duck-21` / `Duck-9`: 2 players went from 21 to 9 together (probably a clan that changed its tag)
-  - `Duck-3` / `Duck-4`: in the same game at the same time (4 demos) ['165d6797398c', '84cf3ac475d7', 'b329603562c3'], one was only watching in 4; 2 players went from 3 to 4 together (probably a clan that changed its tag)
-  - `Duck-3` / `Duck-5`: in the same game at the same time (4 demos) ['165d6797398c', '84cf3ac475d7', 'b329603562c3'], one was only watching in 4; 2 players went from 3 to 5 together (probably a clan that changed its tag)
-  - `Duck-3` / `Duck-6`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 3 to 6 together (probably a clan that changed its tag)
-  - `Duck-3` / `Duck-7`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 3 to 7 together (probably a clan that changed its tag)
-  - `Duck-3` / `Duck-8`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 3 to 8 together (probably a clan that changed its tag)
-  - `Duck-3` / `Duck-9`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 3 to 9 together (probably a clan that changed its tag)
-  - `Duck-4` / `Duck-5`: in the same game at the same time (4 demos) ['165d6797398c', '84cf3ac475d7', 'b329603562c3'], one was only watching in 4; 3 players went from 4 to 5 together (probably a clan that changed its tag)
-  - `Duck-4` / `Duck-6`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 4 to 6 together (probably a clan that changed its tag)
-  - `Duck-4` / `Duck-7`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 4 to 7 together (probably a clan that changed its tag)
-  - `Duck-4` / `Duck-8`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 4 to 8 together (probably a clan that changed its tag)
-  - `Duck-4` / `Duck-9`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 4 to 9 together (probably a clan that changed its tag)
-  - `Duck-5` / `Duck-6`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 5 to 6 together (probably a clan that changed its tag)
-  - `Duck-5` / `Duck-7`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 5 to 7 together (probably a clan that changed its tag)
-  - `Duck-5` / `Duck-8`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 5 to 8 together (probably a clan that changed its tag)
-  - `Duck-5` / `Duck-9`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 5 to 9 together (probably a clan that changed its tag)
-  - `Duck-6` / `Duck-7`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 6 to 7 together (probably a clan that changed its tag)
-  - `Duck-6` / `Duck-8`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 6 to 8 together (probably a clan that changed its tag)
-  - `Duck-6` / `Duck-9`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 6 to 9 together (probably a clan that changed its tag)
-  - `Duck-7` / `Duck-8`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 7 to 8 together (probably a clan that changed its tag)
-  - `Duck-7` / `Duck-9`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 3 players went from 7 to 9 together (probably a clan that changed its tag)
-  - `Duck-8` / `Duck-9`: in the same game at the same time (2 demos) ['84cf3ac475d7', 'b329603562c3'], one was only watching in 2; 2 players went from 8 to 9 together (probably a clan that changed its tag)
+  - `snapple[tm]` / `snapple[tm] `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `snapple[tm]` / `snapple[tm]          `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `snapple[tm] ` / `snapple[tm]          `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
 
 ## `redspider`: different (0 same, 3 different, of 36 pairs)
 - `-W- RedSpider`: 17 demos, 343 min, tags ['w']
@@ -1248,11 +603,11 @@ Same person, though on a server together: fine for a second client.
   - `-w- RedSpider` / `T1-RedSpider`: 2 players went from t1 to w together (probably a clan that changed its tag)
   - `-w- RedSpider` / `[E5] RedSpider`: 6 players went from e5 to w together (probably a clan that changed its tag)
   - `-w- RedSpider` / `{ASK}RedSpider`: 2 players went from ask to w together (probably a clan that changed its tag)
-  - `RedSpider[tm]` / `RedSpider[tm] `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `RedSpider[tm]` / `RedSpider[tm]          `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `RedSpider[tm]` / `RedSpider[tm] `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `RedSpider[tm]` / `RedSpider[tm]          `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
   - `RedSpider[tm]` / `T1-RedSpider`: 2 players went from t1 to tm together (probably a clan that changed its tag)
   - `RedSpider[tm]` / `[E5] RedSpider`: 9 players went from e5 to tm together (probably a clan that changed its tag)
-  - `RedSpider[tm] ` / `RedSpider[tm]          `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `RedSpider[tm] ` / `RedSpider[tm]          `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
   - `RedSpider[tm] ` / `T1-RedSpider`: 2 players went from t1 to tm together (probably a clan that changed its tag)
   - `RedSpider[tm] ` / `[E5] RedSpider`: 9 players went from e5 to tm together (probably a clan that changed its tag)
   - `RedSpider[tm]          ` / `T1-RedSpider`: 2 players went from t1 to tm together (probably a clan that changed its tag)
@@ -1270,7 +625,7 @@ Same person, though on a server together: fine for a second client.
 - `john `: 1 demos, 1 min, tags -
 - `john_`: 1 demos, 17 min, tags -
   - `John@glensclub` / `[E5] John`: 2 players went from @glensclub to e5 together (probably a clan that changed its tag)
-  - `[E5] St. John` / `[E5] St.John`: in the same game at the same time (1 demo) ['8de132eb4dba']; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `[E5] St. John` / `[E5] St.John`: on the server at the same time for 2 min (1 demo) ['8de132eb4dba']; same name and clan tag: only spacing, capitals or where the tag sits differ
   - `john ` / `john_`: same name: only spacing, capitals or punctuation differ
 
 ## `angel`: different (0 same, 1 different, of 78 pairs) (answered)
@@ -1287,18 +642,7 @@ Same person, though on a server together: fine for a second client.
 - `[7] Angel`: 6 demos, 174 min, tags ['7']
 - `[MR] Arch Angel`: 2 demos, 13 min, tags ['mr']
 - `[cTc]Arch-Angel`: 1 demos, 32 min, tags ['arch', 'ctc']
-  - `=BL=C.AnGeL` / `Green|CAnGeL`: in the same game at the same time (6 demos) ['1fa39f91eb27', '4a1411b1b7c6', '72efc75648c2']
-
-## `pookie`: different (0 same, 1 different, of 15 pairs)
-- `TF_Pookie`: 27 demos, 657 min, tags ['tf_']
-- `[HC] Pookie`: 1 demos, 12 min, tags ['hc']
-- `[eU-Pookie]`: 1 demos, 44 min, tags ['eu']
-- `_Pookie_`: 4 demos, 95 min, tags -
-- `_Pookie_.1`: 1 demos, 3 min, tags -
-- `|cD| Pookie    ?`: 1 demos, 13 min, tags ['cd']
-  - `TF_Pookie` / `[eU-Pookie]`: 2 players went from eu to tf_ together (probably a clan that changed its tag)
-  - `[eU-Pookie]` / `|cD| Pookie    ?`: 2 players went from cd to eu together (probably a clan that changed its tag)
-  - `_Pookie_` / `_Pookie_.1`: in the same game at the same time (1 demo) ['ccedf67e306b'], one was only watching in 1; same name: only spacing, capitals or punctuation differ
+  - `=BL=C.AnGeL` / `Green|CAnGeL`: on the server at the same time for 308 min (6 demos) ['1fa39f91eb27', '4a1411b1b7c6', '72efc75648c2']
 
 ## `aurora`: different (0 same, 1 different, of 10 pairs) (answered)
 - `*F-Aurora*`: 17 demos, 487 min, tags ['f']
@@ -1307,365 +651,14 @@ Same person, though on a server together: fine for a second client.
 - `TF_Aurora`: 1 demos, 2 min, tags ['tf_']
 - `[OCA]Aurora`: 11 demos, 403 min, tags ['oca']
   - `*F-Aurora*` / `TF_Aurora`: 4 players went from f to tf_ together (probably a clan that changed its tag)
-  - `*F-Aurora*` / `[OCA]Aurora`: in the same game at the same time (2 demos) ['14bf362c9ae8', '915c1313e7ca']
+  - `*F-Aurora*` / `[OCA]Aurora`: on the server at the same time for 113 min (2 demos) ['14bf362c9ae8', '915c1313e7ca']
   - `TF_Aurora` / `[OCA]Aurora`: 2 players went from oca to tf_ together (probably a clan that changed its tag)
-
-## `blazore`: different (0 same, 225 different, of 378 pairs) (answered)
-- `-U-blazore`: 2 demos, 47 min, tags ['u']
-- `Blazore-0`: 1 demos, 0 min, tags ['0']
-- `Blazore-1`: 1 demos, 0 min, tags ['1']
-- `Blazore-10`: 1 demos, 0 min, tags ['10']
-- `Blazore-11`: 1 demos, 0 min, tags ['11']
-- `Blazore-12`: 1 demos, 0 min, tags ['12']
-- `Blazore-13`: 1 demos, 0 min, tags ['13']
-- `Blazore-14`: 1 demos, 0 min, tags ['14']
-- `Blazore-15`: 1 demos, 0 min, tags ['15']
-- `Blazore-16`: 1 demos, 0 min, tags ['16']
-- `Blazore-17`: 1 demos, 0 min, tags ['17']
-- `Blazore-18`: 1 demos, 0 min, tags ['18']
-- `Blazore-19`: 1 demos, 0 min, tags ['19']
-- `Blazore-2`: 1 demos, 0 min, tags ['2']
-- `Blazore-20`: 1 demos, 0 min, tags ['20']
-- `Blazore-21`: 1 demos, 0 min, tags ['21']
-- `Blazore-22`: 1 demos, 0 min, tags ['22']
-- `Blazore-23`: 1 demos, 0 min, tags ['23']
-- `Blazore-24`: 1 demos, 0 min, tags ['24']
-- `Blazore-25`: 1 demos, 0 min, tags ['25']
-- `Blazore-26`: 1 demos, 0 min, tags ['26']
-- `Blazore-3`: 1 demos, 0 min, tags ['3']
-- `Blazore-4`: 1 demos, 0 min, tags ['4']
-- `Blazore-5`: 1 demos, 0 min, tags ['5']
-- `Blazore-6`: 1 demos, 0 min, tags ['6']
-- `Blazore-7`: 1 demos, 0 min, tags ['7']
-- `Blazore-8`: 1 demos, 0 min, tags ['8']
-- `Blazore-9`: 1 demos, 0 min, tags ['9']
-  - `Blazore-0` / `Blazore-1`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 0 to 1 together (probably a clan that changed its tag)
-  - `Blazore-0` / `Blazore-10`: 2 players went from 0 to 10 together (probably a clan that changed its tag)
-  - `Blazore-0` / `Blazore-11`: 2 players went from 0 to 11 together (probably a clan that changed its tag)
-  - `Blazore-0` / `Blazore-12`: 2 players went from 0 to 12 together (probably a clan that changed its tag)
-  - `Blazore-0` / `Blazore-13`: 2 players went from 0 to 13 together (probably a clan that changed its tag)
-  - `Blazore-0` / `Blazore-14`: 2 players went from 0 to 14 together (probably a clan that changed its tag)
-  - `Blazore-0` / `Blazore-15`: 2 players went from 0 to 15 together (probably a clan that changed its tag)
-  - `Blazore-0` / `Blazore-16`: 2 players went from 0 to 16 together (probably a clan that changed its tag)
-  - `Blazore-0` / `Blazore-17`: 2 players went from 0 to 17 together (probably a clan that changed its tag)
-  - `Blazore-0` / `Blazore-18`: 2 players went from 0 to 18 together (probably a clan that changed its tag)
-  - `Blazore-0` / `Blazore-19`: 2 players went from 0 to 19 together (probably a clan that changed its tag)
-  - `Blazore-0` / `Blazore-2`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 0 to 2 together (probably a clan that changed its tag)
-  - `Blazore-0` / `Blazore-20`: 2 players went from 0 to 20 together (probably a clan that changed its tag)
-  - `Blazore-0` / `Blazore-21`: 2 players went from 0 to 21 together (probably a clan that changed its tag)
-  - `Blazore-0` / `Blazore-3`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 0 to 3 together (probably a clan that changed its tag)
-  - `Blazore-0` / `Blazore-4`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 0 to 4 together (probably a clan that changed its tag)
-  - `Blazore-0` / `Blazore-5`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 0 to 5 together (probably a clan that changed its tag)
-  - `Blazore-0` / `Blazore-6`: 2 players went from 0 to 6 together (probably a clan that changed its tag)
-  - `Blazore-0` / `Blazore-7`: 2 players went from 0 to 7 together (probably a clan that changed its tag)
-  - `Blazore-0` / `Blazore-8`: 2 players went from 0 to 8 together (probably a clan that changed its tag)
-  - `Blazore-0` / `Blazore-9`: 2 players went from 0 to 9 together (probably a clan that changed its tag)
-  - `Blazore-1` / `Blazore-10`: 2 players went from 1 to 10 together (probably a clan that changed its tag)
-  - `Blazore-1` / `Blazore-11`: 2 players went from 1 to 11 together (probably a clan that changed its tag)
-  - `Blazore-1` / `Blazore-12`: 2 players went from 1 to 12 together (probably a clan that changed its tag)
-  - `Blazore-1` / `Blazore-13`: 2 players went from 1 to 13 together (probably a clan that changed its tag)
-  - `Blazore-1` / `Blazore-14`: 2 players went from 1 to 14 together (probably a clan that changed its tag)
-  - `Blazore-1` / `Blazore-15`: 2 players went from 1 to 15 together (probably a clan that changed its tag)
-  - `Blazore-1` / `Blazore-16`: 2 players went from 1 to 16 together (probably a clan that changed its tag)
-  - `Blazore-1` / `Blazore-17`: 2 players went from 1 to 17 together (probably a clan that changed its tag)
-  - `Blazore-1` / `Blazore-18`: 2 players went from 1 to 18 together (probably a clan that changed its tag)
-  - `Blazore-1` / `Blazore-19`: 2 players went from 1 to 19 together (probably a clan that changed its tag)
-  - `Blazore-1` / `Blazore-2`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 1 to 2 together (probably a clan that changed its tag)
-  - `Blazore-1` / `Blazore-20`: 2 players went from 1 to 20 together (probably a clan that changed its tag)
-  - `Blazore-1` / `Blazore-21`: 2 players went from 1 to 21 together (probably a clan that changed its tag)
-  - `Blazore-1` / `Blazore-3`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 1 to 3 together (probably a clan that changed its tag)
-  - `Blazore-1` / `Blazore-4`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 1 to 4 together (probably a clan that changed its tag)
-  - `Blazore-1` / `Blazore-5`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 1 to 5 together (probably a clan that changed its tag)
-  - `Blazore-1` / `Blazore-6`: 2 players went from 1 to 6 together (probably a clan that changed its tag)
-  - `Blazore-1` / `Blazore-7`: 2 players went from 1 to 7 together (probably a clan that changed its tag)
-  - `Blazore-1` / `Blazore-8`: 2 players went from 1 to 8 together (probably a clan that changed its tag)
-  - `Blazore-1` / `Blazore-9`: 2 players went from 1 to 9 together (probably a clan that changed its tag)
-  - `Blazore-10` / `Blazore-11`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 10 to 11 together (probably a clan that changed its tag)
-  - `Blazore-10` / `Blazore-12`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 10 to 12 together (probably a clan that changed its tag)
-  - `Blazore-10` / `Blazore-13`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 10 to 13 together (probably a clan that changed its tag)
-  - `Blazore-10` / `Blazore-14`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 10 to 14 together (probably a clan that changed its tag)
-  - `Blazore-10` / `Blazore-15`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 10 to 15 together (probably a clan that changed its tag)
-  - `Blazore-10` / `Blazore-16`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 10 to 16 together (probably a clan that changed its tag)
-  - `Blazore-10` / `Blazore-17`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 10 to 17 together (probably a clan that changed its tag)
-  - `Blazore-10` / `Blazore-18`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 10 to 18 together (probably a clan that changed its tag)
-  - `Blazore-10` / `Blazore-19`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 10 to 19 together (probably a clan that changed its tag)
-  - `Blazore-10` / `Blazore-2`: 2 players went from 10 to 2 together (probably a clan that changed its tag)
-  - `Blazore-10` / `Blazore-20`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 10 to 20 together (probably a clan that changed its tag)
-  - `Blazore-10` / `Blazore-21`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 10 to 21 together (probably a clan that changed its tag)
-  - `Blazore-10` / `Blazore-22`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-10` / `Blazore-23`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-10` / `Blazore-24`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-10` / `Blazore-25`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-10` / `Blazore-26`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-10` / `Blazore-3`: 2 players went from 10 to 3 together (probably a clan that changed its tag)
-  - `Blazore-10` / `Blazore-4`: 2 players went from 10 to 4 together (probably a clan that changed its tag)
-  - `Blazore-10` / `Blazore-5`: 2 players went from 10 to 5 together (probably a clan that changed its tag)
-  - `Blazore-10` / `Blazore-6`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 10 to 6 together (probably a clan that changed its tag)
-  - `Blazore-10` / `Blazore-7`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 10 to 7 together (probably a clan that changed its tag)
-  - `Blazore-10` / `Blazore-8`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 10 to 8 together (probably a clan that changed its tag)
-  - `Blazore-10` / `Blazore-9`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 10 to 9 together (probably a clan that changed its tag)
-  - `Blazore-11` / `Blazore-12`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 11 to 12 together (probably a clan that changed its tag)
-  - `Blazore-11` / `Blazore-13`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 11 to 13 together (probably a clan that changed its tag)
-  - `Blazore-11` / `Blazore-14`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 11 to 14 together (probably a clan that changed its tag)
-  - `Blazore-11` / `Blazore-15`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 11 to 15 together (probably a clan that changed its tag)
-  - `Blazore-11` / `Blazore-16`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 11 to 16 together (probably a clan that changed its tag)
-  - `Blazore-11` / `Blazore-17`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 11 to 17 together (probably a clan that changed its tag)
-  - `Blazore-11` / `Blazore-18`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 11 to 18 together (probably a clan that changed its tag)
-  - `Blazore-11` / `Blazore-19`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 11 to 19 together (probably a clan that changed its tag)
-  - `Blazore-11` / `Blazore-2`: 2 players went from 11 to 2 together (probably a clan that changed its tag)
-  - `Blazore-11` / `Blazore-20`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 11 to 20 together (probably a clan that changed its tag)
-  - `Blazore-11` / `Blazore-21`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 11 to 21 together (probably a clan that changed its tag)
-  - `Blazore-11` / `Blazore-22`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-11` / `Blazore-23`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-11` / `Blazore-24`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-11` / `Blazore-25`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-11` / `Blazore-26`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-11` / `Blazore-3`: 2 players went from 11 to 3 together (probably a clan that changed its tag)
-  - `Blazore-11` / `Blazore-4`: 2 players went from 11 to 4 together (probably a clan that changed its tag)
-  - `Blazore-11` / `Blazore-5`: 2 players went from 11 to 5 together (probably a clan that changed its tag)
-  - `Blazore-11` / `Blazore-6`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 11 to 6 together (probably a clan that changed its tag)
-  - `Blazore-11` / `Blazore-7`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 11 to 7 together (probably a clan that changed its tag)
-  - `Blazore-11` / `Blazore-8`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 11 to 8 together (probably a clan that changed its tag)
-  - `Blazore-11` / `Blazore-9`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 11 to 9 together (probably a clan that changed its tag)
-  - `Blazore-12` / `Blazore-13`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 12 to 13 together (probably a clan that changed its tag)
-  - `Blazore-12` / `Blazore-14`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 12 to 14 together (probably a clan that changed its tag)
-  - `Blazore-12` / `Blazore-15`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 12 to 15 together (probably a clan that changed its tag)
-  - `Blazore-12` / `Blazore-16`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 12 to 16 together (probably a clan that changed its tag)
-  - `Blazore-12` / `Blazore-17`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 12 to 17 together (probably a clan that changed its tag)
-  - `Blazore-12` / `Blazore-18`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 12 to 18 together (probably a clan that changed its tag)
-  - `Blazore-12` / `Blazore-19`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 12 to 19 together (probably a clan that changed its tag)
-  - `Blazore-12` / `Blazore-2`: 2 players went from 12 to 2 together (probably a clan that changed its tag)
-  - `Blazore-12` / `Blazore-20`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 12 to 20 together (probably a clan that changed its tag)
-  - `Blazore-12` / `Blazore-21`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 12 to 21 together (probably a clan that changed its tag)
-  - `Blazore-12` / `Blazore-22`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-12` / `Blazore-23`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-12` / `Blazore-24`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-12` / `Blazore-25`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-12` / `Blazore-26`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-12` / `Blazore-3`: 2 players went from 12 to 3 together (probably a clan that changed its tag)
-  - `Blazore-12` / `Blazore-4`: 2 players went from 12 to 4 together (probably a clan that changed its tag)
-  - `Blazore-12` / `Blazore-5`: 2 players went from 12 to 5 together (probably a clan that changed its tag)
-  - `Blazore-12` / `Blazore-6`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 12 to 6 together (probably a clan that changed its tag)
-  - `Blazore-12` / `Blazore-7`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 12 to 7 together (probably a clan that changed its tag)
-  - `Blazore-12` / `Blazore-8`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 12 to 8 together (probably a clan that changed its tag)
-  - `Blazore-12` / `Blazore-9`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 12 to 9 together (probably a clan that changed its tag)
-  - `Blazore-13` / `Blazore-14`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 13 to 14 together (probably a clan that changed its tag)
-  - `Blazore-13` / `Blazore-15`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 13 to 15 together (probably a clan that changed its tag)
-  - `Blazore-13` / `Blazore-16`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 13 to 16 together (probably a clan that changed its tag)
-  - `Blazore-13` / `Blazore-17`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 13 to 17 together (probably a clan that changed its tag)
-  - `Blazore-13` / `Blazore-18`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 13 to 18 together (probably a clan that changed its tag)
-  - `Blazore-13` / `Blazore-19`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 13 to 19 together (probably a clan that changed its tag)
-  - `Blazore-13` / `Blazore-2`: 2 players went from 13 to 2 together (probably a clan that changed its tag)
-  - `Blazore-13` / `Blazore-20`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 13 to 20 together (probably a clan that changed its tag)
-  - `Blazore-13` / `Blazore-21`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 13 to 21 together (probably a clan that changed its tag)
-  - `Blazore-13` / `Blazore-22`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-13` / `Blazore-23`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-13` / `Blazore-24`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-13` / `Blazore-25`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-13` / `Blazore-26`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-13` / `Blazore-3`: 2 players went from 13 to 3 together (probably a clan that changed its tag)
-  - `Blazore-13` / `Blazore-4`: 2 players went from 13 to 4 together (probably a clan that changed its tag)
-  - `Blazore-13` / `Blazore-5`: 2 players went from 13 to 5 together (probably a clan that changed its tag)
-  - `Blazore-13` / `Blazore-6`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 13 to 6 together (probably a clan that changed its tag)
-  - `Blazore-13` / `Blazore-7`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 13 to 7 together (probably a clan that changed its tag)
-  - `Blazore-13` / `Blazore-8`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 13 to 8 together (probably a clan that changed its tag)
-  - `Blazore-13` / `Blazore-9`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 13 to 9 together (probably a clan that changed its tag)
-  - `Blazore-14` / `Blazore-15`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 14 to 15 together (probably a clan that changed its tag)
-  - `Blazore-14` / `Blazore-16`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 14 to 16 together (probably a clan that changed its tag)
-  - `Blazore-14` / `Blazore-17`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 14 to 17 together (probably a clan that changed its tag)
-  - `Blazore-14` / `Blazore-18`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 14 to 18 together (probably a clan that changed its tag)
-  - `Blazore-14` / `Blazore-19`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 14 to 19 together (probably a clan that changed its tag)
-  - `Blazore-14` / `Blazore-2`: 2 players went from 14 to 2 together (probably a clan that changed its tag)
-  - `Blazore-14` / `Blazore-20`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 14 to 20 together (probably a clan that changed its tag)
-  - `Blazore-14` / `Blazore-21`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 14 to 21 together (probably a clan that changed its tag)
-  - `Blazore-14` / `Blazore-22`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-14` / `Blazore-23`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-14` / `Blazore-24`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-14` / `Blazore-25`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-14` / `Blazore-26`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-14` / `Blazore-3`: 2 players went from 14 to 3 together (probably a clan that changed its tag)
-  - `Blazore-14` / `Blazore-4`: 2 players went from 14 to 4 together (probably a clan that changed its tag)
-  - `Blazore-14` / `Blazore-5`: 2 players went from 14 to 5 together (probably a clan that changed its tag)
-  - `Blazore-14` / `Blazore-6`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 14 to 6 together (probably a clan that changed its tag)
-  - `Blazore-14` / `Blazore-7`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 14 to 7 together (probably a clan that changed its tag)
-  - `Blazore-14` / `Blazore-8`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 14 to 8 together (probably a clan that changed its tag)
-  - `Blazore-14` / `Blazore-9`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 14 to 9 together (probably a clan that changed its tag)
-  - `Blazore-15` / `Blazore-16`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 15 to 16 together (probably a clan that changed its tag)
-  - `Blazore-15` / `Blazore-17`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 15 to 17 together (probably a clan that changed its tag)
-  - `Blazore-15` / `Blazore-18`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 15 to 18 together (probably a clan that changed its tag)
-  - `Blazore-15` / `Blazore-19`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 15 to 19 together (probably a clan that changed its tag)
-  - `Blazore-15` / `Blazore-2`: 2 players went from 15 to 2 together (probably a clan that changed its tag)
-  - `Blazore-15` / `Blazore-20`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 15 to 20 together (probably a clan that changed its tag)
-  - `Blazore-15` / `Blazore-21`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 15 to 21 together (probably a clan that changed its tag)
-  - `Blazore-15` / `Blazore-22`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-15` / `Blazore-23`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-15` / `Blazore-24`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-15` / `Blazore-25`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-15` / `Blazore-26`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-15` / `Blazore-3`: 2 players went from 15 to 3 together (probably a clan that changed its tag)
-  - `Blazore-15` / `Blazore-4`: 2 players went from 15 to 4 together (probably a clan that changed its tag)
-  - `Blazore-15` / `Blazore-5`: 2 players went from 15 to 5 together (probably a clan that changed its tag)
-  - `Blazore-15` / `Blazore-6`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 15 to 6 together (probably a clan that changed its tag)
-  - `Blazore-15` / `Blazore-7`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 15 to 7 together (probably a clan that changed its tag)
-  - `Blazore-15` / `Blazore-8`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 15 to 8 together (probably a clan that changed its tag)
-  - `Blazore-15` / `Blazore-9`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 15 to 9 together (probably a clan that changed its tag)
-  - `Blazore-16` / `Blazore-17`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 16 to 17 together (probably a clan that changed its tag)
-  - `Blazore-16` / `Blazore-18`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 16 to 18 together (probably a clan that changed its tag)
-  - `Blazore-16` / `Blazore-19`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 16 to 19 together (probably a clan that changed its tag)
-  - `Blazore-16` / `Blazore-2`: 2 players went from 16 to 2 together (probably a clan that changed its tag)
-  - `Blazore-16` / `Blazore-20`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 16 to 20 together (probably a clan that changed its tag)
-  - `Blazore-16` / `Blazore-21`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 16 to 21 together (probably a clan that changed its tag)
-  - `Blazore-16` / `Blazore-22`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-16` / `Blazore-23`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-16` / `Blazore-24`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-16` / `Blazore-25`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-16` / `Blazore-26`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-16` / `Blazore-3`: 2 players went from 16 to 3 together (probably a clan that changed its tag)
-  - `Blazore-16` / `Blazore-4`: 2 players went from 16 to 4 together (probably a clan that changed its tag)
-  - `Blazore-16` / `Blazore-5`: 2 players went from 16 to 5 together (probably a clan that changed its tag)
-  - `Blazore-16` / `Blazore-6`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 16 to 6 together (probably a clan that changed its tag)
-  - `Blazore-16` / `Blazore-7`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 16 to 7 together (probably a clan that changed its tag)
-  - `Blazore-16` / `Blazore-8`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 16 to 8 together (probably a clan that changed its tag)
-  - `Blazore-16` / `Blazore-9`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 16 to 9 together (probably a clan that changed its tag)
-  - `Blazore-17` / `Blazore-18`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 17 to 18 together (probably a clan that changed its tag)
-  - `Blazore-17` / `Blazore-19`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 17 to 19 together (probably a clan that changed its tag)
-  - `Blazore-17` / `Blazore-2`: 2 players went from 17 to 2 together (probably a clan that changed its tag)
-  - `Blazore-17` / `Blazore-20`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 17 to 20 together (probably a clan that changed its tag)
-  - `Blazore-17` / `Blazore-21`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 17 to 21 together (probably a clan that changed its tag)
-  - `Blazore-17` / `Blazore-22`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-17` / `Blazore-23`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-17` / `Blazore-24`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-17` / `Blazore-25`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-17` / `Blazore-26`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-17` / `Blazore-3`: 2 players went from 17 to 3 together (probably a clan that changed its tag)
-  - `Blazore-17` / `Blazore-4`: 2 players went from 17 to 4 together (probably a clan that changed its tag)
-  - `Blazore-17` / `Blazore-5`: 2 players went from 17 to 5 together (probably a clan that changed its tag)
-  - `Blazore-17` / `Blazore-6`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 17 to 6 together (probably a clan that changed its tag)
-  - `Blazore-17` / `Blazore-7`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 17 to 7 together (probably a clan that changed its tag)
-  - `Blazore-17` / `Blazore-8`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 17 to 8 together (probably a clan that changed its tag)
-  - `Blazore-17` / `Blazore-9`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 17 to 9 together (probably a clan that changed its tag)
-  - `Blazore-18` / `Blazore-19`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 18 to 19 together (probably a clan that changed its tag)
-  - `Blazore-18` / `Blazore-2`: 2 players went from 18 to 2 together (probably a clan that changed its tag)
-  - `Blazore-18` / `Blazore-20`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 18 to 20 together (probably a clan that changed its tag)
-  - `Blazore-18` / `Blazore-21`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 18 to 21 together (probably a clan that changed its tag)
-  - `Blazore-18` / `Blazore-22`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-18` / `Blazore-23`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-18` / `Blazore-24`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-18` / `Blazore-25`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-18` / `Blazore-26`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-18` / `Blazore-3`: 2 players went from 18 to 3 together (probably a clan that changed its tag)
-  - `Blazore-18` / `Blazore-4`: 2 players went from 18 to 4 together (probably a clan that changed its tag)
-  - `Blazore-18` / `Blazore-5`: 2 players went from 18 to 5 together (probably a clan that changed its tag)
-  - `Blazore-18` / `Blazore-6`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 18 to 6 together (probably a clan that changed its tag)
-  - `Blazore-18` / `Blazore-7`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 18 to 7 together (probably a clan that changed its tag)
-  - `Blazore-18` / `Blazore-8`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 18 to 8 together (probably a clan that changed its tag)
-  - `Blazore-18` / `Blazore-9`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 18 to 9 together (probably a clan that changed its tag)
-  - `Blazore-19` / `Blazore-2`: 2 players went from 19 to 2 together (probably a clan that changed its tag)
-  - `Blazore-19` / `Blazore-20`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 19 to 20 together (probably a clan that changed its tag)
-  - `Blazore-19` / `Blazore-21`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 19 to 21 together (probably a clan that changed its tag)
-  - `Blazore-19` / `Blazore-22`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-19` / `Blazore-23`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-19` / `Blazore-24`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-19` / `Blazore-25`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-19` / `Blazore-26`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-19` / `Blazore-3`: 2 players went from 19 to 3 together (probably a clan that changed its tag)
-  - `Blazore-19` / `Blazore-4`: 2 players went from 19 to 4 together (probably a clan that changed its tag)
-  - `Blazore-19` / `Blazore-5`: 2 players went from 19 to 5 together (probably a clan that changed its tag)
-  - `Blazore-19` / `Blazore-6`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 19 to 6 together (probably a clan that changed its tag)
-  - `Blazore-19` / `Blazore-7`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 19 to 7 together (probably a clan that changed its tag)
-  - `Blazore-19` / `Blazore-8`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 19 to 8 together (probably a clan that changed its tag)
-  - `Blazore-19` / `Blazore-9`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 19 to 9 together (probably a clan that changed its tag)
-  - `Blazore-2` / `Blazore-20`: 2 players went from 2 to 20 together (probably a clan that changed its tag)
-  - `Blazore-2` / `Blazore-21`: 2 players went from 2 to 21 together (probably a clan that changed its tag)
-  - `Blazore-2` / `Blazore-3`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 2 to 3 together (probably a clan that changed its tag)
-  - `Blazore-2` / `Blazore-4`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 2 to 4 together (probably a clan that changed its tag)
-  - `Blazore-2` / `Blazore-5`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 2 to 5 together (probably a clan that changed its tag)
-  - `Blazore-2` / `Blazore-6`: 2 players went from 2 to 6 together (probably a clan that changed its tag)
-  - `Blazore-2` / `Blazore-7`: 2 players went from 2 to 7 together (probably a clan that changed its tag)
-  - `Blazore-2` / `Blazore-8`: 2 players went from 2 to 8 together (probably a clan that changed its tag)
-  - `Blazore-2` / `Blazore-9`: 2 players went from 2 to 9 together (probably a clan that changed its tag)
-  - `Blazore-20` / `Blazore-21`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 20 to 21 together (probably a clan that changed its tag)
-  - `Blazore-20` / `Blazore-22`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-20` / `Blazore-23`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-20` / `Blazore-24`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-20` / `Blazore-25`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-20` / `Blazore-26`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-20` / `Blazore-3`: 2 players went from 20 to 3 together (probably a clan that changed its tag)
-  - `Blazore-20` / `Blazore-4`: 2 players went from 20 to 4 together (probably a clan that changed its tag)
-  - `Blazore-20` / `Blazore-5`: 2 players went from 20 to 5 together (probably a clan that changed its tag)
-  - `Blazore-20` / `Blazore-6`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 20 to 6 together (probably a clan that changed its tag)
-  - `Blazore-20` / `Blazore-7`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 20 to 7 together (probably a clan that changed its tag)
-  - `Blazore-20` / `Blazore-8`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 20 to 8 together (probably a clan that changed its tag)
-  - `Blazore-20` / `Blazore-9`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 20 to 9 together (probably a clan that changed its tag)
-  - `Blazore-21` / `Blazore-22`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-21` / `Blazore-23`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-21` / `Blazore-24`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-21` / `Blazore-25`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-21` / `Blazore-26`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-21` / `Blazore-3`: 2 players went from 21 to 3 together (probably a clan that changed its tag)
-  - `Blazore-21` / `Blazore-4`: 2 players went from 21 to 4 together (probably a clan that changed its tag)
-  - `Blazore-21` / `Blazore-5`: 2 players went from 21 to 5 together (probably a clan that changed its tag)
-  - `Blazore-21` / `Blazore-6`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 21 to 6 together (probably a clan that changed its tag)
-  - `Blazore-21` / `Blazore-7`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 21 to 7 together (probably a clan that changed its tag)
-  - `Blazore-21` / `Blazore-8`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 21 to 8 together (probably a clan that changed its tag)
-  - `Blazore-21` / `Blazore-9`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 21 to 9 together (probably a clan that changed its tag)
-  - `Blazore-22` / `Blazore-23`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-22` / `Blazore-24`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-22` / `Blazore-25`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-22` / `Blazore-26`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-22` / `Blazore-6`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-22` / `Blazore-7`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-22` / `Blazore-8`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-22` / `Blazore-9`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-23` / `Blazore-24`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-23` / `Blazore-25`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-23` / `Blazore-26`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-23` / `Blazore-6`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-23` / `Blazore-7`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-23` / `Blazore-8`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-23` / `Blazore-9`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-24` / `Blazore-25`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-24` / `Blazore-26`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-24` / `Blazore-6`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-24` / `Blazore-7`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-24` / `Blazore-8`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-24` / `Blazore-9`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-25` / `Blazore-26`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-25` / `Blazore-6`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-25` / `Blazore-7`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-25` / `Blazore-8`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-25` / `Blazore-9`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-26` / `Blazore-6`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-26` / `Blazore-7`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-26` / `Blazore-8`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-26` / `Blazore-9`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1
-  - `Blazore-3` / `Blazore-4`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 3 to 4 together (probably a clan that changed its tag)
-  - `Blazore-3` / `Blazore-5`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 3 to 5 together (probably a clan that changed its tag)
-  - `Blazore-3` / `Blazore-6`: 2 players went from 3 to 6 together (probably a clan that changed its tag)
-  - `Blazore-3` / `Blazore-7`: 2 players went from 3 to 7 together (probably a clan that changed its tag)
-  - `Blazore-3` / `Blazore-8`: 2 players went from 3 to 8 together (probably a clan that changed its tag)
-  - `Blazore-3` / `Blazore-9`: 2 players went from 3 to 9 together (probably a clan that changed its tag)
-  - `Blazore-4` / `Blazore-5`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 3 players went from 4 to 5 together (probably a clan that changed its tag)
-  - `Blazore-4` / `Blazore-6`: 2 players went from 4 to 6 together (probably a clan that changed its tag)
-  - `Blazore-4` / `Blazore-7`: 2 players went from 4 to 7 together (probably a clan that changed its tag)
-  - `Blazore-4` / `Blazore-8`: 2 players went from 4 to 8 together (probably a clan that changed its tag)
-  - `Blazore-4` / `Blazore-9`: 2 players went from 4 to 9 together (probably a clan that changed its tag)
-  - `Blazore-5` / `Blazore-6`: 2 players went from 5 to 6 together (probably a clan that changed its tag)
-  - `Blazore-5` / `Blazore-7`: 2 players went from 5 to 7 together (probably a clan that changed its tag)
-  - `Blazore-5` / `Blazore-8`: 2 players went from 5 to 8 together (probably a clan that changed its tag)
-  - `Blazore-5` / `Blazore-9`: 2 players went from 5 to 9 together (probably a clan that changed its tag)
-  - `Blazore-6` / `Blazore-7`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 6 to 7 together (probably a clan that changed its tag)
-  - `Blazore-6` / `Blazore-8`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 6 to 8 together (probably a clan that changed its tag)
-  - `Blazore-6` / `Blazore-9`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 6 to 9 together (probably a clan that changed its tag)
-  - `Blazore-7` / `Blazore-8`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 7 to 8 together (probably a clan that changed its tag)
-  - `Blazore-7` / `Blazore-9`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 3 players went from 7 to 9 together (probably a clan that changed its tag)
-  - `Blazore-8` / `Blazore-9`: in the same game at the same time (1 demo) ['0b4396eacd37'], one was only watching in 1; 2 players went from 8 to 9 together (probably a clan that changed its tag)
 
 ## `jazmine`: different (0 same, 1 different, of 3 pairs)
 - `Avox|Jazmine`: 6 demos, 307 min, tags ['avox']
 - `[AI] Jazmine`: 21 demos, 717 min, tags ['ai']
 - `[TXT] Jazmine`: 1 demos, 31 min, tags ['txt']
-  - `Avox|Jazmine` / `[AI] Jazmine`: in the same game at the same time (6 demos) ['1fa39f91eb27', '4a1411b1b7c6', '72efc75648c2']
+  - `Avox|Jazmine` / `[AI] Jazmine`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['d5b23fa6d478']; on the server at the same time for 305 min (6 demos) ['1fa39f91eb27', '4a1411b1b7c6', '72efc75648c2']
   - `[AI] Jazmine` / `[TXT] Jazmine`: 2 players went from ai to txt together (probably a clan that changed its tag)
 
 ## `oibird`: different (0 same, 1 different, of 15 pairs)
@@ -1676,18 +669,8 @@ Same person, though on a server together: fine for a second client.
 - `OiBird.Com`: 1 demos, 61 min, tags ['.com']
 - `]A[-OiBird`: 3 demos, 77 min, tags ['a']
   - `BE-OiBird` / `OiBird     *S*`: 3 players went from be to s together (probably a clan that changed its tag)
-  - `Jac|OiBird` / `OiBird     *S*`: in the same game at the same time (6 demos) ['1fa39f91eb27', '4a1411b1b7c6', '72efc75648c2']
+  - `Jac|OiBird` / `OiBird     *S*`: one left within a minute or so of the other joining, maybe a reconnect under a new name (5 demos) ['1fa39f91eb27', '4a1411b1b7c6', '7b4b904630af']; on the server at the same time for 273 min (6 demos) ['1fa39f91eb27', '4a1411b1b7c6', '72efc75648c2']
   - `OiBird     *S*` / `OiBird.Com`: 2 players went from .com to s together (probably a clan that changed its tag)
-
-## `achilles`: different (0 same, 1 different, of 10 pairs) (answered)
-- `Achilles-=VuP=-*`: 1 demos, 27 min, tags ['vup']
-- `Achilles[AH]`: 1 demos, 2 min, tags ['ah']
-- `Achilles[AH].1`: 1 demos, 2 min, tags ['ah']
-- `zX-Achilles`: 2 demos, 20 min, tags ['zx']
-- `|5150|Achilles`: 20 demos, 483 min, tags ['5150']
-  - `Achilles-=VuP=-*` / `|5150|Achilles`: 3 players went from 5150 to vup together (probably a clan that changed its tag)
-  - `Achilles[AH]` / `Achilles[AH].1`: in the same game at the same time (1 demo) ['edb3216ba7dd']; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `zX-Achilles` / `|5150|Achilles`: 3 players went from 5150 to zx together (probably a clan that changed its tag)
 
 ## `shinryuu`: different (0 same, 3 different, of 36 pairs)
 - `SHINRYUU`: 1 demos, 1 min, tags -
@@ -1703,10 +686,10 @@ Same person, though on a server together: fine for a second client.
   - `SHINRYUU |NuTz` / `SHINRYUU[tm] `: 3 players went from nutz to tm together (probably a clan that changed its tag)
   - `SHINRYUU |NuTz` / `SHINRYUU[tm]          `: 3 players went from nutz to tm together (probably a clan that changed its tag)
   - `SHINRYUU |NuTz` / `[NSF]-SHINRYUU`: 2 players went from nsf to nutz together (probably a clan that changed its tag)
-  - `SHINRYUU[tm]` / `SHINRYUU[tm] `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `SHINRYUU[tm]` / `SHINRYUU[tm]          `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `SHINRYUU[tm]` / `SHINRYUU[tm] `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `SHINRYUU[tm]` / `SHINRYUU[tm]          `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
   - `SHINRYUU[tm]` / `|V|-SHINRYUU`: 2 players went from tm to v together (probably a clan that changed its tag)
-  - `SHINRYUU[tm] ` / `SHINRYUU[tm]          `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `SHINRYUU[tm] ` / `SHINRYUU[tm]          `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name and clan tag: only spacing, capitals or where the tag sits differ
   - `SHINRYUU[tm] ` / `|V|-SHINRYUU`: 2 players went from tm to v together (probably a clan that changed its tag)
   - `SHINRYUU[tm]          ` / `|V|-SHINRYUU`: 2 players went from tm to v together (probably a clan that changed its tag)
   - `[NSF]-SHINRYUU` / `cX: SHINRYUU`: 2 players went from cx: to nsf together (probably a clan that changed its tag)
@@ -1721,77 +704,8 @@ Same person, though on a server together: fine for a second client.
 - `DaWar[tm]`: 2 demos, 88 min, tags ['tm']
 - `Mr. DaWar-$G$-`: 1 demos, 25 min, tags ['$g$', 'mr.']
 - `NOT-DaWar`: 3 demos, 81 min, tags ['not']
-  - `$G$-DaWar-}H{` / `' * ' DaWar`: in the same game at the same time (1 demo) ['b5b8ed5c1a14']
+  - `$G$-DaWar-}H{` / `' * ' DaWar`: on the server at the same time for 26 min (1 demo) ['b5b8ed5c1a14']
   - `-e.DaWar` / `-e.DaWar-`: same name and clan tag: only spacing, capitals or where the tag sits differ
-
-## `jamm`: different (0 same, 1 different, of 6 pairs)
-- `Jamm[OxY]`: 15 demos, 562 min, tags ['oxy']
-- `Jamm[OxY].1`: 1 demos, 3 min, tags ['oxy']
-- `[FTM]Jamm`: 1 demos, 32 min, tags ['ftm']
-- `[Jamm-RG-]`: 2 demos, 65 min, tags ['rg']
-  - `Jamm[OxY]` / `Jamm[OxY].1`: in the same game at the same time (1 demo) ['531dbce8f44a'], one was only watching in 1; same name and clan tag: only spacing, capitals or where the tag sits differ
-  - `Jamm[OxY]` / `[FTM]Jamm`: 2 players went from ftm to oxy together (probably a clan that changed its tag)
-  - `Jamm[OxY]` / `[Jamm-RG-]`: 2 players went from oxy to rg together (probably a clan that changed its tag)
-  - `Jamm[OxY].1` / `[FTM]Jamm`: 2 players went from ftm to oxy together (probably a clan that changed its tag)
-  - `Jamm[OxY].1` / `[Jamm-RG-]`: 2 players went from oxy to rg together (probably a clan that changed its tag)
-
-## `reno`: different (0 same, 45 different, of 45 pairs)
-- `=RENO=`: 2 demos, 43 min, tags -
-- `=RENO=.1`: 2 demos, 43 min, tags -
-- `=RENO=.2`: 2 demos, 43 min, tags -
-- `=RENO=.3`: 2 demos, 43 min, tags -
-- `=RENO=.4`: 2 demos, 43 min, tags -
-- `=RENO=.5`: 2 demos, 43 min, tags -
-- `=RENO=.6`: 2 demos, 43 min, tags -
-- `=RENO=.7`: 2 demos, 43 min, tags -
-- `=RENO=.8`: 2 demos, 43 min, tags -
-- `=RENO=.9`: 1 demos, 4 min, tags -
-  - `=RENO=` / `=RENO=.1`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=` / `=RENO=.2`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=` / `=RENO=.3`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=` / `=RENO=.4`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=` / `=RENO=.5`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=` / `=RENO=.6`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=` / `=RENO=.7`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=` / `=RENO=.8`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=` / `=RENO=.9`: in the same game at the same time (1 demo) ['8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.1` / `=RENO=.2`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.1` / `=RENO=.3`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.1` / `=RENO=.4`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.1` / `=RENO=.5`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.1` / `=RENO=.6`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.1` / `=RENO=.7`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.1` / `=RENO=.8`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.1` / `=RENO=.9`: in the same game at the same time (1 demo) ['8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.2` / `=RENO=.3`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.2` / `=RENO=.4`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.2` / `=RENO=.5`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.2` / `=RENO=.6`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.2` / `=RENO=.7`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.2` / `=RENO=.8`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.2` / `=RENO=.9`: in the same game at the same time (1 demo) ['8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.3` / `=RENO=.4`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.3` / `=RENO=.5`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.3` / `=RENO=.6`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.3` / `=RENO=.7`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.3` / `=RENO=.8`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.3` / `=RENO=.9`: in the same game at the same time (1 demo) ['8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.4` / `=RENO=.5`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.4` / `=RENO=.6`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.4` / `=RENO=.7`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.4` / `=RENO=.8`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.4` / `=RENO=.9`: in the same game at the same time (1 demo) ['8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.5` / `=RENO=.6`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.5` / `=RENO=.7`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.5` / `=RENO=.8`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.5` / `=RENO=.9`: in the same game at the same time (1 demo) ['8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.6` / `=RENO=.7`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.6` / `=RENO=.8`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.6` / `=RENO=.9`: in the same game at the same time (1 demo) ['8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.7` / `=RENO=.8`: in the same game at the same time (2 demos) ['725b8b675cbe', '8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.7` / `=RENO=.9`: in the same game at the same time (1 demo) ['8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - `=RENO=.8` / `=RENO=.9`: in the same game at the same time (1 demo) ['8b428dd6ff49']; same name: only spacing, capitals or punctuation differ
-  - shared servers: 1 (["Clan_s3's tribal donut - P3"])
 
 ## `nova`: different (0 same, 1 different, of 36 pairs)
 - `-o- nova`: 1 demos, 0 min, tags ['o']
@@ -1803,27 +717,21 @@ Same person, though on a server together: fine for a second client.
 - `[kB]Nova-B`: 1 demos, 26 min, tags ['b', 'kb']
 - `[n202]Nova`: 2 demos, 27 min, tags ['n202']
 - `sb.nova`: 1 demos, 29 min, tags ['sb']
-  - `NOVA|BriDuDE|` / `NoVA|WC`: in the same game at the same time (1 demo) ['5004cbeb2444']
-
-## `longshanks`: different (0 same, 1 different, of 3 pairs)
-- `13.LongShanks`: 8 demos, 251 min, tags ['13.']
-- `CO|Longshanks`: 2 demos, 74 min, tags ['co']
-- `]NaWT[LongShanks`: 5 demos, 26 min, tags ['nawt']
-  - `13.LongShanks` / `]NaWT[LongShanks`: in the same game at the same time (1 demo) ['8c2fa024fd8a'], one was only watching in 1
+  - `NOVA|BriDuDE|` / `NoVA|WC`: on the server at the same time for 26 min (1 demo) ['5004cbeb2444']
 
 ## `mastermiyagi`: different (0 same, 3 different, of 3 pairs)
 - `Master Miyagi`: 9 demos, 201 min, tags -
 - `Master Miyagi `: 3 demos, 69 min, tags -
 - `Master Miyagi          `: 3 demos, 69 min, tags -
-  - `Master Miyagi` / `Master Miyagi `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name: only spacing, capitals or punctuation differ
-  - `Master Miyagi` / `Master Miyagi          `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name: only spacing, capitals or punctuation differ
-  - `Master Miyagi ` / `Master Miyagi          `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name: only spacing, capitals or punctuation differ
+  - `Master Miyagi` / `Master Miyagi `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name: only spacing, capitals or punctuation differ
+  - `Master Miyagi` / `Master Miyagi          `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name: only spacing, capitals or punctuation differ
+  - `Master Miyagi ` / `Master Miyagi          `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name: only spacing, capitals or punctuation differ
   - shared servers: 1 (['Heaven'])
 
 ## `eurus`: different (0 same, 1 different, of 1 pairs) (answered)
 - `[OCA]Eurus`: 13 demos, 339 min, tags ['oca']
 - `[OCA]Eurus.1`: 1 demos, 25 min, tags ['oca']
-  - `[OCA]Eurus` / `[OCA]Eurus.1`: in the same game at the same time (1 demo) ['e0f0362667d4'], one was only watching in 1; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `[OCA]Eurus` / `[OCA]Eurus.1`: on the server at the same time for 6 min (1 demo) ['e0f0362667d4'], one was only watching in 1; same name and clan tag: only spacing, capitals or where the tag sits differ
   - shared tags: ['oca']
   - shared servers: 1 (["  |GBD|'s T1 Bat Cave"])
 
@@ -1835,7 +743,7 @@ Same person, though on a server together: fine for a second client.
 - `Virus`: 2 demos, 24 min, tags -, theme ['Virus']
 - `[EMA]Virus`: 2 demos, 55 min, tags ['ema'], theme ['Virus']
 - `[IBA]ViRuS`: 1 demos, 6 min, tags ['iba']
-  - `Epic^virus` / `Kaoz^virus`: in the same game at the same time (1 demo) ['09b655094c69']
+  - `Epic^virus` / `Kaoz^virus`: on the server at the same time for 66 min (1 demo) ['09b655094c69']
   - `V i R u S*` / `Virus`: same name: only spacing, capitals or punctuation differ
 
 ## `ego`: different (0 same, 1 different, of 10 pairs)
@@ -1846,15 +754,15 @@ Same person, though on a server together: fine for a second client.
 - `[UB] Ego.1`: 1 demos, 6 min, tags ['ub']
   - `-KT-Ego` / `[ENG]Ego`: 3 players went from eng to kt together (probably a clan that changed its tag)
   - `Mad(Ego)Cow` / `[ENG]Ego`: 3 players went from cow/mad to eng together (probably a clan that changed its tag)
-  - `[UB] Ego` / `[UB] Ego.1`: in the same game at the same time (1 demo) ['bce854815658']; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `[UB] Ego` / `[UB] Ego.1`: on the server at the same time for 6 min (1 demo) ['bce854815658']; same name and clan tag: only spacing, capitals or where the tag sits differ
 
 ## `funkmasterflex`: different (0 same, 3 different, of 3 pairs) (answered)
 - `Funk Master Flex`: 6 demos, 135 min, tags -
 - `Funk Master Flex `: 3 demos, 69 min, tags -
 - `Funk Master Flex          `: 3 demos, 69 min, tags -
-  - `Funk Master Flex` / `Funk Master Flex `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name: only spacing, capitals or punctuation differ
-  - `Funk Master Flex` / `Funk Master Flex          `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name: only spacing, capitals or punctuation differ
-  - `Funk Master Flex ` / `Funk Master Flex          `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name: only spacing, capitals or punctuation differ
+  - `Funk Master Flex` / `Funk Master Flex `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name: only spacing, capitals or punctuation differ
+  - `Funk Master Flex` / `Funk Master Flex          `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name: only spacing, capitals or punctuation differ
+  - `Funk Master Flex ` / `Funk Master Flex          `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name: only spacing, capitals or punctuation differ
   - shared servers: 1 (['Heaven'])
 
 ## `jax`: different (0 same, 1 different, of 10 pairs)
@@ -1865,83 +773,71 @@ Same person, though on a server together: fine for a second client.
 - `|THAT| Jax`: 3 demos, 47 min, tags ['that']
   - `=NZ= Jax` / `|MX3| Jax`: 3 players went from mx3 to nz together (probably a clan that changed its tag)
   - `=NZ= Jax` / `|THAT| Jax`: 2 players went from nz to that together (probably a clan that changed its tag)
-  - `Jax [52nd|TPG]` / `|THAT| Jax`: in the same game at the same time (1 demo) ['16619e6947df']
+  - `Jax [52nd|TPG]` / `|THAT| Jax`: on the server at the same time for 4 min (1 demo) ['16619e6947df']
 
 ## `discmaster`: different (0 same, 3 different, of 3 pairs) (answered)
 - `Disc Master `: 3 demos, 69 min, tags -
 - `Disc Master          `: 3 demos, 69 min, tags -
 - `Disc Master          `: 3 demos, 69 min, tags -
-  - `Disc Master ` / `Disc Master          `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name: only spacing, capitals or punctuation differ
-  - `Disc Master ` / `Disc Master          `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name: only spacing, capitals or punctuation differ
-  - `Disc Master          ` / `Disc Master          `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name: only spacing, capitals or punctuation differ
+  - `Disc Master ` / `Disc Master          `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name: only spacing, capitals or punctuation differ
+  - `Disc Master ` / `Disc Master          `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name: only spacing, capitals or punctuation differ
+  - `Disc Master          ` / `Disc Master          `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name: only spacing, capitals or punctuation differ
   - shared servers: 1 (['Heaven'])
 
 ## `tribesmaster`: different (0 same, 1 different, of 1 pairs)
 - `Tribes Master `: 3 demos, 69 min, tags -
 - `Tribes Master          `: 3 demos, 69 min, tags -
-  - `Tribes Master ` / `Tribes Master          `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name: only spacing, capitals or punctuation differ
+  - `Tribes Master ` / `Tribes Master          `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name: only spacing, capitals or punctuation differ
   - shared servers: 1 (['Heaven'])
 
 ## `killmaster`: different (0 same, 1 different, of 1 pairs)
 - `Kill Master `: 3 demos, 69 min, tags -
 - `Kill Master          `: 3 demos, 69 min, tags -
-  - `Kill Master ` / `Kill Master          `: in the same game at the same time (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name: only spacing, capitals or punctuation differ
+  - `Kill Master ` / `Kill Master          `: on the server at the same time for 69 min (3 demos) ['739d8c977028', 'a72791d707ab', 'efcb20a7f98f'], one was only watching in 3; same name: only spacing, capitals or punctuation differ
   - shared servers: 1 (['Heaven'])
 
 ## `gameplayer`: different (0 same, 1 different, of 3 pairs)
 - `{GP}Gameplayer`: 2 demos, 21 min, tags ['gp']
 - `{HEL}Gameplayer`: 2 demos, 26 min, tags ['hel']
 - `{HEL}Gameplayer.1`: 1 demos, 23 min, tags ['hel']
-  - `{HEL}Gameplayer` / `{HEL}Gameplayer.1`: in the same game at the same time (1 demo) ['6e4d34f8faab']; same name and clan tag: only spacing, capitals or where the tag sits differ
-
-## `e2t`: different (0 same, 1 different, of 3 pairs)
-- `E2T^Virus`: 1 demos, 12 min, tags ['virus'], theme ['Virus']
-- `bY-E2T`: 2 demos, 75 min, tags ['by']
-- `bY-E2T.1`: 1 demos, 1 min, tags ['by']
-  - `bY-E2T` / `bY-E2T.1`: in the same game at the same time (1 demo) ['9097eac0969d']; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `{HEL}Gameplayer` / `{HEL}Gameplayer.1`: on the server at the same time for 23 min (1 demo) ['6e4d34f8faab']; same name and clan tag: only spacing, capitals or where the tag sits differ
 
 ## `gangstah`: different (0 same, 1 different, of 1 pairs)
 - `-K2-Gangstah-elm`: 1 demos, 13 min, tags ['elm', 'k2']
 - `-K2-Gangstah-hjO`: 1 demos, 13 min, tags ['hjo', 'k2']
-  - `-K2-Gangstah-elm` / `-K2-Gangstah-hjO`: in the same game at the same time (1 demo) ['14f9f5943522']
+  - `-K2-Gangstah-elm` / `-K2-Gangstah-hjO`: on the server at the same time for 13 min (1 demo) ['14f9f5943522']
   - shared tags: ['k2']
   - shared servers: 1 (['Fragfactor Two @Telenordia'])
 
 ## `hustler`: different (0 same, 1 different, of 1 pairs)
 - `hustler|Midnj`: 1 demos, 12 min, tags ['midnj']
 - `hustler|flyb`: 1 demos, 12 min, tags ['flyb']
-  - `hustler|Midnj` / `hustler|flyb`: in the same game at the same time (1 demo) ['1d857d06a3a9']
+  - `hustler|Midnj` / `hustler|flyb`: on the server at the same time for 12 min (1 demo) ['1d857d06a3a9']
   - shared servers: 1 (['Heaven'])
 
 ## `guardcmdmale`: different (0 same, 1 different, of 1 pairs)
 - `Ryker_Guard_CMD_Male`: 1 demos, 17 min, tags ['male', 'ryker']
 - `Spock_Guard_CMD_Male`: 1 demos, 16 min, tags ['male', 'spock']
-  - `Ryker_Guard_CMD_Male` / `Spock_Guard_CMD_Male`: in the same game at the same time (1 demo) ['20e5fd308694']
+  - `Ryker_Guard_CMD_Male` / `Spock_Guard_CMD_Male`: on the server at the same time for 17 min (1 demo) ['20e5fd308694']
   - shared tags: ['male']
   - shared servers: 1 (["Goat's World"])
 
 ## `norcal`: different (0 same, 1 different, of 1 pairs)
 - `NorCal | Ea`: 1 demos, 26 min, tags ['ea']
 - `Norcal|ChAsE`: 1 demos, 26 min, tags ['chase']
-  - `NorCal | Ea` / `Norcal|ChAsE`: in the same game at the same time (1 demo) ['92b63e95a2b6']
+  - `NorCal | Ea` / `Norcal|ChAsE`: on the server at the same time for 26 min (1 demo) ['92b63e95a2b6']
   - shared servers: 1 (["5150's Competition West Server"])
-
-## `thecrow`: different (0 same, 1 different, of 1 pairs)
-- `TheCrow`: 1 demos, 2 min, tags -
-- `{FRAG}TheCrow`: 1 demos, 3 min, tags ['frag']
-  - `TheCrow` / `{FRAG}TheCrow`: in the same game at the same time (1 demo) ['c691193b5308']
-  - shared servers: 1 (["GBD's Anal Entry"])
 
 ## `team2`: different (0 same, 1 different, of 1 pairs)
 - `team2.Gon`: 1 demos, 21 min, tags ['gon']
 - `team2.Loke`: 1 demos, 20 min, tags ['loke']
-  - `team2.Gon` / `team2.Loke`: in the same game at the same time (1 demo) ['d0077ddc0564']
+  - `team2.Gon` / `team2.Loke`: on the server at the same time for 20 min (1 demo) ['d0077ddc0564']
   - shared servers: 1 (['Fragfactor One @Telenordia'])
 
 ## `l00mpi`: different (0 same, 1 different, of 1 pairs)
 - ` L00mPi`: 1 demos, 18 min, tags -
 - `l00mpi`: 1 demos, 11 min, tags -
-  - ` L00mPi` / `l00mpi`: in the same game at the same time (1 demo) ['fa36f238967d']; same name: only spacing, capitals or punctuation differ
+  - ` L00mPi` / `l00mpi`: on the server at the same time for 11 min (1 demo) ['fa36f238967d']; same name: only spacing, capitals or punctuation differ
   - shared servers: 1 (["  |GBD|'s T1 Bat Cave"])
 
 ## `alvarez`: likely same (0 same, 0 different, of 3 pairs) (answered)
@@ -3744,6 +2640,262 @@ Same person, though on a server together: fine for a second client.
   - `ReZ|Raider` / `]A[-Raider`: 9 players went from a to rez together (probably a clan that changed its tag)
   - `[ASS]Raider` / `[THE] Raider`: 2 players went from ass to the together (probably a clan that changed its tag)
 
+## `duck`: likely same (0 same, 0 different, of 253 pairs) (answered)
+- `Duck`: 1 demos, 15 min, tags -
+- `Duck-0`: 2 demos, 1 min, tags ['0']
+- `Duck-1`: 4 demos, 64 min, tags ['1']
+- `Duck-10`: 2 demos, 1 min, tags ['10']
+- `Duck-11`: 2 demos, 1 min, tags ['11']
+- `Duck-12`: 2 demos, 1 min, tags ['12']
+- `Duck-13`: 2 demos, 1 min, tags ['13']
+- `Duck-14`: 2 demos, 1 min, tags ['14']
+- `Duck-15`: 1 demos, 0 min, tags ['15']
+- `Duck-16`: 1 demos, 0 min, tags ['16']
+- `Duck-17`: 1 demos, 0 min, tags ['17']
+- `Duck-18`: 1 demos, 0 min, tags ['18']
+- `Duck-19`: 1 demos, 0 min, tags ['19']
+- `Duck-2`: 4 demos, 64 min, tags ['2']
+- `Duck-20`: 1 demos, 0 min, tags ['20']
+- `Duck-21`: 1 demos, 0 min, tags ['21']
+- `Duck-3`: 4 demos, 42 min, tags ['3']
+- `Duck-4`: 4 demos, 29 min, tags ['4']
+- `Duck-5`: 4 demos, 13 min, tags ['5']
+- `Duck-6`: 2 demos, 1 min, tags ['6']
+- `Duck-7`: 2 demos, 1 min, tags ['7']
+- `Duck-8`: 2 demos, 1 min, tags ['8']
+- `Duck-9`: 2 demos, 1 min, tags ['9']
+  - `Duck-0` / `Duck-1`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 0 to 1 together (probably a clan that changed its tag)
+  - `Duck-0` / `Duck-10`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 0 to 10 together (probably a clan that changed its tag)
+  - `Duck-0` / `Duck-11`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 0 to 11 together (probably a clan that changed its tag)
+  - `Duck-0` / `Duck-12`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 0 to 12 together (probably a clan that changed its tag)
+  - `Duck-0` / `Duck-13`: 2 players went from 0 to 13 together (probably a clan that changed its tag)
+  - `Duck-0` / `Duck-14`: 2 players went from 0 to 14 together (probably a clan that changed its tag)
+  - `Duck-0` / `Duck-15`: 2 players went from 0 to 15 together (probably a clan that changed its tag)
+  - `Duck-0` / `Duck-16`: 2 players went from 0 to 16 together (probably a clan that changed its tag)
+  - `Duck-0` / `Duck-17`: 2 players went from 0 to 17 together (probably a clan that changed its tag)
+  - `Duck-0` / `Duck-18`: 2 players went from 0 to 18 together (probably a clan that changed its tag)
+  - `Duck-0` / `Duck-19`: 2 players went from 0 to 19 together (probably a clan that changed its tag)
+  - `Duck-0` / `Duck-2`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 0 to 2 together (probably a clan that changed its tag)
+  - `Duck-0` / `Duck-20`: 2 players went from 0 to 20 together (probably a clan that changed its tag)
+  - `Duck-0` / `Duck-21`: 2 players went from 0 to 21 together (probably a clan that changed its tag)
+  - `Duck-0` / `Duck-3`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 0 to 3 together (probably a clan that changed its tag)
+  - `Duck-0` / `Duck-4`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 0 to 4 together (probably a clan that changed its tag)
+  - `Duck-0` / `Duck-5`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 0 to 5 together (probably a clan that changed its tag)
+  - `Duck-0` / `Duck-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 0 to 6 together (probably a clan that changed its tag)
+  - `Duck-0` / `Duck-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 0 to 7 together (probably a clan that changed its tag)
+  - `Duck-0` / `Duck-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 0 to 8 together (probably a clan that changed its tag)
+  - `Duck-0` / `Duck-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 0 to 9 together (probably a clan that changed its tag)
+  - `Duck-1` / `Duck-10`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 1 to 10 together (probably a clan that changed its tag)
+  - `Duck-1` / `Duck-11`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 1 to 11 together (probably a clan that changed its tag)
+  - `Duck-1` / `Duck-12`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 1 to 12 together (probably a clan that changed its tag)
+  - `Duck-1` / `Duck-13`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['b329603562c3']; 2 players went from 1 to 13 together (probably a clan that changed its tag)
+  - `Duck-1` / `Duck-14`: 2 players went from 1 to 14 together (probably a clan that changed its tag)
+  - `Duck-1` / `Duck-15`: 2 players went from 1 to 15 together (probably a clan that changed its tag)
+  - `Duck-1` / `Duck-16`: 2 players went from 1 to 16 together (probably a clan that changed its tag)
+  - `Duck-1` / `Duck-17`: 2 players went from 1 to 17 together (probably a clan that changed its tag)
+  - `Duck-1` / `Duck-18`: 2 players went from 1 to 18 together (probably a clan that changed its tag)
+  - `Duck-1` / `Duck-19`: 2 players went from 1 to 19 together (probably a clan that changed its tag)
+  - `Duck-1` / `Duck-2`: one left within a minute or so of the other joining, maybe a reconnect under a new name (4 demos) ['165d6797398c', '84cf3ac475d7', 'b329603562c3']; 2 players went from 1 to 2 together (probably a clan that changed its tag)
+  - `Duck-1` / `Duck-20`: 2 players went from 1 to 20 together (probably a clan that changed its tag)
+  - `Duck-1` / `Duck-21`: 2 players went from 1 to 21 together (probably a clan that changed its tag)
+  - `Duck-1` / `Duck-3`: one left within a minute or so of the other joining, maybe a reconnect under a new name (4 demos) ['165d6797398c', '84cf3ac475d7', 'b329603562c3']; 2 players went from 1 to 3 together (probably a clan that changed its tag)
+  - `Duck-1` / `Duck-4`: one left within a minute or so of the other joining, maybe a reconnect under a new name (4 demos) ['165d6797398c', '84cf3ac475d7', 'b329603562c3']; 2 players went from 1 to 4 together (probably a clan that changed its tag)
+  - `Duck-1` / `Duck-5`: one left within a minute or so of the other joining, maybe a reconnect under a new name (4 demos) ['165d6797398c', '84cf3ac475d7', 'b329603562c3']; 2 players went from 1 to 5 together (probably a clan that changed its tag)
+  - `Duck-1` / `Duck-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 1 to 6 together (probably a clan that changed its tag)
+  - `Duck-1` / `Duck-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 1 to 7 together (probably a clan that changed its tag)
+  - `Duck-1` / `Duck-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 1 to 8 together (probably a clan that changed its tag)
+  - `Duck-1` / `Duck-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 1 to 9 together (probably a clan that changed its tag)
+  - `Duck-10` / `Duck-11`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 10 to 11 together (probably a clan that changed its tag)
+  - `Duck-10` / `Duck-12`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['b329603562c3']; 2 players went from 10 to 12 together (probably a clan that changed its tag)
+  - `Duck-10` / `Duck-13`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 10 to 13 together (probably a clan that changed its tag)
+  - `Duck-10` / `Duck-14`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 10 to 14 together (probably a clan that changed its tag)
+  - `Duck-10` / `Duck-15`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 10 to 15 together (probably a clan that changed its tag)
+  - `Duck-10` / `Duck-16`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 10 to 16 together (probably a clan that changed its tag)
+  - `Duck-10` / `Duck-17`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 10 to 17 together (probably a clan that changed its tag)
+  - `Duck-10` / `Duck-18`: 2 players went from 10 to 18 together (probably a clan that changed its tag)
+  - `Duck-10` / `Duck-19`: 2 players went from 10 to 19 together (probably a clan that changed its tag)
+  - `Duck-10` / `Duck-2`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 10 to 2 together (probably a clan that changed its tag)
+  - `Duck-10` / `Duck-20`: 2 players went from 10 to 20 together (probably a clan that changed its tag)
+  - `Duck-10` / `Duck-21`: 2 players went from 10 to 21 together (probably a clan that changed its tag)
+  - `Duck-10` / `Duck-3`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 10 to 3 together (probably a clan that changed its tag)
+  - `Duck-10` / `Duck-4`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 10 to 4 together (probably a clan that changed its tag)
+  - `Duck-10` / `Duck-5`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 10 to 5 together (probably a clan that changed its tag)
+  - `Duck-10` / `Duck-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 10 to 6 together (probably a clan that changed its tag)
+  - `Duck-10` / `Duck-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 10 to 7 together (probably a clan that changed its tag)
+  - `Duck-10` / `Duck-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 10 to 8 together (probably a clan that changed its tag)
+  - `Duck-10` / `Duck-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 10 to 9 together (probably a clan that changed its tag)
+  - `Duck-11` / `Duck-12`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['b329603562c3']; 2 players went from 11 to 12 together (probably a clan that changed its tag)
+  - `Duck-11` / `Duck-13`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 11 to 13 together (probably a clan that changed its tag)
+  - `Duck-11` / `Duck-14`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 11 to 14 together (probably a clan that changed its tag)
+  - `Duck-11` / `Duck-15`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 11 to 15 together (probably a clan that changed its tag)
+  - `Duck-11` / `Duck-16`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 11 to 16 together (probably a clan that changed its tag)
+  - `Duck-11` / `Duck-17`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 11 to 17 together (probably a clan that changed its tag)
+  - `Duck-11` / `Duck-18`: 2 players went from 11 to 18 together (probably a clan that changed its tag)
+  - `Duck-11` / `Duck-19`: 2 players went from 11 to 19 together (probably a clan that changed its tag)
+  - `Duck-11` / `Duck-2`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 11 to 2 together (probably a clan that changed its tag)
+  - `Duck-11` / `Duck-20`: 2 players went from 11 to 20 together (probably a clan that changed its tag)
+  - `Duck-11` / `Duck-21`: 2 players went from 11 to 21 together (probably a clan that changed its tag)
+  - `Duck-11` / `Duck-3`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 11 to 3 together (probably a clan that changed its tag)
+  - `Duck-11` / `Duck-4`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 11 to 4 together (probably a clan that changed its tag)
+  - `Duck-11` / `Duck-5`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 11 to 5 together (probably a clan that changed its tag)
+  - `Duck-11` / `Duck-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 11 to 6 together (probably a clan that changed its tag)
+  - `Duck-11` / `Duck-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 11 to 7 together (probably a clan that changed its tag)
+  - `Duck-11` / `Duck-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 11 to 8 together (probably a clan that changed its tag)
+  - `Duck-11` / `Duck-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 11 to 9 together (probably a clan that changed its tag)
+  - `Duck-12` / `Duck-13`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 12 to 13 together (probably a clan that changed its tag)
+  - `Duck-12` / `Duck-14`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 12 to 14 together (probably a clan that changed its tag)
+  - `Duck-12` / `Duck-15`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 12 to 15 together (probably a clan that changed its tag)
+  - `Duck-12` / `Duck-16`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 12 to 16 together (probably a clan that changed its tag)
+  - `Duck-12` / `Duck-17`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 12 to 17 together (probably a clan that changed its tag)
+  - `Duck-12` / `Duck-18`: 2 players went from 12 to 18 together (probably a clan that changed its tag)
+  - `Duck-12` / `Duck-19`: 2 players went from 12 to 19 together (probably a clan that changed its tag)
+  - `Duck-12` / `Duck-2`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 12 to 2 together (probably a clan that changed its tag)
+  - `Duck-12` / `Duck-20`: 2 players went from 12 to 20 together (probably a clan that changed its tag)
+  - `Duck-12` / `Duck-21`: 2 players went from 12 to 21 together (probably a clan that changed its tag)
+  - `Duck-12` / `Duck-3`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 12 to 3 together (probably a clan that changed its tag)
+  - `Duck-12` / `Duck-4`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 12 to 4 together (probably a clan that changed its tag)
+  - `Duck-12` / `Duck-5`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 12 to 5 together (probably a clan that changed its tag)
+  - `Duck-12` / `Duck-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 12 to 6 together (probably a clan that changed its tag)
+  - `Duck-12` / `Duck-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 12 to 7 together (probably a clan that changed its tag)
+  - `Duck-12` / `Duck-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['b329603562c3']; 2 players went from 12 to 8 together (probably a clan that changed its tag)
+  - `Duck-12` / `Duck-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 12 to 9 together (probably a clan that changed its tag)
+  - `Duck-13` / `Duck-14`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 13 to 14 together (probably a clan that changed its tag)
+  - `Duck-13` / `Duck-15`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 13 to 15 together (probably a clan that changed its tag)
+  - `Duck-13` / `Duck-16`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 13 to 16 together (probably a clan that changed its tag)
+  - `Duck-13` / `Duck-17`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 13 to 17 together (probably a clan that changed its tag)
+  - `Duck-13` / `Duck-18`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 13 to 18 together (probably a clan that changed its tag)
+  - `Duck-13` / `Duck-19`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 13 to 19 together (probably a clan that changed its tag)
+  - `Duck-13` / `Duck-2`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['b329603562c3']; 2 players went from 13 to 2 together (probably a clan that changed its tag)
+  - `Duck-13` / `Duck-20`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 13 to 20 together (probably a clan that changed its tag)
+  - `Duck-13` / `Duck-21`: 2 players went from 13 to 21 together (probably a clan that changed its tag)
+  - `Duck-13` / `Duck-3`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['b329603562c3']; 2 players went from 13 to 3 together (probably a clan that changed its tag)
+  - `Duck-13` / `Duck-4`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['b329603562c3']; 2 players went from 13 to 4 together (probably a clan that changed its tag)
+  - `Duck-13` / `Duck-5`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 13 to 5 together (probably a clan that changed its tag)
+  - `Duck-13` / `Duck-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 13 to 6 together (probably a clan that changed its tag)
+  - `Duck-13` / `Duck-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 13 to 7 together (probably a clan that changed its tag)
+  - `Duck-13` / `Duck-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 13 to 8 together (probably a clan that changed its tag)
+  - `Duck-13` / `Duck-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 13 to 9 together (probably a clan that changed its tag)
+  - `Duck-14` / `Duck-15`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 14 to 15 together (probably a clan that changed its tag)
+  - `Duck-14` / `Duck-16`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 14 to 16 together (probably a clan that changed its tag)
+  - `Duck-14` / `Duck-17`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 14 to 17 together (probably a clan that changed its tag)
+  - `Duck-14` / `Duck-18`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 14 to 18 together (probably a clan that changed its tag)
+  - `Duck-14` / `Duck-19`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 14 to 19 together (probably a clan that changed its tag)
+  - `Duck-14` / `Duck-2`: 2 players went from 14 to 2 together (probably a clan that changed its tag)
+  - `Duck-14` / `Duck-20`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 14 to 20 together (probably a clan that changed its tag)
+  - `Duck-14` / `Duck-21`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 14 to 21 together (probably a clan that changed its tag)
+  - `Duck-14` / `Duck-3`: 2 players went from 14 to 3 together (probably a clan that changed its tag)
+  - `Duck-14` / `Duck-4`: 2 players went from 14 to 4 together (probably a clan that changed its tag)
+  - `Duck-14` / `Duck-5`: 2 players went from 14 to 5 together (probably a clan that changed its tag)
+  - `Duck-14` / `Duck-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 14 to 6 together (probably a clan that changed its tag)
+  - `Duck-14` / `Duck-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 14 to 7 together (probably a clan that changed its tag)
+  - `Duck-14` / `Duck-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 14 to 8 together (probably a clan that changed its tag)
+  - `Duck-14` / `Duck-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 14 to 9 together (probably a clan that changed its tag)
+  - `Duck-15` / `Duck-16`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 15 to 16 together (probably a clan that changed its tag)
+  - `Duck-15` / `Duck-17`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 15 to 17 together (probably a clan that changed its tag)
+  - `Duck-15` / `Duck-18`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 15 to 18 together (probably a clan that changed its tag)
+  - `Duck-15` / `Duck-19`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 15 to 19 together (probably a clan that changed its tag)
+  - `Duck-15` / `Duck-2`: 2 players went from 15 to 2 together (probably a clan that changed its tag)
+  - `Duck-15` / `Duck-20`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 15 to 20 together (probably a clan that changed its tag)
+  - `Duck-15` / `Duck-21`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 15 to 21 together (probably a clan that changed its tag)
+  - `Duck-15` / `Duck-3`: 2 players went from 15 to 3 together (probably a clan that changed its tag)
+  - `Duck-15` / `Duck-4`: 2 players went from 15 to 4 together (probably a clan that changed its tag)
+  - `Duck-15` / `Duck-5`: 2 players went from 15 to 5 together (probably a clan that changed its tag)
+  - `Duck-15` / `Duck-6`: 2 players went from 15 to 6 together (probably a clan that changed its tag)
+  - `Duck-15` / `Duck-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 15 to 7 together (probably a clan that changed its tag)
+  - `Duck-15` / `Duck-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 15 to 8 together (probably a clan that changed its tag)
+  - `Duck-15` / `Duck-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 15 to 9 together (probably a clan that changed its tag)
+  - `Duck-16` / `Duck-17`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 16 to 17 together (probably a clan that changed its tag)
+  - `Duck-16` / `Duck-18`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 16 to 18 together (probably a clan that changed its tag)
+  - `Duck-16` / `Duck-19`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 16 to 19 together (probably a clan that changed its tag)
+  - `Duck-16` / `Duck-2`: 2 players went from 16 to 2 together (probably a clan that changed its tag)
+  - `Duck-16` / `Duck-20`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 16 to 20 together (probably a clan that changed its tag)
+  - `Duck-16` / `Duck-21`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 16 to 21 together (probably a clan that changed its tag)
+  - `Duck-16` / `Duck-3`: 2 players went from 16 to 3 together (probably a clan that changed its tag)
+  - `Duck-16` / `Duck-4`: 2 players went from 16 to 4 together (probably a clan that changed its tag)
+  - `Duck-16` / `Duck-5`: 2 players went from 16 to 5 together (probably a clan that changed its tag)
+  - `Duck-16` / `Duck-6`: 2 players went from 16 to 6 together (probably a clan that changed its tag)
+  - `Duck-16` / `Duck-7`: 2 players went from 16 to 7 together (probably a clan that changed its tag)
+  - `Duck-16` / `Duck-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 16 to 8 together (probably a clan that changed its tag)
+  - `Duck-16` / `Duck-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 16 to 9 together (probably a clan that changed its tag)
+  - `Duck-17` / `Duck-18`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 17 to 18 together (probably a clan that changed its tag)
+  - `Duck-17` / `Duck-19`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 17 to 19 together (probably a clan that changed its tag)
+  - `Duck-17` / `Duck-2`: 2 players went from 17 to 2 together (probably a clan that changed its tag)
+  - `Duck-17` / `Duck-20`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 17 to 20 together (probably a clan that changed its tag)
+  - `Duck-17` / `Duck-21`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 17 to 21 together (probably a clan that changed its tag)
+  - `Duck-17` / `Duck-3`: 2 players went from 17 to 3 together (probably a clan that changed its tag)
+  - `Duck-17` / `Duck-4`: 2 players went from 17 to 4 together (probably a clan that changed its tag)
+  - `Duck-17` / `Duck-5`: 2 players went from 17 to 5 together (probably a clan that changed its tag)
+  - `Duck-17` / `Duck-6`: 2 players went from 17 to 6 together (probably a clan that changed its tag)
+  - `Duck-17` / `Duck-7`: 2 players went from 17 to 7 together (probably a clan that changed its tag)
+  - `Duck-17` / `Duck-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 17 to 8 together (probably a clan that changed its tag)
+  - `Duck-17` / `Duck-9`: 2 players went from 17 to 9 together (probably a clan that changed its tag)
+  - `Duck-18` / `Duck-19`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 18 to 19 together (probably a clan that changed its tag)
+  - `Duck-18` / `Duck-2`: 2 players went from 18 to 2 together (probably a clan that changed its tag)
+  - `Duck-18` / `Duck-20`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 18 to 20 together (probably a clan that changed its tag)
+  - `Duck-18` / `Duck-21`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 18 to 21 together (probably a clan that changed its tag)
+  - `Duck-18` / `Duck-3`: 2 players went from 18 to 3 together (probably a clan that changed its tag)
+  - `Duck-18` / `Duck-4`: 2 players went from 18 to 4 together (probably a clan that changed its tag)
+  - `Duck-18` / `Duck-5`: 2 players went from 18 to 5 together (probably a clan that changed its tag)
+  - `Duck-18` / `Duck-6`: 2 players went from 18 to 6 together (probably a clan that changed its tag)
+  - `Duck-18` / `Duck-7`: 2 players went from 18 to 7 together (probably a clan that changed its tag)
+  - `Duck-18` / `Duck-8`: 2 players went from 18 to 8 together (probably a clan that changed its tag)
+  - `Duck-18` / `Duck-9`: 2 players went from 18 to 9 together (probably a clan that changed its tag)
+  - `Duck-19` / `Duck-2`: 2 players went from 19 to 2 together (probably a clan that changed its tag)
+  - `Duck-19` / `Duck-20`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 19 to 20 together (probably a clan that changed its tag)
+  - `Duck-19` / `Duck-21`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 19 to 21 together (probably a clan that changed its tag)
+  - `Duck-19` / `Duck-3`: 2 players went from 19 to 3 together (probably a clan that changed its tag)
+  - `Duck-19` / `Duck-4`: 2 players went from 19 to 4 together (probably a clan that changed its tag)
+  - `Duck-19` / `Duck-5`: 2 players went from 19 to 5 together (probably a clan that changed its tag)
+  - `Duck-19` / `Duck-6`: 2 players went from 19 to 6 together (probably a clan that changed its tag)
+  - `Duck-19` / `Duck-7`: 2 players went from 19 to 7 together (probably a clan that changed its tag)
+  - `Duck-19` / `Duck-8`: 2 players went from 19 to 8 together (probably a clan that changed its tag)
+  - `Duck-19` / `Duck-9`: 2 players went from 19 to 9 together (probably a clan that changed its tag)
+  - `Duck-2` / `Duck-20`: 2 players went from 2 to 20 together (probably a clan that changed its tag)
+  - `Duck-2` / `Duck-21`: 2 players went from 2 to 21 together (probably a clan that changed its tag)
+  - `Duck-2` / `Duck-3`: one left within a minute or so of the other joining, maybe a reconnect under a new name (4 demos) ['165d6797398c', '84cf3ac475d7', 'b329603562c3']; 2 players went from 2 to 3 together (probably a clan that changed its tag)
+  - `Duck-2` / `Duck-4`: one left within a minute or so of the other joining, maybe a reconnect under a new name (4 demos) ['165d6797398c', '84cf3ac475d7', 'b329603562c3']; 2 players went from 2 to 4 together (probably a clan that changed its tag)
+  - `Duck-2` / `Duck-5`: one left within a minute or so of the other joining, maybe a reconnect under a new name (4 demos) ['165d6797398c', '84cf3ac475d7', 'b329603562c3']; 2 players went from 2 to 5 together (probably a clan that changed its tag)
+  - `Duck-2` / `Duck-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 2 to 6 together (probably a clan that changed its tag)
+  - `Duck-2` / `Duck-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 2 to 7 together (probably a clan that changed its tag)
+  - `Duck-2` / `Duck-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 2 to 8 together (probably a clan that changed its tag)
+  - `Duck-2` / `Duck-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 2 to 9 together (probably a clan that changed its tag)
+  - `Duck-20` / `Duck-21`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['84cf3ac475d7']; 2 players went from 20 to 21 together (probably a clan that changed its tag)
+  - `Duck-20` / `Duck-3`: 2 players went from 20 to 3 together (probably a clan that changed its tag)
+  - `Duck-20` / `Duck-4`: 2 players went from 20 to 4 together (probably a clan that changed its tag)
+  - `Duck-20` / `Duck-5`: 2 players went from 20 to 5 together (probably a clan that changed its tag)
+  - `Duck-20` / `Duck-6`: 2 players went from 20 to 6 together (probably a clan that changed its tag)
+  - `Duck-20` / `Duck-7`: 2 players went from 20 to 7 together (probably a clan that changed its tag)
+  - `Duck-20` / `Duck-8`: 2 players went from 20 to 8 together (probably a clan that changed its tag)
+  - `Duck-20` / `Duck-9`: 2 players went from 20 to 9 together (probably a clan that changed its tag)
+  - `Duck-21` / `Duck-3`: 2 players went from 21 to 3 together (probably a clan that changed its tag)
+  - `Duck-21` / `Duck-4`: 2 players went from 21 to 4 together (probably a clan that changed its tag)
+  - `Duck-21` / `Duck-5`: 2 players went from 21 to 5 together (probably a clan that changed its tag)
+  - `Duck-21` / `Duck-6`: 2 players went from 21 to 6 together (probably a clan that changed its tag)
+  - `Duck-21` / `Duck-7`: 2 players went from 21 to 7 together (probably a clan that changed its tag)
+  - `Duck-21` / `Duck-8`: 2 players went from 21 to 8 together (probably a clan that changed its tag)
+  - `Duck-21` / `Duck-9`: 2 players went from 21 to 9 together (probably a clan that changed its tag)
+  - `Duck-3` / `Duck-4`: one left within a minute or so of the other joining, maybe a reconnect under a new name (4 demos) ['165d6797398c', '84cf3ac475d7', 'b329603562c3']; 2 players went from 3 to 4 together (probably a clan that changed its tag)
+  - `Duck-3` / `Duck-5`: one left within a minute or so of the other joining, maybe a reconnect under a new name (4 demos) ['165d6797398c', '84cf3ac475d7', 'b329603562c3']; 2 players went from 3 to 5 together (probably a clan that changed its tag)
+  - `Duck-3` / `Duck-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 3 to 6 together (probably a clan that changed its tag)
+  - `Duck-3` / `Duck-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 3 to 7 together (probably a clan that changed its tag)
+  - `Duck-3` / `Duck-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 3 to 8 together (probably a clan that changed its tag)
+  - `Duck-3` / `Duck-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 3 to 9 together (probably a clan that changed its tag)
+  - `Duck-4` / `Duck-5`: one left within a minute or so of the other joining, maybe a reconnect under a new name (4 demos) ['165d6797398c', '84cf3ac475d7', 'b329603562c3']; 3 players went from 4 to 5 together (probably a clan that changed its tag)
+  - `Duck-4` / `Duck-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 4 to 6 together (probably a clan that changed its tag)
+  - `Duck-4` / `Duck-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 4 to 7 together (probably a clan that changed its tag)
+  - `Duck-4` / `Duck-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 4 to 8 together (probably a clan that changed its tag)
+  - `Duck-4` / `Duck-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 4 to 9 together (probably a clan that changed its tag)
+  - `Duck-5` / `Duck-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 5 to 6 together (probably a clan that changed its tag)
+  - `Duck-5` / `Duck-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 5 to 7 together (probably a clan that changed its tag)
+  - `Duck-5` / `Duck-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 5 to 8 together (probably a clan that changed its tag)
+  - `Duck-5` / `Duck-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 5 to 9 together (probably a clan that changed its tag)
+  - `Duck-6` / `Duck-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 6 to 7 together (probably a clan that changed its tag)
+  - `Duck-6` / `Duck-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 6 to 8 together (probably a clan that changed its tag)
+  - `Duck-6` / `Duck-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 6 to 9 together (probably a clan that changed its tag)
+  - `Duck-7` / `Duck-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 7 to 8 together (probably a clan that changed its tag)
+  - `Duck-7` / `Duck-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 3 players went from 7 to 9 together (probably a clan that changed its tag)
+  - `Duck-8` / `Duck-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (2 demos) ['84cf3ac475d7', 'b329603562c3']; 2 players went from 8 to 9 together (probably a clan that changed its tag)
+
 ## `maverick`: likely same (0 same, 0 different, of 21 pairs)
 - `TF_Maverick`: 26 demos, 528 min, tags ['tf_']
 - `TF_maverick`: 7 demos, 484 min, tags ['tf_']
@@ -5067,7 +4219,7 @@ Same person, though on a server together: fine for a second client.
 - `|5150|$hitHeaD`: 32 demos, 908 min, tags ['5150|$']
   - `{DPG}$hitHeaD` / `|5150|$hitHeaD`: 2 players went from 5150|$ to dpg together (probably a clan that changed its tag)
 
-## `tnine`: likely same (0 same, 0 different, of 45 pairs)
+## `ninet`: likely same (0 same, 0 different, of 45 pairs)
 - `(i-NiNe-t-NiNe)`: 2 demos, 38 min, tags ['i', 'nine']
 - `*a.NiNe-t-NiNe*`: 1 demos, 19 min, tags ['a.', 'nine']
 - `-W- NiNe-t-NiNe`: 16 demos, 356 min, tags ['nine', 'w']
@@ -5547,6 +4699,357 @@ Same person, though on a server together: fine for a second client.
 - `Teflonatron.1`: 3 demos, 98 min, tags -
 - `z2.Teflonatron`: 14 demos, 259 min, tags ['z2.']
   - `/7/ Teflonatron` / `z2.Teflonatron`: 3 players went from /7/ to z2. together (probably a clan that changed its tag)
+
+## `blazore`: likely same (0 same, 0 different, of 378 pairs) (answered)
+- `-U-blazore`: 2 demos, 47 min, tags ['u']
+- `Blazore-0`: 1 demos, 0 min, tags ['0']
+- `Blazore-1`: 1 demos, 0 min, tags ['1']
+- `Blazore-10`: 1 demos, 0 min, tags ['10']
+- `Blazore-11`: 1 demos, 0 min, tags ['11']
+- `Blazore-12`: 1 demos, 0 min, tags ['12']
+- `Blazore-13`: 1 demos, 0 min, tags ['13']
+- `Blazore-14`: 1 demos, 0 min, tags ['14']
+- `Blazore-15`: 1 demos, 0 min, tags ['15']
+- `Blazore-16`: 1 demos, 0 min, tags ['16']
+- `Blazore-17`: 1 demos, 0 min, tags ['17']
+- `Blazore-18`: 1 demos, 0 min, tags ['18']
+- `Blazore-19`: 1 demos, 0 min, tags ['19']
+- `Blazore-2`: 1 demos, 0 min, tags ['2']
+- `Blazore-20`: 1 demos, 0 min, tags ['20']
+- `Blazore-21`: 1 demos, 0 min, tags ['21']
+- `Blazore-22`: 1 demos, 0 min, tags ['22']
+- `Blazore-23`: 1 demos, 0 min, tags ['23']
+- `Blazore-24`: 1 demos, 0 min, tags ['24']
+- `Blazore-25`: 1 demos, 0 min, tags ['25']
+- `Blazore-26`: 1 demos, 0 min, tags ['26']
+- `Blazore-3`: 1 demos, 0 min, tags ['3']
+- `Blazore-4`: 1 demos, 0 min, tags ['4']
+- `Blazore-5`: 1 demos, 0 min, tags ['5']
+- `Blazore-6`: 1 demos, 0 min, tags ['6']
+- `Blazore-7`: 1 demos, 0 min, tags ['7']
+- `Blazore-8`: 1 demos, 0 min, tags ['8']
+- `Blazore-9`: 1 demos, 0 min, tags ['9']
+  - `Blazore-0` / `Blazore-1`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 0 to 1 together (probably a clan that changed its tag)
+  - `Blazore-0` / `Blazore-10`: 2 players went from 0 to 10 together (probably a clan that changed its tag)
+  - `Blazore-0` / `Blazore-11`: 2 players went from 0 to 11 together (probably a clan that changed its tag)
+  - `Blazore-0` / `Blazore-12`: 2 players went from 0 to 12 together (probably a clan that changed its tag)
+  - `Blazore-0` / `Blazore-13`: 2 players went from 0 to 13 together (probably a clan that changed its tag)
+  - `Blazore-0` / `Blazore-14`: 2 players went from 0 to 14 together (probably a clan that changed its tag)
+  - `Blazore-0` / `Blazore-15`: 2 players went from 0 to 15 together (probably a clan that changed its tag)
+  - `Blazore-0` / `Blazore-16`: 2 players went from 0 to 16 together (probably a clan that changed its tag)
+  - `Blazore-0` / `Blazore-17`: 2 players went from 0 to 17 together (probably a clan that changed its tag)
+  - `Blazore-0` / `Blazore-18`: 2 players went from 0 to 18 together (probably a clan that changed its tag)
+  - `Blazore-0` / `Blazore-19`: 2 players went from 0 to 19 together (probably a clan that changed its tag)
+  - `Blazore-0` / `Blazore-2`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 0 to 2 together (probably a clan that changed its tag)
+  - `Blazore-0` / `Blazore-20`: 2 players went from 0 to 20 together (probably a clan that changed its tag)
+  - `Blazore-0` / `Blazore-21`: 2 players went from 0 to 21 together (probably a clan that changed its tag)
+  - `Blazore-0` / `Blazore-3`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 0 to 3 together (probably a clan that changed its tag)
+  - `Blazore-0` / `Blazore-4`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 0 to 4 together (probably a clan that changed its tag)
+  - `Blazore-0` / `Blazore-5`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 0 to 5 together (probably a clan that changed its tag)
+  - `Blazore-0` / `Blazore-6`: 2 players went from 0 to 6 together (probably a clan that changed its tag)
+  - `Blazore-0` / `Blazore-7`: 2 players went from 0 to 7 together (probably a clan that changed its tag)
+  - `Blazore-0` / `Blazore-8`: 2 players went from 0 to 8 together (probably a clan that changed its tag)
+  - `Blazore-0` / `Blazore-9`: 2 players went from 0 to 9 together (probably a clan that changed its tag)
+  - `Blazore-1` / `Blazore-10`: 2 players went from 1 to 10 together (probably a clan that changed its tag)
+  - `Blazore-1` / `Blazore-11`: 2 players went from 1 to 11 together (probably a clan that changed its tag)
+  - `Blazore-1` / `Blazore-12`: 2 players went from 1 to 12 together (probably a clan that changed its tag)
+  - `Blazore-1` / `Blazore-13`: 2 players went from 1 to 13 together (probably a clan that changed its tag)
+  - `Blazore-1` / `Blazore-14`: 2 players went from 1 to 14 together (probably a clan that changed its tag)
+  - `Blazore-1` / `Blazore-15`: 2 players went from 1 to 15 together (probably a clan that changed its tag)
+  - `Blazore-1` / `Blazore-16`: 2 players went from 1 to 16 together (probably a clan that changed its tag)
+  - `Blazore-1` / `Blazore-17`: 2 players went from 1 to 17 together (probably a clan that changed its tag)
+  - `Blazore-1` / `Blazore-18`: 2 players went from 1 to 18 together (probably a clan that changed its tag)
+  - `Blazore-1` / `Blazore-19`: 2 players went from 1 to 19 together (probably a clan that changed its tag)
+  - `Blazore-1` / `Blazore-2`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 1 to 2 together (probably a clan that changed its tag)
+  - `Blazore-1` / `Blazore-20`: 2 players went from 1 to 20 together (probably a clan that changed its tag)
+  - `Blazore-1` / `Blazore-21`: 2 players went from 1 to 21 together (probably a clan that changed its tag)
+  - `Blazore-1` / `Blazore-3`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 1 to 3 together (probably a clan that changed its tag)
+  - `Blazore-1` / `Blazore-4`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 1 to 4 together (probably a clan that changed its tag)
+  - `Blazore-1` / `Blazore-5`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 1 to 5 together (probably a clan that changed its tag)
+  - `Blazore-1` / `Blazore-6`: 2 players went from 1 to 6 together (probably a clan that changed its tag)
+  - `Blazore-1` / `Blazore-7`: 2 players went from 1 to 7 together (probably a clan that changed its tag)
+  - `Blazore-1` / `Blazore-8`: 2 players went from 1 to 8 together (probably a clan that changed its tag)
+  - `Blazore-1` / `Blazore-9`: 2 players went from 1 to 9 together (probably a clan that changed its tag)
+  - `Blazore-10` / `Blazore-11`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 10 to 11 together (probably a clan that changed its tag)
+  - `Blazore-10` / `Blazore-12`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 10 to 12 together (probably a clan that changed its tag)
+  - `Blazore-10` / `Blazore-13`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 10 to 13 together (probably a clan that changed its tag)
+  - `Blazore-10` / `Blazore-14`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 10 to 14 together (probably a clan that changed its tag)
+  - `Blazore-10` / `Blazore-15`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 10 to 15 together (probably a clan that changed its tag)
+  - `Blazore-10` / `Blazore-16`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 10 to 16 together (probably a clan that changed its tag)
+  - `Blazore-10` / `Blazore-17`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 10 to 17 together (probably a clan that changed its tag)
+  - `Blazore-10` / `Blazore-18`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 10 to 18 together (probably a clan that changed its tag)
+  - `Blazore-10` / `Blazore-19`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 10 to 19 together (probably a clan that changed its tag)
+  - `Blazore-10` / `Blazore-2`: 2 players went from 10 to 2 together (probably a clan that changed its tag)
+  - `Blazore-10` / `Blazore-20`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 10 to 20 together (probably a clan that changed its tag)
+  - `Blazore-10` / `Blazore-21`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 10 to 21 together (probably a clan that changed its tag)
+  - `Blazore-10` / `Blazore-22`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-10` / `Blazore-23`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-10` / `Blazore-24`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-10` / `Blazore-25`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-10` / `Blazore-26`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-10` / `Blazore-3`: 2 players went from 10 to 3 together (probably a clan that changed its tag)
+  - `Blazore-10` / `Blazore-4`: 2 players went from 10 to 4 together (probably a clan that changed its tag)
+  - `Blazore-10` / `Blazore-5`: 2 players went from 10 to 5 together (probably a clan that changed its tag)
+  - `Blazore-10` / `Blazore-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 10 to 6 together (probably a clan that changed its tag)
+  - `Blazore-10` / `Blazore-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 10 to 7 together (probably a clan that changed its tag)
+  - `Blazore-10` / `Blazore-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 10 to 8 together (probably a clan that changed its tag)
+  - `Blazore-10` / `Blazore-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 10 to 9 together (probably a clan that changed its tag)
+  - `Blazore-11` / `Blazore-12`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 11 to 12 together (probably a clan that changed its tag)
+  - `Blazore-11` / `Blazore-13`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 11 to 13 together (probably a clan that changed its tag)
+  - `Blazore-11` / `Blazore-14`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 11 to 14 together (probably a clan that changed its tag)
+  - `Blazore-11` / `Blazore-15`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 11 to 15 together (probably a clan that changed its tag)
+  - `Blazore-11` / `Blazore-16`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 11 to 16 together (probably a clan that changed its tag)
+  - `Blazore-11` / `Blazore-17`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 11 to 17 together (probably a clan that changed its tag)
+  - `Blazore-11` / `Blazore-18`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 11 to 18 together (probably a clan that changed its tag)
+  - `Blazore-11` / `Blazore-19`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 11 to 19 together (probably a clan that changed its tag)
+  - `Blazore-11` / `Blazore-2`: 2 players went from 11 to 2 together (probably a clan that changed its tag)
+  - `Blazore-11` / `Blazore-20`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 11 to 20 together (probably a clan that changed its tag)
+  - `Blazore-11` / `Blazore-21`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 11 to 21 together (probably a clan that changed its tag)
+  - `Blazore-11` / `Blazore-22`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-11` / `Blazore-23`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-11` / `Blazore-24`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-11` / `Blazore-25`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-11` / `Blazore-26`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-11` / `Blazore-3`: 2 players went from 11 to 3 together (probably a clan that changed its tag)
+  - `Blazore-11` / `Blazore-4`: 2 players went from 11 to 4 together (probably a clan that changed its tag)
+  - `Blazore-11` / `Blazore-5`: 2 players went from 11 to 5 together (probably a clan that changed its tag)
+  - `Blazore-11` / `Blazore-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 11 to 6 together (probably a clan that changed its tag)
+  - `Blazore-11` / `Blazore-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 11 to 7 together (probably a clan that changed its tag)
+  - `Blazore-11` / `Blazore-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 11 to 8 together (probably a clan that changed its tag)
+  - `Blazore-11` / `Blazore-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 11 to 9 together (probably a clan that changed its tag)
+  - `Blazore-12` / `Blazore-13`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 12 to 13 together (probably a clan that changed its tag)
+  - `Blazore-12` / `Blazore-14`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 12 to 14 together (probably a clan that changed its tag)
+  - `Blazore-12` / `Blazore-15`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 12 to 15 together (probably a clan that changed its tag)
+  - `Blazore-12` / `Blazore-16`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 12 to 16 together (probably a clan that changed its tag)
+  - `Blazore-12` / `Blazore-17`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 12 to 17 together (probably a clan that changed its tag)
+  - `Blazore-12` / `Blazore-18`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 12 to 18 together (probably a clan that changed its tag)
+  - `Blazore-12` / `Blazore-19`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 12 to 19 together (probably a clan that changed its tag)
+  - `Blazore-12` / `Blazore-2`: 2 players went from 12 to 2 together (probably a clan that changed its tag)
+  - `Blazore-12` / `Blazore-20`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 12 to 20 together (probably a clan that changed its tag)
+  - `Blazore-12` / `Blazore-21`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 12 to 21 together (probably a clan that changed its tag)
+  - `Blazore-12` / `Blazore-22`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-12` / `Blazore-23`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-12` / `Blazore-24`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-12` / `Blazore-25`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-12` / `Blazore-26`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-12` / `Blazore-3`: 2 players went from 12 to 3 together (probably a clan that changed its tag)
+  - `Blazore-12` / `Blazore-4`: 2 players went from 12 to 4 together (probably a clan that changed its tag)
+  - `Blazore-12` / `Blazore-5`: 2 players went from 12 to 5 together (probably a clan that changed its tag)
+  - `Blazore-12` / `Blazore-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 12 to 6 together (probably a clan that changed its tag)
+  - `Blazore-12` / `Blazore-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 12 to 7 together (probably a clan that changed its tag)
+  - `Blazore-12` / `Blazore-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 12 to 8 together (probably a clan that changed its tag)
+  - `Blazore-12` / `Blazore-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 12 to 9 together (probably a clan that changed its tag)
+  - `Blazore-13` / `Blazore-14`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 13 to 14 together (probably a clan that changed its tag)
+  - `Blazore-13` / `Blazore-15`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 13 to 15 together (probably a clan that changed its tag)
+  - `Blazore-13` / `Blazore-16`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 13 to 16 together (probably a clan that changed its tag)
+  - `Blazore-13` / `Blazore-17`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 13 to 17 together (probably a clan that changed its tag)
+  - `Blazore-13` / `Blazore-18`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 13 to 18 together (probably a clan that changed its tag)
+  - `Blazore-13` / `Blazore-19`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 13 to 19 together (probably a clan that changed its tag)
+  - `Blazore-13` / `Blazore-2`: 2 players went from 13 to 2 together (probably a clan that changed its tag)
+  - `Blazore-13` / `Blazore-20`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 13 to 20 together (probably a clan that changed its tag)
+  - `Blazore-13` / `Blazore-21`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 13 to 21 together (probably a clan that changed its tag)
+  - `Blazore-13` / `Blazore-22`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-13` / `Blazore-23`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-13` / `Blazore-24`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-13` / `Blazore-25`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-13` / `Blazore-26`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-13` / `Blazore-3`: 2 players went from 13 to 3 together (probably a clan that changed its tag)
+  - `Blazore-13` / `Blazore-4`: 2 players went from 13 to 4 together (probably a clan that changed its tag)
+  - `Blazore-13` / `Blazore-5`: 2 players went from 13 to 5 together (probably a clan that changed its tag)
+  - `Blazore-13` / `Blazore-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 13 to 6 together (probably a clan that changed its tag)
+  - `Blazore-13` / `Blazore-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 13 to 7 together (probably a clan that changed its tag)
+  - `Blazore-13` / `Blazore-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 13 to 8 together (probably a clan that changed its tag)
+  - `Blazore-13` / `Blazore-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 13 to 9 together (probably a clan that changed its tag)
+  - `Blazore-14` / `Blazore-15`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 14 to 15 together (probably a clan that changed its tag)
+  - `Blazore-14` / `Blazore-16`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 14 to 16 together (probably a clan that changed its tag)
+  - `Blazore-14` / `Blazore-17`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 14 to 17 together (probably a clan that changed its tag)
+  - `Blazore-14` / `Blazore-18`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 14 to 18 together (probably a clan that changed its tag)
+  - `Blazore-14` / `Blazore-19`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 14 to 19 together (probably a clan that changed its tag)
+  - `Blazore-14` / `Blazore-2`: 2 players went from 14 to 2 together (probably a clan that changed its tag)
+  - `Blazore-14` / `Blazore-20`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 14 to 20 together (probably a clan that changed its tag)
+  - `Blazore-14` / `Blazore-21`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 14 to 21 together (probably a clan that changed its tag)
+  - `Blazore-14` / `Blazore-22`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-14` / `Blazore-23`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-14` / `Blazore-24`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-14` / `Blazore-25`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-14` / `Blazore-26`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-14` / `Blazore-3`: 2 players went from 14 to 3 together (probably a clan that changed its tag)
+  - `Blazore-14` / `Blazore-4`: 2 players went from 14 to 4 together (probably a clan that changed its tag)
+  - `Blazore-14` / `Blazore-5`: 2 players went from 14 to 5 together (probably a clan that changed its tag)
+  - `Blazore-14` / `Blazore-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 14 to 6 together (probably a clan that changed its tag)
+  - `Blazore-14` / `Blazore-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 14 to 7 together (probably a clan that changed its tag)
+  - `Blazore-14` / `Blazore-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 14 to 8 together (probably a clan that changed its tag)
+  - `Blazore-14` / `Blazore-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 14 to 9 together (probably a clan that changed its tag)
+  - `Blazore-15` / `Blazore-16`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 15 to 16 together (probably a clan that changed its tag)
+  - `Blazore-15` / `Blazore-17`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 15 to 17 together (probably a clan that changed its tag)
+  - `Blazore-15` / `Blazore-18`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 15 to 18 together (probably a clan that changed its tag)
+  - `Blazore-15` / `Blazore-19`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 15 to 19 together (probably a clan that changed its tag)
+  - `Blazore-15` / `Blazore-2`: 2 players went from 15 to 2 together (probably a clan that changed its tag)
+  - `Blazore-15` / `Blazore-20`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 15 to 20 together (probably a clan that changed its tag)
+  - `Blazore-15` / `Blazore-21`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 15 to 21 together (probably a clan that changed its tag)
+  - `Blazore-15` / `Blazore-22`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-15` / `Blazore-23`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-15` / `Blazore-24`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-15` / `Blazore-25`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-15` / `Blazore-26`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-15` / `Blazore-3`: 2 players went from 15 to 3 together (probably a clan that changed its tag)
+  - `Blazore-15` / `Blazore-4`: 2 players went from 15 to 4 together (probably a clan that changed its tag)
+  - `Blazore-15` / `Blazore-5`: 2 players went from 15 to 5 together (probably a clan that changed its tag)
+  - `Blazore-15` / `Blazore-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 15 to 6 together (probably a clan that changed its tag)
+  - `Blazore-15` / `Blazore-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 15 to 7 together (probably a clan that changed its tag)
+  - `Blazore-15` / `Blazore-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 15 to 8 together (probably a clan that changed its tag)
+  - `Blazore-15` / `Blazore-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 15 to 9 together (probably a clan that changed its tag)
+  - `Blazore-16` / `Blazore-17`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 16 to 17 together (probably a clan that changed its tag)
+  - `Blazore-16` / `Blazore-18`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 16 to 18 together (probably a clan that changed its tag)
+  - `Blazore-16` / `Blazore-19`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 16 to 19 together (probably a clan that changed its tag)
+  - `Blazore-16` / `Blazore-2`: 2 players went from 16 to 2 together (probably a clan that changed its tag)
+  - `Blazore-16` / `Blazore-20`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 16 to 20 together (probably a clan that changed its tag)
+  - `Blazore-16` / `Blazore-21`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 16 to 21 together (probably a clan that changed its tag)
+  - `Blazore-16` / `Blazore-22`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-16` / `Blazore-23`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-16` / `Blazore-24`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-16` / `Blazore-25`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-16` / `Blazore-26`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-16` / `Blazore-3`: 2 players went from 16 to 3 together (probably a clan that changed its tag)
+  - `Blazore-16` / `Blazore-4`: 2 players went from 16 to 4 together (probably a clan that changed its tag)
+  - `Blazore-16` / `Blazore-5`: 2 players went from 16 to 5 together (probably a clan that changed its tag)
+  - `Blazore-16` / `Blazore-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 16 to 6 together (probably a clan that changed its tag)
+  - `Blazore-16` / `Blazore-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 16 to 7 together (probably a clan that changed its tag)
+  - `Blazore-16` / `Blazore-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 16 to 8 together (probably a clan that changed its tag)
+  - `Blazore-16` / `Blazore-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 16 to 9 together (probably a clan that changed its tag)
+  - `Blazore-17` / `Blazore-18`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 17 to 18 together (probably a clan that changed its tag)
+  - `Blazore-17` / `Blazore-19`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 17 to 19 together (probably a clan that changed its tag)
+  - `Blazore-17` / `Blazore-2`: 2 players went from 17 to 2 together (probably a clan that changed its tag)
+  - `Blazore-17` / `Blazore-20`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 17 to 20 together (probably a clan that changed its tag)
+  - `Blazore-17` / `Blazore-21`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 17 to 21 together (probably a clan that changed its tag)
+  - `Blazore-17` / `Blazore-22`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-17` / `Blazore-23`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-17` / `Blazore-24`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-17` / `Blazore-25`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-17` / `Blazore-26`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-17` / `Blazore-3`: 2 players went from 17 to 3 together (probably a clan that changed its tag)
+  - `Blazore-17` / `Blazore-4`: 2 players went from 17 to 4 together (probably a clan that changed its tag)
+  - `Blazore-17` / `Blazore-5`: 2 players went from 17 to 5 together (probably a clan that changed its tag)
+  - `Blazore-17` / `Blazore-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 17 to 6 together (probably a clan that changed its tag)
+  - `Blazore-17` / `Blazore-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 17 to 7 together (probably a clan that changed its tag)
+  - `Blazore-17` / `Blazore-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 17 to 8 together (probably a clan that changed its tag)
+  - `Blazore-17` / `Blazore-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 17 to 9 together (probably a clan that changed its tag)
+  - `Blazore-18` / `Blazore-19`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 18 to 19 together (probably a clan that changed its tag)
+  - `Blazore-18` / `Blazore-2`: 2 players went from 18 to 2 together (probably a clan that changed its tag)
+  - `Blazore-18` / `Blazore-20`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 18 to 20 together (probably a clan that changed its tag)
+  - `Blazore-18` / `Blazore-21`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 18 to 21 together (probably a clan that changed its tag)
+  - `Blazore-18` / `Blazore-22`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-18` / `Blazore-23`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-18` / `Blazore-24`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-18` / `Blazore-25`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-18` / `Blazore-26`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-18` / `Blazore-3`: 2 players went from 18 to 3 together (probably a clan that changed its tag)
+  - `Blazore-18` / `Blazore-4`: 2 players went from 18 to 4 together (probably a clan that changed its tag)
+  - `Blazore-18` / `Blazore-5`: 2 players went from 18 to 5 together (probably a clan that changed its tag)
+  - `Blazore-18` / `Blazore-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 18 to 6 together (probably a clan that changed its tag)
+  - `Blazore-18` / `Blazore-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 18 to 7 together (probably a clan that changed its tag)
+  - `Blazore-18` / `Blazore-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 18 to 8 together (probably a clan that changed its tag)
+  - `Blazore-18` / `Blazore-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 18 to 9 together (probably a clan that changed its tag)
+  - `Blazore-19` / `Blazore-2`: 2 players went from 19 to 2 together (probably a clan that changed its tag)
+  - `Blazore-19` / `Blazore-20`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 19 to 20 together (probably a clan that changed its tag)
+  - `Blazore-19` / `Blazore-21`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 19 to 21 together (probably a clan that changed its tag)
+  - `Blazore-19` / `Blazore-22`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-19` / `Blazore-23`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-19` / `Blazore-24`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-19` / `Blazore-25`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-19` / `Blazore-26`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-19` / `Blazore-3`: 2 players went from 19 to 3 together (probably a clan that changed its tag)
+  - `Blazore-19` / `Blazore-4`: 2 players went from 19 to 4 together (probably a clan that changed its tag)
+  - `Blazore-19` / `Blazore-5`: 2 players went from 19 to 5 together (probably a clan that changed its tag)
+  - `Blazore-19` / `Blazore-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 19 to 6 together (probably a clan that changed its tag)
+  - `Blazore-19` / `Blazore-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 19 to 7 together (probably a clan that changed its tag)
+  - `Blazore-19` / `Blazore-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 19 to 8 together (probably a clan that changed its tag)
+  - `Blazore-19` / `Blazore-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 19 to 9 together (probably a clan that changed its tag)
+  - `Blazore-2` / `Blazore-20`: 2 players went from 2 to 20 together (probably a clan that changed its tag)
+  - `Blazore-2` / `Blazore-21`: 2 players went from 2 to 21 together (probably a clan that changed its tag)
+  - `Blazore-2` / `Blazore-3`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 2 to 3 together (probably a clan that changed its tag)
+  - `Blazore-2` / `Blazore-4`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 2 to 4 together (probably a clan that changed its tag)
+  - `Blazore-2` / `Blazore-5`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 2 to 5 together (probably a clan that changed its tag)
+  - `Blazore-2` / `Blazore-6`: 2 players went from 2 to 6 together (probably a clan that changed its tag)
+  - `Blazore-2` / `Blazore-7`: 2 players went from 2 to 7 together (probably a clan that changed its tag)
+  - `Blazore-2` / `Blazore-8`: 2 players went from 2 to 8 together (probably a clan that changed its tag)
+  - `Blazore-2` / `Blazore-9`: 2 players went from 2 to 9 together (probably a clan that changed its tag)
+  - `Blazore-20` / `Blazore-21`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 20 to 21 together (probably a clan that changed its tag)
+  - `Blazore-20` / `Blazore-22`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-20` / `Blazore-23`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-20` / `Blazore-24`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-20` / `Blazore-25`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-20` / `Blazore-26`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-20` / `Blazore-3`: 2 players went from 20 to 3 together (probably a clan that changed its tag)
+  - `Blazore-20` / `Blazore-4`: 2 players went from 20 to 4 together (probably a clan that changed its tag)
+  - `Blazore-20` / `Blazore-5`: 2 players went from 20 to 5 together (probably a clan that changed its tag)
+  - `Blazore-20` / `Blazore-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 20 to 6 together (probably a clan that changed its tag)
+  - `Blazore-20` / `Blazore-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 20 to 7 together (probably a clan that changed its tag)
+  - `Blazore-20` / `Blazore-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 20 to 8 together (probably a clan that changed its tag)
+  - `Blazore-20` / `Blazore-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 20 to 9 together (probably a clan that changed its tag)
+  - `Blazore-21` / `Blazore-22`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-21` / `Blazore-23`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-21` / `Blazore-24`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-21` / `Blazore-25`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-21` / `Blazore-26`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-21` / `Blazore-3`: 2 players went from 21 to 3 together (probably a clan that changed its tag)
+  - `Blazore-21` / `Blazore-4`: 2 players went from 21 to 4 together (probably a clan that changed its tag)
+  - `Blazore-21` / `Blazore-5`: 2 players went from 21 to 5 together (probably a clan that changed its tag)
+  - `Blazore-21` / `Blazore-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 21 to 6 together (probably a clan that changed its tag)
+  - `Blazore-21` / `Blazore-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 21 to 7 together (probably a clan that changed its tag)
+  - `Blazore-21` / `Blazore-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 21 to 8 together (probably a clan that changed its tag)
+  - `Blazore-21` / `Blazore-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 21 to 9 together (probably a clan that changed its tag)
+  - `Blazore-22` / `Blazore-23`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-22` / `Blazore-24`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-22` / `Blazore-25`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-22` / `Blazore-26`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-22` / `Blazore-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-22` / `Blazore-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-22` / `Blazore-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-22` / `Blazore-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-23` / `Blazore-24`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-23` / `Blazore-25`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-23` / `Blazore-26`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-23` / `Blazore-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-23` / `Blazore-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-23` / `Blazore-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-23` / `Blazore-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-24` / `Blazore-25`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-24` / `Blazore-26`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-24` / `Blazore-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-24` / `Blazore-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-24` / `Blazore-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-24` / `Blazore-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-25` / `Blazore-26`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-25` / `Blazore-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-25` / `Blazore-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-25` / `Blazore-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-25` / `Blazore-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-26` / `Blazore-6`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-26` / `Blazore-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-26` / `Blazore-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-26` / `Blazore-9`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']
+  - `Blazore-3` / `Blazore-4`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 3 to 4 together (probably a clan that changed its tag)
+  - `Blazore-3` / `Blazore-5`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 3 to 5 together (probably a clan that changed its tag)
+  - `Blazore-3` / `Blazore-6`: 2 players went from 3 to 6 together (probably a clan that changed its tag)
+  - `Blazore-3` / `Blazore-7`: 2 players went from 3 to 7 together (probably a clan that changed its tag)
+  - `Blazore-3` / `Blazore-8`: 2 players went from 3 to 8 together (probably a clan that changed its tag)
+  - `Blazore-3` / `Blazore-9`: 2 players went from 3 to 9 together (probably a clan that changed its tag)
+  - `Blazore-4` / `Blazore-5`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 3 players went from 4 to 5 together (probably a clan that changed its tag)
+  - `Blazore-4` / `Blazore-6`: 2 players went from 4 to 6 together (probably a clan that changed its tag)
+  - `Blazore-4` / `Blazore-7`: 2 players went from 4 to 7 together (probably a clan that changed its tag)
+  - `Blazore-4` / `Blazore-8`: 2 players went from 4 to 8 together (probably a clan that changed its tag)
+  - `Blazore-4` / `Blazore-9`: 2 players went from 4 to 9 together (probably a clan that changed its tag)
+  - `Blazore-5` / `Blazore-6`: 2 players went from 5 to 6 together (probably a clan that changed its tag)
+  - `Blazore-5` / `Blazore-7`: 2 players went from 5 to 7 together (probably a clan that changed its tag)
+  - `Blazore-5` / `Blazore-8`: 2 players went from 5 to 8 together (probably a clan that changed its tag)
+  - `Blazore-5` / `Blazore-9`: 2 players went from 5 to 9 together (probably a clan that changed its tag)
+  - `Blazore-6` / `Blazore-7`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 6 to 7 together (probably a clan that changed its tag)
+  - `Blazore-6` / `Blazore-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 6 to 8 together (probably a clan that changed its tag)
+  - `Blazore-6` / `Blazore-9`: 2 players went from 6 to 9 together (probably a clan that changed its tag)
+  - `Blazore-7` / `Blazore-8`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['0b4396eacd37']; 2 players went from 7 to 8 together (probably a clan that changed its tag)
+  - `Blazore-7` / `Blazore-9`: 3 players went from 7 to 9 together (probably a clan that changed its tag)
+  - `Blazore-8` / `Blazore-9`: 2 players went from 8 to 9 together (probably a clan that changed its tag)
 
 ## `gmankuza`: likely same (0 same, 0 different, of 6 pairs)
 - `-bTk-Gmankuza`: 13 demos, 247 min, tags ['btk']
@@ -8547,6 +8050,12 @@ Same person, though on a server together: fine for a second client.
   - `=BL= 1iBandit` / `=bl= 1iBandit`: same name and clan tag: only spacing, capitals or where the tag sits differ
   - `=BL=1iBandit` / `=bl= 1iBandit`: same name and clan tag: only spacing, capitals or where the tag sits differ
   - shared tags: ['bl']
+
+## `longshanks`: likely same (0 same, 0 different, of 3 pairs)
+- `13.LongShanks`: 8 demos, 251 min, tags ['13.']
+- `CO|Longshanks`: 2 demos, 74 min, tags ['co']
+- `]NaWT[LongShanks`: 5 demos, 26 min, tags ['nawt']
+  - `13.LongShanks` / `]NaWT[LongShanks`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['8c2fa024fd8a']
 
 ## `pendragon`: likely same (0 same, 0 different, of 1 pairs)
 - `SuN*Pendragon*`: 1 demos, 28 min, tags ['sun']
@@ -14802,6 +14311,12 @@ Same person, though on a server together: fine for a second client.
 - `:|Valcron|:`: 1 demos, 23 min, tags [':']
   - `:<Valcron>:` / `:|Valcron|:`: same name: only spacing, capitals or punctuation differ
   - shared tags: [':']
+
+## `thecrow`: likely same (0 same, 0 different, of 1 pairs)
+- `TheCrow`: 1 demos, 2 min, tags -
+- `{FRAG}TheCrow`: 1 demos, 3 min, tags ['frag']
+  - `TheCrow` / `{FRAG}TheCrow`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['c691193b5308']
+  - shared servers: 1 (["GBD's Anal Entry"])
 
 ## `guigsy`: likely same (0 same, 0 different, of 1 pairs)
 - `[=W=]Guigsy.1`: 1 demos, 2 min, tags ['w']
@@ -21215,6 +20730,21 @@ Same person, though on a server together: fine for a second client.
   - `FA|farm` / `]S3[farm`: 2 players went from fa to s3 together (probably a clan that changed its tag)
   - `FA|farm.1` / `]S3[farm`: 2 players went from fa to s3 together (probably a clan that changed its tag)
 
+## `trolkin`: same (1 same, 0 different, of 10 pairs)
+- `*Abuse|Trolkin*`: 9 demos, 406 min, tags ['abuse']
+- `*a.Trolkin*`: 113 demos, 3162 min, tags ['a.']
+- `=USE= Trolkin`: 5 demos, 57 min, tags ['use']
+- `Trolkin[OxY]`: 25 demos, 806 min, tags ['oxy']
+- `Trolkin[OxY].1`: 1 demos, 2 min, tags ['oxy']
+  - `*Abuse|Trolkin*` / `*a.Trolkin*`: 8 players went from a. to abuse together (probably a clan that changed its tag)
+  - `*Abuse|Trolkin*` / `Trolkin[OxY]`: 3 players went from abuse to oxy together (probably a clan that changed its tag)
+  - `*Abuse|Trolkin*` / `Trolkin[OxY].1`: 3 players went from abuse to oxy together (probably a clan that changed its tag)
+  - `*a.Trolkin*` / `Trolkin[OxY]`: 6 players went from a. to oxy together (probably a clan that changed its tag)
+  - `*a.Trolkin*` / `Trolkin[OxY].1`: 6 players went from a. to oxy together (probably a clan that changed its tag)
+  - `=USE= Trolkin` / `Trolkin[OxY]`: 2 players went from oxy to use together (probably a clan that changed its tag)
+  - `=USE= Trolkin` / `Trolkin[OxY].1`: 2 players went from oxy to use together (probably a clan that changed its tag)
+  - `Trolkin[OxY]` / `Trolkin[OxY].1`: dropped and reconnected in the same game (1 demo) ['531dbce8f44a']; same name and clan tag: only spacing, capitals or where the tag sits differ
+
 ## `rasta`: same (1 same, 0 different, of 21 pairs)
 - `<T>Rasta`: 3 demos, 86 min, tags ['t']
 - `=S3= Rasta`: 139 demos, 3538 min, tags ['s3']
@@ -21724,6 +21254,25 @@ Same person, though on a server together: fine for a second client.
   - `[KoV]Andrew` / `|5150|Andrew`: 5 players went from 5150 to kov together (probably a clan that changed its tag)
   - `[KoV]Andrew` / `|604|andrew`: 2 players went from 604 to kov together (probably a clan that changed its tag)
 
+## `rabidleper`: same (2 same, 0 different, of 28 pairs) (answered)
+- `*a.RabidLeper*`: 20 demos, 550 min, tags ['a.']
+- `RabidLeper`: 11 demos, 274 min, tags -
+- `RabidLeper[OxY]`: 16 demos, 560 min, tags ['oxy']
+- `RabidLeper[OxY].1`: 1 demos, 2 min, tags ['oxy']
+- `[HT]-RabidLeper`: 11 demos, 272 min, tags ['ht']
+- `[USR]RabidLeper`: 10 demos, 240 min, tags ['usr']
+- `[USR]RabidLeper.1`: 1 demos, 1 min, tags ['usr']
+- `{USR}RabidLeper`: 3 demos, 63 min, tags ['usr']
+  - `*a.RabidLeper*` / `RabidLeper[OxY]`: 6 players went from a. to oxy together (probably a clan that changed its tag)
+  - `*a.RabidLeper*` / `RabidLeper[OxY].1`: 6 players went from a. to oxy together (probably a clan that changed its tag)
+  - `*a.RabidLeper*` / `[HT]-RabidLeper`: 4 players went from a. to ht together (probably a clan that changed its tag)
+  - `RabidLeper[OxY]` / `RabidLeper[OxY].1`: dropped and reconnected in the same game (1 demo) ['531dbce8f44a']; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `RabidLeper[OxY]` / `[HT]-RabidLeper`: 2 players went from ht to oxy together (probably a clan that changed its tag)
+  - `RabidLeper[OxY].1` / `[HT]-RabidLeper`: 2 players went from ht to oxy together (probably a clan that changed its tag)
+  - `[USR]RabidLeper` / `[USR]RabidLeper.1`: dropped and reconnected in the same game (1 demo) ['2b1ec2706e57']; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `[USR]RabidLeper` / `{USR}RabidLeper`: same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `[USR]RabidLeper.1` / `{USR}RabidLeper`: same name and clan tag: only spacing, capitals or where the tag sits differ
+
 ## `ruffian`: same (1 same, 0 different, of 45 pairs)
 - `-=USW-Ruffian=-`: 21 demos, 508 min, tags ['=-', 'usw']
 - `Dr.Ruffian`: 18 demos, 530 min, tags ['dr.']
@@ -21841,6 +21390,29 @@ Same person, though on a server together: fine for a second client.
   - `(:Hazard:)` / `:[Hazard]:.1`: same name: only spacing, capitals or punctuation differ
   - `:[Hazard]:` / `:[Hazard]:.1`: dropped and reconnected in the same game (1 demo) ['63fea672b57d']; same name: only spacing, capitals or punctuation differ
   - `|GBD-r|-HazarD` / `|GBD|-Hazard`: 6 players went from gbd to gbd-r together (probably a clan that changed its tag)
+
+## `killa`: same (3 same, 0 different, of 136 pairs)
+- `(){FtK}()KiLLa`: 1 demos, 25 min, tags ['ftk']
+- `*iW*Killa J`: 12 demos, 708 min, tags ['iw', 'j']
+- `*iW*Killa J.1`: 1 demos, 1 min, tags ['iw', 'j']
+- `=ACE= Killa J`: 16 demos, 508 min, tags ['ace', 'j']
+- `Dr. Killa J`: 1 demos, 32 min, tags ['dr.', 'j']
+- `Farmer Killa J`: 5 demos, 104 min, tags ['farmer', 'j']
+- `KILLA`: 1 demos, 33 min, tags -
+- `Killa J`: 1 demos, 42 min, tags ['j']
+- `Killa J [ETW]`: 12 demos, 299 min, tags ['etw', 'j']
+- `Killa J[.c]`: 2 demos, 59 min, tags ['.c', 'j']
+- `[AKA]*LCpl*Killa`: 1 demos, 31 min, tags ['aka', 'lcpl']
+- `[E5] Killa J`: 2 demos, 117 min, tags ['e5', 'j']
+- `[FTM]O-Killa`: 2 demos, 82 min, tags ['ftm', 'o']
+- `[FTM]O-Killa.1`: 1 demos, 2 min, tags ['ftm', 'o']
+- `[{STW}]Killa`: 1 demos, 15 min, tags ['stw']
+- `killa#1`: 1 demos, 6 min, tags ['1']
+- `killa#1.1`: 1 demos, 4 min, tags ['1']
+  - `*iW*Killa J` / `*iW*Killa J.1`: dropped and reconnected in the same game (1 demo) ['52f40665b4c8']; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `*iW*Killa J` / `[E5] Killa J`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['52f40665b4c8']
+  - `[FTM]O-Killa` / `[FTM]O-Killa.1`: dropped and reconnected in the same game (1 demo) ['531dbce8f44a']; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `killa#1` / `killa#1.1`: dropped and reconnected in the same game (1 demo) ['9eca7dc1edb4']; same name and clan tag: only spacing, capitals or where the tag sits differ
 
 ## `slotr`: same (3 same, 0 different, of 10 pairs)
 - `-W- SlotR`: 25 demos, 593 min, tags ['w']
@@ -22846,6 +22418,17 @@ Same person, though on a server together: fine for a second client.
 - `Stars|Perseus`: 12 demos, 342 min, tags ['stars']
   - `CoNsT|Perseus` / `CoNsT|Perseus.1`: dropped and reconnected in the same game (2 demos) ['3df76364ef4c', 'e0c7678bfe7e']; same name and clan tag: only spacing, capitals or where the tag sits differ
 
+## `pookie`: same (1 same, 0 different, of 15 pairs)
+- `TF_Pookie`: 27 demos, 657 min, tags ['tf_']
+- `[HC] Pookie`: 1 demos, 12 min, tags ['hc']
+- `[eU-Pookie]`: 1 demos, 44 min, tags ['eu']
+- `_Pookie_`: 4 demos, 95 min, tags -
+- `_Pookie_.1`: 1 demos, 3 min, tags -
+- `|cD| Pookie    ?`: 1 demos, 13 min, tags ['cd']
+  - `TF_Pookie` / `[eU-Pookie]`: 2 players went from eu to tf_ together (probably a clan that changed its tag)
+  - `[eU-Pookie]` / `|cD| Pookie    ?`: 2 players went from cd to eu together (probably a clan that changed its tag)
+  - `_Pookie_` / `_Pookie_.1`: dropped and reconnected in the same game (1 demo) ['ccedf67e306b']; same name: only spacing, capitals or punctuation differ
+
 ## `skulfuct`: same (1 same, 0 different, of 1 pairs)
 - `Skul_Fuct`: 29 demos, 711 min, tags -
 - `Skul_Fuct.1`: 5 demos, 14 min, tags -
@@ -23383,6 +22966,16 @@ Same person, though on a server together: fine for a second client.
 - `n$.Gabe.1`: 1 demos, 16 min, tags ['n$.']
   - `n$.Gabe` / `n$.Gabe.1`: dropped and reconnected in the same game (1 demo) ['a9b9da0b4eb2']; same name and clan tag: only spacing, capitals or where the tag sits differ
 
+## `achilles`: same (1 same, 0 different, of 10 pairs) (answered)
+- `Achilles-=VuP=-*`: 1 demos, 27 min, tags ['vup']
+- `Achilles[AH]`: 1 demos, 2 min, tags ['ah']
+- `Achilles[AH].1`: 1 demos, 2 min, tags ['ah']
+- `zX-Achilles`: 2 demos, 20 min, tags ['zx']
+- `|5150|Achilles`: 20 demos, 483 min, tags ['5150']
+  - `Achilles-=VuP=-*` / `|5150|Achilles`: 3 players went from 5150 to vup together (probably a clan that changed its tag)
+  - `Achilles[AH]` / `Achilles[AH].1`: dropped and reconnected in the same game (1 demo) ['edb3216ba7dd']; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `zX-Achilles` / `|5150|Achilles`: 3 players went from 5150 to zx together (probably a clan that changed its tag)
+
 ## `haze`: same (1 same, 0 different, of 21 pairs)
 - `Haze`: 1 demos, 25 min, tags -
 - `Haze(D)`: 1 demos, 1 min, tags ['d']
@@ -23658,6 +23251,17 @@ Same person, though on a server together: fine for a second client.
   - shared tags: ['elf']
   - shared servers: 1 (['iPGN T1 - LastHope'])
 
+## `jamm`: same (1 same, 0 different, of 6 pairs)
+- `Jamm[OxY]`: 15 demos, 562 min, tags ['oxy']
+- `Jamm[OxY].1`: 1 demos, 3 min, tags ['oxy']
+- `[FTM]Jamm`: 1 demos, 32 min, tags ['ftm']
+- `[Jamm-RG-]`: 2 demos, 65 min, tags ['rg']
+  - `Jamm[OxY]` / `Jamm[OxY].1`: dropped and reconnected in the same game (1 demo) ['531dbce8f44a']; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `Jamm[OxY]` / `[FTM]Jamm`: 2 players went from ftm to oxy together (probably a clan that changed its tag)
+  - `Jamm[OxY]` / `[Jamm-RG-]`: 2 players went from oxy to rg together (probably a clan that changed its tag)
+  - `Jamm[OxY].1` / `[FTM]Jamm`: 2 players went from ftm to oxy together (probably a clan that changed its tag)
+  - `Jamm[OxY].1` / `[Jamm-RG-]`: 2 players went from oxy to rg together (probably a clan that changed its tag)
+
 ## `noise`: same (1 same, 0 different, of 10 pairs)
 - `Noise`: 13 demos, 774 min, tags -
 - `Noise af Nord`: 1 demos, 7 min, tags ['af nord'], theme ['Nord']
@@ -23832,6 +23436,16 @@ Same person, though on a server together: fine for a second client.
   - `O.Tech` / `td|Tech.1`: 2 players went from o to td together (probably a clan that changed its tag)
   - `[EMAA]Tech` / `[EMAA]Tech.1`: dropped and reconnected in the same game (2 demos) ['170dbc5f7789', '5f4770f0e4e0']; same name and clan tag: only spacing, capitals or where the tag sits differ
   - `td|Tech` / `td|Tech.1`: dropped and reconnected in the same game (1 demo) ['0282834596e9']; same name and clan tag: only spacing, capitals or where the tag sits differ
+
+## `blackice`: same (1 same, 0 different, of 10 pairs)
+- `Blackice^Virus`: 8 demos, 299 min, tags ['virus'], theme ['Virus']
+- `Blackice^Virus.1`: 1 demos, 16 min, tags ['virus'], theme ['Virus']
+- `Blackice^virus`: 1 demos, 5 min, tags ['virus']
+- `^iG^Blackice[V]`: 2 demos, 63 min, tags ['ig', 'v']
+- `|5150|Blackice`: 4 demos, 5 min, tags ['5150']
+  - `Blackice^Virus` / `Blackice^Virus.1`: dropped and reconnected in the same game (1 demo) ['a0eef6a78fc8']; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `Blackice^Virus` / `Blackice^virus`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['09b655094c69']; same name and clan tag: only spacing, capitals or where the tag sits differ
+  - `Blackice^Virus.1` / `Blackice^virus`: same name and clan tag: only spacing, capitals or where the tag sits differ
 
 ## `n0xide`: same (1 same, 0 different, of 3 pairs)
 - `=ACE= n0xide`: 11 demos, 254 min, tags ['ace']
@@ -24683,6 +24297,12 @@ Same person, though on a server together: fine for a second client.
   - shared tags: ['farmer']
   - shared servers: 1 (['I/O Competition East Server'])
 
+## `e2t`: same (1 same, 0 different, of 3 pairs)
+- `E2T^Virus`: 1 demos, 12 min, tags ['virus'], theme ['Virus']
+- `bY-E2T`: 2 demos, 75 min, tags ['by']
+- `bY-E2T.1`: 1 demos, 1 min, tags ['by']
+  - `bY-E2T` / `bY-E2T.1`: dropped and reconnected in the same game (1 demo) ['9097eac0969d']; same name and clan tag: only spacing, capitals or where the tag sits differ
+
 ## `jilan`: same (1 same, 0 different, of 1 pairs)
 - `[POE]-JI$LAN`: 2 demos, 105 min, tags ['poe']
 - `[POE]-JI$LAN.1`: 2 demos, 51 min, tags ['poe']
@@ -24761,6 +24381,14 @@ Same person, though on a server together: fine for a second client.
 - `ScaredyCat.1`: 1 demos, 4 min, tags -
   - `ScaredyCat` / `ScaredyCat.1`: dropped and reconnected in the same game (1 demo) ['00db41f846d2']; same name: only spacing, capitals or punctuation differ
   - shared servers: 1 (["Ner`zhul's Competition Server"])
+
+## `talonprime`: same (1 same, 0 different, of 3 pairs)
+- `TalonPrime`: 1 demos, 3 min, tags -
+- `TalonPrime.1`: 1 demos, 7 min, tags -
+- `[USA]TalonPrime`: 1 demos, 2 min, tags ['usa']
+  - `TalonPrime` / `TalonPrime.1`: dropped and reconnected in the same game (1 demo) ['03ec233922b4']; same name: only spacing, capitals or punctuation differ
+  - `TalonPrime` / `[USA]TalonPrime`: one left within a minute or so of the other joining, maybe a reconnect under a new name (1 demo) ['03ec233922b4']
+  - shared servers: 1 (['  ShitHole  '])
 
 ## `jager`: same (1 same, 0 different, of 1 pairs)
 - `{WIA}Jager`: 2 demos, 35 min, tags ['wia']
@@ -25107,8 +24735,8 @@ Tag, where it sits, demos, members seen.
 - `|NuTz` (end): 83 demos, 41 members, e.g. ['ALL*sKILLz|NuTz', 'Armageddon|NuTz', 'Arma|NuTz']
 - `-RG-]` (end): 80 demos, 53 members, e.g. ['[Andy-RG-]', '[Ascetic-RG-]', '[Assassin-RG-]']
 - `TF_` (start): 77 demos, 62 members, e.g. ['TF_()nyxWulf', 'TF_Aldolan', 'TF_Ashlar']
-- `|NuTz|` (end): 76 demos, 24 members, e.g. ['$uReFiRe|NuTz|', '*Chinese|NuTz|', 'Bomba420|NuTz|']
 - `[IE]-` (start): 76 demos, 43 members, e.g. ['[IE]-Aestis', '[IE]-Banana Man', '[IE]-Beatstick']
+- `|NuTz|` (end): 76 demos, 24 members, e.g. ['$uReFiRe|NuTz|', '*Chinese|NuTz|', 'Bomba420|NuTz|']
 - `|SpS| ` (start): 69 demos, 39 members, e.g. ['|SpS| AFX', '|SpS| AMANOJAKU', '|SpS| ANdY |TPG|']
 - `i$: ` (start): 66 demos, 67 members, e.g. ['i$: 7uP|BC', 'i$: Apollo', 'i$: Avox']
 - `ReZ|` (start): 60 demos, 75 members, e.g. ['ReZ|$ainT', "ReZ|'SuckyPenny'", 'ReZ|AJ']
@@ -25117,8 +24745,8 @@ Tag, where it sits, demos, members seen.
 - `{KBD}` (start): 51 demos, 72 members, e.g. ['{KBD} ArmStrong', '{KBD} Modi', '{KBD} Sarg']
 - `-=VuP=-` (end): 49 demos, 53 members, e.g. ['(V)oX-=VuP=-', '44Caliber-=VuP=-', 'Asharru-=VuP=-']
 - `zX-` (start): 47 demos, 56 members, e.g. ['zX-4545', 'zX-?SaToriBluE?', 'zX-Achilles']
-- `-W- ` (start): 46 demos, 59 members, e.g. ['-W-     WM     ', '-W- Anemix', '-W- BaNNaNa']
 - `[FTM]` (start): 46 demos, 58 members, e.g. ['[FTM] ][nterex', '[FTM]-NS-', '[FTM]-syKosis-']
+- `-W- ` (start): 46 demos, 59 members, e.g. ['-W-     WM     ', '-W- Anemix', '-W- BaNNaNa']
 - `=BL=` (start): 45 demos, 44 members, e.g. ['=BL= 1iBandit', '=BL= GreenHornet', '=BL= LandWaster']
 - `{ASK}` (start): 43 demos, 87 members, e.g. ['{ASK} Warp Speed', '{ASK}$hanK', '{ASK}$keptic']
 - `|NuTz|` (start): 41 demos, 11 members, e.g. ['|NuTz| sKILLz', '|NuTz|BaNNaNa', '|NuTz|Darkhawk']
@@ -25130,693 +24758,693 @@ Tag, where it sits, demos, members seen.
 - `=ACE=` (start): 35 demos, 39 members, e.g. ['=ACE= 25centslut', '=ACE= AstroMace', '=ACE= AtomicRISK']
 - `/RV/ ` (start): 35 demos, 5 members, e.g. ['/RV/ Cyclops', '/RV/ GKFC', '/RV/ Marv']
 - `[EL]` (start): 34 demos, 49 members, e.g. ['[EL] AoD', '[EL] Blade', '[EL] DUKETTE']
-- `=S3w= ` (start): 32 demos, 14 members, e.g. ['=S3w= Adel', '=S3w= Chronic', '=S3w= Cruz']
 - `=VuP=` (end): 32 demos, 20 members, e.g. ['Apothem=VuP=', 'AtomicRISK=VuP=', 'AttritioN=VuP=']
-- `z2.` (start): 31 demos, 44 members, e.g. ['z2.AkumA', 'z2.Antonio', 'z2.Banshee']
-- `[tm]` (end): 31 demos, 41 members, e.g. ['25centslut[tm]', 'Adrenaline[tm]', 'Anemix[tm]']
+- `=S3w= ` (start): 32 demos, 14 members, e.g. ['=S3w= Adel', '=S3w= Chronic', '=S3w= Cruz']
 - `=-` (end): 31 demos, 48 members, e.g. ['(V)oX-=VuP=-', '-=USW-Aestis=-', '-=USW-BlueNose=-']
 - `CoNsT|` (start): 31 demos, 27 members, e.g. ['CoNsT|Aquarius', 'CoNsT|Aquila', 'CoNsT|Aries']
-- `[JAMZ]` (end): 30 demos, 38 members, e.g. ['AtomicRISK[JAMZ]', 'BarB[JAMZ]', 'Degenerate[JAMZ]']
+- `[tm]` (end): 31 demos, 41 members, e.g. ['25centslut[tm]', 'Adrenaline[tm]', 'Anemix[tm]']
+- `z2.` (start): 31 demos, 44 members, e.g. ['z2.AkumA', 'z2.Antonio', 'z2.Banshee']
 - `[USR]` (start): 30 demos, 28 members, e.g. ['[USR] Wesley', '[USR]Asmodeus', '[USR]Bacchus']
 - `-]` (end): 30 demos, 73 members, e.g. ['[-s7Ardrid-]', '[-s7Brittney-]', '[-s7CaSpEr-]']
+- `[JAMZ]` (end): 30 demos, 38 members, e.g. ['AtomicRISK[JAMZ]', 'BarB[JAMZ]', 'Degenerate[JAMZ]']
 - `[TPG]` (end): 29 demos, 31 members, e.g. ['<AUST>Lance[TPG]', '<AUST>Rav[TPG]', '=M= Org [TPG]']
-- `[OxY]` (end): 29 demos, 31 members, e.g. ['Annie[OxY]', 'Bohica[OxY]', 'Bonzai[OxY]']
 - `[THE]` (start): 29 demos, 66 members, e.g. ['[THE] Bud Baron', '[THE] Budz', '[THE] Cali-Grrl']
+- `[OxY]` (end): 29 demos, 31 members, e.g. ['Annie[OxY]', 'Bohica[OxY]', 'Bonzai[OxY]']
+- `_skul` (end): 28 demos, 9 members, e.g. ['Avatar_skul', 'Tef_skul', 'Wadmaasi_skul']
 - `{T5}` (start): 28 demos, 3 members, e.g. ['{T5}Deathdealer', '{T5}SSX', '{T5}SarBuze|drnk']
 - `[T5]RS_` (start): 28 demos, 3 members, e.g. ['[T5]RS_NVader', '[T5]RS_PurpleHaz', '[T5]RS_Ravenous']
 - `[T5]` (start): 28 demos, 7 members, e.g. ['[T5]FugaZni', '[T5]Gen. LimpDic', '[T5]PapaSnuff']
-- `_skul` (end): 28 demos, 9 members, e.g. ['Avatar_skul', 'Tef_skul', 'Wadmaasi_skul']
 - `Fallen|` (start): 27 demos, 56 members, e.g. ['Fallen|AllanC', 'Fallen|Ammit', 'Fallen|Argus']
-- `RS_` (start): 26 demos, 48 members, e.g. ['RS_@udiO', 'RS_AngelOfDeath', 'RS_Annihilator']
 - `[HT]-` (start): 26 demos, 44 members, e.g. ['[HT]-$efried', '[HT]-$ergei', '[HT]-$wank']
-- `|5150|$` (start): 25 demos, 2 members, e.g. ['|5150|$hitHeaD', '|5150|$mokingMan']
+- `RS_` (start): 26 demos, 48 members, e.g. ['RS_@udiO', 'RS_AngelOfDeath', 'RS_Annihilator']
 - `[E5m] ` (start): 25 demos, 23 members, e.g. ['[E5m] 44Caliber', '[E5m] Belin DDS', '[E5m] BoosT']
-- `[VDI]` (start): 24 demos, 39 members, e.g. ['[VDI] - eXcess', '[VDI] Cha|n', '[VDI] Tibor']
+- `|5150|$` (start): 25 demos, 2 members, e.g. ['|5150|$hitHeaD', '|5150|$mokingMan']
 - `  =X=` (end): 24 demos, 9 members, e.g. ['$uper$wank   =X=', '$wank    =X=', '$wank   =X=']
 - `-=USW-` (start): 24 demos, 24 members, e.g. ['-=USW-Aestis=-', '-=USW-AlmondjoY=', '-=USW-BlueNose=-']
-- `[THE] ` (start): 23 demos, 19 members, e.g. ['[THE] Bud Baron', '[THE] Budz', '[THE] Cali-Grrl']
+- `[VDI]` (start): 24 demos, 39 members, e.g. ['[VDI] - eXcess', '[VDI] Cha|n', '[VDI] Tibor']
 - `-PIE` (end): 23 demos, 22 members, e.g. ['!*TheNINO*!-PIE', 'Assassin-PIE', 'BudSmoke-PIE']
-- `*iW*` (start): 22 demos, 27 members, e.g. ['*iW*   *chump', '*iW* nelps*', '*iW*Coheed']
+- `[THE] ` (start): 23 demos, 19 members, e.g. ['[THE] Bud Baron', '[THE] Budz', '[THE] Cali-Grrl']
 - `[EL] ` (start): 22 demos, 11 members, e.g. ['[EL] AoD', '[EL] Blade', '[EL] Doc Matrix']
 - `*F-` (start): 22 demos, 34 members, e.g. ['*F-12*', '*F-Atomic*', '*F-Aurora*']
+- `*iW*` (start): 22 demos, 27 members, e.g. ['*iW*   *chump', '*iW* nelps*', '*iW*Coheed']
 - `Miles O'` (start): 21 demos, 47 members, e.g. ["Miles O'1337Pach", "Miles O'Ac3rBiTy", "Miles O'AcerbiTY"]
 - `n$.` (start): 21 demos, 49 members, e.g. ['n$. PH@N@K@P@N', 'n$.25centslut', 'n$.Adrenaline']
+- `[FX]` (start): 20 demos, 45 members, e.g. ['[FX] Doc [TPG]', '[FX] KJ [TPG]', '[FX] Org [TPG]']
 - `^iG^` (start): 20 demos, 44 members, e.g. ['^iG^All$tar', '^iG^AllStar', '^iG^AnGy|FreeAng']
 - `|E` (end): 20 demos, 19 members, e.g. ['Deathguru|E', 'T-Crusher-41|E', 'T-Doctaluv-19|E']
-- `[FX]` (start): 20 demos, 45 members, e.g. ['[FX] Doc [TPG]', '[FX] KJ [TPG]', '[FX] Org [TPG]']
 - `[GF]` (start): 20 demos, 40 members, e.g. ['[GF] p r .Y. n t', '[GF]*Armada*', '[GF]-*Arbiter*-']
-- `<|>` (start): 19 demos, 42 members, e.g. ['<|>AkumA<|>', '<|>Asmo<|>', '<|>Asmodeus<|>']
-- `<|>` (end): 19 demos, 41 members, e.g. ['<|>AkumA<|>', '<|>Asmo<|>', '<|>Asmodeus<|>']
-- `-=h_b=-` (start): 19 demos, 9 members, e.g. ['-=h_b=- Rufus', '-=h_b=-Dare', '-=h_b=-Stork']
 - `SuN*` (start): 19 demos, 29 members, e.g. ['SuN*BE*', 'SuN*BO*', 'SuN*CT*']
+- `<|>` (start): 19 demos, 42 members, e.g. ['<|>AkumA<|>', '<|>Asmo<|>', '<|>Asmodeus<|>']
 - `{SiR}` (start): 19 demos, 18 members, e.g. ['{SiR}4U2C', '{SiR}Baskins', '{SiR}BillyBob']
-- `[ROC] ` (start): 19 demos, 15 members, e.g. ['[ROC] Asharru', '[ROC] BaM', '[ROC] Banshee']
-- `=X=` (end): 19 demos, 39 members, e.g. ['$uper$wank   =X=', '$wank    =X=', '$wank   =X=']
 - `]CkB[` (start): 19 demos, 38 members, e.g. [']CkB[4aDayHoovie', ']CkB[Amplitude', ']CkB[Avox']
 - `[AV] ` (start): 19 demos, 22 members, e.g. ['[AV] Antarion', '[AV] Bear', '[AV] Chosen']
-- `(i.` (start): 18 demos, 25 members, e.g. ['(i.Ares-Prayer)', '(i.Autopsy)', '(i.Balls)']
-- `Void|` (start): 18 demos, 43 members, e.g. ['Void| Sal T Nutz', 'Void| Twelve', 'Void|-Junxtapose']
-- `|C` (end): 18 demos, 53 members, e.g. ['A|CadburyEggi|C', 'A|DeviL|C', 'A|GoDiVa|C']
+- `=X=` (end): 19 demos, 39 members, e.g. ['$uper$wank   =X=', '$wank    =X=', '$wank   =X=']
+- `<|>` (end): 19 demos, 41 members, e.g. ['<|>AkumA<|>', '<|>Asmo<|>', '<|>Asmodeus<|>']
+- `[ROC] ` (start): 19 demos, 15 members, e.g. ['[ROC] Asharru', '[ROC] BaM', '[ROC] Banshee']
+- `-=h_b=-` (start): 19 demos, 9 members, e.g. ['-=h_b=- Rufus', '-=h_b=-Dare', '-=h_b=-Stork']
 - `[Rclaw]-` (start): 18 demos, 22 members, e.g. ['[Rclaw]-(V)oX', '[Rclaw]-BClinton', '[Rclaw]-Babydoll']
-- `td|` (start): 18 demos, 30 members, e.g. ['td| INT', 'td|*Chump', 'td|Apotheosis']
 - `Mr.` (start): 18 demos, 18 members, e.g. ['Mr.Bayani', 'Mr.Breiddal', 'Mr.Buel']
 - ` of RR` (end): 18 demos, 30 members, e.g. ['$wank of RR', 'Andrew of RR', 'BARNCORE of RR']
-- `.enD` (end): 17 demos, 33 members, e.g. ['Daywalker.enD', 'Dazed.enD', 'Deback.enD']
-- `E|C-` (start): 17 demos, 44 members, e.g. ['E|C- iEl Toyo!', 'E|C- toY!', 'E|C-666']
-- `|RT` (end): 17 demos, 42 members, e.g. ['31073|RT', 'Airdog|RT', 'CHIQ|RT']
-- `[xKx]` (start): 17 demos, 19 members, e.g. ['[xKx]-MacroOeno', '[xKx]Alchemist', '[xKx]Apache']
+- `|C` (end): 18 demos, 53 members, e.g. ['A|CadburyEggi|C', 'A|DeviL|C', 'A|GoDiVa|C']
+- `td|` (start): 18 demos, 30 members, e.g. ['td| INT', 'td|*Chump', 'td|Apotheosis']
+- `(i.` (start): 18 demos, 25 members, e.g. ['(i.Ares-Prayer)', '(i.Autopsy)', '(i.Balls)']
+- `Void|` (start): 18 demos, 43 members, e.g. ['Void| Sal T Nutz', 'Void| Twelve', 'Void|-Junxtapose']
 - `=V= ` (start): 17 demos, 18 members, e.g. ['=V= BlueNose', '=V= Chris', '=V= Coolio']
-- `...` (end): 17 demos, 36 members, e.g. ['44Caliber...', 'Andy...', 'Anemix...']
-- `-THB- ` (start): 17 demos, 15 members, e.g. ['-THB- Aestis', '-THB- Aly', '-THB- Bourbon']
 - `[RZA]-` (start): 17 demos, 48 members, e.g. ['[RZA]-Alchemist', '[RZA]-B r e a K', '[RZA]-B-BoY']
-- `[S=A]` (start): 16 demos, 65 members, e.g. ['[S=A] Aztek', '[S=A] Catalyst', '[S=A] Darkblade']
-- `|OdT| ` (start): 16 demos, 29 members, e.g. ['|OdT| /2aven', '|OdT| AstrO', '|OdT| Cheney']
-- `[ROC]` (start): 16 demos, 19 members, e.g. ['[ROC] Asharru', '[ROC] BaM', '[ROC] Banshee']
+- `-THB- ` (start): 17 demos, 15 members, e.g. ['-THB- Aestis', '-THB- Aly', '-THB- Bourbon']
+- `E|C-` (start): 17 demos, 44 members, e.g. ['E|C- iEl Toyo!', 'E|C- toY!', 'E|C-666']
+- `.enD` (end): 17 demos, 33 members, e.g. ['Daywalker.enD', 'Dazed.enD', 'Deback.enD']
+- `|RT` (end): 17 demos, 42 members, e.g. ['31073|RT', 'Airdog|RT', 'CHIQ|RT']
+- `...` (end): 17 demos, 36 members, e.g. ['44Caliber...', 'Andy...', 'Anemix...']
+- `[xKx]` (start): 17 demos, 19 members, e.g. ['[xKx]-MacroOeno', '[xKx]Alchemist', '[xKx]Apache']
 - `=S3=` (start): 16 demos, 27 members, e.g. ['=S3=     tihkal', '=S3=   ATR', '=S3= ANIMOSITY']
+- `[ROC]` (start): 16 demos, 19 members, e.g. ['[ROC] Asharru', '[ROC] BaM', '[ROC] Banshee']
+- `[S=A]` (start): 16 demos, 65 members, e.g. ['[S=A] Aztek', '[S=A] Catalyst', '[S=A] Darkblade']
 - `AA|` (start): 16 demos, 34 members, e.g. ['AA|Beowulf', 'AA|Caramelle-r', 'AA|CrazyCraig']
 - `{IR}` (start): 16 demos, 27 members, e.g. ['{IR} Fleche', '{IR}AnArKi', '{IR}Arma']
-- `' * ' ` (start): 15 demos, 14 members, e.g. ["' * ' DaWar", "' * ' Fettuccini", "' * ' GeneWilder"]
-- `|V` (end): 15 demos, 10 members, e.g. ["[MMC]Cap'nKaos|V", '[MMC]O2Fix |V', '[MMC]Ruiner|V']
+- `|OdT| ` (start): 16 demos, 29 members, e.g. ['|OdT| /2aven', '|OdT| AstrO', '|OdT| Cheney']
 - `<AvA>` (start): 15 demos, 34 members, e.g. ['<AvA> Sir Reg', '<AvA>Bevski', '<AvA>BoMBeR']
-- `.eh?` (end): 15 demos, 29 members, e.g. ['*chump.eh?', 'Adroit.eh?', 'Atlas.eh?']
-- `[OCA]` (start): 15 demos, 26 members, e.g. ['[OCA]Aurora', '[OCA]Celestial', '[OCA]Clock']
-- `.<3cg` (end): 15 demos, 6 members, e.g. ['Whitewhale.<3cg', 'brad.<3cg', 'k.<3cg']
-- `.fi` (end): 15 demos, 22 members, e.g. ['Ange.fi', 'Aranis.fi', 'D-Day.fi']
+- `|V` (end): 15 demos, 10 members, e.g. ["[MMC]Cap'nKaos|V", '[MMC]O2Fix |V', '[MMC]Ruiner|V']
+- `<3cg` (end): 15 demos, 10 members, e.g. ['2:37<3cg', 'Generator <3cg', 'Whitewhale.<3cg']
 - `|TA` (end): 15 demos, 12 members, e.g. ['BabyBackRibs|TA', 'BaconCheese|TA', 'CuteWaitress|TA']
+- `[OCA]` (start): 15 demos, 26 members, e.g. ['[OCA]Aurora', '[OCA]Celestial', '[OCA]Clock']
+- `.eh?` (end): 15 demos, 29 members, e.g. ['*chump.eh?', 'Adroit.eh?', 'Atlas.eh?']
+- `' * ' ` (start): 15 demos, 14 members, e.g. ["' * ' DaWar", "' * ' Fettuccini", "' * ' GeneWilder"]
 - `<4>` (start): 15 demos, 17 members, e.g. ['<4> l i c k s', '<4>Breaker', '<4>FigeonPucking']
 - `b|*` (start): 15 demos, 8 members, e.g. ['b|* Dr. nazgul', 'b|*Anemix', 'b|*Chump']
 - `[E5]` (start): 15 demos, 39 members, e.g. ['[E5] ()nyxWulf', '[E5] -JeSuS-', '[E5] Beastyman']
-- `<3cg` (end): 15 demos, 10 members, e.g. ['2:37<3cg', 'Generator <3cg', 'Whitewhale.<3cg']
-- `[Khorne]` (start): 14 demos, 23 members, e.g. ['[Khorne] E.B.', '[Khorne] Flash', '[Khorne] Nazghul']
-- `[PoE]` (start): 14 demos, 36 members, e.g. ['[PoE]Anthem', '[PoE]BigBrown', '[PoE]Bitch Stick']
+- `.<3cg` (end): 15 demos, 6 members, e.g. ['Whitewhale.<3cg', 'brad.<3cg', 'k.<3cg']
+- `.fi` (end): 15 demos, 22 members, e.g. ['Ange.fi', 'Aranis.fi', 'D-Day.fi']
+- `|RT| ` (start): 14 demos, 4 members, e.g. ['|RT| Evan', '|RT| UltraLPB', '|RT| XOOEY']
+- `|L` (end): 14 demos, 31 members, e.g. ['::A::|L', '::A::||L', '::S::|||L']
 - `[Rclaw]` (start): 14 demos, 20 members, e.g. ['[Rclaw]-(V)oX', '[Rclaw]-BClinton', '[Rclaw]-Babydoll']
 - `-e.` (start): 14 demos, 10 members, e.g. ['-e.CruelVenom-', '-e.DaWar', '-e.DaWar-']
-- `|L` (end): 14 demos, 31 members, e.g. ['::A::|L', '::A::||L', '::S::|||L']
-- `[S=A] ` (start): 14 demos, 18 members, e.g. ['[S=A] Aztek', '[S=A] Catalyst', '[S=A] Darkblade']
-- `eM.` (start): 14 demos, 25 members, e.g. ['eM.Argon', 'eM.Atomic', 'eM.Caesium']
-- `=BL= ` (start): 14 demos, 6 members, e.g. ['=BL= 1iBandit', '=BL= GreenHornet', '=BL= LandWaster']
-- `[ELF] ` (start): 14 demos, 12 members, e.g. ['[ELF] ABZD', '[ELF] Andrew', '[ELF] Generator']
-- `|RT| ` (start): 14 demos, 4 members, e.g. ['|RT| Evan', '|RT| UltraLPB', '|RT| XOOEY']
-- `[Khorne] ` (start): 14 demos, 5 members, e.g. ['[Khorne] E.B.', '[Khorne] Flash', '[Khorne] Nazghul']
 - `zX.` (start): 14 demos, 8 members, e.g. ["zX.Death's Head", 'zX.Got AC?', 'zX.Got Lag?']
-- `=bl=` (start): 14 demos, 15 members, e.g. ['=bl= Mongoose', '=bl= NicFit', '=bl=Caramelle']
+- `[S=A] ` (start): 14 demos, 18 members, e.g. ['[S=A] Aztek', '[S=A] Catalyst', '[S=A] Darkblade']
+- `[Khorne]` (start): 14 demos, 23 members, e.g. ['[Khorne] E.B.', '[Khorne] Flash', '[Khorne] Nazghul']
+- `=BL= ` (start): 14 demos, 6 members, e.g. ['=BL= 1iBandit', '=BL= GreenHornet', '=BL= LandWaster']
+- `[Khorne] ` (start): 14 demos, 5 members, e.g. ['[Khorne] E.B.', '[Khorne] Flash', '[Khorne] Nazghul']
 - `[ETW]` (end): 14 demos, 22 members, e.g. ['AstroMace [ETW]', 'Blade[ETW]', 'Cali-Grrl [ETW]']
-- `{CG}` (start): 13 demos, 18 members, e.g. ['{CG}Bantha', '{CG}Capaholic', '{CG}ChronicPanda']
-- `|V|` (start): 13 demos, 3 members, e.g. ['|V|', '|V|eLLrAiSr', '|V|ector']
-- `-rg-]` (end): 13 demos, 17 members, e.g. ['[Celestial-rg-]', '[Dozer-rg-]', '[FuFu-rg-]']
+- `=bl=` (start): 14 demos, 15 members, e.g. ['=bl= Mongoose', '=bl= NicFit', '=bl=Caramelle']
+- `[PoE]` (start): 14 demos, 36 members, e.g. ['[PoE]Anthem', '[PoE]BigBrown', '[PoE]Bitch Stick']
+- `eM.` (start): 14 demos, 25 members, e.g. ['eM.Argon', 'eM.Atomic', 'eM.Caesium']
+- `[ELF] ` (start): 14 demos, 12 members, e.g. ['[ELF] ABZD', '[ELF] Andrew', '[ELF] Generator']
 - `[Inq]` (end): 13 demos, 41 members, e.g. ['*PornoGordo[Inq]', 'Audie[Inq]', 'Carpie[Inq]']
-- ` [ETW]` (end): 13 demos, 7 members, e.g. ['AstroMace [ETW]', 'Cali-Grrl [ETW]', 'Colossus [ETW]']
+- `|V|` (start): 13 demos, 3 members, e.g. ['|V|', '|V|eLLrAiSr', '|V|ector']
 - `[GER]` (start): 13 demos, 18 members, e.g. ['[GER]Arkon', '[GER]CommAndeR', '[GER]Dragon']
-- `8) ` (start): 12 demos, 11 members, e.g. ['8) Fool', '8) HardLuck', '8) Khyron']
-- `-bTk-` (start): 12 demos, 34 members, e.g. ['-bTk- Bruiser', '-bTk-Anvil', '-bTk-AtomicRiSK']
-- `{$o$}` (start): 12 demos, 21 members, e.g. ['{$o$} Freak', '{$o$} HardLuck', '{$o$}15bullets']
-- `[r].` (start): 12 demos, 30 members, e.g. ['[r]. ricky', '[r].Belin', '[r].Dutch']
-- `/7/ ` (start): 12 demos, 12 members, e.g. ['/7/ El Mariachi', '/7/ Eleven|RJ', '/7/ HellFx']
-- `-mL- ` (start): 12 demos, 7 members, e.g. ['-mL- Dumbo', '-mL- Ryu', '-mL- Serenity']
+- `-rg-]` (end): 13 demos, 17 members, e.g. ['[Celestial-rg-]', '[Dozer-rg-]', '[FuFu-rg-]']
+- `{CG}` (start): 13 demos, 18 members, e.g. ['{CG}Bantha', '{CG}Capaholic', '{CG}ChronicPanda']
+- ` [ETW]` (end): 13 demos, 7 members, e.g. ['AstroMace [ETW]', 'Cali-Grrl [ETW]', 'Colossus [ETW]']
 - `C (` (start): 12 demos, 19 members, e.g. ['C (Absolute)', 'C (Anvil)', 'C (BurnYaBad)']
+- `{$o$}` (start): 12 demos, 21 members, e.g. ['{$o$} Freak', '{$o$} HardLuck', '{$o$}15bullets']
+- `/7/ ` (start): 12 demos, 12 members, e.g. ['/7/ El Mariachi', '/7/ Eleven|RJ', '/7/ HellFx']
+- `8) ` (start): 12 demos, 11 members, e.g. ['8) Fool', '8) HardLuck', '8) Khyron']
 - `}x{ ` (start): 12 demos, 25 members, e.g. ['}x{ Avatar', '}x{ BoneSaw', '}x{ Dash']
-- `|TPG|` (end): 11 demos, 9 members, e.g. ['ParadoX|TPG|', 'zX-Buffy|TPG|', 'zX-Slayer|TPG|']
-- `[VDI] ` (start): 11 demos, 4 members, e.g. ['[VDI] - eXcess', '[VDI] Cha|n', '[VDI] Tibor']
+- `-bTk-` (start): 12 demos, 34 members, e.g. ['-bTk- Bruiser', '-bTk-Anvil', '-bTk-AtomicRiSK']
+- `-mL- ` (start): 12 demos, 7 members, e.g. ['-mL- Dumbo', '-mL- Ryu', '-mL- Serenity']
+- `[r].` (start): 12 demos, 30 members, e.g. ['[r]. ricky', '[r].Belin', '[r].Dutch']
+- `||L` (end): 11 demos, 18 members, e.g. ['::A::||L', '::S::|||L', 'Apocalypse||L']
+- `AST| ` (start): 11 demos, 5 members, e.g. ['AST| Cyclops', 'AST| ImPaLoR', 'AST| danger']
+- `|||L` (end): 11 demos, 6 members, e.g. ['::S::|||L', 'Macros|||L', 'MullaXul|||L']
+- `[TIFF]` (start): 11 demos, 5 members, e.g. ['[TIFF]Mad Onion', '[TIFF]RaNus', '[TIFF]Sharp']
+- `Son of ` (start): 11 demos, 18 members, e.g. ['Son of A Hooker', 'Son of Alistair', 'Son of Anemix']
 - `[cF]` (start): 11 demos, 21 members, e.g. ['[cF] Alex', '[cF] FireMAN', '[cF] Kalma']
 - `eu.` (start): 11 demos, 26 members, e.g. ['eu.$lick', 'eu.ArkhoN', 'eu.Carcas']
-- ` (2:37)` (end): 11 demos, 2 members, e.g. ['Generator (2:37)', 'XU1 (2:37)']
-- `KOL-` (start): 11 demos, 25 members, e.g. ['KOL-AnythinG', 'KOL-Ares-Prayer', 'KOL-ArthurCid']
-- `Stars|` (start): 11 demos, 10 members, e.g. ['Stars|Draconix', 'Stars|JoMomma', 'Stars|Mowat']
-- `}x{` (start): 11 demos, 33 members, e.g. ['}x{ Avatar', '}x{ BoneSaw', '}x{ Dash']
-- `||L` (end): 11 demos, 18 members, e.g. ['::A::||L', '::S::|||L', 'Apocalypse||L']
-- `(2:37)` (end): 11 demos, 5 members, e.g. ['2:37(2:37)', 'Generator (2:37)', 'UltraLPB(2:37)']
-- `Son of ` (start): 11 demos, 18 members, e.g. ['Son of A Hooker', 'Son of Alistair', 'Son of Anemix']
-- `=AU= ` (start): 11 demos, 18 members, e.g. ['=AU= BORG', '=AU= Banzai', '=AU= Bloody']
-- `-]` (start): 11 demos, 8 members, e.g. ['-] Deez NutZ [-', "-] S u g a' [-", '-] acrO [-']
-- `[7] ` (start): 11 demos, 23 members, e.g. ['[7] Angel', '[7] Anger', '[7] Charity']
-- `[TIFF]` (start): 11 demos, 5 members, e.g. ['[TIFF]Mad Onion', '[TIFF]RaNus', '[TIFF]Sharp']
-- `=USE= ` (start): 11 demos, 19 members, e.g. ['=USE= AgnoStick', '=USE= Bacardi', '=USE= Chocobo']
-- `F|` (start): 11 demos, 40 members, e.g. ['F|$talker 8^) ', 'F|Angel Face|C', 'F|AnshurR  (*_*)']
-- `|||L` (end): 11 demos, 6 members, e.g. ['::S::|||L', 'Macros|||L', 'MullaXul|||L']
-- `[-` (end): 11 demos, 8 members, e.g. ['-] Deez NutZ [-', "-] S u g a' [-", '-] acrO [-']
-- `[BFG]` (start): 11 demos, 39 members, e.g. ['[BFG] Aeolus', '[BFG] Apollo', '[BFG] Atlas']
-- `AST| ` (start): 11 demos, 5 members, e.g. ['AST| Cyclops', 'AST| ImPaLoR', 'AST| danger']
-- `[ELF]` (start): 11 demos, 13 members, e.g. ['[ELF] ABZD', '[ELF] Andrew', '[ELF] Generator']
-- `-U-` (start): 11 demos, 15 members, e.g. ['-U- Versatile', '-U-Artist', '-U-BobJackson']
 - `[57th]` (start): 11 demos, 36 members, e.g. ['[57th]:alai', '[57th]APOLLO', '[57th]AcidKronix']
-- `[aZ]-` (start): 10 demos, 15 members, e.g. ['[aZ]-(V)oX', '[aZ]-Asharru', '[aZ]-Carnage']
+- `KOL-` (start): 11 demos, 25 members, e.g. ['KOL-AnythinG', 'KOL-Ares-Prayer', 'KOL-ArthurCid']
+- `-]` (start): 11 demos, 8 members, e.g. ['-] Deez NutZ [-', "-] S u g a' [-", '-] acrO [-']
+- `F|` (start): 11 demos, 40 members, e.g. ['F|$talker 8^) ', 'F|Angel Face|C', 'F|AnshurR  (*_*)']
+- ` (2:37)` (end): 11 demos, 2 members, e.g. ['Generator (2:37)', 'XU1 (2:37)']
+- `|TPG|` (end): 11 demos, 9 members, e.g. ['ParadoX|TPG|', 'zX-Buffy|TPG|', 'zX-Slayer|TPG|']
+- `}x{` (start): 11 demos, 33 members, e.g. ['}x{ Avatar', '}x{ BoneSaw', '}x{ Dash']
+- `-U-` (start): 11 demos, 15 members, e.g. ['-U- Versatile', '-U-Artist', '-U-BobJackson']
+- `[ELF]` (start): 11 demos, 13 members, e.g. ['[ELF] ABZD', '[ELF] Andrew', '[ELF] Generator']
+- `[7] ` (start): 11 demos, 23 members, e.g. ['[7] Angel', '[7] Anger', '[7] Charity']
+- `[VDI] ` (start): 11 demos, 4 members, e.g. ['[VDI] - eXcess', '[VDI] Cha|n', '[VDI] Tibor']
+- `Stars|` (start): 11 demos, 10 members, e.g. ['Stars|Draconix', 'Stars|JoMomma', 'Stars|Mowat']
+- `[BFG]` (start): 11 demos, 39 members, e.g. ['[BFG] Aeolus', '[BFG] Apollo', '[BFG] Atlas']
+- `(2:37)` (end): 11 demos, 5 members, e.g. ['2:37(2:37)', 'Generator (2:37)', 'UltraLPB(2:37)']
+- `=USE= ` (start): 11 demos, 19 members, e.g. ['=USE= AgnoStick', '=USE= Bacardi', '=USE= Chocobo']
+- `=AU= ` (start): 11 demos, 18 members, e.g. ['=AU= BORG', '=AU= Banzai', '=AU= Bloody']
+- `[-` (end): 11 demos, 8 members, e.g. ['-] Deez NutZ [-', "-] S u g a' [-", '-] acrO [-']
 - ` |RT|` (end): 10 demos, 4 members, e.g. ['DaMo |RT|', 'Xyouone |RT|', 'aristo- |RT|']
-- `:[` (start): 10 demos, 34 members, e.g. [':[BeerBaron-r]:', ':[BizZy]:', ':[Breaker]:']
-- `[aZ]` (start): 10 demos, 17 members, e.g. ['[aZ] E><ecutor', '[aZ]-(V)oX', '[aZ]-Asharru']
-- `]:` (end): 10 demos, 34 members, e.g. [':[BeerBaron-r]:', ':[BizZy]:', ':[Breaker]:']
-- `=USE=` (start): 10 demos, 19 members, e.g. ['=USE= AgnoStick', '=USE= Bacardi', '=USE= Chocobo']
-- `FOG|` (start): 10 demos, 27 members, e.g. ['FOG|Adrenaline', 'FOG|Aeon', 'FOG|Beelzy']
 - `]?[` (start): 10 demos, 9 members, e.g. [']?[ J-F', ']?[ JayEff', ']?[MrFuji']
-- `[VDI]|` (start): 10 demos, 3 members, e.g. ['[VDI]|Iscandar|$', '[VDI]|Raistlin|', '[VDI]|Ravenous|']
+- `})FA|` (start): 10 demos, 26 members, e.g. ['})FA| #1 Stunna', '})FA| JanitorBob', '})FA| PK Special']
 - `+GoD+` (end): 10 demos, 20 members, e.g. ['Chunda+GoD+', 'Dexen+GoD+', 'Dutch+GoD+']
+- `|Fang|` (start): 10 demos, 28 members, e.g. ['|Fang|AlphaWolf', '|Fang|AlterWolf', '|Fang|ArcticWolf']
+- `FOG|` (start): 10 demos, 27 members, e.g. ['FOG|Adrenaline', 'FOG|Aeon', 'FOG|Beelzy']
+- `[BFG] ` (start): 10 demos, 11 members, e.g. ['[BFG] Aeolus', '[BFG] Apollo', '[BFG] Atlas']
+- `]:` (end): 10 demos, 34 members, e.g. [':[BeerBaron-r]:', ':[BizZy]:', ':[Breaker]:']
+- `[VDI]|` (start): 10 demos, 3 members, e.g. ['[VDI]|Iscandar|$', '[VDI]|Raistlin|', '[VDI]|Ravenous|']
+- `[aZ]-` (start): 10 demos, 15 members, e.g. ['[aZ]-(V)oX', '[aZ]-Asharru', '[aZ]-Carnage']
+- `=USE=` (start): 10 demos, 19 members, e.g. ['=USE= AgnoStick', '=USE= Bacardi', '=USE= Chocobo']
+- `:[` (start): 10 demos, 34 members, e.g. [':[BeerBaron-r]:', ':[BizZy]:', ':[Breaker]:']
+- `^DoG` (end): 10 demos, 18 members, e.g. ['{DP}AcE^DoG', '{DP}AzN^DoG', '{DP}CraZY^DoG']
+- `AE. ` (start): 10 demos, 25 members, e.g. ['AE. Affligo', 'AE. Andariel', 'AE. BigJobs']
 - `(i-` (start): 10 demos, 16 members, e.g. ['(i-0wnj00)', '(i-Ares-Prayer)', '(i-BobaShatt)']
 - `{DP}` (start): 10 demos, 19 members, e.g. ['{DP}AcE^DoG', '{DP}Attack^Dog', '{DP}AzN^DoG']
-- `AE. ` (start): 10 demos, 25 members, e.g. ['AE. Affligo', 'AE. Andariel', 'AE. BigJobs']
-- `})FA|` (start): 10 demos, 26 members, e.g. ['})FA| #1 Stunna', '})FA| JanitorBob', '})FA| PK Special']
-- `^DoG` (end): 10 demos, 18 members, e.g. ['{DP}AcE^DoG', '{DP}AzN^DoG', '{DP}CraZY^DoG']
-- `|Fang|` (start): 10 demos, 28 members, e.g. ['|Fang|AlphaWolf', '|Fang|AlterWolf', '|Fang|ArcticWolf']
-- `[BFG] ` (start): 10 demos, 11 members, e.g. ['[BFG] Aeolus', '[BFG] Apollo', '[BFG] Atlas']
-- `1|` (start): 9 demos, 2 members, e.g. ['1|Banshee|3', '1|Ravenous|3']
-- `  (R)` (end): 9 demos, 8 members, e.g. ['Atlas        (R)', 'Beatstick  (R)', 'G33kB0n!X    (R)']
-- `*Abuse|` (start): 9 demos, 12 members, e.g. ['*Abuse|009*', '*Abuse|Boots*', '*Abuse|EaSt*']
-- ` (R)` (end): 9 demos, 16 members, e.g. ['Atlas        (R)', 'Beatstick  (R)', 'Blah (R)']
-- `F]` (start): 9 demos, 36 members, e.g. ['F]AngelKiss[R', 'F]BBQ[R', 'F]Blood[R']
-- `[TR]` (start): 9 demos, 26 members, e.g. ['[TR] Doc', '[TR] Fyre Knight', '[TR] Jetteva']
-- `13.` (start): 9 demos, 8 members, e.g. ['13. O.M.A.C.', '13.Asharru', '13.Ceiling_Fan']
-- `>s<-` (start): 9 demos, 41 members, e.g. ['>s<-$ o G i', '>s<-$reaker', '>s<-Alchemist']
-- `[Celt]` (start): 9 demos, 13 members, e.g. ['[Celt] GRiLLA', '[Celt] Kattanga', '[Celt] Scouse']
-- `tA.` (start): 9 demos, 2 members, e.g. ['tA.ChickenTender', 'tA.SpecialSauce']
-- `[Celt] ` (start): 9 demos, 5 members, e.g. ['[Celt] GRiLLA', '[Celt] Kattanga', '[Celt] Scouse']
-- `TD-` (start): 9 demos, 10 members, e.g. ['TD-Biscuits', 'TD-BusBoy', 'TD-FryingPan']
-- `<T>` (start): 9 demos, 26 members, e.g. ['<T>+Savage', '<T>Banditman', '<T>Cekybo']
-- `[R` (end): 9 demos, 35 members, e.g. ['F]AngelKiss[R', 'F]BBQ[R', 'F]Blood[R']
-- `|DBC|` (start): 9 demos, 24 members, e.g. ['|DBC| Clamsoda', '|DBC| REVIDFFUM', '|DBC|Biz@rro']
-- `C|` (start): 9 demos, 22 members, e.g. ['C|100GranD|C', 'C|Almondjoy|C', 'C|BooStumS|C']
-- `|BC` (end): 9 demos, 3 members, e.g. ['i$: 7uP|BC', 'i$: AzaruS|BC', 'i$: Jolt|BC']
-- `{USR}` (start): 9 demos, 11 members, e.g. ['{USR}Biz', '{USR}Eagle', '{USR}LD']
+- `[aZ]` (start): 10 demos, 17 members, e.g. ['[aZ] E><ecutor', '[aZ]-(V)oX', '[aZ]-Asharru']
 - `BE|` (start): 9 demos, 14 members, e.g. ['BE| l u k i e', 'BE|*chump', 'BE|AlandoTucker']
-- `.no` (end): 9 demos, 11 members, e.g. ['Alzheimer.no', 'Dingle.no', 'Freaky.no']
+- `1|` (start): 9 demos, 2 members, e.g. ['1|Banshee|3', '1|Ravenous|3']
 - `MM|` (start): 9 demos, 21 members, e.g. ['MM|=P', 'MM|Beth', 'MM|Cyanide']
+- `*Abuse|` (start): 9 demos, 12 members, e.g. ['*Abuse|009*', '*Abuse|Boots*', '*Abuse|EaSt*']
+- `C|` (start): 9 demos, 22 members, e.g. ['C|100GranD|C', 'C|Almondjoy|C', 'C|BooStumS|C']
+- `tA.` (start): 9 demos, 2 members, e.g. ['tA.ChickenTender', 'tA.SpecialSauce']
+- `  (R)` (end): 9 demos, 8 members, e.g. ['Atlas        (R)', 'Beatstick  (R)', 'G33kB0n!X    (R)']
 - `|3` (end): 9 demos, 2 members, e.g. ['1|Banshee|3', '1|Ravenous|3']
-- `()|)` (start): 8 demos, 21 members, e.g. ['()|) Brett Favre', '()|) By-Tor', '()|) Dago']
-- `=M=` (start): 8 demos, 19 members, e.g. ['=M= Kvadril', '=M= Odie', '=M= Org [TPG]']
-- `(9-` (start): 8 demos, 18 members, e.g. ['(9-Aries)', '(9-Elite)', '(9-Fiction)']
-- `()|) ` (start): 8 demos, 12 members, e.g. ['()|) Brett Favre', '()|) By-Tor', '()|) Dago']
-- `[T2]` (start): 8 demos, 20 members, e.g. ['[T2]-BoBBiT', '[T2]-D_Scratchy', '[T2]-Disciple']
-- `SdB|` (start): 8 demos, 15 members, e.g. ['SdB| IRONMAN', 'SdB|Die Hard!!', 'SdB|Feyd-Rautha']
-- `const|` (start): 8 demos, 6 members, e.g. ['const|Ara', 'const|Eridanus', 'const|LittleDipr']
-- `|WC|` (start): 8 demos, 29 members, e.g. ['|WC| Evil Rabbit', '|WC|-Red Leader', '|WC|-zemesis.cs']
-- `[AI]` (start): 8 demos, 31 members, e.g. ['[AI] AmmoDawg', '[AI] Auger', '[AI] Chimera']
-- ` Master` (end): 8 demos, 5 members, e.g. ['Disc Master', 'Kill Master', 'Ski Master']
-- `{d-i}` (start): 8 demos, 25 members, e.g. ['{d-i}.Autobahn', '{d-i}AceyDeuce', '{d-i}AssMuffin']
-- `|Oi|` (start): 8 demos, 23 members, e.g. ['|Oi|   tidbit', '|Oi|*$heex*', '|Oi|*:alai:*']
-- `[DTM]` (end): 8 demos, 14 members, e.g. ['-LoS-DruMAX[DTM]', 'LoS-SkyHawk[DTM]', '[N] LOT [DTM]']
-- `cRaZy^` (start): 8 demos, 25 members, e.g. ['cRaZy^ARMS', 'cRaZy^ArsoN', 'cRaZy^CaLriC|L']
-- `:|NS|: ` (start): 8 demos, 9 members, e.g. [':|NS|: CyVaX', ':|NS|: Cybertron', ':|NS|: Furious']
-- `|S` (end): 8 demos, 11 members, e.g. ['Dr.Boston|S', 'Dr.Cripple|S', 'Dr.Eggi|S']
-- `|TW` (end): 8 demos, 6 members, e.g. ['Monkey_b|TW', 'Ratorasniki|TW', 'Rayn|TW']
-- `[DEV]` (start): 8 demos, 2 members, e.g. ['[DEV] BigDevDawg', '[DEV]KidneyThief']
-- `[AI] ` (start): 8 demos, 22 members, e.g. ['[AI] AmmoDawg', '[AI] Auger', '[AI] Chimera']
-- `^Virus` (end): 8 demos, 26 members, e.g. ['Astro^Virus', 'Blackice^Virus', 'Brain^Virus']
-- `|AoW|` (start): 8 demos, 11 members, e.g. ['|AoW|BettleBum', '|AoW|Calipso', '|AoW|GheTToBoY']
-- `i$:` (start): 8 demos, 41 members, e.g. ['i$: Apollo', 'i$: AzaruS', 'i$: BisoN']
+- `{USR}` (start): 9 demos, 11 members, e.g. ['{USR}Biz', '{USR}Eagle', '{USR}LD']
+- `[Celt]` (start): 9 demos, 13 members, e.g. ['[Celt] GRiLLA', '[Celt] Kattanga', '[Celt] Scouse']
+- `TD-` (start): 9 demos, 10 members, e.g. ['TD-Biscuits', 'TD-BusBoy', 'TD-FryingPan']
+- `F]` (start): 9 demos, 36 members, e.g. ['F]AngelKiss[R', 'F]BBQ[R', 'F]Blood[R']
+- `.no` (end): 9 demos, 11 members, e.g. ['Alzheimer.no', 'Dingle.no', 'Freaky.no']
+- `[TR]` (start): 9 demos, 26 members, e.g. ['[TR] Doc', '[TR] Fyre Knight', '[TR] Jetteva']
+- `>s<-` (start): 9 demos, 41 members, e.g. ['>s<-$ o G i', '>s<-$reaker', '>s<-Alchemist']
+- `|DBC|` (start): 9 demos, 24 members, e.g. ['|DBC| Clamsoda', '|DBC| REVIDFFUM', '|DBC|Biz@rro']
+- `13.` (start): 9 demos, 8 members, e.g. ['13. O.M.A.C.', '13.Asharru', '13.Ceiling_Fan']
+- `[Celt] ` (start): 9 demos, 5 members, e.g. ['[Celt] GRiLLA', '[Celt] Kattanga', '[Celt] Scouse']
+- `[R` (end): 9 demos, 35 members, e.g. ['F]AngelKiss[R', 'F]BBQ[R', 'F]Blood[R']
+- `|BC` (end): 9 demos, 3 members, e.g. ['i$: 7uP|BC', 'i$: AzaruS|BC', 'i$: Jolt|BC']
+- ` (R)` (end): 9 demos, 16 members, e.g. ['Atlas        (R)', 'Beatstick  (R)', 'Blah (R)']
+- `<T>` (start): 9 demos, 26 members, e.g. ['<T>+Savage', '<T>Banditman', '<T>Cekybo']
 - `!S! ` (start): 8 demos, 25 members, e.g. ['!S! 7uP', '!S! 7uP|BC', '!S! A&W']
-- `Lil'` (start): 8 demos, 12 members, e.g. ["Lil'Agno", "Lil'Corvus", "Lil'Dyna"]
-- `:|NS|:` (start): 8 demos, 12 members, e.g. [':|NS|: CyVaX', ':|NS|: Cybertron', ':|NS|: Furious']
+- `[AI] ` (start): 8 demos, 22 members, e.g. ['[AI] AmmoDawg', '[AI] Auger', '[AI] Chimera']
+- `[T2]` (start): 8 demos, 20 members, e.g. ['[T2]-BoBBiT', '[T2]-D_Scratchy', '[T2]-Disciple']
+- `|TW` (end): 8 demos, 6 members, e.g. ['Monkey_b|TW', 'Ratorasniki|TW', 'Rayn|TW']
+- `const|` (start): 8 demos, 6 members, e.g. ['const|Ara', 'const|Eridanus', 'const|LittleDipr']
+- `[DEV]` (start): 8 demos, 2 members, e.g. ['[DEV] BigDevDawg', '[DEV]KidneyThief']
+- ` Master` (end): 8 demos, 5 members, e.g. ['Disc Master', 'Kill Master', 'Ski Master']
+- `()|) ` (start): 8 demos, 12 members, e.g. ['()|) Brett Favre', '()|) By-Tor', '()|) Dago']
+- `(9-` (start): 8 demos, 18 members, e.g. ['(9-Aries)', '(9-Elite)', '(9-Fiction)']
+- `^Virus` (end): 8 demos, 26 members, e.g. ['Astro^Virus', 'Blackice^Virus', 'Brain^Virus']
+- `i$:` (start): 8 demos, 41 members, e.g. ['i$: Apollo', 'i$: AzaruS', 'i$: BisoN']
+- `:|NS|: ` (start): 8 demos, 9 members, e.g. [':|NS|: CyVaX', ':|NS|: Cybertron', ':|NS|: Furious']
 - `|SdB` (end): 8 demos, 6 members, e.g. ["APOL'LYON|SdB", 'SilverLobo|SdB', 'VIRUS|SdB']
-- `!OT!` (end): 7 demos, 32 members, e.g. ['Anguish !OT!', 'Crippler !OT!', 'Doc  B. !OT!']
-- `[eU-` (start): 7 demos, 26 members, e.g. ['[eU-Apexx]', '[eU-Bugger]', '[eU-ChAoTiK]']
-- ` !OT!` (end): 7 demos, 27 members, e.g. ['Anguish !OT!', 'Crippler !OT!', 'Doc  B. !OT!']
-- `KBD|` (start): 7 demos, 4 members, e.g. ['KBD|Guymelef', 'KBD|JediMaster|T', 'KBD|PrplNrpl']
-- `{ask}` (start): 7 demos, 10 members, e.g. ['{ask}.Aerobahn', '{ask}CHriSaVeLi', '{ask}Erik M']
-- `[DRL]` (start): 7 demos, 9 members, e.g. ['[DRL] Boomer', '[DRL] MiNiOn', '[DRL] VoOdOo']
-- `.tc` (end): 7 demos, 5 members, e.g. ['Crackpipe.tc', 'Fult}{rotle.tc', 'i$: Clamsoda.tc']
-- `-69- ` (start): 7 demos, 24 members, e.g. ['-69- AgnoStick', '-69- Amber', '-69- Azlea']
-- `[cF] ` (start): 7 demos, 3 members, e.g. ['[cF] FireMAN', '[cF] Kalma', '[cF] OroX']
-- `{YBH}` (start): 7 demos, 38 members, e.g. ['{YBH} e', '{YBH}$LiPkNoT', '{YBH}Angiush']
-- `AE.` (start): 7 demos, 14 members, e.g. ['AE. Andariel', 'AE. Dogbolta', 'AE. F|lth']
-- `[T=R]` (start): 7 demos, 19 members, e.g. ['[T=R] STATIC', '[T=R]$tarEagle', '[T=R]*JJLIT']
+- `|WC|` (start): 8 demos, 29 members, e.g. ['|WC| Evil Rabbit', '|WC|-Red Leader', '|WC|-zemesis.cs']
+- `SdB|` (start): 8 demos, 15 members, e.g. ['SdB| IRONMAN', 'SdB|Die Hard!!', 'SdB|Feyd-Rautha']
+- `cRaZy^` (start): 8 demos, 25 members, e.g. ['cRaZy^ARMS', 'cRaZy^ArsoN', 'cRaZy^CaLriC|L']
+- `{d-i}` (start): 8 demos, 25 members, e.g. ['{d-i}.Autobahn', '{d-i}AceyDeuce', '{d-i}AssMuffin']
+- `|AoW|` (start): 8 demos, 11 members, e.g. ['|AoW|BettleBum', '|AoW|Calipso', '|AoW|GheTToBoY']
+- `|Oi|` (start): 8 demos, 23 members, e.g. ['|Oi|   tidbit', '|Oi|*$heex*', '|Oi|*:alai:*']
+- `:|NS|:` (start): 8 demos, 12 members, e.g. [':|NS|: CyVaX', ':|NS|: Cybertron', ':|NS|: Furious']
+- `Lil'` (start): 8 demos, 12 members, e.g. ["Lil'Agno", "Lil'Corvus", "Lil'Dyna"]
+- `=M=` (start): 8 demos, 19 members, e.g. ['=M= Kvadril', '=M= Odie', '=M= Org [TPG]']
+- `[AI]` (start): 8 demos, 31 members, e.g. ['[AI] AmmoDawg', '[AI] Auger', '[AI] Chimera']
+- `()|)` (start): 8 demos, 21 members, e.g. ['()|) Brett Favre', '()|) By-Tor', '()|) Dago']
+- `|S` (end): 8 demos, 11 members, e.g. ['Dr.Boston|S', 'Dr.Cripple|S', 'Dr.Eggi|S']
+- `[DTM]` (end): 8 demos, 14 members, e.g. ['-LoS-DruMAX[DTM]', 'LoS-SkyHawk[DTM]', '[N] LOT [DTM]']
 - ` M` (end): 7 demos, 4 members, e.g. ['{ASK}Erik M', '{ASK}Lyle M', '{ask}Erik M']
-- `[n202]` (start): 7 demos, 14 members, e.g. ['[n202] Bootsie', '[n202] Droop', '[n202] Jammer']
-- `G2||` (start): 7 demos, 14 members, e.g. ['G2||01 Narcos|s', 'G2||08 Superior', 'G2||09 Stalwart']
-- `|PSS` (end): 7 demos, 2 members, e.g. ['Kelster|PSS', 'Rifter|PSS']
-- `[LAW]` (end): 7 demos, 11 members, e.g. ['Aranis[LAW]', 'Fang[LAW]', 'Gwyneth P.[LAW]']
-- `)R(-` (start): 7 demos, 22 members, e.g. [')R(-AlmonDJoY', ')R(-Bizzle-', ')R(-Bo Peep-']
-- `-WsC-` (start): 7 demos, 9 members, e.g. ['-WsC- BlueNose', '-WsC- Chrisaveli', '-WsC- farm']
 - `     (R)` (end): 7 demos, 2 members, e.g. ['Atlas        (R)', 'Locke355     (R)']
-- `MONSTERSQUAD-` (start): 7 demos, 8 members, e.g. ['MONSTERSQUAD-CV', 'MONSTERSQUAD-FET', 'MONSTERSQUAD-ICE']
-- `[.c]` (end): 7 demos, 8 members, e.g. ['AceMaster[.c]', 'Lost[.c]', 'MasterAce[.c]']
+- `!OT!` (end): 7 demos, 32 members, e.g. ['Anguish !OT!', 'Crippler !OT!', 'Doc  B. !OT!']
 - `=M= ` (start): 7 demos, 4 members, e.g. ['=M= Kvadril', '=M= Odie', '=M= Org [TPG]']
+- `KBD|` (start): 7 demos, 4 members, e.g. ['KBD|Guymelef', 'KBD|JediMaster|T', 'KBD|PrplNrpl']
+- `[DRL]` (start): 7 demos, 9 members, e.g. ['[DRL] Boomer', '[DRL] MiNiOn', '[DRL] VoOdOo']
+- `{YBH}` (start): 7 demos, 38 members, e.g. ['{YBH} e', '{YBH}$LiPkNoT', '{YBH}Angiush']
+- `[LAW]` (end): 7 demos, 11 members, e.g. ['Aranis[LAW]', 'Fang[LAW]', 'Gwyneth P.[LAW]']
 - `CO|` (start): 7 demos, 33 members, e.g. ["CO|''(slint)''", 'CO|(slint)*', 'CO|10$trip']
-- `bY-` (start): 7 demos, 21 members, e.g. ['bY-AfterShock', 'bY-AntiHero', 'bY-CORDOVA']
-- `Hak|` (start): 7 demos, 22 members, e.g. ['Hak|Aiken', 'Hak|Bishamon', 'Hak|Daikaku']
-- `[M]` (start): 7 demos, 29 members, e.g. ['[M] Don Corleone', '[M] MoPsTaH', '[M] Unyun']
-- `[WYDA]` (end): 7 demos, 20 members, e.g. ['Biggies69[WYDA]', 'BitPlane[WYDA]', 'Blu_Blod[WYDA]']
+- `-WsC-` (start): 7 demos, 9 members, e.g. ['-WsC- BlueNose', '-WsC- Chrisaveli', '-WsC- farm']
 - `{OTS}` (start): 7 demos, 26 members, e.g. ['{OTS} Cartman', '{OTS} Pol@LCG', '{OTS}Avarice|BC']
+- `-69- ` (start): 7 demos, 24 members, e.g. ['-69- AgnoStick', '-69- Amber', '-69- Azlea']
+- `G2||` (start): 7 demos, 14 members, e.g. ['G2||01 Narcos|s', 'G2||08 Superior', 'G2||09 Stalwart']
+- `[cF] ` (start): 7 demos, 3 members, e.g. ['[cF] FireMAN', '[cF] Kalma', '[cF] OroX']
+- `bY-` (start): 7 demos, 21 members, e.g. ['bY-AfterShock', 'bY-AntiHero', 'bY-CORDOVA']
+- `[WYDA]` (end): 7 demos, 20 members, e.g. ['Biggies69[WYDA]', 'BitPlane[WYDA]', 'Blu_Blod[WYDA]']
 - `[CL]` (start): 7 demos, 21 members, e.g. ['[CL] Magnox', '[CL] Marky Boy', '[CL] n!fty']
-- `|SM` (end): 6 demos, 21 members, e.g. ['SM|UNREAL|SM', 'Void|ByTor|SM', 'Void|DanGeR|SM']
-- ` *S*` (end): 6 demos, 25 members, e.g. ['Ares         *S*', 'Atlas        *S*', 'BurnYaBad    *S*']
-- `[kov]` (start): 6 demos, 3 members, e.g. ['[kov]Mug', '[kov]apothem', '[kov]dave g']
-- `>SWE>` (start): 6 demos, 13 members, e.g. ['>SWE> Barracuda', '>SWE> BigPike', '>SWE> Blowfish']
-- `{VV}` (start): 6 demos, 26 members, e.g. ['{VV} S', '{VV}-=Jammer=-', '{VV}At0m|c']
+- `AE.` (start): 7 demos, 14 members, e.g. ['AE. Andariel', 'AE. Dogbolta', 'AE. F|lth']
+- `)R(-` (start): 7 demos, 22 members, e.g. [')R(-AlmonDJoY', ')R(-Bizzle-', ')R(-Bo Peep-']
+- `[T=R]` (start): 7 demos, 19 members, e.g. ['[T=R] STATIC', '[T=R]$tarEagle', '[T=R]*JJLIT']
+- `[M]` (start): 7 demos, 29 members, e.g. ['[M] Don Corleone', '[M] MoPsTaH', '[M] Unyun']
+- `|PSS` (end): 7 demos, 2 members, e.g. ['Kelster|PSS', 'Rifter|PSS']
+- ` !OT!` (end): 7 demos, 27 members, e.g. ['Anguish !OT!', 'Crippler !OT!', 'Doc  B. !OT!']
+- `[n202]` (start): 7 demos, 14 members, e.g. ['[n202] Bootsie', '[n202] Droop', '[n202] Jammer']
+- `[.c]` (end): 7 demos, 8 members, e.g. ['AceMaster[.c]', 'Lost[.c]', 'MasterAce[.c]']
+- `Hak|` (start): 7 demos, 22 members, e.g. ['Hak|Aiken', 'Hak|Bishamon', 'Hak|Daikaku']
+- `MONSTERSQUAD-` (start): 7 demos, 8 members, e.g. ['MONSTERSQUAD-CV', 'MONSTERSQUAD-FET', 'MONSTERSQUAD-ICE']
+- `[eU-` (start): 7 demos, 26 members, e.g. ['[eU-Apexx]', '[eU-Bugger]', '[eU-ChAoTiK]']
+- `.tc` (end): 7 demos, 5 members, e.g. ['Crackpipe.tc', 'Fult}{rotle.tc', 'i$: Clamsoda.tc']
+- `{ask}` (start): 7 demos, 10 members, e.g. ['{ask}.Aerobahn', '{ask}CHriSaVeLi', '{ask}Erik M']
 - `[EMAA]` (start): 6 demos, 11 members, e.g. ['[EMAA] L. I. G. ', '[EMAA]Apocalypse', '[EMAA]Courtesy']
-- `    (R)` (end): 6 demos, 3 members, e.g. ['Atlas        (R)', 'G33kB0n!X    (R)', 'Locke355     (R)']
-- `Farmer ` (start): 6 demos, 20 members, e.g. ['Farmer 25', 'Farmer Buddha', 'Farmer FincH']
-- `[HT]` (start): 6 demos, 14 members, e.g. ['[HT]-Bionic', '[HT]-CeeMoney', '[HT]-DeadlySnake']
-- `=PT=` (start): 6 demos, 39 members, e.g. ['=PT= Birdy', '=PT= Charko', '=PT= Mortis']
-- `|GBDr|-` (start): 6 demos, 5 members, e.g. ['|GBDr|-Lynx', '|GBDr|-Shiver', '|GBDr|-Stellar']
-- `[DRL] ` (start): 6 demos, 4 members, e.g. ['[DRL] Boomer', '[DRL] MiNiOn', '[DRL] VoOdOo']
-- `NorCal|` (start): 6 demos, 24 members, e.g. ['NorCal|BisoN', 'NorCal|Cheech', 'NorCal|Dew']
-- `|OdT|` (end): 6 demos, 6 members, e.g. ['BORG-|OdT|', 'Grand Pipe |OdT|', 'Raven |OdT|']
-- `]TTG[` (start): 6 demos, 16 members, e.g. [']TTG[ArMoRdIlO', ']TTG[BlueGal', ']TTG[Chainey']
-- `)R(` (start): 6 demos, 26 members, e.g. [')R( - KabaJoe -', ')R( - z i p -', ')R( -Zen-']
-- `>SWE> ` (start): 6 demos, 8 members, e.g. ['>SWE> Barracuda', '>SWE> BigPike', '>SWE> Blowfish']
-- `FA|` (start): 6 demos, 10 members, e.g. ['FA|DataBase', 'FA|DeviL', 'FA|Mr.Pink']
-- `[7]` (start): 6 demos, 24 members, e.g. ['[7] Angel', '[7] Anger', '[7] Charity']
-- `[BRO]` (start): 6 demos, 12 members, e.g. ['[BRO]Abby', '[BRO]DjarumBlack', '[BRO]FireKast']
-- `[UB] ` (start): 6 demos, 11 members, e.g. ['[UB] BladeDaMan', '[UB] Dea', '[UB] Gene']
-- ` |OdT|` (end): 6 demos, 3 members, e.g. ['Grand Pipe |OdT|', 'Raven |OdT|', 'squirrel |OdT|']
-- `TsN|` (start): 6 demos, 3 members, e.g. ['TsN|LiquiDBlazE', 'TsN|Pubknight1', 'TsN|Tass']
-- ` af Nord` (end): 6 demos, 16 members, e.g. ['Borati af Nord', 'DemonYak af Nord', 'Ghost af Nord']
-- `TsN-` (start): 6 demos, 9 members, e.g. ['TsN-Atomic', 'TsN-Beatstick', 'TsN-Chrisaveli']
-- ` [TKB]` (end): 6 demos, 16 members, e.g. ['Arkmon [TKB]', 'Chaos [TKB]', 'Freebird [TKB]']
-- `]I[` (start): 6 demos, 22 members, e.g. [']I[ 32bitwhore', ']I[ Akasha', ']I[ Ares*']
 - `=WA= ` (start): 6 demos, 26 members, e.g. ['=WA= 7of9', '=WA= Anubis', '=WA= Bjork']
+- `]I[` (start): 6 demos, 22 members, e.g. [']I[ 32bitwhore', ']I[ Akasha', ']I[ Ares*']
+- `TsN|` (start): 6 demos, 3 members, e.g. ['TsN|LiquiDBlazE', 'TsN|Pubknight1', 'TsN|Tass']
 - `@glensclub` (end): 6 demos, 14 members, e.g. ['Bri2@glensclub', 'Brian@glensclub', 'Chris@glensclub']
-- `.cs` (end): 6 demos, 13 members, e.g. ['+OPs+Happy.cs', '+OPs+autoAIM.cs', 'bY-Daecon.cs']
-- `]I[ ` (start): 6 demos, 13 members, e.g. [']I[ 32bitwhore', ']I[ Akasha', ']I[ Ares*']
+- ` *S*` (end): 6 demos, 25 members, e.g. ['Ares         *S*', 'Atlas        *S*', 'BurnYaBad    *S*']
+- `TsN-` (start): 6 demos, 9 members, e.g. ['TsN-Atomic', 'TsN-Beatstick', 'TsN-Chrisaveli']
+- `[UB] ` (start): 6 demos, 11 members, e.g. ['[UB] BladeDaMan', '[UB] Dea', '[UB] Gene']
+- `FA|` (start): 6 demos, 10 members, e.g. ['FA|DataBase', 'FA|DeviL', 'FA|Mr.Pink']
+- `[BRO]` (start): 6 demos, 12 members, e.g. ['[BRO]Abby', '[BRO]DjarumBlack', '[BRO]FireKast']
+- `|OdT|` (end): 6 demos, 6 members, e.g. ['BORG-|OdT|', 'Grand Pipe |OdT|', 'Raven |OdT|']
 - `.exe` (end): 6 demos, 8 members, e.g. ['Bloody.exe', 'Crisis.exe', 'Hm.exe']
+- `{VV}` (start): 6 demos, 26 members, e.g. ['{VV} S', '{VV}-=Jammer=-', '{VV}At0m|c']
+- `[kov]` (start): 6 demos, 3 members, e.g. ['[kov]Mug', '[kov]apothem', '[kov]dave g']
+- `[TKB]` (end): 6 demos, 24 members, e.g. ['Arkmon [TKB]', 'Chaos [TKB]', 'Commie[TKB]']
+- `    (R)` (end): 6 demos, 3 members, e.g. ['Atlas        (R)', 'G33kB0n!X    (R)', 'Locke355     (R)']
+- `]TTG[` (start): 6 demos, 16 members, e.g. [']TTG[ArMoRdIlO', ']TTG[BlueGal', ']TTG[Chainey']
+- `|SM` (end): 6 demos, 21 members, e.g. ['SM|UNREAL|SM', 'Void|ByTor|SM', 'Void|DanGeR|SM']
+- ` af Nord` (end): 6 demos, 16 members, e.g. ['Borati af Nord', 'DemonYak af Nord', 'Ghost af Nord']
+- ` |OdT|` (end): 6 demos, 3 members, e.g. ['Grand Pipe |OdT|', 'Raven |OdT|', 'squirrel |OdT|']
+- `[DRL] ` (start): 6 demos, 4 members, e.g. ['[DRL] Boomer', '[DRL] MiNiOn', '[DRL] VoOdOo']
+- `>SWE>` (start): 6 demos, 13 members, e.g. ['>SWE> Barracuda', '>SWE> BigPike', '>SWE> Blowfish']
+- `.cs` (end): 6 demos, 13 members, e.g. ['+OPs+Happy.cs', '+OPs+autoAIM.cs', 'bY-Daecon.cs']
+- `Farmer ` (start): 6 demos, 20 members, e.g. ['Farmer 25', 'Farmer Buddha', 'Farmer FincH']
+- `|GBDr|-` (start): 6 demos, 5 members, e.g. ['|GBDr|-Lynx', '|GBDr|-Shiver', '|GBDr|-Stellar']
+- `)R(` (start): 6 demos, 26 members, e.g. [')R( - KabaJoe -', ')R( - z i p -', ')R( -Zen-']
+- `[7]` (start): 6 demos, 24 members, e.g. ['[7] Angel', '[7] Anger', '[7] Charity']
+- `=PT=` (start): 6 demos, 39 members, e.g. ['=PT= Birdy', '=PT= Charko', '=PT= Mortis']
+- `[HT]` (start): 6 demos, 14 members, e.g. ['[HT]-Bionic', '[HT]-CeeMoney', '[HT]-DeadlySnake']
 - `|Xr8|-` (start): 6 demos, 17 members, e.g. ['|Xr8|-AzA', '|Xr8|-BladeDemon', '|Xr8|-Enties']
 - `+NC-` (start): 6 demos, 14 members, e.g. ['+NC-AkShun+ |E', '+NC-Bagilicious+', '+NC-Cyborg+']
-- `.SFA-` (end): 6 demos, 15 members, e.g. ['-Andrew.SFA-', '-CruelVenom.SFA-', '-FireStorm!.SFA-']
-- `[TKB]` (end): 6 demos, 24 members, e.g. ['Arkmon [TKB]', 'Chaos [TKB]', 'Commie[TKB]']
 - `[Malks] ` (start): 6 demos, 13 members, e.g. ['[Malks] 344', '[Malks] Darkness', '[Malks] Deth']
-- `=|rL|=` (start): 5 demos, 14 members, e.g. ['=|rL|= ArTisT', '=|rL|= Cabana', '=|rL|= FuRiOuS']
-- `Wail of ` (start): 5 demos, 9 members, e.g. ['Wail of BorGir', 'Wail of DaKyy', 'Wail of Kharon']
-- `|PE| ` (start): 5 demos, 9 members, e.g. ['|PE| Anemix', '|PE| Beener', '|PE| ChUmP']
-- `=?= ` (start): 5 demos, 10 members, e.g. ['=?= Kevan', '=?= Vip3R', '=?= Woohoo']
-- `|GBD|` (start): 5 demos, 15 members, e.g. ['|GBD| Don B.', '|GBD|-Alvarez', '|GBD|-Annoying']
-- `[N]` (start): 5 demos, 27 members, e.g. ['[N] LOT [DTM]', '[N]ArcAnglX[DTM]', '[N]Bulletmit']
-- `|OdT|` (start): 5 demos, 14 members, e.g. ['|OdT| Cheney', '|OdT| DK |TPG|', '|OdT| Draclich']
-- `[BOs]` (start): 5 demos, 12 members, e.g. ['[BOs] HellioN', '[BOs] WestFace', '[BOs]AOL Sucks']
-- ` -=VuP=-` (end): 5 demos, 3 members, e.g. ['JodoFett -=VuP=-', 'Zed      -=VuP=-', 'zed     -=VuP=-']
-- `[L]` (start): 5 demos, 2 members, e.g. ['[L]Macc10[ETW]', '[L]XpiEtoE [ETW]']
-- `u238|` (start): 5 demos, 23 members, e.g. ['u238|Blueholio', 'u238|CrazedKilla', 'u238|Crue']
-- `=NZ=` (start): 5 demos, 17 members, e.g. ['=NZ= FiReForGe', '=NZ= Grimble', '=NZ= HardMan']
-- `:tA` (end): 5 demos, 3 members, e.g. ['|GPG|MeSlayer:tA', '|GPG|Mimic:tA', '|GPG|Schitzo:tA']
-- `[HoS]` (start): 5 demos, 23 members, e.g. ['[HoS]BsGrandpa|S', '[HoS]BurnYaBad', '[HoS]DarkPiece']
-- `[Malks]` (start): 5 demos, 16 members, e.g. ['[Malks] 344', '[Malks] Darkness', '[Malks] Deth']
-- `-a.` (start): 5 demos, 15 members, e.g. ['-a. R u f u s-', '-a.Anemix-', '-a.Mashdar-']
-- `|CCR` (end): 5 demos, 2 members, e.g. ['Fallen|Splat|CCR', '|NuTz|Jammer|CCR']
-- `=|rL|= ` (start): 5 demos, 10 members, e.g. ['=|rL|= ArTisT', '=|rL|= Cabana', '=|rL|= FuRiOuS']
-- `|MX3| ` (start): 5 demos, 21 members, e.g. ['|MX3| Banzai', '|MX3| DOX', '|MX3| Dog']
-- `=S|S= ` (start): 5 demos, 9 members, e.g. ['=S|S= Garb0*', '=S|S= GreenBean', '=S|S= MaD-DoG']
-- `[52nd]` (end): 5 demos, 19 members, e.g. ['Biggs [52nd]', 'Booster [52nd]', 'HandySmurf[52nd]']
-- `        *S*` (end): 5 demos, 11 members, e.g. ['Ares         *S*', 'Atlas        *S*', 'DV8          *S*']
-- `|LaN` (end): 5 demos, 11 members, e.g. ['Gon of MnO|LaN', 'Sinpusher|LaN', 'Spike|LaN']
-- `[xi] ` (start): 5 demos, 8 members, e.g. ['[xi] BlueShift', '[xi] GTR', '[xi] MJ']
-- `|GPG|` (start): 5 demos, 12 members, e.g. ['|GPG|Calamari', '|GPG|DeadBang', '|GPG|Falker']
-- `[n202]` (end): 5 demos, 7 members, e.g. ['#1 Dude [n202]', 'BaSe[n202]', 'Dimmer[n202]']
-- ` > 99%` (end): 5 demos, 6 members, e.g. ['Anemix > 99%', 'Cpt.KirK > 99%', 'Rufus > 99%']
-- `{A}` (start): 5 demos, 23 members, e.g. ['{A}Agony', '{A}Angst', '{A}Anguish']
-- `})FA|*` (start): 5 demos, 2 members, e.g. ['})FA|*PK*SpeciaL', '})FA|*Wendy-Fox?']
-- `[st]` (end): 5 demos, 4 members, e.g. ['Blade[st]', 'Masta[st]', 'MasterMakey[st]']
-- `[AV]` (start): 5 demos, 16 members, e.g. ['[AV] Chosen', '[AV] Conan', '[AV] Dingle']
-- `=BL**` (start): 5 demos, 3 members, e.g. ['=BL***= Seether', '=BL**=12pack', '=BL**=Bionic']
-- `|FF|` (start): 5 demos, 25 members, e.g. ['|FF| Nothra Bin', '|FF| Phisher', '|FF|$eeker']
-- `[EMA]` (start): 5 demos, 16 members, e.g. ['[EMA] MLFIRE', '[EMA]$G$', '[EMA]ADAM']
-- `]A[-` (start): 5 demos, 17 members, e.g. [']A[-$ainT', ']A[-After', ']A[-CdoubleU']
-- `=NZ= ` (start): 5 demos, 10 members, e.g. ['=NZ= FiReForGe', '=NZ= Grimble', '=NZ= HardMan']
-- `=S|S=` (start): 5 demos, 11 members, e.g. ['=S|S= Garb0*', '=S|S= GreenBean', '=S|S= MaD-DoG']
-- `[TSK]` (start): 5 demos, 4 members, e.g. ['[TSK]Chosen|LaN', '[TSK]Rocko|LaN', '[TSK]Serpent|LaN']
-- `[E|` (start): 5 demos, 26 members, e.g. ['[E|Beener]', '[E|Cacophobia]', '[E|CroniK]']
-- `|Jew|` (end): 5 demos, 21 members, e.g. ['1337|Jew|', 'Adamsandler|Jew|', 'Christian|Jew|']
-- `   =X=` (end): 5 demos, 5 members, e.g. ['$uper$wank   =X=', '$wank   =X=', 'InSane    =X=']
-- `-)ZoO(` (end): 5 demos, 20 members, e.g. ['Aly-)ZoO(', 'Bunny-)ZoO(', 'Gon-)ZoO(']
+- `.SFA-` (end): 6 demos, 15 members, e.g. ['-Andrew.SFA-', '-CruelVenom.SFA-', '-FireStorm!.SFA-']
+- `>SWE> ` (start): 6 demos, 8 members, e.g. ['>SWE> Barracuda', '>SWE> BigPike', '>SWE> Blowfish']
+- `NorCal|` (start): 6 demos, 24 members, e.g. ['NorCal|BisoN', 'NorCal|Cheech', 'NorCal|Dew']
+- `]I[ ` (start): 6 demos, 13 members, e.g. [']I[ 32bitwhore', ']I[ Akasha', ']I[ Ares*']
+- ` [TKB]` (end): 6 demos, 16 members, e.g. ['Arkmon [TKB]', 'Chaos [TKB]', 'Freebird [TKB]']
 - `?E?` (start): 5 demos, 17 members, e.g. ['?E? -Jg-', '?E? AzaruS', '?E? DemoS-A']
+- `[N]` (start): 5 demos, 27 members, e.g. ['[N] LOT [DTM]', '[N]ArcAnglX[DTM]', '[N]Bulletmit']
+- `|FF|` (start): 5 demos, 25 members, e.g. ['|FF| Nothra Bin', '|FF| Phisher', '|FF|$eeker']
+- `[AV]` (start): 5 demos, 16 members, e.g. ['[AV] Chosen', '[AV] Conan', '[AV] Dingle']
+- `=|rL|= ` (start): 5 demos, 10 members, e.g. ['=|rL|= ArTisT', '=|rL|= Cabana', '=|rL|= FuRiOuS']
+- ` -=VuP=-` (end): 5 demos, 3 members, e.g. ['JodoFett -=VuP=-', 'Zed      -=VuP=-', 'zed     -=VuP=-']
+- `[Malks]` (start): 5 demos, 16 members, e.g. ['[Malks] 344', '[Malks] Darkness', '[Malks] Deth']
+- `|GPG|` (start): 5 demos, 12 members, e.g. ['|GPG|Calamari', '|GPG|DeadBang', '|GPG|Falker']
+- `Wail of ` (start): 5 demos, 9 members, e.g. ['Wail of BorGir', 'Wail of DaKyy', 'Wail of Kharon']
+- `[st]` (end): 5 demos, 4 members, e.g. ['Blade[st]', 'Masta[st]', 'MasterMakey[st]']
+- `{A}` (start): 5 demos, 23 members, e.g. ['{A}Agony', '{A}Angst', '{A}Anguish']
+- `[HoS]` (start): 5 demos, 23 members, e.g. ['[HoS]BsGrandpa|S', '[HoS]BurnYaBad', '[HoS]DarkPiece']
 - `[KH]` (start): 5 demos, 15 members, e.g. ['[KH]-RC', '[KH]AssFauLt', '[KH]Blank']
-- `    *S*` (end): 5 demos, 27 members, e.g. ['-JeSuS-    *S*', 'Ares         *S*', 'Atlas        *S*']
+- `})FA|*` (start): 5 demos, 2 members, e.g. ['})FA|*PK*SpeciaL', '})FA|*Wendy-Fox?']
+- ` > 99%` (end): 5 demos, 6 members, e.g. ['Anemix > 99%', 'Cpt.KirK > 99%', 'Rufus > 99%']
+- `|GBD|` (start): 5 demos, 15 members, e.g. ['|GBD| Don B.', '|GBD|-Alvarez', '|GBD|-Annoying']
+- `:tA` (end): 5 demos, 3 members, e.g. ['|GPG|MeSlayer:tA', '|GPG|Mimic:tA', '|GPG|Schitzo:tA']
+- `[EMA]` (start): 5 demos, 16 members, e.g. ['[EMA] MLFIRE', '[EMA]$G$', '[EMA]ADAM']
+- `[BOs]` (start): 5 demos, 12 members, e.g. ['[BOs] HellioN', '[BOs] WestFace', '[BOs]AOL Sucks']
+- `   =X=` (end): 5 demos, 5 members, e.g. ['$uper$wank   =X=', '$wank   =X=', 'InSane    =X=']
 - `aZ|` (start): 5 demos, 13 members, e.g. ['aZ|(V)oX', 'aZ|CroniK', 'aZ|Dogmatix']
-- `[UPL]` (start): 4 demos, 26 members, e.g. ['[UPL]Arizul', '[UPL]Avail', '[UPL]CroniK']
-- `DDE|` (start): 4 demos, 15 members, e.g. ['DDE|Bloodshot', 'DDE|Cata', 'DDE|Cinder']
-- `[PLoW] ` (start): 4 demos, 9 members, e.g. ['[PLoW] Blaster', '[PLoW] Gold', '[PLoW] Hubsta']
-- `[ASS]` (start): 4 demos, 10 members, e.g. ['[ASS] Invader', '[ASS] Leakage', '[ASS] Man']
-- `}DK{ ` (start): 4 demos, 2 members, e.g. ['}DK{ OneHit', '}DK{ Scrazz']
-- `[USA]` (start): 4 demos, 10 members, e.g. ['[USA] Fettuccini', '[USA] Fl!pper', '[USA] bert']
-- `-IL-` (start): 4 demos, 15 members, e.g. ['-IL- Hex', '-IL- Mafiozo', '-IL- SKiD']
-- `[FRA] ` (start): 4 demos, 6 members, e.g. ['[FRA] Al3x', '[FRA] CeD', '[FRA] FaB']
-- `-IL- ` (start): 4 demos, 8 members, e.g. ['-IL- Hex', '-IL- Mafiozo', '-IL- SKiD']
-- `^i^` (start): 4 demos, 22 members, e.g. ['^i^Archer', '^i^Azrael', '^i^Calamari']
-- `=VI=` (start): 4 demos, 20 members, e.g. ['=VI=Azaro', '=VI=Base10', '=VI=CruiseNipple']
-- `|$|` (end): 4 demos, 16 members, e.g. ['|$|Crusher|$|', '|$|Draconix|$|', '|$|JJLIT|$|']
-- `||BMF|| ` (start): 4 demos, 3 members, e.g. ['||BMF|| Mist', '||BMF|| Mongo', '||BMF|| UberBob']
-- ` [52nd]` (end): 4 demos, 9 members, e.g. ['Biggs [52nd]', 'Booster [52nd]', 'LazySmurf [52nd]']
-- `[u]` (start): 4 demos, 25 members, e.g. ['[u]$tarlight', '[u]ANIMOSITY', '[u]AppleCider']
-- `[SES]` (start): 4 demos, 17 members, e.g. ['[SES] ArthurCid', '[SES] BaNsHee', '[SES] BaN|LaN']
-- `-Fo- ` (start): 4 demos, 17 members, e.g. ['-Fo- B-Money', '-Fo- Dr.Flanetix', '-Fo- Elrond']
-- `[OdT]` (end): 4 demos, 2 members, e.g. ['Kappin K [OdT]', 'frodo[OdT]']
-- `-69-` (start): 4 demos, 19 members, e.g. ['-69- AgnoStick', '-69- Amber', '-69- Azlea']
-- `|$|` (start): 4 demos, 18 members, e.g. ['|$|BOOYA|$|-r', '|$|Crusher|$|', '|$|Draconix|$|']
-- `[FRA]` (start): 4 demos, 15 members, e.g. ['[FRA] Al3x', '[FRA] CeD', '[FRA] FaB']
-- `uA|` (start): 4 demos, 3 members, e.g. ['uA|Flux', 'uA|Phat', 'uA|aXiS']
-- `WSBN-` (start): 4 demos, 4 members, e.g. ['WSBN-Flash', 'WSBN-Gallium', 'WSBN-Magnus']
-- `:D` (end): 4 demos, 4 members, e.g. ['=PT=G u M b Y :D', '=PT=sharpy:D', 'Cid - :D']
-- `[WTc]` (start): 4 demos, 14 members, e.g. ['[WTc]=Cop=', '[WTc]=|Guigsy|=', '[WTc]Baldylocks']
-- ` (ELITE)` (end): 4 demos, 18 members, e.g. ['Aestis (ELITE)', 'CTD (ELITE)', 'Caj (ELITE)']
-- `|BMF|` (start): 4 demos, 9 members, e.g. ['|BMF| Atomic Dog', '|BMF| Balefire', '|BMF| Cinderz']
-- `}DK{` (start): 4 demos, 14 members, e.g. ['}DK{ OneHit', '}DK{ Scrazz', '}DK{Amock']
-- `[ITA]` (start): 4 demos, 15 members, e.g. ['[ITA] Fek', '[ITA] Renegade77', '[ITA] Ulisse']
-- `::` (start): 4 demos, 2 members, e.g. ['::A::|L', '::S::|||L']
-- `[BOs] ` (start): 4 demos, 4 members, e.g. ['[BOs] HellioN', '[BOs] Rip Curl', '[BOs] Slasher']
-- `-=` (start): 4 demos, 10 members, e.g. ['-=USW-AlmondjoY=', '-=USW-BlueNose=-', '-=USW-DaBomb=-']
-- `[ENG]` (start): 4 demos, 15 members, e.g. ['[ENG] Stamper', '[ENG] Waylander', '[ENG] ruWank']
-- `]R` (end): 4 demos, 20 members, e.g. ['K[Blaze]R', 'K[Bloodbag]R', 'K[BowDown]R']
-- `|SpS|` (start): 4 demos, 21 members, e.g. ['|SpS| Ammo', '|SpS| AsKani', '|SpS| Capon3']
-- ` mode` (end): 4 demos, 5 members, e.g. ['Adroit mode', 'Pool mode', 'crusher mode']
-- `(:` (start): 4 demos, 10 members, e.g. ['(:BridalWear:)', '(:CorningWear:)', '(:DigitalWear:)']
-- `=AB=` (start): 4 demos, 12 members, e.g. ['=AB= $ouLjah TPG', '=AB= Das', '=AB= EXODU5']
-- `[foo]` (start): 4 demos, 12 members, e.g. ['[foo]AxiS', '[foo]Corwin', '[foo]FearFactory']
-- `|aYg.` (start): 4 demos, 24 members, e.g. ['|aYg.-ill-man|', '|aYg.??Guess??|', '|aYg.Artemis|']
-- ` [TPG]` (end): 4 demos, 2 members, e.g. ['=M= Org [TPG]', '=M= Ruby [TPG]']
-- `:)` (end): 4 demos, 10 members, e.g. ['(:BridalWear:)', '(:CorningWear:)', '(:DigitalWear:)']
-- `[ENG] ` (start): 4 demos, 3 members, e.g. ['[ENG] Stamper', '[ENG] Waylander', '[ENG] ruWank']
-- `|HH|` (start): 4 demos, 16 members, e.g. ['|HH|Alice D', '|HH|Bacardi', '|HH|BigBunny']
-- `><#><` (start): 4 demos, 14 members, e.g. ['><#>< Crust', '><#>< ERAD', '><#><-DaRkRiDeR']
-- `Vacas_` (start): 4 demos, 14 members, e.g. ['Vacas_Addict', 'Vacas_After', 'Vacas_Anubis']
-- `, OH` (end): 4 demos, 3 members, e.g. ['Cleveland, OH', 'Lakewood, OH', 'Solon, OH']
-- `|ESM|` (start): 4 demos, 18 members, e.g. ['|ESM|CountryBoy', '|ESM|DEATHPENIS', '|ESM|Falcon']
-- `[FX] ` (start): 4 demos, 2 members, e.g. ['[FX] Org [TPG]', '[FX] Schick']
-- `-r` (end): 4 demos, 6 members, e.g. ['=ACE=Methus-r', '=ACE=Navy-r', 'AA|Caramelle-r']
-- `.aa` (end): 4 demos, 8 members, e.g. ['{KFP}Cajin.aa', '{KFP}Sack316.aa', '|Ei| DocTheta.aa']
-- `.ny` (end): 4 demos, 14 members, e.g. ['Adelphi.ny', 'Briarwood.ny', 'Brooklyn.ny']
-- `iv.` (start): 4 demos, 18 members, e.g. ['iv.Aestis', 'iv.Banana Man', 'iv.Beatstick']
-- `|996|` (start): 4 demos, 21 members, e.g. ['|996| Analog', '|996|AOLlama', '|996|All_Ping']
-- `666|` (start): 4 demos, 14 members, e.g. ['666|    champion', '666|HH', '666|Imposter']
-- `[sd` (end): 4 demos, 13 members, e.g. ['BoonDock[sd', 'Collision|L-r[sd', 'DIABLO(_)[sd']
-- `[TNT]` (start): 4 demos, 17 members, e.g. ['[TNT] Aly', '[TNT] Gold', '[TNT] _ZaRCoN']
-- `=BL*` (start): 4 demos, 6 members, e.g. ['=BL***= Seether', '=BL**=12pack', '=BL**=Bionic']
-- `K[` (start): 4 demos, 20 members, e.g. ['K[Blaze]R', 'K[Bloodbag]R', 'K[BowDown]R']
-- `=AB= ` (start): 4 demos, 4 members, e.g. ['=AB= $ouLjah TPG', '=AB= Das', '=AB= EXODU5']
-- `-w- ` (start): 4 demos, 10 members, e.g. ['-w- Fl!pper', '-w- I R I S H', '-w- NiNe-t-NiNe']
-- `.vdp` (end): 4 demos, 14 members, e.g. ['Aero.vdp', 'Chugs.vdp', 'CygnusX-1.vdp']
-- `@NJ` (end): 4 demos, 11 members, e.g. ['Chaos@NJ', 'Cygnus@NJ', 'Dionysus@NJ']
+- `[TSK]` (start): 5 demos, 4 members, e.g. ['[TSK]Chosen|LaN', '[TSK]Rocko|LaN', '[TSK]Serpent|LaN']
+- `[xi] ` (start): 5 demos, 8 members, e.g. ['[xi] BlueShift', '[xi] GTR', '[xi] MJ']
+- `=NZ=` (start): 5 demos, 17 members, e.g. ['=NZ= FiReForGe', '=NZ= Grimble', '=NZ= HardMan']
+- `]A[-` (start): 5 demos, 17 members, e.g. [']A[-$ainT', ']A[-After', ']A[-CdoubleU']
+- `-)ZoO(` (end): 5 demos, 20 members, e.g. ['Aly-)ZoO(', 'Bunny-)ZoO(', 'Gon-)ZoO(']
+- `=BL**` (start): 5 demos, 3 members, e.g. ['=BL***= Seether', '=BL**=12pack', '=BL**=Bionic']
+- `u238|` (start): 5 demos, 23 members, e.g. ['u238|Blueholio', 'u238|CrazedKilla', 'u238|Crue']
+- `        *S*` (end): 5 demos, 11 members, e.g. ['Ares         *S*', 'Atlas        *S*', 'DV8          *S*']
+- `-a.` (start): 5 demos, 15 members, e.g. ['-a. R u f u s-', '-a.Anemix-', '-a.Mashdar-']
+- `=|rL|=` (start): 5 demos, 14 members, e.g. ['=|rL|= ArTisT', '=|rL|= Cabana', '=|rL|= FuRiOuS']
+- `=S|S= ` (start): 5 demos, 9 members, e.g. ['=S|S= Garb0*', '=S|S= GreenBean', '=S|S= MaD-DoG']
+- `|Jew|` (end): 5 demos, 21 members, e.g. ['1337|Jew|', 'Adamsandler|Jew|', 'Christian|Jew|']
+- `=?= ` (start): 5 demos, 10 members, e.g. ['=?= Kevan', '=?= Vip3R', '=?= Woohoo']
+- `[L]` (start): 5 demos, 2 members, e.g. ['[L]Macc10[ETW]', '[L]XpiEtoE [ETW]']
+- `[E|` (start): 5 demos, 26 members, e.g. ['[E|Beener]', '[E|Cacophobia]', '[E|CroniK]']
+- `|MX3| ` (start): 5 demos, 21 members, e.g. ['|MX3| Banzai', '|MX3| DOX', '|MX3| Dog']
+- `=S|S=` (start): 5 demos, 11 members, e.g. ['=S|S= Garb0*', '=S|S= GreenBean', '=S|S= MaD-DoG']
+- `[n202]` (end): 5 demos, 7 members, e.g. ['#1 Dude [n202]', 'BaSe[n202]', 'Dimmer[n202]']
+- `[52nd]` (end): 5 demos, 19 members, e.g. ['Biggs [52nd]', 'Booster [52nd]', 'HandySmurf[52nd]']
+- `|LaN` (end): 5 demos, 11 members, e.g. ['Gon of MnO|LaN', 'Sinpusher|LaN', 'Spike|LaN']
+- `|PE| ` (start): 5 demos, 9 members, e.g. ['|PE| Anemix', '|PE| Beener', '|PE| ChUmP']
+- `|OdT|` (start): 5 demos, 14 members, e.g. ['|OdT| Cheney', '|OdT| DK |TPG|', '|OdT| Draclich']
+- `=NZ= ` (start): 5 demos, 10 members, e.g. ['=NZ= FiReForGe', '=NZ= Grimble', '=NZ= HardMan']
+- `|CCR` (end): 5 demos, 2 members, e.g. ['Fallen|Splat|CCR', '|NuTz|Jammer|CCR']
+- `    *S*` (end): 5 demos, 27 members, e.g. ['-JeSuS-    *S*', 'Ares         *S*', 'Atlas        *S*']
 - `[POE*]-` (start): 4 demos, 5 members, e.g. ['[POE*]-Bleed', '[POE*]-Dagg', '[POE*]-DataBase']
-- `WRH_` (start): 4 demos, 19 members, e.g. ['WRH_ArmoredSaint', 'WRH_BlueLion', 'WRH_CKnite']
-- `-KT-` (start): 4 demos, 17 members, e.g. ["-KT-Al'Akarn", '-KT-Ego', '-KT-Jones']
-- `     *S*` (end): 4 demos, 21 members, e.g. ['Ares         *S*', 'Atlas        *S*', 'Chaotik      *S*']
-- `[tpg]` (end): 4 demos, 6 members, e.g. ['[EL] Tzar [tpg]', '[EL]G.O.K.[tpg]', '|SpS| Razor[tpg]']
-- `FSB-` (start): 4 demos, 3 members, e.g. ['FSB-KC@NJ', 'FSB-KJ@NJ', 'FSB-SPY@NJ']
-- `-K-` (start): 4 demos, 14 members, e.g. ['-K-    Dran', '-K- Pr0ph3T-OnE', '-K- n3gative']
-- `       *S*` (end): 4 demos, 12 members, e.g. ['Ares         *S*', 'Atlas        *S*', 'Guyver       *S*']
+- `=VI=` (start): 4 demos, 20 members, e.g. ['=VI=Azaro', '=VI=Base10', '=VI=CruiseNipple']
+- `|BMF|` (start): 4 demos, 9 members, e.g. ['|BMF| Atomic Dog', '|BMF| Balefire', '|BMF| Cinderz']
+- `DDE|` (start): 4 demos, 15 members, e.g. ['DDE|Bloodshot', 'DDE|Cata', 'DDE|Cinder']
+- `-r` (end): 4 demos, 6 members, e.g. ['=ACE=Methus-r', '=ACE=Navy-r', 'AA|Caramelle-r']
+- `|aYg.` (start): 4 demos, 24 members, e.g. ['|aYg.-ill-man|', '|aYg.??Guess??|', '|aYg.Artemis|']
+- `::` (start): 4 demos, 2 members, e.g. ['::A::|L', '::S::|||L']
+- `[ENG]` (start): 4 demos, 15 members, e.g. ['[ENG] Stamper', '[ENG] Waylander', '[ENG] ruWank']
+- `[sd` (end): 4 demos, 13 members, e.g. ['BoonDock[sd', 'Collision|L-r[sd', 'DIABLO(_)[sd']
+- `666|` (start): 4 demos, 14 members, e.g. ['666|    champion', '666|HH', '666|Imposter']
+- `|$|` (end): 4 demos, 16 members, e.g. ['|$|Crusher|$|', '|$|Draconix|$|', '|$|JJLIT|$|']
+- `Vacas_` (start): 4 demos, 14 members, e.g. ['Vacas_Addict', 'Vacas_After', 'Vacas_Anubis']
+- `.ny` (end): 4 demos, 14 members, e.g. ['Adelphi.ny', 'Briarwood.ny', 'Brooklyn.ny']
+- `, OH` (end): 4 demos, 3 members, e.g. ['Cleveland, OH', 'Lakewood, OH', 'Solon, OH']
+- `K[` (start): 4 demos, 20 members, e.g. ['K[Blaze]R', 'K[Bloodbag]R', 'K[BowDown]R']
+- `[TNT]` (start): 4 demos, 17 members, e.g. ['[TNT] Aly', '[TNT] Gold', '[TNT] _ZaRCoN']
+- `=AB= ` (start): 4 demos, 4 members, e.g. ['=AB= $ouLjah TPG', '=AB= Das', '=AB= EXODU5']
+- ` [52nd]` (end): 4 demos, 9 members, e.g. ['Biggs [52nd]', 'Booster [52nd]', 'LazySmurf [52nd]']
+- `[ASS]` (start): 4 demos, 10 members, e.g. ['[ASS] Invader', '[ASS] Leakage', '[ASS] Man']
+- `[u]` (start): 4 demos, 25 members, e.g. ['[u]$tarlight', '[u]ANIMOSITY', '[u]AppleCider']
+- ` (ELITE)` (end): 4 demos, 18 members, e.g. ['Aestis (ELITE)', 'CTD (ELITE)', 'Caj (ELITE)']
 - `|BMF| ` (start): 4 demos, 7 members, e.g. ['|BMF| Atomic Dog', '|BMF| Balefire', '|BMF| Cinderz']
-- `.dk` (end): 3 demos, 17 members, e.g. ['Bigfoot.dk', 'Borati.dk', 'Damrod.dk']
-- `[i]-` (start): 3 demos, 21 members, e.g. ['[i]-44Caliber', '[i]-Akinaga', '[i]-Aries']
-- `@SCS` (end): 3 demos, 15 members, e.g. ['*}{e||2P@Y*@SCS', '-Gumby@SCS', '-KnightRider@SCS']
-- `5150|` (start): 3 demos, 3 members, e.g. ['5150|RetireDsLaM', '5150|RetiredJMan', '5150|RetiredSlut']
-- `-Ai-` (start): 3 demos, 13 members, e.g. ['-Ai- G-Blank', '-Ai-BiSoN', '-Ai-Blastek']
-- `[57th-A]` (start): 3 demos, 6 members, e.g. ['[57th-A]Abductor', '[57th-A]Dibs', '[57th-A]Jew']
-- `[NSF]-` (start): 3 demos, 11 members, e.g. ['[NSF]-Arma', '[NSF]-Callisto', '[NSF]-Flanetix']
-- `=2K= ` (start): 3 demos, 13 members, e.g. ['=2K= BadMutha', '=2K= Disposable ', '=2K= Echo']
+- `     *S*` (end): 4 demos, 21 members, e.g. ['Ares         *S*', 'Atlas        *S*', 'Chaotik      *S*']
+- `WRH_` (start): 4 demos, 19 members, e.g. ['WRH_ArmoredSaint', 'WRH_BlueLion', 'WRH_CKnite']
+- `:)` (end): 4 demos, 10 members, e.g. ['(:BridalWear:)', '(:CorningWear:)', '(:DigitalWear:)']
+- `[BOs] ` (start): 4 demos, 4 members, e.g. ['[BOs] HellioN', '[BOs] Rip Curl', '[BOs] Slasher']
+- `[FRA]` (start): 4 demos, 15 members, e.g. ['[FRA] Al3x', '[FRA] CeD', '[FRA] FaB']
+- `|ESM|` (start): 4 demos, 18 members, e.g. ['|ESM|CountryBoy', '|ESM|DEATHPENIS', '|ESM|Falcon']
+- `-K-` (start): 4 demos, 14 members, e.g. ['-K-    Dran', '-K- Pr0ph3T-OnE', '-K- n3gative']
+- `[UPL]` (start): 4 demos, 26 members, e.g. ['[UPL]Arizul', '[UPL]Avail', '[UPL]CroniK']
+- `[FX] ` (start): 4 demos, 2 members, e.g. ['[FX] Org [TPG]', '[FX] Schick']
+- `-IL- ` (start): 4 demos, 8 members, e.g. ['-IL- Hex', '-IL- Mafiozo', '-IL- SKiD']
+- `(:` (start): 4 demos, 10 members, e.g. ['(:BridalWear:)', '(:CorningWear:)', '(:DigitalWear:)']
+- `|HH|` (start): 4 demos, 16 members, e.g. ['|HH|Alice D', '|HH|Bacardi', '|HH|BigBunny']
+- `[SES]` (start): 4 demos, 17 members, e.g. ['[SES] ArthurCid', '[SES] BaNsHee', '[SES] BaN|LaN']
+- `|996|` (start): 4 demos, 21 members, e.g. ['|996| Analog', '|996|AOLlama', '|996|All_Ping']
+- `^i^` (start): 4 demos, 22 members, e.g. ['^i^Archer', '^i^Azrael', '^i^Calamari']
+- `       *S*` (end): 4 demos, 12 members, e.g. ['Ares         *S*', 'Atlas        *S*', 'Guyver       *S*']
+- `=BL*` (start): 4 demos, 6 members, e.g. ['=BL***= Seether', '=BL**=12pack', '=BL**=Bionic']
+- `:D` (end): 4 demos, 4 members, e.g. ['=PT=G u M b Y :D', '=PT=sharpy:D', 'Cid - :D']
+- `WSBN-` (start): 4 demos, 4 members, e.g. ['WSBN-Flash', 'WSBN-Gallium', 'WSBN-Magnus']
+- `]R` (end): 4 demos, 20 members, e.g. ['K[Blaze]R', 'K[Bloodbag]R', 'K[BowDown]R']
+- `iv.` (start): 4 demos, 18 members, e.g. ['iv.Aestis', 'iv.Banana Man', 'iv.Beatstick']
+- `[WTc]` (start): 4 demos, 14 members, e.g. ['[WTc]=Cop=', '[WTc]=|Guigsy|=', '[WTc]Baldylocks']
+- `-w- ` (start): 4 demos, 10 members, e.g. ['-w- Fl!pper', '-w- I R I S H', '-w- NiNe-t-NiNe']
+- `.aa` (end): 4 demos, 8 members, e.g. ['{KFP}Cajin.aa', '{KFP}Sack316.aa', '|Ei| DocTheta.aa']
+- `[FRA] ` (start): 4 demos, 6 members, e.g. ['[FRA] Al3x', '[FRA] CeD', '[FRA] FaB']
+- `-Fo- ` (start): 4 demos, 17 members, e.g. ['-Fo- B-Money', '-Fo- Dr.Flanetix', '-Fo- Elrond']
+- ` mode` (end): 4 demos, 5 members, e.g. ['Adroit mode', 'Pool mode', 'crusher mode']
+- `[OdT]` (end): 4 demos, 2 members, e.g. ['Kappin K [OdT]', 'frodo[OdT]']
+- `||BMF|| ` (start): 4 demos, 3 members, e.g. ['||BMF|| Mist', '||BMF|| Mongo', '||BMF|| UberBob']
+- `|$|` (start): 4 demos, 18 members, e.g. ['|$|BOOYA|$|-r', '|$|Crusher|$|', '|$|Draconix|$|']
+- `}DK{ ` (start): 4 demos, 2 members, e.g. ['}DK{ OneHit', '}DK{ Scrazz']
+- `[PLoW] ` (start): 4 demos, 9 members, e.g. ['[PLoW] Blaster', '[PLoW] Gold', '[PLoW] Hubsta']
+- `><#><` (start): 4 demos, 14 members, e.g. ['><#>< Crust', '><#>< ERAD', '><#><-DaRkRiDeR']
+- `@NJ` (end): 4 demos, 11 members, e.g. ['Chaos@NJ', 'Cygnus@NJ', 'Dionysus@NJ']
+- `[USA]` (start): 4 demos, 10 members, e.g. ['[USA] Fettuccini', '[USA] Fl!pper', '[USA] bert']
+- ` [TPG]` (end): 4 demos, 2 members, e.g. ['=M= Org [TPG]', '=M= Ruby [TPG]']
+- `-IL-` (start): 4 demos, 15 members, e.g. ['-IL- Hex', '-IL- Mafiozo', '-IL- SKiD']
+- `[tpg]` (end): 4 demos, 6 members, e.g. ['[EL] Tzar [tpg]', '[EL]G.O.K.[tpg]', '|SpS| Razor[tpg]']
+- `uA|` (start): 4 demos, 3 members, e.g. ['uA|Flux', 'uA|Phat', 'uA|aXiS']
+- `=AB=` (start): 4 demos, 12 members, e.g. ['=AB= $ouLjah TPG', '=AB= Das', '=AB= EXODU5']
+- `|SpS|` (start): 4 demos, 21 members, e.g. ['|SpS| Ammo', '|SpS| AsKani', '|SpS| Capon3']
+- `-KT-` (start): 4 demos, 17 members, e.g. ["-KT-Al'Akarn", '-KT-Ego', '-KT-Jones']
+- `[foo]` (start): 4 demos, 12 members, e.g. ['[foo]AxiS', '[foo]Corwin', '[foo]FearFactory']
+- `[ITA]` (start): 4 demos, 15 members, e.g. ['[ITA] Fek', '[ITA] Renegade77', '[ITA] Ulisse']
+- `[ENG] ` (start): 4 demos, 3 members, e.g. ['[ENG] Stamper', '[ENG] Waylander', '[ENG] ruWank']
+- `-=` (start): 4 demos, 10 members, e.g. ['-=USW-AlmondjoY=', '-=USW-BlueNose=-', '-=USW-DaBomb=-']
+- `.vdp` (end): 4 demos, 14 members, e.g. ['Aero.vdp', 'Chugs.vdp', 'CygnusX-1.vdp']
+- `}DK{` (start): 4 demos, 14 members, e.g. ['}DK{ OneHit', '}DK{ Scrazz', '}DK{Amock']
+- `FSB-` (start): 4 demos, 3 members, e.g. ['FSB-KC@NJ', 'FSB-KJ@NJ', 'FSB-SPY@NJ']
+- `-69-` (start): 4 demos, 19 members, e.g. ['-69- AgnoStick', '-69- Amber', '-69- Azlea']
 - `=SK=` (start): 3 demos, 6 members, e.g. ['=SK= DaGambler', "=SK= Smoke 'em", '=SK=Crazy Carpet']
-- `=Sk= ` (start): 3 demos, 5 members, e.g. ['=Sk= Alkaline', '=Sk= Thomas', '=Sk= Xiang']
-- `[iD]` (start): 3 demos, 12 members, e.g. ['[iD]ADY', '[iD]Buffy', '[iD]G0blin']
-- `-CDC` (end): 3 demos, 7 members, e.g. ['KELHP-CDC', 'Kenny7sccr-CDC', 'StorkSoo-CDC']
-- `{DT}` (start): 3 demos, 17 members, e.g. ["{DT}']['he]3AKER", '{DT}Angler', '{DT}Barvarian']
-- `{III}-` (start): 3 demos, 15 members, e.g. ['{III}-ClawhammeR', '{III}-Cup_o_Beer', '{III}-Gimlis[4M]']
-- `|V|-` (start): 3 demos, 9 members, e.g. ['|V|-Cl4Wh4mM3r', '|V|-SHINRYUU', '|V|-Thorin']
-- `|rt` (end): 3 demos, 4 members, e.g. ['JCONYv2.0 |rt', 'airdog|rt', 'paradork|rt']
-- `|604` (end): 3 demos, 8 members, e.g. ['$wank|604', ':F FireStorm|604', ':R $wank|604']
-- `Gh|-` (start): 3 demos, 10 members, e.g. ['Gh|- teQuila-', 'Gh|-Butros', 'Gh|-LeTh@l']
-- `=SkA=` (start): 3 demos, 4 members, e.g. ['=SkA= Twitch', '=SkA=AssBreath', '=SkA=Chupacabra']
-- `=S3w=` (start): 3 demos, 2 members, e.g. ['=S3w= Stupid.', '=S3w=FuFu']
-- `Abuse|` (start): 3 demos, 5 members, e.g. ['Abuse|Bohica', 'Abuse|KG', 'Abuse|Love']
-- `[TR]-` (start): 3 demos, 12 members, e.g. ['[TR]-Fantastic', '[TR]-Fyre Knight', '[TR]-GUINNESS']
-- `[BOS]` (start): 3 demos, 10 members, e.g. ['[BOS]AngelOfdetH', '[BOS]Athena', '[BOS]Lady']
-- `  *S*` (end): 3 demos, 10 members, e.g. ['BurnYaBad    *S*', 'Darkhawk    *S*', 'Excalibur    *S*']
-- `{DDT}` (start): 3 demos, 18 members, e.g. ['{DDT} LORD HEFE', '{DDT}ADAM', '{DDT}ASMODEUS']
-- `/AV/` (start): 3 demos, 11 members, e.g. ['/AV/AniMaL ChiN', '/AV/C.AnGeL', '/AV/Cowhunter']
-- `{OTSr}` (start): 3 demos, 5 members, e.g. ['{OTSr} |+|uNteR', '{OTSr}Coolguy', '{OTSr}Di$coStu']
+- `{ASK}.` (start): 3 demos, 2 members, e.g. ['{ASK}.44Caliber', '{ASK}.Aerobahn']
 - `|USW` (end): 3 demos, 2 members, e.g. ['Dr.Pax|USW', 'Dr.Ruffian|USW']
-- `[ASS]` (end): 3 demos, 2 members, e.g. ['Kicking[ASS]', 'Smelly[ASS]']
-- `.InK` (end): 3 demos, 4 members, e.g. ['Mischa.InK', 'Stellar.InK', 'StorkSooFly.InK']
-- `[ses] ` (start): 3 demos, 4 members, e.g. ['[ses] MaLicE', '[ses] Macros', '[ses] Mitsubishi']
-- `<NV> ` (start): 3 demos, 11 members, e.g. ['<NV> Devil', '<NV> FiLTh', '<NV> Janitor.Bob']
-- `@100` (end): 3 demos, 11 members, e.g. ['Eeyore@100', 'Heffalump@100', 'Kanga@100']
-- `( o )` (end): 3 demos, 11 members, e.g. ['( o )Av=)( o )', '( o )Benbo( o )', '( o )Donutz( o )']
-- `|eX|` (start): 3 demos, 12 members, e.g. ['|eX| Grimrod', '|eX| LiGGyMaN', '|eX|BuCKO']
-- `|XY` (end): 3 demos, 12 members, e.g. ['SE|deathguru|XY', 'SE|draconix|XY', 'SE|draco|XY']
-- `-#1#-` (start): 3 demos, 7 members, e.g. ['-#1#- Sup', '-#1#-Emu', '-#1#-MeesaEggi']
-- `[**]-` (start): 3 demos, 10 members, e.g. ['[**]-FallenGD', '[**]-Hueyz', '[**]-Prophecy']
-- `[E5m]` (start): 3 demos, 6 members, e.g. ['[E5m] LongJon', '[E5m] PL', '[E5m] inbred_jed']
-- `|TC|` (start): 3 demos, 22 members, e.g. ['|TC|Beesting', '|TC|Capster', '|TC|Cobra[DC-SM]']
-- `$PwP$` (start): 3 demos, 7 members, e.g. ['$PwP$00CrayonZ', '$PwP$Capaholic', '$PwP$Cheerio']
-- `*f.` (start): 3 demos, 2 members, e.g. ['*f.MysTaveli*', '*f.V*']
-- ` |NuTz|` (end): 3 demos, 2 members, e.g. ['Jammer |NuTz|', 'sKILLz |NuTz|']
 - `|TPG` (end): 3 demos, 7 members, e.g. ['<AvA>CantarA|TPG', '=AB=CaSPeR|TPG', '=AB=ChaRisMa|TPG']
-- `(SoD)` (start): 3 demos, 5 members, e.g. ['(SoD)ApoCx', '(SoD)Enticing', '(SoD)GaTT']
-- ` - :(` (end): 3 demos, 3 members, e.g. ['-HaVoK - :(', 'Night-X- - :(', 'PrecisioN - :(']
+- `[ses] ` (start): 3 demos, 4 members, e.g. ['[ses] MaLicE', '[ses] Macros', '[ses] Mitsubishi']
 - `[ASS] ` (start): 3 demos, 3 members, e.g. ['[ASS] Invader', '[ASS] Leakage', '[ASS] Man']
-- `( o )` (start): 3 demos, 12 members, e.g. ['( o )Av=)( o )', '( o )Benbo( o )', '( o )Donutz( o )']
-- `|Ei|` (start): 3 demos, 27 members, e.g. ['|Ei|   -=Natasty', '|Ei| DocTheta.aa', '|Ei| EB DOG']
-- `}dArK{` (start): 3 demos, 10 members, e.g. ['}dArK{Assassin', '}dArK{Defiler', '}dArK{Geezer']
-- `SE|` (start): 3 demos, 12 members, e.g. ['SE|deathguru|XY', 'SE|draconix|XY', 'SE|draco|XY']
-- `{GoD}` (start): 3 demos, 11 members, e.g. ['{GoD}Aiden', '{GoD}Blink', '{GoD}CyKoTiC']
-- `[TR:g]` (start): 3 demos, 2 members, e.g. ['[TR:g]GreatOne', '[TR:g]Sin.']
-- `s_` (start): 3 demos, 9 members, e.g. ['s_RingoStar.cs', 's_cott.cs', 's_mouse.cs']
-- `|THAT|-` (start): 3 demos, 7 members, e.g. ['|THAT|-Blade', '|THAT|-CowBoy', '|THAT|-Dredge']
-- `|THAT| ` (start): 3 demos, 3 members, e.g. ['|THAT| Jax', '|THAT| Key Rage', '|THAT| The Bear']
-- `-|DBG|` (end): 3 demos, 8 members, e.g. ['atehTcoD-|DBG|', 'ecafretni-|DBG|', 'edinaysP-|DBG|']
-- `[PEN]` (start): 3 demos, 14 members, e.g. ['[PEN] ENFORCER', '[PEN] Ghost', '[PEN]*Speedy*']
-- ` [-` (end): 3 demos, 2 members, e.g. ['-] Deez NutZ [-', "-] S u g a' [-"]
-- `{LF}` (start): 3 demos, 4 members, e.g. ['{LF}Charon', '{LF}Deimos', '{LF}Janus']
 - `|TIA|` (start): 3 demos, 17 members, e.g. ['|TIA| Dr Moocowz', '|TIA| GABRIEL', '|TIA| Kuririn']
+- `-Ai-` (start): 3 demos, 13 members, e.g. ['-Ai- G-Blank', '-Ai-BiSoN', '-Ai-Blastek']
+- ` - :(` (end): 3 demos, 3 members, e.g. ['-HaVoK - :(', 'Night-X- - :(', 'PrecisioN - :(']
+- `[NSF]-` (start): 3 demos, 11 members, e.g. ['[NSF]-Arma', '[NSF]-Callisto', '[NSF]-Flanetix']
+- `PiNG|` (start): 3 demos, 12 members, e.g. ['PiNG|AaXIsS', 'PiNG|Blah..Blah', 'PiNG|Cin-REV']
+- `=Sk= ` (start): 3 demos, 5 members, e.g. ['=Sk= Alkaline', '=Sk= Thomas', '=Sk= Xiang']
+- `{KiC}` (start): 3 demos, 19 members, e.g. ['{KiC} GREGOR', '{KiC} YYZ', '{KiC}-NITRAS']
+- `  *S*` (end): 3 demos, 10 members, e.g. ['BurnYaBad    *S*', 'Darkhawk    *S*', 'Excalibur    *S*']
+- `(_;_)` (end): 3 demos, 2 members, e.g. ['(_;_)PapaSs(_;_)', '(_;_)iNVAss(_;_)']
+- `|TC|` (start): 3 demos, 22 members, e.g. ['|TC|Beesting', '|TC|Capster', '|TC|Cobra[DC-SM]']
+- `[BMF]` (start): 3 demos, 3 members, e.g. ['[BMF] buddy', '[BMF]Sne/|keR', '[BMF]Zolaris']
+- `@SCS` (end): 3 demos, 15 members, e.g. ['*}{e||2P@Y*@SCS', '-Gumby@SCS', '-KnightRider@SCS']
+- `[**]-` (start): 3 demos, 10 members, e.g. ['[**]-FallenGD', '[**]-Hueyz', '[**]-Prophecy']
+- `|eX|` (start): 3 demos, 12 members, e.g. ['|eX| Grimrod', '|eX| LiGGyMaN', '|eX|BuCKO']
+- `[BFG]-` (start): 3 demos, 3 members, e.g. ['[BFG]-AetheR', '[BFG]-Horus', '[BFG]-Sobek']
+- `|THAT|` (start): 3 demos, 11 members, e.g. ['|THAT| Jax', '|THAT| Key Rage', '|THAT| The Bear']
+- `Abuse|` (start): 3 demos, 5 members, e.g. ['Abuse|Bohica', 'Abuse|KG', 'Abuse|Love']
+- `Gh|-` (start): 3 demos, 10 members, e.g. ['Gh|- teQuila-', 'Gh|-Butros', 'Gh|-LeTh@l']
+- `[TR:g]` (start): 3 demos, 2 members, e.g. ['[TR:g]GreatOne', '[TR:g]Sin.']
+- ` [-` (end): 3 demos, 2 members, e.g. ['-] Deez NutZ [-', "-] S u g a' [-"]
+- `-] ` (start): 3 demos, 2 members, e.g. ['-] Deez NutZ [-', "-] S u g a' [-"]
+- `-#1#-` (start): 3 demos, 7 members, e.g. ['-#1#- Sup', '-#1#-Emu', '-#1#-MeesaEggi']
+- `@100` (end): 3 demos, 11 members, e.g. ['Eeyore@100', 'Heffalump@100', 'Kanga@100']
+- `{DT}` (start): 3 demos, 17 members, e.g. ["{DT}']['he]3AKER", '{DT}Angler', '{DT}Barvarian']
+- `kZ|` (start): 3 demos, 13 members, e.g. ['kZ|AdreNaLiNe', 'kZ|Beatstick', 'kZ|Chaos']
+- `5150|` (start): 3 demos, 3 members, e.g. ['5150|RetireDsLaM', '5150|RetiredJMan', '5150|RetiredSlut']
+- `=2K= ` (start): 3 demos, 13 members, e.g. ['=2K= BadMutha', '=2K= Disposable ', '=2K= Echo']
+- `[E5m]` (start): 3 demos, 6 members, e.g. ['[E5m] LongJon', '[E5m] PL', '[E5m] inbred_jed']
+- `{GoD}` (start): 3 demos, 11 members, e.g. ['{GoD}Aiden', '{GoD}Blink', '{GoD}CyKoTiC']
+- `|Ei|` (start): 3 demos, 27 members, e.g. ['|Ei|   -=Natasty', '|Ei| DocTheta.aa', '|Ei| EB DOG']
+- `rez|` (start): 3 demos, 5 members, e.g. ['rez|Calric', 'rez|G-Force', 'rez|KryptidE ']
+- `{OTSr}` (start): 3 demos, 5 members, e.g. ['{OTSr} |+|uNteR', '{OTSr}Coolguy', '{OTSr}Di$coStu']
+- `|THAT| ` (start): 3 demos, 3 members, e.g. ['|THAT| Jax', '|THAT| Key Rage', '|THAT| The Bear']
+- ` -sL-` (end): 3 demos, 17 members, e.g. ['Arma -sL-', 'Baal -sL-', 'Bhodie -sL-']
+- `[iD]` (start): 3 demos, 12 members, e.g. ['[iD]ADY', '[iD]Buffy', '[iD]G0blin']
+- `[BOS]` (start): 3 demos, 10 members, e.g. ['[BOS]AngelOfdetH', '[BOS]Athena', '[BOS]Lady']
+- `|TIA| ` (start): 3 demos, 9 members, e.g. ['|TIA| Dr Moocowz', '|TIA| GABRIEL', '|TIA| Kuririn']
+- `-|DBG|` (end): 3 demos, 8 members, e.g. ['atehTcoD-|DBG|', 'ecafretni-|DBG|', 'edinaysP-|DBG|']
+- `( o )` (end): 3 demos, 11 members, e.g. ['( o )Av=)( o )', '( o )Benbo( o )', '( o )Donutz( o )']
+- `|THAT|-` (start): 3 demos, 7 members, e.g. ['|THAT|-Blade', '|THAT|-CowBoy', '|THAT|-Dredge']
+- `HOTA-` (start): 3 demos, 19 members, e.g. ['HOTA-Arlo-{A}', 'HOTA-Cstantech', 'HOTA-Defiler']
+- `-CDC` (end): 3 demos, 7 members, e.g. ['KELHP-CDC', 'Kenny7sccr-CDC', 'StorkSoo-CDC']
+- `=S3w=` (start): 3 demos, 2 members, e.g. ['=S3w= Stupid.', '=S3w=FuFu']
+- `|XY` (end): 3 demos, 12 members, e.g. ['SE|deathguru|XY', 'SE|draconix|XY', 'SE|draco|XY']
+- `-sB- ` (start): 3 demos, 6 members, e.g. ['-sB- CozA', '-sB- DanKy', '-sB- MagicToast']
+- `SE|` (start): 3 demos, 12 members, e.g. ['SE|deathguru|XY', 'SE|draconix|XY', 'SE|draco|XY']
+- `/AV/` (start): 3 demos, 11 members, e.g. ['/AV/AniMaL ChiN', '/AV/C.AnGeL', '/AV/Cowhunter']
+- `[i]-` (start): 3 demos, 21 members, e.g. ['[i]-44Caliber', '[i]-Akinaga', '[i]-Aries']
+- `{III}-` (start): 3 demos, 15 members, e.g. ['{III}-ClawhammeR', '{III}-Cup_o_Beer', '{III}-Gimlis[4M]']
+- `[57th-A]` (start): 3 demos, 6 members, e.g. ['[57th-A]Abductor', '[57th-A]Dibs', '[57th-A]Jew']
+- `(SoD)` (start): 3 demos, 5 members, e.g. ['(SoD)ApoCx', '(SoD)Enticing', '(SoD)GaTT']
+- `|V|-` (start): 3 demos, 9 members, e.g. ['|V|-Cl4Wh4mM3r', '|V|-SHINRYUU', '|V|-Thorin']
+- `*f.` (start): 3 demos, 2 members, e.g. ['*f.MysTaveli*', '*f.V*']
+- `|RT|` (start): 3 demos, 2 members, e.g. ['|RT| UltraTHC', '|RT|Generator<3c']
+- `|EM|` (start): 3 demos, 15 members, e.g. ['|EM| KODIAK', '|EM|AzaruS|TA', '|EM|Chonjo Bonjo']
+- `(_;_)` (start): 3 demos, 9 members, e.g. ['(_;_)BloodHawk', '(_;_)CYGNAss', '(_;_)Chocobo']
+- `|rt` (end): 3 demos, 4 members, e.g. ['JCONYv2.0 |rt', 'airdog|rt', 'paradork|rt']
+- `|187| ` (start): 3 demos, 5 members, e.g. ['|187| $l@m(h0p$', '|187| Novastryk', '|187| Raziel']
 - `[ITA] ` (start): 3 demos, 5 members, e.g. ['[ITA] Fek', '[ITA] Renegade77', '[ITA] Ulisse']
+- `|ese'` (end): 3 demos, 4 members, e.g. ["7uP|ese'", "Gravy|ese'", "Jolt|ese'"]
+- `[USA] ` (start): 3 demos, 4 members, e.g. ['[USA] Fettuccini', '[USA] Fl!pper', '[USA] figgs']
+- ` Bear` (end): 3 demos, 19 members, e.g. ['Grumpy Bear', 'Love-A-Lot Bear', "[GC]-'lil Bear"]
+- `{DDT}` (start): 3 demos, 18 members, e.g. ['{DDT} LORD HEFE', '{DDT}ADAM', '{DDT}ASMODEUS']
+- `[=W=]` (start): 3 demos, 9 members, e.g. ['[=W=] N^G', '[=W=]-SieFly-', '[=W=]Chadman']
+- ` |NuTz|` (end): 3 demos, 2 members, e.g. ['Jammer |NuTz|', 'sKILLz |NuTz|']
+- `[T14]` (start): 3 demos, 10 members, e.g. ['[T14]Ezekiel', '[T14]Flux', '[T14]Fujin']
+- `Mr ` (start): 3 demos, 2 members, e.g. ['Mr Disco [52nd]', 'Mr Tickle|52nd|']
+- `[TR]-` (start): 3 demos, 12 members, e.g. ['[TR]-Fantastic', '[TR]-Fyre Knight', '[TR]-GUINNESS']
+- `-PTT` (end): 3 demos, 4 members, e.g. ['{FSC}Diablo -PTT', '{FSC}Diablo-PTT', '{FSC}Mr.Pink-PTT']
 - `|USA` (end): 3 demos, 4 members, e.g. ['=PT=GotAim?|USA', '=PT=Tiger|USA', 'DocHolliday|USA']
 - `MEN|` (start): 3 demos, 9 members, e.g. ['MEN|*mums*', 'MEN|AngyPanda', 'MEN|Brofam']
-- `[BMF]` (start): 3 demos, 3 members, e.g. ['[BMF] buddy', '[BMF]Sne/|keR', '[BMF]Zolaris']
-- ` |RT` (end): 3 demos, 4 members, e.g. ['A i r d o g |RT', 'J c o n y |RT', 'K i m m y |RT']
-- `PiNG|` (start): 3 demos, 12 members, e.g. ['PiNG|AaXIsS', 'PiNG|Blah..Blah', 'PiNG|Cin-REV']
-- `(_;_)` (start): 3 demos, 9 members, e.g. ['(_;_)BloodHawk', '(_;_)CYGNAss', '(_;_)Chocobo']
-- `[BFG]-` (start): 3 demos, 3 members, e.g. ['[BFG]-AetheR', '[BFG]-Horus', '[BFG]-Sobek']
-- `[T14]` (start): 3 demos, 10 members, e.g. ['[T14]Ezekiel', '[T14]Flux', '[T14]Fujin']
-- `[=W=]` (start): 3 demos, 9 members, e.g. ['[=W=] N^G', '[=W=]-SieFly-', '[=W=]Chadman']
-- `[USA] ` (start): 3 demos, 4 members, e.g. ['[USA] Fettuccini', '[USA] Fl!pper', '[USA] figgs']
-- `|TIA| ` (start): 3 demos, 9 members, e.g. ['|TIA| Dr Moocowz', '|TIA| GABRIEL', '|TIA| Kuririn']
-- `rez|` (start): 3 demos, 5 members, e.g. ['rez|Calric', 'rez|G-Force', 'rez|KryptidE ']
-- `i$` (start): 3 demos, 21 members, e.g. ['i$-r: Apollo.ca3', 'i$-r: Non Toxic', 'i$: 7uP|BC']
-- `-] ` (start): 3 demos, 2 members, e.g. ['-] Deez NutZ [-', "-] S u g a' [-"]
-- `|EM|` (start): 3 demos, 15 members, e.g. ['|EM| KODIAK', '|EM|AzaruS|TA', '|EM|Chonjo Bonjo']
-- `COWS|` (start): 3 demos, 18 members, e.g. ['COWS|     monium', 'COWS|</curse>', 'COWS|ChopBucket']
-- `Mr ` (start): 3 demos, 2 members, e.g. ['Mr Disco [52nd]', 'Mr Tickle|52nd|']
-- `(_;_)` (end): 3 demos, 2 members, e.g. ['(_;_)PapaSs(_;_)', '(_;_)iNVAss(_;_)']
-- `*Abuse-` (start): 3 demos, 5 members, e.g. ['*Abuse-Boots*', '*Abuse-EaSt*', '*Abuse-Lotus*']
-- `|o-bot|` (start): 3 demos, 11 members, e.g. ['|o-bot| Napalm', '|o-bot| fenir', '|o-bot|FurryCrew']
-- `-sB- ` (start): 3 demos, 6 members, e.g. ['-sB- CozA', '-sB- DanKy', '-sB- MagicToast']
-- `{ASK}.` (start): 3 demos, 2 members, e.g. ['{ASK}.44Caliber', '{ASK}.Aerobahn']
-- `|187| ` (start): 3 demos, 5 members, e.g. ['|187| $l@m(h0p$', '|187| Novastryk', '|187| Raziel']
+- `[ASS]` (end): 3 demos, 2 members, e.g. ['Kicking[ASS]', 'Smelly[ASS]']
+- `|604` (end): 3 demos, 8 members, e.g. ['$wank|604', ':F FireStorm|604', ':R $wank|604']
 - `nope|` (start): 3 demos, 12 members, e.g. ['nope|apothem', 'nope|april-fool', 'nope|bulletmit']
-- `|RT|` (start): 3 demos, 2 members, e.g. ['|RT| UltraTHC', '|RT|Generator<3c']
+- `$PwP$` (start): 3 demos, 7 members, e.g. ['$PwP$00CrayonZ', '$PwP$Capaholic', '$PwP$Cheerio']
+- `s_` (start): 3 demos, 9 members, e.g. ['s_RingoStar.cs', 's_cott.cs', 's_mouse.cs']
 - `Drink|` (start): 3 demos, 15 members, e.g. ["Drink|'57chevy", 'Drink|AfterShock', 'Drink|AnTiFrEeZe']
-- `kZ|` (start): 3 demos, 13 members, e.g. ['kZ|AdreNaLiNe', 'kZ|Beatstick', 'kZ|Chaos']
-- `HOTA-` (start): 3 demos, 19 members, e.g. ['HOTA-Arlo-{A}', 'HOTA-Cstantech', 'HOTA-Defiler']
-- ` Bear` (end): 3 demos, 19 members, e.g. ['Grumpy Bear', 'Love-A-Lot Bear', "[GC]-'lil Bear"]
-- `|THAT|` (start): 3 demos, 11 members, e.g. ['|THAT| Jax', '|THAT| Key Rage', '|THAT| The Bear']
-- `{KiC}` (start): 3 demos, 19 members, e.g. ['{KiC} GREGOR', '{KiC} YYZ', '{KiC}-NITRAS']
-- `-PTT` (end): 3 demos, 4 members, e.g. ['{FSC}Diablo -PTT', '{FSC}Diablo-PTT', '{FSC}Mr.Pink-PTT']
-- ` -sL-` (end): 3 demos, 17 members, e.g. ['Arma -sL-', 'Baal -sL-', 'Bhodie -sL-']
-- `|ese'` (end): 3 demos, 4 members, e.g. ["7uP|ese'", "Gravy|ese'", "Jolt|ese'"]
-- `[t3]` (start): 2 demos, 4 members, e.g. ['[t3] slint', '[t3]-Coomanchoo', '[t3]-DreamWorks']
-- `{dHk}` (start): 2 demos, 16 members, e.g. ['{dHk} Malice', '{dHk} RennySam', '{dHk}!SoYbEaNz!']
-- `aCs-` (start): 2 demos, 12 members, e.g. ['aCs-Bionic', 'aCs-Freefall', 'aCs-Horror']
-- `ETF-` (start): 2 demos, 7 members, e.g. ['ETF-Defiler', 'ETF-Fokker', 'ETF-LordJugger']
-- `aE|-` (start): 2 demos, 11 members, e.g. ['aE|-Narcos|s', 'aE|-Poo Poo Pig', 'aE|-Rophy']
-- `[CFC]` (start): 2 demos, 16 members, e.g. ['[CFC]   -  $  -', '[CFC] K-War', '[CFC] Preacher']
-- `{WIA}` (start): 2 demos, 10 members, e.g. ['{WIA}Anarchist', '{WIA}DoOmSdAy316', '{WIA}Jager']
-- `|JDi|` (start): 2 demos, 12 members, e.g. ['|JDi| P!aceb0', '|JDi| SwErVe', '|JDi|*Gr00ve']
-- `{$o$` (start): 2 demos, 10 members, e.g. ['{$o$]Axeofblood', '{$o$}Beener@GA', '{$o$}Crusher']
-- `{DOGG}` (end): 2 demos, 11 members, e.g. [' Nemisis{DOGG}', 'DoBaHcI{DOGG}', 'Flyn{DOGG}']
-- `|Ei| ` (start): 2 demos, 8 members, e.g. ['|Ei|   -=Natasty', '|Ei| DocTheta.aa', '|Ei| EB DOG']
-- `[n202] ` (start): 2 demos, 6 members, e.g. ['[n202] Bootsie', '[n202] Droop', '[n202] Jammer']
-- ` -4-` (end): 2 demos, 8 members, e.g. ['CandyMan -4-', 'Corsair -4-', 'KinDreD -4-']
-- `(T(-` (start): 2 demos, 8 members, e.g. ['(T(-ARRESS', '(T(-BLAHHTURR', '(T(-DAHRKSOLE']
-- ` TPG` (end): 2 demos, 3 members, e.g. ['Stimpak TPG', '|OdT| Cheney TPG', '|OdT| MadDog TPG']
-- `a_` (start): 2 demos, 10 members, e.g. ['a_Doublechin', 'a_H i S a S H i', 'a_Lethal_E']
-- `mm|` (start): 2 demos, 2 members, e.g. ['mm|Base-Head-Rat', 'mm|Dionysus']
-- `-PIE@LAN` (end): 2 demos, 6 members, e.g. ['CORDOVA-PIE@LAN', 'Justin-PIE@LAN', 'LOUDJoel-PIE@LAN']
-- `FTB, ` (start): 2 demos, 10 members, e.g. ['FTB, $ q u a L L', 'FTB, Andrew', 'FTB, Generator']
-- ` [MHz]` (end): 2 demos, 8 members, e.g. ['Coma [MHz]', 'G-spOT [MHz]', 'Goku [MHz]']
-- `|L![sd` (end): 2 demos, 2 members, e.g. ['SilentFire|L![sd', 'aLaser|L![sd']
-- `>s<-lil'` (start): 2 demos, 2 members, e.g. [">s<-lil'lugz`", ">s<-lil'mike"]
-- `{FSC} ` (start): 2 demos, 4 members, e.g. ['{FSC} Grey -PTT-', '{FSC} Imposter', '{FSC} Koyaanis']
-- `|Narnia|` (start): 2 demos, 10 members, e.g. ['|Narnia| inertia', '|Narnia|Enhanced', '|Narnia|FoXDiE']
-- `m3ntrois*` (start): 2 demos, 2 members, e.g. ['m3ntrois*Bounty', 'm3ntrois*Lam']
-- `[L]` (end): 2 demos, 2 members, e.g. ['{KOI}RngrKilo[L]', '{KOI}Vidar[L]']
-- `]Dfx[-` (start): 2 demos, 3 members, e.g. [']Dfx[-Dragon', ']Dfx[-Equality', ']Dfx[-LiGht3r']
-- `The_` (start): 2 demos, 2 members, e.g. ['The_Pope[tm]', 'The_Stuff[tm]']
-- `[R]` (start): 2 demos, 20 members, e.g. ['[R] Bizang', '[R] Rastafari G', '[R]ALIEN']
-- `^Erik` (end): 2 demos, 2 members, e.g. ['Mort^Erik', 'Odin^Erik']
-- `|SS` (end): 2 demos, 2 members, e.g. ['(USR)Phssthpo|SS', 'C (old_skul)|SS']
-- `-LN- ` (start): 2 demos, 9 members, e.g. ['-LN- ButterFly', '-LN- Dynamo', '-LN- Ghost']
-- `(E)` (end): 2 demos, 3 members, e.g. ['KOL-ArthurCid(E)', 'KOL-Jester(E)', 'KOL-Rift(E)']
-- `-MUP` (end): 2 demos, 2 members, e.g. ['Ms.Piggy-MUP', 'Rizzo-MUP']
-- `[MMC|2]` (start): 2 demos, 3 members, e.g. ["[MMC|2]GOD'S", '[MMC|2]MorpheuS', '[MMC|2]WarBuddha']
-- `[K]` (end): 2 demos, 6 members, e.g. ['{KOI}FireStrm[K]', '{KOI}Lockup[K]', '{KOI}Mosie[K]']
-- `{cg}` (start): 2 demos, 3 members, e.g. ['{cg}BuRner', '{cg}Capaholic', '{cg}Hellsfury']
-- `(HPB) ` (start): 2 demos, 9 members, e.g. ['(HPB) Ares', '(HPB) Crusher', '(HPB) EuroTrash']
-- `|o-bot| ` (start): 2 demos, 2 members, e.g. ['|o-bot| Napalm', '|o-bot| fenir']
-- ` [:]` (end): 2 demos, 7 members, e.g. ['[!] 4ng3l [:]', '[!] Aza [:]', '[!] BladE [:]']
-- `T1-` (start): 2 demos, 9 members, e.g. ['T1-ATF_Iceman', 'T1-Eg111g11i11|S', 'T1-N.A.T.OTarget']
-- `.Com` (end): 2 demos, 9 members, e.g. ['$qUaSh.Com', 'CyanidePanda.Com', 'Dracos.Com']
-- `[MR]` (start): 2 demos, 16 members, e.g. ['[MR] Arch Angel', '[MR] Coffee', '[MR] DEATH']
-- `-Rat` (end): 2 demos, 4 members, e.g. ['8astard-Rat', 'Kash-Rat', 'WaR-Rat']
-- `|Xr8|` (start): 2 demos, 12 members, e.g. ['|Xr8| v3', '|Xr8|-AzA', '|Xr8|-BladeDemon']
-- `ReZ-` (start): 2 demos, 2 members, e.g. ['ReZ-R|GhosTeE', "ReZ-r|FSB-'IT'"]
-- `{KFP}` (start): 2 demos, 12 members, e.g. ['{KFP}Cajin.aa', '{KFP}Frglss', '{KFP}Kat']
-- `:[] ` (start): 2 demos, 12 members, e.g. [':[] Desert-Storm', ':[] EndOfTheLine', ':[] Nefarious22']
-- `[OO]` (start): 2 demos, 10 members, e.g. ['[OO]AniMoSiTy', '[OO]Beatnik', '[OO]BlueThunder']
-- `({SiR})` (start): 2 demos, 2 members, e.g. ['({SiR})Crillan', '({SiR})Ytsejam']
-- `<NV>` (start): 2 demos, 17 members, e.g. ['<NV> Devil', '<NV> FiLTh', '<NV> Janitor.Bob']
-- `[PEN] ` (start): 2 demos, 2 members, e.g. ['[PEN] ENFORCER', '[PEN] Ghost']
-- `10MV*` (start): 2 demos, 9 members, e.g. ['10MV*Aranis', '10MV*D-Day', '10MV*FoCuS']
-- `* (R)` (end): 2 demos, 2 members, e.g. ['*F-brouhaha* (R)', '*F-uFu* (R)']
-- `-ETF` (end): 2 demos, 2 members, e.g. ['-Ai-Trigger-ETF', '[GoD]Chry-ETF']
-- `[kB] ` (start): 2 demos, 6 members, e.g. ['[kB] Bear', '[kB] Fluffy', '[kB] Magius']
-- `[?]-` (start): 2 demos, 3 members, e.g. ['[?]-LegoHead?', '[?]-kold?', '[?]-twiggy']
-- `|L@G|` (start): 2 demos, 12 members, e.g. ['|L@G| InViZ', '|L@G|Apothem', '|L@G|Displacer']
-- `[dof]` (start): 2 demos, 12 members, e.g. ['[dof]Laza', '[dof]Mr. Powers', '[dof]Pretend']
-- `[OAG]` (start): 2 demos, 16 members, e.g. ['[OAG] Aphrodite', '[OAG] Ull', '[OAG]Ah Puch']
-- `*DiF*` (end): 2 demos, 12 members, e.g. ['!RatOfDoom!*DiF*', 'ATaRiMae *DiF*', 'At0MiC *DiF*']
-- `Ai-` (start): 2 demos, 2 members, e.g. ['Ai-ConsultantETF', 'Ai-HeliometusMax']
-- `{i|2}` (start): 2 demos, 3 members, e.g. ['{i|2}Bomberman', '{i|2}XaN', '{i|2}`NautiuM']
-- `{$o$} ` (start): 2 demos, 2 members, e.g. ['{$o$} Freak', '{$o$} HardLuck']
-- `-WsC- ` (start): 2 demos, 2 members, e.g. ['-WsC- Chrisaveli', '-WsC- farm']
-- `[EI]-` (start): 2 demos, 11 members, e.g. ['[EI]-Beatnick', '[EI]-GoldieVoX', '[EI]-Hose-B']
-- `va.` (start): 2 demos, 16 members, e.g. ['va.Autopsy', 'va.BiZzY', 'va.EvItA']
-- `[KBD]` (start): 2 demos, 2 members, e.g. ['[KBD] CandyMan', '[KBD]HMERS']
-- `[BaM]` (start): 2 demos, 8 members, e.g. ['[BaM] Albertrud', '[BaM] BadJelly', '[BaM] mac']
-- `|coBra|` (start): 2 demos, 10 members, e.g. ['|coBra|Claw', '|coBra|EToL', '|coBra|FireLeSS']
-- `[NL]` (start): 2 demos, 9 members, e.g. ['[NL]-HyeLimit', '[NL]-KriLLaN', '[NL]-Legend']
-- `PreV|` (start): 2 demos, 4 members, e.g. ['PreV|Blotter', 'PreV|OatH-OL', 'PreV|SlaSh']
-- `[!] ` (start): 2 demos, 10 members, e.g. ['[!] 4ng3l [:]', '[!] Aza [:]', '[!] BladE [:]']
-- `eV-` (start): 2 demos, 17 members, e.g. ['eV-AzaruS', 'eV-BM', 'eV-Candyman']
-- `'i'` (start): 2 demos, 2 members, e.g. ["'i'Ezekiel", "'i'Zizuph"]
-- `{bz}` (start): 2 demos, 3 members, e.g. ['{bz}FireBall', '{bz}Zero', '{bz}ZulTheWhackd']
-- `{OTS-r}` (start): 2 demos, 2 members, e.g. ['{OTS-r}Chosen', '{OTS-r}SuReFiRe']
-- `[-AF-]` (start): 2 demos, 13 members, e.g. ['[-AF-]Homeboy', '[-AF-]Irithion', '[-AF-]Kevin']
-- `[TD]` (start): 2 demos, 12 members, e.g. ['[TD] Stamper', '[TD]-Seek', '[TD]Blackscy']
-- `|USMC|-` (start): 2 demos, 2 members, e.g. ['|USMC|-BuCkO', '|USMC|-MiLKMaN']
-- `[TLI]` (start): 2 demos, 8 members, e.g. ['[TLI]Barney_Bear', '[TLI]Damien', '[TLI]Elder']
-- `|JDi|*` (start): 2 demos, 6 members, e.g. ['|JDi|*Gr00ve', '|JDi|*KuRupT*', '|JDi|*NextWish']
-- `[T3]-` (start): 2 demos, 3 members, e.g. ['[T3]-DannyBoy', '[T3]-GD', '[T3]-SadiStick']
-- ` =CK=` (end): 2 demos, 12 members, e.g. ['AX =CK=', 'FaceOff =CK=', 'Fascist Pig =CK=']
-- `Cpt.` (start): 2 demos, 2 members, e.g. ['Cpt.KirK|NuTz|', 'Cpt.Picard|NuTz|']
-- `|iN|` (start): 2 demos, 11 members, e.g. ['|iN|BiZzY', '|iN|Blix', '|iN|Brofam']
-- `[G$.` (start): 2 demos, 4 members, e.g. ['[G$.KrAcKeR]', '[G$.LiGhT3r]', '[G$.PaM]']
-- `-pE-` (end): 2 demos, 14 members, e.g. ['Apoc-pE-', 'Asmodai -pE-', 'BlackFlag -pE-']
-- `|RFW|-` (start): 2 demos, 8 members, e.g. ['|RFW|-  cloWn187', '|RFW|-<(^_^)>', '|RFW|-DiZer0']
-- `Princess ` (start): 2 demos, 5 members, e.g. ['Princess Cutie', 'Princess Daisy', 'Princess Fluffy']
-- `FM-` (start): 2 demos, 9 members, e.g. ['FM-Casper', 'FM-Dr. lax lax', 'FM-DrBeaverSweat']
-- `m3ntrois *` (start): 2 demos, 6 members, e.g. ['m3ntrois * Gnome', 'm3ntrois * Icey', 'm3ntrois * Reap']
-- `aZ-` (start): 2 demos, 2 members, e.g. ['aZ-R|Colada', 'aZ-r|FREAK']
-- `{SiN}` (start): 2 demos, 11 members, e.g. ['{SiN}Ares', '{SiN}BlackFalcon', '{SiN}Gunslinger']
-- `{OZZ}` (start): 2 demos, 2 members, e.g. ['{OZZ}Hiroshima', '{OZZ}Mr. Crowley']
-- `|L|` (end): 2 demos, 12 members, e.g. ['Arbiter|L|', 'CitizenX|L|', 'Dauthi|L|']
-- `[Blue]-` (start): 2 demos, 12 members, e.g. ['[Blue]-Banzai', '[Blue]-ClueS', '[Blue]-Dre@mS']
-- `[GC]-` (start): 2 demos, 18 members, e.g. ["[GC]-'lil Bear", '[GC]-Bio Bear', '[GC]-Blaze Bear']
-- `-LN-` (start): 2 demos, 10 members, e.g. ['-LN- ButterFly', '-LN- Dynamo', '-LN- Ghost']
-- `[SS-` (start): 2 demos, 19 members, e.g. ['[SS-01]Blade', '[SS-01]Coyote', '[SS-02] I}eowulf']
-- `|GBDr|` (start): 2 demos, 2 members, e.g. ['|GBDr|-Vendetta', '|GBDr|Mitsubishi']
-- `[HT]-_` (start): 2 demos, 2 members, e.g. ['[HT]-__c__l_a__m', '[HT]-_s__wa__n_k']
-- `^erik` (end): 2 demos, 5 members, e.g. ['Borati^erik', 'Loki^erik', 'Sarg^erik']
-- `.wP` (end): 2 demos, 2 members, e.g. ['Pleeni$.wP', 'PunKy.wP']
-- `CaP-` (start): 2 demos, 11 members, e.g. ['CaP-Abby', 'CaP-Djarum Black', 'CaP-DoubleChin']
-- `=CK=` (end): 2 demos, 19 members, e.g. ['AX =CK=', 'Cloud=CK=', 'FaceOff =CK=']
-- `v!v ` (start): 2 demos, 10 members, e.g. ['v!v Core', 'v!v Echo', 'v!v FirePower']
-- `[BaM] ` (start): 2 demos, 3 members, e.g. ['[BaM] Albertrud', '[BaM] BadJelly', '[BaM] mac']
-- `-Fox` (end): 2 demos, 2 members, e.g. ['})FA|Boddah-Fox', '})FA|Gray-Fox']
-- `-r*` (end): 2 demos, 2 members, e.g. ['*a.Ptavv-r*', '*a.Sojourn-r*']
-- `T:V-` (start): 2 demos, 13 members, e.g. ['T:V-DipStick', 'T:V-Glazed', 'T:V-Hoo']
-- `{BZ}` (start): 2 demos, 7 members, e.g. ['{BZ}Biz', '{BZ}FPA', '{BZ}KingKobra']
-- `{foXy}` (start): 2 demos, 8 members, e.g. ['{foXy}Bitch', '{foXy}CapnPyro', '{foXy}DaStrangle']
-- `(8)-` (start): 2 demos, 12 members, e.g. ['(8)-->---<Perrin', '(8)-Fodder ATF', '(8)-JonX']
-- `Vicious*|` (start): 2 demos, 3 members, e.g. ['Vicious*|AJ', 'Vicious*|EvlTofu', 'Vicious*|SLaDE']
-- `[kB]` (start): 2 demos, 13 members, e.g. ['[kB] Bear', '[kB] Fluffy', '[kB] Magius']
-- `m3ntrois * ` (start): 2 demos, 5 members, e.g. ['m3ntrois * Gnome', 'm3ntrois * Icey', 'm3ntrois * Reap']
-- `(UCN)` (start): 2 demos, 6 members, e.g. ['(UCN)Cyb3rManiak', '(UCN)DeathAngel', '(UCN)Phantom']
-- `)R( ` (start): 2 demos, 3 members, e.g. [')R( - KabaJoe -', ')R( -z - i - p- ', ')R( bis0n']
-- `.ink` (end): 2 demos, 2 members, e.g. ['Fr0.ink', 'pr.ink']
-- `|Evil|` (start): 2 demos, 3 members, e.g. ['|Evil| IronWolve', '|Evil|$uper$wank', '|Evil|NeMeSiS']
-- `cX: ` (start): 2 demos, 8 members, e.g. ['cX: DeadHead', 'cX: SHINRYUU', 'cX: TrickstyLe']
-- `[-` (start): 2 demos, 8 members, e.g. ['[-VorT+]?', '[-crime+]', '[-s7Ardrid-]']
-- `=-` (start): 2 demos, 12 members, e.g. ['=-Atomic-=', '=-Cpt.KirK-=', '=-Khanrak-=']
-- `|H` (end): 2 demos, 2 members, e.g. ['{KBD}BladeSin|H', '{KBD}Splatter|H']
-- `{IBZ}` (start): 2 demos, 10 members, e.g. ['{IBZ}ANGELoDEATH', '{IBZ}Bigie', '{IBZ}DeathWolf']
-- `[M] ` (start): 2 demos, 3 members, e.g. ['[M] Don Corleone', '[M] MoPsTaH', '[M] Unyun']
-- ` of MnO` (end): 2 demos, 14 members, e.g. ['Alzheimer of MnO', 'Bigfoot of MnO', 'Dauphin of MnO']
-- `=cJ= ` (start): 2 demos, 4 members, e.g. ['=cJ= Divine', '=cJ= Flippertit*', '=cJ= Luck']
-- `ea.` (start): 2 demos, 12 members, e.g. ['ea.Arkon', 'ea.CommAndeR', 'ea.Hawk -4S-']
-- `|v!v` (end): 2 demos, 2 members, e.g. ['Crusher|v!v', 'Wulfen|v!v']
-- `[MMC] ` (start): 2 demos, 3 members, e.g. ['[MMC] Anti-Lyfe', '[MMC] Preacher', '[MMC] Yuk Yuk']
-- `{iii}-` (start): 2 demos, 4 members, e.g. ['{iii}-Lateralus', '{iii}-Pr', '{iii}-thorin']
-- ` .e2.` (end): 2 demos, 14 members, e.g. ['FlAtLiNeR .e2.', 'Gray-Fox .e2.', 'HomeSlice .e2.']
-- `-=` (end): 2 demos, 12 members, e.g. ['=-Atomic-=', '=-Cpt.KirK-=', '=-Khanrak-=']
-- `[WYDA` (end): 2 demos, 2 members, e.g. ['Dolla_Bills[WYDA', 'Knightrider[WYDA']
-- `T3|` (start): 2 demos, 2 members, e.g. ['T3|Node', 'T3|onthelam']
-- `[cTc]` (start): 2 demos, 15 members, e.g. ['[cTc] Porphyre', '[cTc]Arch-Angel', '[cTc]CONSULTANT']
-- `Vicious|` (start): 2 demos, 7 members, e.g. ['Vicious|$ainT', 'Vicious|CapnS', 'Vicious|Mid']
-- ` [MHz]P` (end): 2 demos, 2 members, e.g. ['Makasuro [MHz]P', 'TTYLicker [MHz]P']
-- `|Pin` (end): 2 demos, 11 members, e.g. ['Alkinoos|Pin', 'Crue|Pin', 'Lecat|Pin']
-- ` -PTT-` (end): 2 demos, 4 members, e.g. ['Catfish -PTT-', 'Felix -PTT-', '{FSC} Grey -PTT-']
-- `{BEE}` (start): 2 demos, 12 members, e.g. ['{BEE}Buccaneer', '{BEE}Dream.W[SL]', '{BEE}GRIM[MW]']
-- `^DoG =X=` (end): 2 demos, 2 members, e.g. ['GhEttO^DoG =X=', 'WaR^DoG =X=']
-- `{USAF}` (start): 2 demos, 10 members, e.g. ['{USAF}Claw', '{USAF}Cobra', '{USAF}Daelin']
-- `]S3[` (start): 2 demos, 7 members, e.g. [']S3[ Datura -BE-', ']S3[ cHristO', ']S3[ANIMOSITY']
-- `CR:` (start): 2 demos, 4 members, e.g. ['CR: Wyrd |MERC|', 'CR:Riddil(MERC)', 'CR:Sleeper[MERC]']
-- `UX|` (start): 2 demos, 11 members, e.g. ['UX|*Gr33KsTyLeR*', 'UX|-FreeStyler-', 'UX|-dEv-']
-- `   *S*` (end): 2 demos, 18 members, e.g. ['-JeSuS-    *S*', 'Atlas        *S*', 'Chaotik      *S*']
-- `[t3]-` (start): 2 demos, 3 members, e.g. ['[t3]-Coomanchoo', '[t3]-DreamWorks', '[t3]-JohnWayne']
-- `{KOI}` (start): 2 demos, 14 members, e.g. ['{KOI}Cain[S]', '{KOI}FireStrm[K]', '{KOI}Gelflor[TL]']
-- `[eu]` (end): 2 demos, 7 members, e.g. ['Asgard[eu]', 'Ch@pel[eu]', 'HAM[eu]']
-- `WTF-` (start): 2 demos, 2 members, e.g. ['WTF-Brick Wall', 'WTF-SexPistol']
-- `|PuNkz` (end): 2 demos, 10 members, e.g. ['BlastA.ca3|PuNkz', 'FarmerJohn|PuNkz', 'FuZzY|PuNkz']
-- `[EoF]` (start): 2 demos, 11 members, e.g. ['[EoF]Booger', '[EoF]Drechsau', '[EoF]Glenkinche']
-- `|NuTz*` (end): 2 demos, 4 members, e.g. ['Exarkun|NuTz*', 'MysT|NuTz*', 'ZerO|NuTz*']
-- `+OPs+` (start): 2 demos, 3 members, e.g. ['+OPs+Chefo', '+OPs+Happy.cs', '+OPs+autoAIM.cs']
-- `|Jew|` (start): 2 demos, 6 members, e.g. ['|Jew|Bacca', '|Jew|BuffNBlu', '|Jew|DeusMortis']
-- `=WA=` (start): 2 demos, 10 members, e.g. ['=WA= Bjork', '=WA= DarknessSE', '=WA= DreadTitan']
-- `KIKC|` (start): 2 demos, 12 members, e.g. ['KIKC|Absolut', 'KIKC|B-Zotch', 'KIKC|Cpt.Morgan']
-- `$G$-` (start): 2 demos, 9 members, e.g. ['$G$-*kirby*', '$G$-FireStormin!', '$G$-IceCube']
-- `[TR] ` (start): 2 demos, 3 members, e.g. ['[TR] Doc', '[TR] Fyre Knight', '[TR] Jetteva']
-- `CR-` (start): 2 demos, 13 members, e.g. ['CR-Corsair(MERC)', 'CR-Curcible', 'CR-Draco']
-- `+BOAT+` (end): 2 demos, 4 members, e.g. ['Dutch+BOAT+', 'Fetucinni+BOAT+', 'nazgul+BOAT+']
-- `[TTM]` (start): 2 demos, 10 members, e.g. ['[TTM] EmiNam', '[TTM]DanceGoat', '[TTM]DjarumBlack']
-- `)Cow` (end): 2 demos, 7 members, e.g. ['Mad(Albie)Cow', 'Mad(Crunchy)Cow', 'Mad(Ego)Cow']
-- `[TW]` (start): 2 demos, 13 members, e.g. ['[TW]Cabal', '[TW]DIVA', '[TW]DVCxPanda']
-- `*IDK*` (start): 2 demos, 11 members, e.g. ['*IDK* AOL Sucks', '*IDK* BADBOY', '*IDK* Might']
-- `[NL]-` (start): 2 demos, 8 members, e.g. ['[NL]-HyeLimit', '[NL]-KriLLaN', '[NL]-Legend']
-- `-7- ` (start): 2 demos, 10 members, e.g. ['-7- Hoooooooar', '-7- Meklar', '-7- Phant']
-- `:|TA|: ` (start): 2 demos, 8 members, e.g. [':|TA|: Hex', ':|TA|: Mister X', ':|TA|: Phobia']
-- `|AD|` (start): 2 demos, 3 members, e.g. ['|AD| MTX |TPG|', '|AD| Setanta', '|AD|P1aGu3|TPG|']
-- `{FSC-}` (start): 2 demos, 3 members, e.g. ['{FSC-}Drakon', '{FSC-}IceMan', '{FSC-}Mousse']
-- `|SCRUBS|` (start): 2 demos, 9 members, e.g. ['|SCRUBS|31073', '|SCRUBS|Dagaroth', '|SCRUBS|Fah Q']
-- `iBK|` (start): 2 demos, 10 members, e.g. ['iBK|AaronTheD', 'iBK|Ace', 'iBK|Hoo_Man']
-- `[MR] ` (start): 2 demos, 12 members, e.g. ['[MR] Arch Angel', '[MR] Coffee', '[MR] DEATH']
-- `{TiT}` (start): 2 demos, 9 members, e.g. ['{TiT} aC3 HoL3', '{TiT}Abby', '{TiT}B1tch']
-- `-K` (end): 2 demos, 4 members, e.g. ['|o-bot|MadLep-K', '|o-bot|Omega-K', '|o-bot|Scorch-K']
-- `*IDK* ` (start): 2 demos, 9 members, e.g. ['*IDK* AOL Sucks', '*IDK* BADBOY', '*IDK* Might']
-- `Dys_` (start): 2 demos, 11 members, e.g. ['Dys_Credit', 'Dys_Ea$e ||+||', 'Dys_FuNcti0nal']
-- `|GDL` (end): 2 demos, 15 members, e.g. ['Darknessfall|GDL', 'Demandred|GDL', 'Fate.|GDL']
-- `[S]` (end): 2 demos, 2 members, e.g. ['{KOI}Cain[S]', '{KOI}Omen[S]']
-- `[MMC]` (start): 2 demos, 9 members, e.g. ['[MMC] Anti-Lyfe', '[MMC] Preacher', '[MMC] Yuk Yuk']
-- `()` (start): 2 demos, 10 members, e.g. ['(){)rpm', '()|) Dago', '()|) Guido']
-- `|JDi|-` (start): 2 demos, 3 members, e.g. ['|JDi|-Asymptote', '|JDi|-GKFC', '|JDi|-PepsiGirl*']
-- ` of Ooz` (end): 2 demos, 13 members, e.g. ['Charlie of Ooz', 'CkB_Blade of Ooz', 'Dea of Ooz']
-- `-R- ` (start): 2 demos, 12 members, e.g. ['-R- AgnoStick', '-R- Autopsy', '-R- ChaoStar']
-- `z2.Lil'` (start): 2 demos, 4 members, e.g. ["z2.Lil'Pea", "z2.Lil'Ruff", "z2.Lil'Tef"]
-- `[dance]` (end): 2 demos, 6 members, e.g. ['Linc vgx[dance]', 'Me2Ez|+|[dance]', 'ks [dance]']
-- `[TPG]` (start): 2 demos, 6 members, e.g. ['[TPG]Asymptote', '[TPG]Chickenboo', '[TPG]DaMo']
-- `----` (start): 2 demos, 3 members, e.g. ['-----<BZZRITZZZT', '-----<BZZSLEEPZT', '----<BZZZFETZZZT']
+- `*Abuse-` (start): 3 demos, 5 members, e.g. ['*Abuse-Boots*', '*Abuse-EaSt*', '*Abuse-Lotus*']
+- `COWS|` (start): 3 demos, 18 members, e.g. ['COWS|     monium', 'COWS|</curse>', 'COWS|ChopBucket']
+- `.dk` (end): 3 demos, 17 members, e.g. ['Bigfoot.dk', 'Borati.dk', 'Damrod.dk']
+- `}dArK{` (start): 3 demos, 10 members, e.g. ['}dArK{Assassin', '}dArK{Defiler', '}dArK{Geezer']
+- `|o-bot|` (start): 3 demos, 11 members, e.g. ['|o-bot| Napalm', '|o-bot| fenir', '|o-bot|FurryCrew']
+- `=SkA=` (start): 3 demos, 4 members, e.g. ['=SkA= Twitch', '=SkA=AssBreath', '=SkA=Chupacabra']
+- `i$` (start): 3 demos, 21 members, e.g. ['i$-r: Apollo.ca3', 'i$-r: Non Toxic', 'i$: 7uP|BC']
+- ` |RT` (end): 3 demos, 4 members, e.g. ['A i r d o g |RT', 'J c o n y |RT', 'K i m m y |RT']
+- `.InK` (end): 3 demos, 4 members, e.g. ['Mischa.InK', 'Stellar.InK', 'StorkSooFly.InK']
+- `( o )` (start): 3 demos, 12 members, e.g. ['( o )Av=)( o )', '( o )Benbo( o )', '( o )Donutz( o )']
+- `{LF}` (start): 3 demos, 4 members, e.g. ['{LF}Charon', '{LF}Deimos', '{LF}Janus']
+- `<NV> ` (start): 3 demos, 11 members, e.g. ['<NV> Devil', '<NV> FiLTh', '<NV> Janitor.Bob']
+- `[PEN]` (start): 3 demos, 14 members, e.g. ['[PEN] ENFORCER', '[PEN] Ghost', '[PEN]*Speedy*']
 - `[HT]-$` (start): 2 demos, 2 members, e.g. ['[HT]-$ergei', '[HT]-$wank']
-- `?E? ` (start): 2 demos, 7 members, e.g. ['?E? -Jg-', '?E? AzaruS', '?E? DemoS-A']
-- `{OPs}` (start): 2 demos, 3 members, e.g. ['{OPs}BAD BOY', '{OPs}Judicator', '{OPs}NetStalker']
+- `[BaM] ` (start): 2 demos, 3 members, e.g. ['[BaM] Albertrud', '[BaM] BadJelly', '[BaM] mac']
+- ` TPG` (end): 2 demos, 3 members, e.g. ['Stimpak TPG', '|OdT| Cheney TPG', '|OdT| MadDog TPG']
+- `{TiT}` (start): 2 demos, 9 members, e.g. ['{TiT} aC3 HoL3', '{TiT}Abby', '{TiT}B1tch']
+- `T3|` (start): 2 demos, 2 members, e.g. ['T3|Node', 'T3|onthelam']
+- `[TLI]` (start): 2 demos, 8 members, e.g. ['[TLI]Barney_Bear', '[TLI]Damien', '[TLI]Elder']
+- `$G$-` (start): 2 demos, 9 members, e.g. ['$G$-*kirby*', '$G$-FireStormin!', '$G$-IceCube']
+- `|RFW|-` (start): 2 demos, 8 members, e.g. ['|RFW|-  cloWn187', '|RFW|-<(^_^)>', '|RFW|-DiZer0']
+- `mm|` (start): 2 demos, 2 members, e.g. ['mm|Base-Head-Rat', 'mm|Dionysus']
+- `|SCRUBS|` (start): 2 demos, 9 members, e.g. ['|SCRUBS|31073', '|SCRUBS|Dagaroth', '|SCRUBS|Fah Q']
+- `FTB, ` (start): 2 demos, 10 members, e.g. ['FTB, $ q u a L L', 'FTB, Andrew', 'FTB, Generator']
+- `[MMC]` (start): 2 demos, 9 members, e.g. ['[MMC] Anti-Lyfe', '[MMC] Preacher', '[MMC] Yuk Yuk']
+- `|L|` (end): 2 demos, 12 members, e.g. ['Arbiter|L|', 'CitizenX|L|', 'Dauthi|L|']
+- `+OPs+` (start): 2 demos, 3 members, e.g. ['+OPs+Chefo', '+OPs+Happy.cs', '+OPs+autoAIM.cs']
+- `10MV*` (start): 2 demos, 9 members, e.g. ['10MV*Aranis', '10MV*D-Day', '10MV*FoCuS']
+- `{OZZ}` (start): 2 demos, 2 members, e.g. ['{OZZ}Hiroshima', '{OZZ}Mr. Crowley']
+- `[n202] ` (start): 2 demos, 6 members, e.g. ['[n202] Bootsie', '[n202] Droop', '[n202] Jammer']
+- ` of MnO` (end): 2 demos, 14 members, e.g. ['Alzheimer of MnO', 'Bigfoot of MnO', 'Dauphin of MnO']
+- `m3ntrois * ` (start): 2 demos, 5 members, e.g. ['m3ntrois * Gnome', 'm3ntrois * Icey', 'm3ntrois * Reap']
+- `{KOI}` (start): 2 demos, 14 members, e.g. ['{KOI}Cain[S]', '{KOI}FireStrm[K]', '{KOI}Gelflor[TL]']
+- `-MUP` (end): 2 demos, 2 members, e.g. ['Ms.Piggy-MUP', 'Rizzo-MUP']
+- `[OAG]` (start): 2 demos, 16 members, e.g. ['[OAG] Aphrodite', '[OAG] Ull', '[OAG]Ah Puch']
+- `|iN|` (start): 2 demos, 11 members, e.g. ['|iN|BiZzY', '|iN|Blix', '|iN|Brofam']
+- `(T(-` (start): 2 demos, 8 members, e.g. ['(T(-ARRESS', '(T(-BLAHHTURR', '(T(-DAHRKSOLE']
+- `)R( ` (start): 2 demos, 3 members, e.g. [')R( - KabaJoe -', ')R( -z - i - p- ', ')R( bis0n']
 - ` [=]` (end): 2 demos, 2 members, e.g. ['[!] Hitman [=]', '[!] Sh!va [=]']
 - `|:SoS:|` (start): 2 demos, 11 members, e.g. ['|:SoS:| Jasmydae', '|:SoS:|DejaVu', '|:SoS:|Draconix']
-- `$$$` (end): 2 demos, 3 members, e.g. ['[**]-Sammy|$$$', '[**]-Sarca$$$$', '[**]-ms|$$$']
+- `aZ-` (start): 2 demos, 2 members, e.g. ['aZ-R|Colada', 'aZ-r|FREAK']
+- `-Fox` (end): 2 demos, 2 members, e.g. ['})FA|Boddah-Fox', '})FA|Gray-Fox']
+- `aE|-` (start): 2 demos, 11 members, e.g. ['aE|-Narcos|s', 'aE|-Poo Poo Pig', 'aE|-Rophy']
+- `iBK|` (start): 2 demos, 10 members, e.g. ['iBK|AaronTheD', 'iBK|Ace', 'iBK|Hoo_Man']
+- `[M] ` (start): 2 demos, 3 members, e.g. ['[M] Don Corleone', '[M] MoPsTaH', '[M] Unyun']
 - `[CAS]` (start): 2 demos, 7 members, e.g. ['[CAS]ActiveAss', '[CAS]Crud', '[CAS]King Friday']
-- `@SCS+` (end): 2 demos, 5 members, e.g. ['+Amen-Ra@SCS+', '+CODE3@SCS+', '+CapnCrunch@SCS+']
+- `.Com` (end): 2 demos, 9 members, e.g. ['$qUaSh.Com', 'CyanidePanda.Com', 'Dracos.Com']
+- `FM-` (start): 2 demos, 9 members, e.g. ['FM-Casper', 'FM-Dr. lax lax', 'FM-DrBeaverSweat']
+- `|NuTz*` (end): 2 demos, 4 members, e.g. ['Exarkun|NuTz*', 'MysT|NuTz*', 'ZerO|NuTz*']
+- `-pE-` (end): 2 demos, 14 members, e.g. ['Apoc-pE-', 'Asmodai -pE-', 'BlackFlag -pE-']
+- `[TTM]` (start): 2 demos, 10 members, e.g. ['[TTM] EmiNam', '[TTM]DanceGoat', '[TTM]DjarumBlack']
+- `CR-` (start): 2 demos, 13 members, e.g. ['CR-Corsair(MERC)', 'CR-Curcible', 'CR-Draco']
+- `[MMC|2]` (start): 2 demos, 3 members, e.g. ["[MMC|2]GOD'S", '[MMC|2]MorpheuS', '[MMC|2]WarBuddha']
+- `[K]` (end): 2 demos, 6 members, e.g. ['{KOI}FireStrm[K]', '{KOI}Lockup[K]', '{KOI}Mosie[K]']
+- `:|TA|: ` (start): 2 demos, 8 members, e.g. [':|TA|: Hex', ':|TA|: Mister X', ':|TA|: Phobia']
+- `{SiN}` (start): 2 demos, 11 members, e.g. ['{SiN}Ares', '{SiN}BlackFalcon', '{SiN}Gunslinger']
+- `[PEN] ` (start): 2 demos, 2 members, e.g. ['[PEN] ENFORCER', '[PEN] Ghost']
+- `----` (start): 2 demos, 3 members, e.g. ['-----<BZZRITZZZT', '-----<BZZSLEEPZT', '----<BZZZFETZZZT']
+- `-7- ` (start): 2 demos, 10 members, e.g. ['-7- Hoooooooar', '-7- Meklar', '-7- Phant']
+- `{OPs}` (start): 2 demos, 3 members, e.g. ['{OPs}BAD BOY', '{OPs}Judicator', '{OPs}NetStalker']
+- `[EI]-` (start): 2 demos, 11 members, e.g. ['[EI]-Beatnick', '[EI]-GoldieVoX', '[EI]-Hose-B']
+- ` -4-` (end): 2 demos, 8 members, e.g. ['CandyMan -4-', 'Corsair -4-', 'KinDreD -4-']
+- `^DoG =X=` (end): 2 demos, 2 members, e.g. ['GhEttO^DoG =X=', 'WaR^DoG =X=']
+- `PreV|` (start): 2 demos, 4 members, e.g. ['PreV|Blotter', 'PreV|OatH-OL', 'PreV|SlaSh']
+- `$$$` (end): 2 demos, 3 members, e.g. ['[**]-Sammy|$$$', '[**]-Sarca$$$$', '[**]-ms|$$$']
+- `|Jew|` (start): 2 demos, 6 members, e.g. ['|Jew|Bacca', '|Jew|BuffNBlu', '|Jew|DeusMortis']
+- `[kB] ` (start): 2 demos, 6 members, e.g. ['[kB] Bear', '[kB] Fluffy', '[kB] Magius']
 - `[CFC] ` (start): 2 demos, 3 members, e.g. ['[CFC]   -  $  -', '[CFC] K-War', '[CFC] Preacher']
-- `WSBN|` (start): 2 demos, 4 members, e.g. ['WSBN|Guymelef', 'WSBN|Mael', 'WSBN|Warwitch']
-- `cX:` (start): 2 demos, 9 members, e.g. ['cX: DeadHead', 'cX: SHINRYUU', 'cX: TrickstyLe']
+- `m3ntrois*` (start): 2 demos, 2 members, e.g. ['m3ntrois*Bounty', 'm3ntrois*Lam']
+- `|AD|` (start): 2 demos, 3 members, e.g. ['|AD| MTX |TPG|', '|AD| Setanta', '|AD|P1aGu3|TPG|']
+- `=CK=` (end): 2 demos, 19 members, e.g. ['AX =CK=', 'Cloud=CK=', 'FaceOff =CK=']
+- `[MR]` (start): 2 demos, 16 members, e.g. ['[MR] Arch Angel', '[MR] Coffee', '[MR] DEATH']
+- `Princess ` (start): 2 demos, 5 members, e.g. ['Princess Cutie', 'Princess Daisy', 'Princess Fluffy']
+- `{DOGG}` (end): 2 demos, 11 members, e.g. [' Nemisis{DOGG}', 'DoBaHcI{DOGG}', 'Flyn{DOGG}']
+- `[HT]-_` (start): 2 demos, 2 members, e.g. ['[HT]-__c__l_a__m', '[HT]-_s__wa__n_k']
 - `v!` (start): 2 demos, 13 members, e.g. ['v!v Core', 'v!v Echo', 'v!v FirePower']
-- `BH}_` (start): 2 demos, 14 members, e.g. ['BH}_*ShortDog*', 'BH}_GrooveDog', 'BH}_Jaspirr']
-- `|USMC|` (start): 2 demos, 10 members, e.g. ['|USMC|-BuCkO', '|USMC|-MiLKMaN', '|USMC|Blackheart']
-- `Mad(` (start): 2 demos, 8 members, e.g. ['Mad(12-uFo-)', 'Mad(Albie)Cow', 'Mad(Crunchy)Cow']
-- `wtf-` (start): 2 demos, 9 members, e.g. ['wtf-BJork', 'wtf-Corvus', 'wtf-DarthMaul']
-- `'s POOP` (end): 2 demos, 10 members, e.g. ["AcErBiS's POOP", "Axem Red's POOP", "Crystal's POOP"]
-- `SS[Rclaw]-` (start): 2 demos, 2 members, e.g. ["SS[Rclaw]-Lil'P", 'SS[Rclaw]-SpiN']
-- ` -5-` (end): 2 demos, 7 members, e.g. ['Celestial -5-', 'Keyser -5-', 'PC-Cola -5-']
-- `{Rk|` (start): 2 demos, 15 members, e.g. ['{Rk|-BigMonkey-}', '{Rk|25toLife}', '{Rk|Apoc}']
+- `{bz}` (start): 2 demos, 3 members, e.g. ['{bz}FireBall', '{bz}Zero', '{bz}ZulTheWhackd']
+- `[t3]` (start): 2 demos, 4 members, e.g. ['[t3] slint', '[t3]-Coomanchoo', '[t3]-DreamWorks']
+- `|PuNkz` (end): 2 demos, 10 members, e.g. ['BlastA.ca3|PuNkz', 'FarmerJohn|PuNkz', 'FuZzY|PuNkz']
+- `[!] ` (start): 2 demos, 10 members, e.g. ['[!] 4ng3l [:]', '[!] Aza [:]', '[!] BladE [:]']
+- `* (R)` (end): 2 demos, 2 members, e.g. ['*F-brouhaha* (R)', '*F-uFu* (R)']
+- `[eu]` (end): 2 demos, 7 members, e.g. ['Asgard[eu]', 'Ch@pel[eu]', 'HAM[eu]']
+- `cX: ` (start): 2 demos, 8 members, e.g. ['cX: DeadHead', 'cX: SHINRYUU', 'cX: TrickstyLe']
+- `+BOAT+` (end): 2 demos, 4 members, e.g. ['Dutch+BOAT+', 'Fetucinni+BOAT+', 'nazgul+BOAT+']
+- `{$o$` (start): 2 demos, 10 members, e.g. ['{$o$]Axeofblood', '{$o$}Beener@GA', '{$o$}Crusher']
+- `|o-bot| ` (start): 2 demos, 2 members, e.g. ['|o-bot| Napalm', '|o-bot| fenir']
+- `'i'` (start): 2 demos, 2 members, e.g. ["'i'Ezekiel", "'i'Zizuph"]
+- `va.` (start): 2 demos, 16 members, e.g. ['va.Autopsy', 'va.BiZzY', 'va.EvItA']
+- `[dof]` (start): 2 demos, 12 members, e.g. ['[dof]Laza', '[dof]Mr. Powers', '[dof]Pretend']
+- `UX|` (start): 2 demos, 11 members, e.g. ['UX|*Gr33KsTyLeR*', 'UX|-FreeStyler-', 'UX|-dEv-']
+- `The_` (start): 2 demos, 2 members, e.g. ['The_Pope[tm]', 'The_Stuff[tm]']
 - `|OPs|` (start): 2 demos, 3 members, e.g. ['|OPs| Droop', '|OPs|Big Monkey', '|OPs|Prophecy']
+- `[L]` (end): 2 demos, 2 members, e.g. ['{KOI}RngrKilo[L]', '{KOI}Vidar[L]']
+- `:[] ` (start): 2 demos, 12 members, e.g. [':[] Desert-Storm', ':[] EndOfTheLine', ':[] Nefarious22']
+- `-Rat` (end): 2 demos, 4 members, e.g. ['8astard-Rat', 'Kash-Rat', 'WaR-Rat']
+- `[GC]-` (start): 2 demos, 18 members, e.g. ["[GC]-'lil Bear", '[GC]-Bio Bear', '[GC]-Blaze Bear']
+- `|Pin` (end): 2 demos, 11 members, e.g. ['Alkinoos|Pin', 'Crue|Pin', 'Lecat|Pin']
+- `CaP-` (start): 2 demos, 11 members, e.g. ['CaP-Abby', 'CaP-Djarum Black', 'CaP-DoubleChin']
+- `T:V-` (start): 2 demos, 13 members, e.g. ['T:V-DipStick', 'T:V-Glazed', 'T:V-Hoo']
+- `[BaM]` (start): 2 demos, 8 members, e.g. ['[BaM] Albertrud', '[BaM] BadJelly', '[BaM] mac']
+- `(8)-` (start): 2 demos, 12 members, e.g. ['(8)-->---<Perrin', '(8)-Fodder ATF', '(8)-JonX']
+- `()` (start): 2 demos, 10 members, e.g. ['(){)rpm', '()|) Dago', '()|) Guido']
+- `|GDL` (end): 2 demos, 15 members, e.g. ['Darknessfall|GDL', 'Demandred|GDL', 'Fate.|GDL']
+- `>s<-lil'` (start): 2 demos, 2 members, e.g. [">s<-lil'lugz`", ">s<-lil'mike"]
+- `{Rk|` (start): 2 demos, 15 members, e.g. ['{Rk|-BigMonkey-}', '{Rk|25toLife}', '{Rk|Apoc}']
+- ` [MHz]` (end): 2 demos, 8 members, e.g. ['Coma [MHz]', 'G-spOT [MHz]', 'Goku [MHz]']
+- `|L![sd` (end): 2 demos, 2 members, e.g. ['SilentFire|L![sd', 'aLaser|L![sd']
+- `|v!v` (end): 2 demos, 2 members, e.g. ['Crusher|v!v', 'Wulfen|v!v']
+- `Vicious*|` (start): 2 demos, 3 members, e.g. ['Vicious*|AJ', 'Vicious*|EvlTofu', 'Vicious*|SLaDE']
+- ` -5-` (end): 2 demos, 7 members, e.g. ['Celestial -5-', 'Keyser -5-', 'PC-Cola -5-']
+- `|H` (end): 2 demos, 2 members, e.g. ['{KBD}BladeSin|H', '{KBD}Splatter|H']
+- `|Evil|` (start): 2 demos, 3 members, e.g. ['|Evil| IronWolve', '|Evil|$uper$wank', '|Evil|NeMeSiS']
+- `[CFC]` (start): 2 demos, 16 members, e.g. ['[CFC]   -  $  -', '[CFC] K-War', '[CFC] Preacher']
+- `v!v ` (start): 2 demos, 10 members, e.g. ['v!v Core', 'v!v Echo', 'v!v FirePower']
+- `[dance]` (end): 2 demos, 6 members, e.g. ['Linc vgx[dance]', 'Me2Ez|+|[dance]', 'ks [dance]']
+- ` [MHz]P` (end): 2 demos, 2 members, e.g. ['Makasuro [MHz]P', 'TTYLicker [MHz]P']
+- `{BZ}` (start): 2 demos, 7 members, e.g. ['{BZ}Biz', '{BZ}FPA', '{BZ}KingKobra']
+- `[SS-` (start): 2 demos, 19 members, e.g. ['[SS-01]Blade', '[SS-01]Coyote', '[SS-02] I}eowulf']
+- `-PIE@LAN` (end): 2 demos, 6 members, e.g. ['CORDOVA-PIE@LAN', 'Justin-PIE@LAN', 'LOUDJoel-PIE@LAN']
+- `[Blue]-` (start): 2 demos, 12 members, e.g. ['[Blue]-Banzai', '[Blue]-ClueS', '[Blue]-Dre@mS']
+- ` .e2.` (end): 2 demos, 14 members, e.g. ['FlAtLiNeR .e2.', 'Gray-Fox .e2.', 'HomeSlice .e2.']
+- `]S3[` (start): 2 demos, 7 members, e.g. [']S3[ Datura -BE-', ']S3[ cHristO', ']S3[ANIMOSITY']
+- `=cJ= ` (start): 2 demos, 4 members, e.g. ['=cJ= Divine', '=cJ= Flippertit*', '=cJ= Luck']
+- `-=` (end): 2 demos, 12 members, e.g. ['=-Atomic-=', '=-Cpt.KirK-=', '=-Khanrak-=']
+- `({SiR})` (start): 2 demos, 2 members, e.g. ['({SiR})Crillan', '({SiR})Ytsejam']
+- ` [:]` (end): 2 demos, 7 members, e.g. ['[!] 4ng3l [:]', '[!] Aza [:]', '[!] BladE [:]']
+- `[-` (start): 2 demos, 8 members, e.g. ['[-VorT+]?', '[-crime+]', '[-s7Ardrid-]']
+- `(UCN)` (start): 2 demos, 6 members, e.g. ['(UCN)Cyb3rManiak', '(UCN)DeathAngel', '(UCN)Phantom']
+- `[TW]` (start): 2 demos, 13 members, e.g. ['[TW]Cabal', '[TW]DIVA', '[TW]DVCxPanda']
+- `)Cow` (end): 2 demos, 7 members, e.g. ['Mad(Albie)Cow', 'Mad(Crunchy)Cow', 'Mad(Ego)Cow']
+- `[kB]` (start): 2 demos, 13 members, e.g. ['[kB] Bear', '[kB] Fluffy', '[kB] Magius']
+- `[EoF]` (start): 2 demos, 11 members, e.g. ['[EoF]Booger', '[EoF]Drechsau', '[EoF]Glenkinche']
+- `[T3]-` (start): 2 demos, 3 members, e.g. ['[T3]-DannyBoy', '[T3]-GD', '[T3]-SadiStick']
+- `|coBra|` (start): 2 demos, 10 members, e.g. ['|coBra|Claw', '|coBra|EToL', '|coBra|FireLeSS']
+- `*IDK*` (start): 2 demos, 11 members, e.g. ['*IDK* AOL Sucks', '*IDK* BADBOY', '*IDK* Might']
+- `{iii}-` (start): 2 demos, 4 members, e.g. ['{iii}-Lateralus', '{iii}-Pr', '{iii}-thorin']
+- `ETF-` (start): 2 demos, 7 members, e.g. ['ETF-Defiler', 'ETF-Fokker', 'ETF-LordJugger']
+- `Ai-` (start): 2 demos, 2 members, e.g. ['Ai-ConsultantETF', 'Ai-HeliometusMax']
+- ` -PTT-` (end): 2 demos, 4 members, e.g. ['Catfish -PTT-', 'Felix -PTT-', '{FSC} Grey -PTT-']
+- `-R- ` (start): 2 demos, 12 members, e.g. ['-R- AgnoStick', '-R- Autopsy', '-R- ChaoStar']
+- `|L@G|` (start): 2 demos, 12 members, e.g. ['|L@G| InViZ', '|L@G|Apothem', '|L@G|Displacer']
+- `[-AF-]` (start): 2 demos, 13 members, e.g. ['[-AF-]Homeboy', '[-AF-]Irithion', '[-AF-]Kevin']
+- `Mad(` (start): 2 demos, 8 members, e.g. ['Mad(12-uFo-)', 'Mad(Albie)Cow', 'Mad(Crunchy)Cow']
+- `.wP` (end): 2 demos, 2 members, e.g. ['Pleeni$.wP', 'PunKy.wP']
+- `^Erik` (end): 2 demos, 2 members, e.g. ['Mort^Erik', 'Odin^Erik']
+- `^erik` (end): 2 demos, 5 members, e.g. ['Borati^erik', 'Loki^erik', 'Sarg^erik']
+- `{dHk}` (start): 2 demos, 16 members, e.g. ['{dHk} Malice', '{dHk} RennySam', '{dHk}!SoYbEaNz!']
+- `.ink` (end): 2 demos, 2 members, e.g. ['Fr0.ink', 'pr.ink']
+- `{FSC} ` (start): 2 demos, 4 members, e.g. ['{FSC} Grey -PTT-', '{FSC} Imposter', '{FSC} Koyaanis']
+- `|GBDr|` (start): 2 demos, 2 members, e.g. ['|GBDr|-Vendetta', '|GBDr|Mitsubishi']
+- `Dys_` (start): 2 demos, 11 members, e.g. ['Dys_Credit', 'Dys_Ea$e ||+||', 'Dys_FuNcti0nal']
+- `m3ntrois *` (start): 2 demos, 6 members, e.g. ['m3ntrois * Gnome', 'm3ntrois * Icey', 'm3ntrois * Reap']
+- `*IDK* ` (start): 2 demos, 9 members, e.g. ['*IDK* AOL Sucks', '*IDK* BADBOY', '*IDK* Might']
+- `   *S*` (end): 2 demos, 18 members, e.g. ['-JeSuS-    *S*', 'Atlas        *S*', 'Chaotik      *S*']
+- `{IBZ}` (start): 2 demos, 10 members, e.g. ['{IBZ}ANGELoDEATH', '{IBZ}Bigie', '{IBZ}DeathWolf']
+- `SS[Rclaw]-` (start): 2 demos, 2 members, e.g. ["SS[Rclaw]-Lil'P", 'SS[Rclaw]-SpiN']
+- `[TR] ` (start): 2 demos, 3 members, e.g. ['[TR] Doc', '[TR] Fyre Knight', '[TR] Jetteva']
+- `[S]` (end): 2 demos, 2 members, e.g. ['{KOI}Cain[S]', '{KOI}Omen[S]']
+- `<NV>` (start): 2 demos, 17 members, e.g. ['<NV> Devil', '<NV> FiLTh', '<NV> Janitor.Bob']
+- `?E? ` (start): 2 demos, 7 members, e.g. ['?E? -Jg-', '?E? AzaruS', '?E? DemoS-A']
+- `(HPB) ` (start): 2 demos, 9 members, e.g. ['(HPB) Ares', '(HPB) Crusher', '(HPB) EuroTrash']
+- `|JDi|-` (start): 2 demos, 3 members, e.g. ['|JDi|-Asymptote', '|JDi|-GKFC', '|JDi|-PepsiGirl*']
+- `ea.` (start): 2 demos, 12 members, e.g. ['ea.Arkon', 'ea.CommAndeR', 'ea.Hawk -4S-']
+- `|Xr8|` (start): 2 demos, 12 members, e.g. ['|Xr8| v3', '|Xr8|-AzA', '|Xr8|-BladeDemon']
+- `eV-` (start): 2 demos, 17 members, e.g. ['eV-AzaruS', 'eV-BM', 'eV-Candyman']
+- `WSBN|` (start): 2 demos, 4 members, e.g. ['WSBN|Guymelef', 'WSBN|Mael', 'WSBN|Warwitch']
+- `CR:` (start): 2 demos, 4 members, e.g. ['CR: Wyrd |MERC|', 'CR:Riddil(MERC)', 'CR:Sleeper[MERC]']
+- `|USMC|-` (start): 2 demos, 2 members, e.g. ['|USMC|-BuCkO', '|USMC|-MiLKMaN']
+- `wtf-` (start): 2 demos, 9 members, e.g. ['wtf-BJork', 'wtf-Corvus', 'wtf-DarthMaul']
+- `{foXy}` (start): 2 demos, 8 members, e.g. ['{foXy}Bitch', '{foXy}CapnPyro', '{foXy}DaStrangle']
+- `{i|2}` (start): 2 demos, 3 members, e.g. ['{i|2}Bomberman', '{i|2}XaN', '{i|2}`NautiuM']
+- `ReZ-` (start): 2 demos, 2 members, e.g. ['ReZ-R|GhosTeE', "ReZ-r|FSB-'IT'"]
+- `-WsC- ` (start): 2 demos, 2 members, e.g. ['-WsC- Chrisaveli', '-WsC- farm']
+- `[TD]` (start): 2 demos, 12 members, e.g. ['[TD] Stamper', '[TD]-Seek', '[TD]Blackscy']
+- `-r*` (end): 2 demos, 2 members, e.g. ['*a.Ptavv-r*', '*a.Sojourn-r*']
+- ` of Ooz` (end): 2 demos, 13 members, e.g. ['Charlie of Ooz', 'CkB_Blade of Ooz', 'Dea of Ooz']
+- `(E)` (end): 2 demos, 3 members, e.g. ['KOL-ArthurCid(E)', 'KOL-Jester(E)', 'KOL-Rift(E)']
+- `-LN- ` (start): 2 demos, 9 members, e.g. ['-LN- ButterFly', '-LN- Dynamo', '-LN- Ghost']
+- `[NL]` (start): 2 demos, 9 members, e.g. ['[NL]-HyeLimit', '[NL]-KriLLaN', '[NL]-Legend']
+- `[TPG]` (start): 2 demos, 6 members, e.g. ['[TPG]Asymptote', '[TPG]Chickenboo', '[TPG]DaMo']
+- `Cpt.` (start): 2 demos, 2 members, e.g. ['Cpt.KirK|NuTz|', 'Cpt.Picard|NuTz|']
+- `|JDi|*` (start): 2 demos, 6 members, e.g. ['|JDi|*Gr00ve', '|JDi|*KuRupT*', '|JDi|*NextWish']
+- `KIKC|` (start): 2 demos, 12 members, e.g. ['KIKC|Absolut', 'KIKC|B-Zotch', 'KIKC|Cpt.Morgan']
+- `]Dfx[-` (start): 2 demos, 3 members, e.g. [']Dfx[-Dragon', ']Dfx[-Equality', ']Dfx[-LiGht3r']
+- `=-` (start): 2 demos, 12 members, e.g. ['=-Atomic-=', '=-Cpt.KirK-=', '=-Khanrak-=']
+- `[G$.` (start): 2 demos, 4 members, e.g. ['[G$.KrAcKeR]', '[G$.LiGhT3r]', '[G$.PaM]']
+- `-K` (end): 2 demos, 4 members, e.g. ['|o-bot|MadLep-K', '|o-bot|Omega-K', '|o-bot|Scorch-K']
+- `[NL]-` (start): 2 demos, 8 members, e.g. ['[NL]-HyeLimit', '[NL]-KriLLaN', '[NL]-Legend']
+- `[t3]-` (start): 2 demos, 3 members, e.g. ['[t3]-Coomanchoo', '[t3]-DreamWorks', '[t3]-JohnWayne']
+- `|Ei| ` (start): 2 demos, 8 members, e.g. ['|Ei|   -=Natasty', '|Ei| DocTheta.aa', '|Ei| EB DOG']
+- `[KBD]` (start): 2 demos, 2 members, e.g. ['[KBD] CandyMan', '[KBD]HMERS']
+- `Vicious|` (start): 2 demos, 7 members, e.g. ['Vicious|$ainT', 'Vicious|CapnS', 'Vicious|Mid']
+- `WTF-` (start): 2 demos, 2 members, e.g. ['WTF-Brick Wall', 'WTF-SexPistol']
+- `|SS` (end): 2 demos, 2 members, e.g. ['(USR)Phssthpo|SS', 'C (old_skul)|SS']
+- `{KFP}` (start): 2 demos, 12 members, e.g. ['{KFP}Cajin.aa', '{KFP}Frglss', '{KFP}Kat']
+- `{cg}` (start): 2 demos, 3 members, e.g. ['{cg}BuRner', '{cg}Capaholic', '{cg}Hellsfury']
+- `'s POOP` (end): 2 demos, 10 members, e.g. ["AcErBiS's POOP", "Axem Red's POOP", "Crystal's POOP"]
+- `|USMC|` (start): 2 demos, 10 members, e.g. ['|USMC|-BuCkO', '|USMC|-MiLKMaN', '|USMC|Blackheart']
+- `z2.Lil'` (start): 2 demos, 4 members, e.g. ["z2.Lil'Pea", "z2.Lil'Ruff", "z2.Lil'Tef"]
+- `{$o$} ` (start): 2 demos, 2 members, e.g. ['{$o$} Freak', '{$o$} HardLuck']
+- `aCs-` (start): 2 demos, 12 members, e.g. ['aCs-Bionic', 'aCs-Freefall', 'aCs-Horror']
+- `BH}_` (start): 2 demos, 14 members, e.g. ['BH}_*ShortDog*', 'BH}_GrooveDog', 'BH}_Jaspirr']
+- `|JDi|` (start): 2 demos, 12 members, e.g. ['|JDi| P!aceb0', '|JDi| SwErVe', '|JDi|*Gr00ve']
+- `[R]` (start): 2 demos, 20 members, e.g. ['[R] Bizang', '[R] Rastafari G', '[R]ALIEN']
+- `*DiF*` (end): 2 demos, 12 members, e.g. ['!RatOfDoom!*DiF*', 'ATaRiMae *DiF*', 'At0MiC *DiF*']
+- `a_` (start): 2 demos, 10 members, e.g. ['a_Doublechin', 'a_H i S a S H i', 'a_Lethal_E']
+- `{FSC-}` (start): 2 demos, 3 members, e.g. ['{FSC-}Drakon', '{FSC-}IceMan', '{FSC-}Mousse']
+- `T1-` (start): 2 demos, 9 members, e.g. ['T1-ATF_Iceman', 'T1-Eg111g11i11|S', 'T1-N.A.T.OTarget']
+- `@SCS+` (end): 2 demos, 5 members, e.g. ['+Amen-Ra@SCS+', '+CODE3@SCS+', '+CapnCrunch@SCS+']
+- `cX:` (start): 2 demos, 9 members, e.g. ['cX: DeadHead', 'cX: SHINRYUU', 'cX: TrickstyLe']
+- `=WA=` (start): 2 demos, 10 members, e.g. ['=WA= Bjork', '=WA= DarknessSE', '=WA= DreadTitan']
+- `[MMC] ` (start): 2 demos, 3 members, e.g. ['[MMC] Anti-Lyfe', '[MMC] Preacher', '[MMC] Yuk Yuk']
+- `{OTS-r}` (start): 2 demos, 2 members, e.g. ['{OTS-r}Chosen', '{OTS-r}SuReFiRe']
+- `-ETF` (end): 2 demos, 2 members, e.g. ['-Ai-Trigger-ETF', '[GoD]Chry-ETF']
+- `{BEE}` (start): 2 demos, 12 members, e.g. ['{BEE}Buccaneer', '{BEE}Dream.W[SL]', '{BEE}GRIM[MW]']
+- `{USAF}` (start): 2 demos, 10 members, e.g. ['{USAF}Claw', '{USAF}Cobra', '{USAF}Daelin']
+- `|Narnia|` (start): 2 demos, 10 members, e.g. ['|Narnia| inertia', '|Narnia|Enhanced', '|Narnia|FoXDiE']
+- `[WYDA` (end): 2 demos, 2 members, e.g. ['Dolla_Bills[WYDA', 'Knightrider[WYDA']
+- ` =CK=` (end): 2 demos, 12 members, e.g. ['AX =CK=', 'FaceOff =CK=', 'Fascist Pig =CK=']
+- `-LN-` (start): 2 demos, 10 members, e.g. ['-LN- ButterFly', '-LN- Dynamo', '-LN- Ghost']
+- `[OO]` (start): 2 demos, 10 members, e.g. ['[OO]AniMoSiTy', '[OO]Beatnik', '[OO]BlueThunder']
+- `[MR] ` (start): 2 demos, 12 members, e.g. ['[MR] Arch Angel', '[MR] Coffee', '[MR] DEATH']
+- `[?]-` (start): 2 demos, 3 members, e.g. ['[?]-LegoHead?', '[?]-kold?', '[?]-twiggy']
+- `{WIA}` (start): 2 demos, 10 members, e.g. ['{WIA}Anarchist', '{WIA}DoOmSdAy316', '{WIA}Jager']
+- `[cTc]` (start): 2 demos, 15 members, e.g. ['[cTc] Porphyre', '[cTc]Arch-Angel', '[cTc]CONSULTANT']
 
 ## Learned name themes
 
@@ -25829,8 +25457,8 @@ A shared ending with no tag, a possible clan to name by hand: theme, demos, memb
 - `Nord`: 6 demos, 16 members, e.g. ['Borati af Nord', 'DemonYak af Nord', 'Ghost af Nord', 'Goa af Nord']
 - `Nose`: 4 demos, 4 members, e.g. [' })FA|YellowNose', '=S3= BlueNose', '=V= BlueNose', '})FA|RedNose']
 - `Bear`: 3 demos, 20 members, e.g. ['Grumpy Bear', 'Love-A-Lot Bear', "[GC]-'lil Bear", '[GC]-Bio Bear']
+- `Shun`: 2 demos, 10 members, e.g. ['CyberShun', 'DemoliShun', 'DominaShun', 'ErecShun']
 - `Twig`: 2 demos, 2 members, e.g. ['BreadTwig', 'GlowTwig']
 - `Erik`: 2 demos, 2 members, e.g. ['Mort^Erik', 'Odin^Erik']
 - `Claw`: 2 demos, 2 members, e.g. ['{USAF}Claw', '{USAF}RaptorClaw']
-- `Shun`: 2 demos, 10 members, e.g. ['CyberShun', 'DemoliShun', 'DominaShun', 'ErecShun']
 - `Star`: 2 demos, 2 members, e.g. ['[VDI]PornStar', '[VDI]Star']

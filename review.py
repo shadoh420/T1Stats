@@ -17,10 +17,11 @@ lowercased and joined; also joined without a first or last word that looks like 
 "sDt evolvo", "Elixir WR"): at most 5 characters, shorter than the rest, and digits, all capitals or a capital
 after its first letter, so "Slick Rick" keeps "Rick". Names sharing any key are one candidate group.
 Evidence, from each demo's slot-keyed roster events:
-- strong same: a reconnect, X beside the server's X.N for under a minute (or a rename, which T1 doesn't send);
-- strong different: both names on the server at the same time (at least 1 s overlap, a minute for X and X.N);
-- likely same: the same name once tags, case and spacing are gone, and either a shared tag (only spacing, case or
-  the tag's position differs) or a clan switch (MIN_SWITCH+ players seen under the same two tag sets);
+- strong same: a reconnect, X beside the server's X.N for under RECONNECT_MS (or a rename, which T1 doesn't send);
+- strong different: both names playing at the same time, beyond a reconnect or a rejoin (shown in minutes);
+- likely same: one name leaving within REJOIN_MS of a lookalike joining (a reconnect under a new name); or the same
+  name once tags, case and spacing are gone, and either a shared tag (only spacing, case or the tag's position
+  differs) or a clan switch (MIN_SWITCH+ players seen under the same two tag sets);
 - supporting: shared clan tag, shared server.
 """
 import collections, itertools, json, os, re
@@ -179,7 +180,12 @@ for n, g in group_of.items(): groups[g].append(n)
 cands = [sorted(v) for v in groups.values() if len(v) > 1]
 
 # Evidence per pair inside a group.
+# On the full archive (2026-12-06), 95% of overlaps between two lookalike names are one leaving within a minute of the
+# other joining: a crash and rejoin, the old connection timing out. X / X.N overlaps run up to 5 minutes that way.
+RECONNECT_MS = 300_000  # X beside the server's X.N: a crash and rejoin unless longer (=RENO=.1 / .2: 15 min, namesakes)
+REJOIN_MS = 90_000      # other names: the earlier one left within this of the later one joining
 renames = collections.Counter(); overlap = collections.defaultdict(set); reconnect = collections.defaultdict(set)
+rejoin = collections.defaultdict(set); together_ms = collections.Counter()
 for demo, host, spans, rn, observers in demos:
     for old, new in rn: renames[tuple(sorted((old, new)))] += 1
     for (n1, a1, b1), (n2, a2, b2) in itertools.combinations(spans, 2):
@@ -187,7 +193,12 @@ for demo, host, spans, rn, observers in demos:
         ov = min(b1, b2) - max(a1, a2)
         if ov < 1000: continue
         pair = tuple(sorted((n1, n2)))
-        (reconnect if unsuffix(n1) == unsuffix(n2) and ov < 60000 else overlap)[pair].add(demo)
+        staggered = (b1 <= b2) == (a1 <= a2)  # the one that joined first also left first
+        if unsuffix(n1) == unsuffix(n2) and ov < RECONNECT_MS: reconnect[pair].add(demo)
+        elif ov < REJOIN_MS:  # too short to call playing together
+            if staggered: rejoin[pair].add(demo)
+        else: overlap[pair].add(demo); together_ms[pair] += ov
+def together_min(p): return max(1, round(together_ms[p] / 60000)) if overlap[p] else 0
 
 # Tag evidence, for two names with the same name once tags, case, spacing and punctuation are gone ("core"):
 # - same tag: the same lettered tags, so only spacing, case or the tag's position differs ("Droop[n202]" / "[n202] Droop");
@@ -212,7 +223,8 @@ def same_label(p): return ("same name and clan tag: only spacing, capitals or wh
 
 def strength(p):
     s, d = bool(renames[p] or reconnect[p]), bool(overlap[p])
-    return "mixed" if s and d else "same" if s else "different" if d else "likely same" if p in same_tag or p in switch else "open"
+    likely = p in same_tag or p in switch or rejoin[p]
+    return "mixed" if s and d else "same" if s else "different" if d else "likely same" if likely else "open"
 
 def verdict(ns):
     pairs = list(itertools.combinations(ns, 2)); kinds = collections.Counter(map(strength, pairs))
@@ -223,14 +235,13 @@ def verdict(ns):
 def label(ns):
     return max((k for n in ns for k in keys(n)), key=lambda k: (sum(k in keys(n) for n in ns), -len(k)))
 
-# Your answers, decisions.jsonl (written by review_server.py, or by hand for aliases no name rule finds). One JSON per
-# line: {"people": [[name, ...], ...], "by": ..., "at": ..., "note": ...}. Names in one list are one person; names in
-# different lists of the same line are different people; names left out (the page's "not sure", listed in "unsure")
-# stay undecided. A later line overrides an
-# earlier one for the same pair. Names are exact: never trimmed ("TSI[tm] " and "TSI[tm]" are two names).
-# Friends' answers: files downloaded from the online page, dropped into answers/ as they are. Taken in time order;
-# your own decisions.jsonl comes after them, so your answer always wins. Where friends disagree on a pair you haven't
-# answered, it's listed for you to settle.
+# Answers: files downloaded from the online page, dropped into answers/ as they are, plus decisions.jsonl (written by
+# review_server.py, or by hand for aliases no name rule finds). One JSON per line: {"people": [[name, ...], ...],
+# "by": ..., "at": ..., "note": ...}. Names in one list are one person; names in different lists of the same line are
+# different people; names left out (the page's "not sure", listed in "unsure") stay undecided. Names are exact: never
+# trimmed ("TSI[tm] " and "TSI[tm]" are two names).
+# Everyone counts the same (Charles, 2026-12-06): each person's latest answer on a pair is their vote, the majority
+# decides, and a tie stays undecided. Every pair people disagree on is listed.
 DECISIONS = Path(os.environ.get("DECISIONS") or here / "decisions.jsonl")
 ANSWERS = Path(os.environ.get("ANSWERS") or here / "answers")
 def read_lines(path): return [json.loads(l) for l in path.read_text(encoding="utf-8").splitlines() if l.strip()]
@@ -241,15 +252,16 @@ def pairs_of(people):
         for other in people[i + 1:]:
             for a, b in itertools.product(person, other):
                 if a != b: yield tuple(sorted((a, b))), "different"
-decided = {}  # (a, b) sorted -> "same" | "different"
-reviewers = collections.defaultdict(dict)  # pair -> friend -> their latest answer
-for d in sorted((d for f in sorted(ANSWERS.glob("*.jsonl")) for d in read_lines(f)), key=lambda d: str(d.get("at", ""))):
-    for p, v in pairs_of(d["people"]): decided[p] = v; reviewers[p][str(d.get("by", ""))] = v
-yours = set()
-for d in read_lines(DECISIONS) if DECISIONS.exists() else []:
-    for p, v in pairs_of(d["people"]): decided[p] = v; yours.add(p)
+files = sorted(ANSWERS.glob("*.jsonl")) + ([DECISIONS] if DECISIONS.exists() else [])
+reviewers = collections.defaultdict(dict)  # pair -> person -> their latest answer
+for d in sorted((d for f in files for d in read_lines(f)), key=lambda d: str(d.get("at", ""))):
+    for p, v in pairs_of(d["people"]): reviewers[p][str(d.get("by", ""))] = v
+decided = {}  # (a, b) sorted -> "same" | "different", by majority
+for p, r in reviewers.items():
+    votes = collections.Counter(r.values())
+    if votes["same"] != votes["different"]: decided[p] = votes.most_common(1)[0][0]
 disagree = sorted((p, ", ".join(f"{who or '?'}: {v}" for who, v in sorted(r.items())))
-                  for p, r in reviewers.items() if p not in yours and len(set(r.values())) > 1)
+                  for p, r in reviewers.items() if len(set(r.values())) > 1)
 person = {}  # "same" answers joined: A=B and B=C make A=C
 def person_of(x):
     while person.setdefault(x, x) != x: x = person[x]
@@ -261,7 +273,7 @@ def answer(p): return decided.get(p) or ("same" if person_of(p[0]) == person_of(
 conflicts = sorted((p, "answered different, but joined by other same answers") for p, v in decided.items()
                    if v == "different" and person_of(p[0]) == person_of(p[1]))
 # Worth a second look, but can be right (a second client, a long X / X.N overlap): answered same, though together.
-recheck = sorted((p, f"answered same, but together in {len(overlap[p])} demos") for p, v in decided.items()
+recheck = sorted((p, f"answered same, but together for {together_min(p)} min in {len(overlap[p])} demos") for p, v in decided.items()
                  if v == "same" and overlap[p])
 def done(ns): return all(answer(p) for p in itertools.combinations(ns, 2))
 
@@ -272,9 +284,11 @@ def evidence(p, ids=True):
     bits = []
     if renames[p]: bits.append(f"renamed in a game {renames[p]}x")
     if reconnect[p]: bits.append(f"dropped and reconnected in the same game ({games(len(reconnect[p]))}){where(reconnect[p])}")
+    if rejoin[p]: bits.append(f"one left within a minute or so of the other joining, maybe a reconnect under a new name "
+                              f"({games(len(rejoin[p]))}){where(rejoin[p])}")
     if overlap[p]:
         obs = sum(any(d in names[n]["observer"] for n in p) for d in overlap[p])
-        bits.append(f"in the same game at the same time ({games(len(overlap[p]))}){where(overlap[p])}"
+        bits.append(f"on the server at the same time for {together_min(p)} min ({games(len(overlap[p]))}){where(overlap[p])}"
                     + (f", one was only watching in {obs}" if obs else ""))
     if p in same_tag: bits.append(same_label(p))
     if p in switch:
@@ -311,12 +325,12 @@ out = ["# Duplicate-name review", "", "Built by review.py from facts/. Candidate
        f"{len(cands)} candidate groups ({sum(map(len, cands))} names): {dict(counts)}.",
        f"Name pairs in them: {dict(pair_counts)}.",
        f"Answered: {sum(map(done, cands))} groups fully, from {len(decided)} answered pairs "
-       f"({len(yours)} yours in {DECISIONS.name}, the rest from {ANSWERS.name}/).", ""]
+       f"(from {ANSWERS.name}/ and {DECISIONS.name}; everyone counts the same).", ""]
 if disagree:
-    out += ["## Friends disagree", "", f"Settle these with your own answer (it goes in {DECISIONS.name} and always wins).", ""]
+    out += ["## People disagree", "", "The majority decides; a tie stays undecided. More answers settle it.", ""]
     out += [f"- `{a}` / `{b}`: {who}" for (a, b), who in disagree] + [""]
 if conflicts:
-    out += ["## Conflicting answers", "", "Fix these in decisions.jsonl (a later line overrides an earlier one).", ""]
+    out += ["## Conflicting answers", "", "Answered different, but joined by other \"same\" answers: one of them is wrong.", ""]
     out += [f"- `{a}` / `{b}`: {why}" for (a, b), why in conflicts] + [""]
 if recheck:
     out += ["## Answers to double-check", "", "Same person, though on a server together: fine for a second client.", ""]
@@ -349,7 +363,7 @@ Path(os.environ.get("OUT") or here / "duplicates.md").write_text("\n".join(out) 
 page = {"decisions": DECISIONS.name, "conflicts": [{"a": a, "b": b, "why": why} for (a, b), why in conflicts + disagree],
         "groups": []}
 for ns in cands:
-    pairs = [{"a": p[0], "b": p[1], "evidence": evidence(p, ids=False), "together": bool(overlap[p]), "answer": answer(p)}
+    pairs = [{"a": p[0], "b": p[1], "evidence": evidence(p, ids=False), "together": together_min(p), "answer": answer(p)}
              for p in itertools.combinations(ns, 2) if evidence(p) or answer(p)]
     page["groups"].append({"label": label(ns), "verdict": verdict(ns)[0], "done": done(ns), "suggest": suggest(ns), "pairs": pairs,
                            "names": [{"name": n, "demos": len(names[n]["demos"]), "minutes": round(names[n]["ms"] / 60000),

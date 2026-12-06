@@ -45,24 +45,34 @@ CASES = [  # name, keys, tags
 ]
 
 ANSWERS = [  # decisions.jsonl lines, in order
-    {"people": [["A", "B"], ["C"]]},  # A = B, both different from C
-    {"people": [["B", "C"]]},  # later: B = C, which overrides B / C but now joins A and C, answered different
-    {"people": [["D"], ["E"]]},
-    {"people": [["TSI[tm] ", "TSI[tm]"]]},  # exact names: the trailing space stays
+    {"people": [["A", "B"], ["C"]], "by": "me"},  # A = B, both different from C
+    {"people": [["B", "C"]], "by": "me"},  # later: B = C, which replaces my B / C answer but joins A and C, answered different
+    {"people": [["D"], ["E"]], "by": "me"},
+    {"people": [["TSI[tm] ", "TSI[tm]"]], "by": "me"},  # exact names: the trailing space stays
 ]
 
 FRIENDS = {  # answers/ files downloaded from the online page
     "ann.jsonl": [{"people": [["F", "G"]], "by": "ann", "at": "2026-12-01T00:00:00Z"},
-                  {"people": [["D", "E"]], "by": "ann", "at": "2026-12-01T00:00:00Z"}],  # yours says different: yours wins
+                  {"people": [["D", "E"]], "by": "ann", "at": "2026-12-01T00:00:00Z"}],  # disagrees with me: a tie
     "bob.jsonl": [{"people": [["F"], ["G"]], "by": "bob", "at": "2026-12-02T00:00:00Z"}],  # disagrees with ann on F / G
+    "dan.jsonl": [{"people": [["F"], ["G"]], "by": "dan", "at": "2026-11-30T00:00:00Z"}],  # sides with bob, earlier
     "cat.jsonl": [{"people": [["J", "K"]], "unsure": ["L"], "by": "cat", "at": "2026-12-03T00:00:00Z"}],  # L: not sure
 }
+
+def span(slot, name, a, b): return [{"Type": "join", "Client": slot, "Player": name, "Ms": a * 1000},
+                                    {"Type": "leave", "Client": slot, "Player": name, "Ms": b * 1000}]
+DEMO = {"Duration": 1_200_000, "Matches": [], "Players": [], "Events":  # one demo, no teams: nothing learned from it
+        span(1, "Zed", 0, 600) + span(2, "Zed.1", 500, 1200)            # crashed, rejoined as Zed.1: 100 s overlap
+        + span(3, "[A]Kilo", 0, 600) + span(4, "[B]Kilo", 560, 1200)    # left 40 s after a new name joined
+        + span(5, "Moe", 0, 1200) + span(6, "[X]Moe", 60, 1200)         # both playing for 19 minutes
+        + span(7, "Pip", 0, 1200) + span(8, "[X]Pip", 300, 360)}        # on together for a minute: says nothing
 
 class ReviewTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         with tempfile.TemporaryDirectory() as tmp:
             tmp = Path(tmp); (tmp / "facts").mkdir(); (tmp / "answers").mkdir()
+            (tmp / "facts" / "0123456789ab.json").write_text(json.dumps(DEMO), encoding="utf-8")
             (tmp / "decisions.jsonl").write_text("".join(json.dumps(a) + "\n" for a in ANSWERS), encoding="utf-8")
             for name, lines in FRIENDS.items():
                 (tmp / "answers" / name).write_text("".join(json.dumps(a) + "\n" for a in lines), encoding="utf-8")
@@ -83,8 +93,7 @@ class ReviewTest(unittest.TestCase):
     def test_answers(self):
         answer, done, suggest = self.g["answer"], self.g["done"], self.g["suggest"]
         self.assertEqual(answer(("A", "B")), "same")
-        self.assertEqual(answer(("B", "C")), "same")  # the later line wins
-        self.assertEqual(answer(("D", "E")), "different")
+        self.assertEqual(answer(("B", "C")), "same")  # my later line replaces my earlier one
         self.assertIsNone(answer(("A", "D")))
         self.assertEqual(answer(("TSI[tm]", "TSI[tm] ")), "same")
         self.assertEqual([p for p, _ in self.g["conflicts"]], [("A", "C")])
@@ -92,11 +101,19 @@ class ReviewTest(unittest.TestCase):
         self.assertTrue(done(["A", "B"])); self.assertFalse(done(["A", "B", "D"]))
         self.assertEqual(suggest(["A", "B", "D", "E"]), [["A", "B"], ["D"], ["E"]])
 
+    def test_reconnects_and_time_together(self):
+        strength, together = self.g["strength"], self.g["together_min"]
+        self.assertEqual((strength(("Zed", "Zed.1")), together(("Zed", "Zed.1"))), ("same", 0))
+        self.assertEqual((strength(("[A]Kilo", "[B]Kilo")), together(("[A]Kilo", "[B]Kilo"))), ("likely same", 0))
+        self.assertEqual((strength(("Moe", "[X]Moe")), together(("Moe", "[X]Moe"))), ("different", 19))
+        self.assertEqual((strength(("Pip", "[X]Pip")), together(("Pip", "[X]Pip"))), ("open", 0))
+
     def test_friends_answers(self):
         answer = self.g["answer"]
-        self.assertEqual(answer(("D", "E")), "different")  # your answer beats ann's
-        self.assertEqual(answer(("F", "G")), "different")  # bob answered later
-        self.assertEqual(self.g["disagree"], [(("F", "G"), "ann: same, bob: different")])  # but it's listed for you
+        self.assertIsNone(answer(("D", "E")))  # me against ann: mine counts no more than hers, so a tie
+        self.assertEqual(answer(("F", "G")), "different")  # bob and dan against ann
+        self.assertEqual(self.g["disagree"], [(("D", "E"), "ann: same, me: different"),
+                                              (("F", "G"), "ann: same, bob: different, dan: different")])
         self.assertEqual(answer(("J", "K")), "same")
         self.assertIsNone(answer(("J", "L")))  # "not sure" leaves L open for someone else
         self.assertFalse(self.g["done"](["J", "K", "L"]))

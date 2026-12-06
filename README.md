@@ -25,9 +25,10 @@ Splitting the work? Each person takes a range of letters with "Names from ... to
 - Put the answer files friends send you into the `answers/` folder, as they are.
 - Run `python -I review.py`, then commit `answers/`, `candidates.json` and `duplicates.md`. The page then shows those
   groups as answered for everyone.
-- Your own answers go in `decisions.jsonl` and always beat a friend's. Where two friends disagree, `duplicates.md`
-  lists it under "Friends disagree" for you to settle. To answer on your own PC (saving straight into
-  `decisions.jsonl`), run `python -I review_server.py` and open http://127.0.0.1:8765/.
+- Everyone's answers count the same, yours included: where people disagree, the majority decides, a tie stays
+  undecided, and `duplicates.md` lists it under "People disagree". To answer on your own PC (saving into
+  `decisions.jsonl`, which counts like any other answer file), run `python -I review_server.py` and open
+  http://127.0.0.1:8765/.
 - Aliases no name rule could find go in `decisions.jsonl` by hand, one line each:
   ``{"people": [["av0n`", "justin`"]], "by": "your name", "note": "how you know"}``.
 
