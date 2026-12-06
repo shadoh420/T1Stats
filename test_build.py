@@ -19,11 +19,11 @@ FACTS = {
     "bbbbbbbbbbbb": {"Recorder": "Bo", "Host": "Server A", "TeamNames": ["Blood Eagle", "Diamond Sword"],  # the same game, joined late
                      "Events": joins("Ann", "Duck-3", "Bo", "<b>Evil") + kills(8),
                      "Matches": [{"Mission": "Raindance", "Scores": {"0": 3, "1": 1}, "Players": GAME}]},
-    "cccccccccccc": {"Host": "Server B", "TeamNames": ["Blood Eagle", "Diamond Sword"],
+    "cccccccccccc": {"Host": "Server B", "Mods": "bwadmin base", "TeamNames": ["Blood Eagle", "Diamond Sword"],
                      "Events": joins("Ann.x", "Bo2", "Solo") + [  # Cy crashed and came back as Cy.1: assumed one person
                          {"Type": "join", "Client": 5, "Player": "Cyd", "Team": 0, "Ms": 0}, {"Type": "leave", "Client": 5, "Player": "Cyd", "Ms": 600_000},
                          {"Type": "join", "Client": 6, "Player": "Cyd.1", "Team": 0, "Ms": 500_000}, {"Type": "leave", "Client": 6, "Player": "Cyd.1", "Ms": 1_200_000}],
-                     "Matches": [{"Mission": "Bridge", "Scores": {"0": 0, "1": 2},
+                     "Matches": [{"Mission": "Bridge", "Type": "TRabbit", "Scores": {"0": 0, "1": 2},
                                   "Players": [row("Ann.x", 0, 3, 1), row("Bo2", 1, 1, 3), row("Cyd", 0, 1, 0), row("Cyd.1", 0, 2, 1)]},
                                  {"Mission": "Practice", "Players": [row("Solo", 0, 0, 0)]}]},  # one player: left out
 }
@@ -63,6 +63,17 @@ class BuildTest(unittest.TestCase):
         page = (self.out / "servers.html").read_text(encoding="utf-8")
         self.assertEqual(re.findall(r"<td>(\d+)</td><td>\d+</td><td>(\w+)</td>", page), [("1", "Raindance"), ("1", "Bridge")])  # the copy counts once
         self.assertEqual(len(list((self.out / "s").glob("*.html"))), 2)
+
+    def test_mods(self):
+        mod_of = self.g["mod_of"]
+        self.assertEqual(mod_of("bwadmin base", "CTF", "Raindance"), "Base")  # admin add-ons don't count
+        self.assertEqual(mod_of("base", "LT Maps", "HildebrandLT"), "LT")
+        self.assertEqual(mod_of("base", "CTF", "StonehengeLT"), "LT")
+        self.assertEqual(mod_of("ixadmin base", "TRabbit", "Timberline"), "TR")
+        self.assertEqual(mod_of("admincon renegades", "CTF", "Raindance"), "Renegades")
+        self.assertEqual(dict((k, v["games"]) for k, v in self.player("Ann")[0]["bymod"].items()), {"Base": 1, "TR": 1})
+        self.assertEqual(re.findall(r'html">(\w+)</a></td><td>1</td>', (self.out / "mods.html").read_text(encoding="utf-8")), ["Base", "TR"])
+        self.assertEqual(len(list((self.out / "mod").glob("*.html"))), 2)
 
     def test_players(self):
         ann, page = self.player("Ann")
