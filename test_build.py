@@ -84,6 +84,9 @@ class BuildTest(unittest.TestCase):
     def test_glicko2(self):  # Glickman's worked example: 1464.06, 151.52, 0.05999 (his steps are rounded; unrounded it's 1464.05)
         r, rd, vol = self.g["glicko2"](1500, 200, 0.06, [(1400, 30, 1), (1550, 100, 0), (1700, 300, 0)])
         self.assertAlmostEqual(r, 1464.06, delta=0.015); self.assertAlmostEqual(rd, 151.52, delta=0.01); self.assertAlmostEqual(vol, 0.05999, delta=1e-5)
+        one = self.g["glicko2"](1500, 200, 0.06, [(1400, 30, 1)])  # five pairings at 1/5 each count as one game
+        five = self.g["glicko2"](1500, 200, 0.06, [(1400, 30, 1, 0.2)] * 5)
+        for x, y in zip(one, five): self.assertAlmostEqual(x, y, places=6)
 
     def test_trueskill(self):  # the trueskill package's 1v1 at defaults: 29.396/7.171 and 20.604/7.171; a draw 25.000/6.458
         a, b = [25, 25 / 3], [25, 25 / 3]; self.g["trueskill"]([a], [b])

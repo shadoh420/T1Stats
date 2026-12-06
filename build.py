@@ -160,16 +160,18 @@ def display(k): return players[k]["names"].most_common(1)[0][0]
 
 # Ratings, part 2: Glicko-2 (Glickman, "Example of the Glicko-2 system"), one pool per mod and mode ("Base CTF", "TR
 # Team Rabbit"), a calendar month per rating period. As in QLStats, every player meets every player of the other team
-# (not teammates): the higher performance wins, within 5% is a draw. The team's win or loss doesn't count by itself.
+# (not teammates): the higher performance wins, within 5% is a draw, and each pairing is weighted so a game counts once.
+# The team's win or loss doesn't count by itself.
 TAU, SCALE, START = 0.5, 173.7178, (1500.0, 350.0, 0.06)
 def glicko2(r, rd, vol, results):
-    """One rating period: results are (opponent rating, opponent RD, score 1/0.5/0). Returns (rating, RD, volatility)."""
+    """One rating period: results are (opponent rating, opponent RD, score 1/0.5/0[, weight]). Returns (rating, RD, volatility).
+    A weight scales how much a result counts as evidence (1 if left out)."""
     mu, phi = (r - 1500) / SCALE, rd / SCALE
     g = lambda p: 1 / math.sqrt(1 + 3 * p * p / math.pi ** 2)
-    gs = [(g(rdj / SCALE), (rj - 1500) / SCALE, s) for rj, rdj, s in results]
-    es = [1 / (1 + math.exp(-gj * (mu - muj))) for gj, muj, _ in gs]
-    v = 1 / sum(gj * gj * e * (1 - e) for (gj, _, _), e in zip(gs, es))
-    delta = v * sum(gj * (s - e) for (gj, _, s), e in zip(gs, es))
+    gs = [(g(rdj / SCALE), (rj - 1500) / SCALE, s, w) for rj, rdj, s, w in ((*x, 1)[:4] for x in results)]
+    es = [1 / (1 + math.exp(-gj * (mu - muj))) for gj, muj, _, _ in gs]
+    v = 1 / sum(w * gj * gj * e * (1 - e) for (gj, _, _, w), e in zip(gs, es))
+    delta = v * sum(w * gj * (s - e) for (gj, _, s, w), e in zip(gs, es))
     a = math.log(vol * vol)
     f = lambda x: math.exp(x) * (delta ** 2 - phi ** 2 - v - math.exp(x)) / (2 * (phi ** 2 + v + math.exp(x)) ** 2) - (x - a) / TAU ** 2
     lo = a; hi = math.log(delta ** 2 - phi ** 2 - v) if delta ** 2 > phi ** 2 + v else next(a - k * TAU for k in itertools.count(1) if f(a - k * TAU) >= 0)
@@ -181,7 +183,7 @@ def glicko2(r, rd, vol, results):
         hi, fhi = c, fc
     vol = math.exp(lo / 2)
     phi = 1 / math.sqrt(1 / (phi * phi + vol * vol) + 1 / v)
-    mu += phi * phi * sum(gj * (s - e) for (gj, _, s), e in zip(gs, es))
+    mu += phi * phi * sum(w * gj * (s - e) for (gj, _, s, w), e in zip(gs, es))
     return 1500 + SCALE * mu, SCALE * phi, vol
 def month_of(date): return int(date[:4]) * 12 + int(date[5:7]) - 1
 def outcome(a, b): return 0.5 if abs(a - b) <= 0.05 * max(abs(a), abs(b)) else 1 if a > b else 0
@@ -195,13 +197,16 @@ for m in kept:
 for (pool, month), ms in sorted(periods.items(), key=lambda x: x[0][1]):
     def before(k):  # as the month starts: RD grows by the volatility for each month not played, up to the start value
         r, rd, vol, last = rating.get((k, pool), (*START, month - 1))
-        return r, min(START[1], math.sqrt(rd * rd + (month - 1 - last) * vol * vol)), vol
+        return r, min(START[1], math.sqrt(rd * rd + (month - 1 - last) * (SCALE * vol) ** 2)), vol
     pre = {k: before(k) for m in ms for k in m["rated"]}
     results = collections.defaultdict(list); played = collections.Counter()
     for m in ms:
         for k, (team, perf) in m["rated"].items():
             played[k] += 1
-            results[k] += [(*pre[o][:2], outcome(perf, p)) for o, (t, p) in m["rated"].items() if t != team]
+            opp = [(o, p) for o, (t, p) in m["rated"].items() if t != team]
+            # Each opponent is 1/len(opp) of a result: the pairings in one game aren't independent evidence, so a game
+            # counts once however many opponents there were (unweighted, 10 games of 5v5 left RD as low as 50 games would).
+            results[k] += [(*pre[o][:2], outcome(perf, p), 1 / len(opp)) for o, p in opp]
     for k, got in results.items():
         nr, nrd, nvol = glicko2(*pre[k], got)
         rating[(k, pool)] = [nr, nrd, nvol, month]; history[(k, pool)].append((month, nr, nrd, played[k]))
@@ -428,7 +433,9 @@ weights = ", ".join(f"{w} kill {v}" for w, v in KILL_WEIGHT.items())
     "rating says nothing about TR. Games are taken in date order, a calendar month at a time, so each player's rating has a "
     "history (on their page). The method is QLStats': each player gets a performance score for the game, and is then "
     "compared with every player on the other team, not with teammates. The higher score wins that pairing; within 5% "
-    "is a draw. So a great game on a losing team still raises a rating, and the team's win or loss doesn't count by itself.</p>"
+    "is a draw. So a great game on a losing team still raises a rating, and the team's win or loss doesn't count by itself. "
+    "The pairings are weighted so a game counts as one game however many opponents there were: against 5 opponents each "
+    "pairing counts 1/5. Otherwise 10 games of 5v5 would count as 50 and make a new player's rating look far surer than it is.</p>"
     "<h2>Performance score</h2><ul>"
     f"<li><b>CTF</b> (CTF, CTFb, CTF+, LT and other flag games): the Tribes stats scripts' rating ($OldRatings): {weights}; "
     "carrier kill 45, cap 175, assist 125, grab, pickup and return 10, standoff return 25, death −2 (mortar death −1), "
