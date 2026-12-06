@@ -10,7 +10,7 @@ One game recorded by several people counts once: matches on the same mission tha
 kills (killer, victim, weapon) are one game, and the copy with the most kills is kept. Matches with fewer than two
 players on teams (practice) are left out.
 """
-import collections, hashlib, html, itertools, json, os, re, runpy, shutil, tempfile
+import collections, hashlib, html, itertools, json, os, re, runpy, shutil, tempfile, urllib.parse
 from pathlib import Path
 
 here = Path(__file__).resolve().parent
@@ -138,7 +138,7 @@ for m in kept:
             *(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in [
                 ("Server", esc(m["host"]) or "?"), ("Mod", esc(m["mods"]) or "?"), ("Length", mins(m["ms"]) + " min"),
                 ("Recorded by", name_html(m["recorder"], 1) if m["recorder"] else "?"),
-                ("Demo file", f'<a href="{esc(m["source"][1])}">{esc(m["source"][0])}</a>' if m["source"][1] else "?")] if v),
+                ("Demo file", f'<a href="{esc(urllib.parse.quote(m["source"][1], safe=":/"))}">{esc(m["source"][0])}</a>' if m["source"][1] else "?")] if v),
             "</table>"]
     if m["copies"]:
         body.append(f'<p class="muted">Also recorded by {len(m["copies"])} other demo(s), counted once: '

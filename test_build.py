@@ -20,8 +20,11 @@ FACTS = {
                      "Events": joins("Ann", "Duck-3", "Bo", "<b>Evil") + kills(8),
                      "Matches": [{"Mission": "Raindance", "Scores": {"0": 3, "1": 1}, "Players": GAME}]},
     "cccccccccccc": {"Host": "Server B", "TeamNames": ["Blood Eagle", "Diamond Sword"],
-                     "Events": joins("Ann.x", "Bo2", "Solo"),
-                     "Matches": [{"Mission": "Bridge", "Scores": {"0": 0, "1": 2}, "Players": [row("Ann.x", 0, 3, 1), row("Bo2", 1, 1, 3)]},
+                     "Events": joins("Ann.x", "Bo2", "Solo") + [  # Cy crashed and came back as Cy.1: assumed one person
+                         {"Type": "join", "Client": 5, "Player": "Cyd", "Team": 0, "Ms": 0}, {"Type": "leave", "Client": 5, "Player": "Cyd", "Ms": 600_000},
+                         {"Type": "join", "Client": 6, "Player": "Cyd.1", "Team": 0, "Ms": 500_000}, {"Type": "leave", "Client": 6, "Player": "Cyd.1", "Ms": 1_200_000}],
+                     "Matches": [{"Mission": "Bridge", "Scores": {"0": 0, "1": 2},
+                                  "Players": [row("Ann.x", 0, 3, 1), row("Bo2", 1, 1, 3), row("Cyd", 0, 1, 0), row("Cyd.1", 0, 2, 1)]},
                                  {"Mission": "Practice", "Players": [row("Solo", 0, 0, 0)]}]},  # one player: left out
 }
 ANSWERS = [{"people": [["Ann", "Ann.x"]], "by": "me"}, {"people": [["Bo"], ["Bo2"]], "by": "me"}]
@@ -32,8 +35,10 @@ class BuildTest(unittest.TestCase):
         cls.tmp = tempfile.TemporaryDirectory(); tmp = Path(cls.tmp.name)
         (tmp / "facts").mkdir(); (tmp / "answers").mkdir()
         for stem, f in FACTS.items(): (tmp / "facts" / f"{stem}.json").write_text(json.dumps(f), encoding="utf-8")
+        (tmp / "manifest.jsonl").write_text(json.dumps({"file": "a #1 100%.zip", "url": "https://x.test/d/a #1 100%.zip",
+                                                         "recs": [{"sha256": "cccccccccccc"}]}) + "\n", encoding="utf-8")
         (tmp / "decisions.jsonl").write_text("".join(json.dumps(a) + "\n" for a in ANSWERS), encoding="utf-8")
-        env = {"FACTS": tmp / "facts", "MANIFEST": tmp / "none.jsonl", "SITE": tmp / "site", "DECISIONS": tmp / "decisions.jsonl", "ANSWERS": tmp / "answers"}
+        env = {"FACTS": tmp / "facts", "MANIFEST": tmp / "manifest.jsonl", "SITE": tmp / "site", "DECISIONS": tmp / "decisions.jsonl", "ANSWERS": tmp / "answers"}
         os.environ.update({k: str(v) for k, v in env.items()})
         try:
             with redirect_stdout(io.StringIO()): cls.g = runpy.run_path(str(Path(__file__).with_name("build.py")))
@@ -61,7 +66,14 @@ class BuildTest(unittest.TestCase):
         self.assertIn("confirmed", page)
         self.assertNotEqual(self.g["person"]("Bo"), self.g["person"]("Bo2"))  # answered different
         self.assertNotIn(None, self.g["players"])  # no bot page
-        self.assertEqual(len(list((self.out / "p").glob("*.html"))), 4)  # Ann, Bo, Bo2, <b>Evil
+        self.assertEqual(len(list((self.out / "p").glob("*.html"))), 5)  # Ann, Bo, Bo2, <b>Evil, Cyd
+        cy, page = self.player("Cyd")
+        self.assertEqual((sorted(cy["names"]), len(cy["games"]), cy["tot"]["Kills"]), (["Cyd", "Cyd.1"], 1, 3))  # one game, both rows
+        self.assertIn("assumed", page)
+
+    def test_demo_link(self):
+        page = (self.out / "m" / "cccccccccccc-0.html").read_text(encoding="utf-8")
+        self.assertIn('href="https://x.test/d/a%20%231%20100%25.zip"', page)
 
     def test_escaped(self):
         page = (self.out / "m" / "aaaaaaaaaaaa-0.html").read_text(encoding="utf-8")
