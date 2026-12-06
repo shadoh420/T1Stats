@@ -410,6 +410,7 @@ for ns in r["cands"]:
 for k, pl in players.items():
     t, n = pl["tot"], len(pl["games"])
     common = [x for x, _ in pl["names"].most_common()]
+    kinds = {how.get(x) for x in common}
     flag = (lambda x: f' <button type="button" class="flag" data-name="{esc(x)}" title="Report that this name is a different player">not this player</button>'
             ) if len(common) > 1 else (lambda x: "")
     names = "".join(f"<li>{name_html(x, 1)} <span class='muted'>({c} game{'s' * (c != 1)}{', ' + how[x] if how.get(x) else ''})</span>{flag(x)}</li>"
@@ -427,9 +428,14 @@ for k, pl in players.items():
             f'<p class="lead">{n} game{"s" * (n != 1)} · {pl["wlt"]["W"]} won, {pl["wlt"]["L"]} lost, {pl["wlt"]["T"]} tied · '
             f'{t["Kills"]} kills, {t["Deaths"]} deaths · {t["Caps"]} caps · {mins(t["TeamMs"])} minutes played</p>',
             "<h2>Names</h2><ul>" + names + "</ul>",
-            '<p class="muted">"confirmed": someone who knows said so; "assumed": the computer joined them because every name is '
-            'tied by a strong clue. A name that isn\'t this player? Flag it above. Also see the <a href="../' + ("../" if STATS else "")
-            + (REVIEW + "/" if REVIEW else "") + 'index.html">review page</a>.</p>' + report]
+            # Only what this page shows: the labels in use, and the flag buttons when there are any.
+            '<p class="muted">' + " ".join(s for s, show in [
+                ("<b>Confirmed</b> means someone who knows the player said these names are theirs.", "confirmed" in kinds),
+                ("<b>Assumed</b> means the names were matched automatically, for example a reconnect or the same name with "
+                 "a different clan tag.", "assumed" in kinds),
+                ("If one of these names belongs to someone else, click \"not this player\" next to it.", len(common) > 1)] if show)
+            + ' You can help sort out who\'s who on the <a href="../' + ("../" if STATS else "") + (REVIEW + "/" if REVIEW else "")
+            + 'index.html">review page</a>.</p>' + report]
     if player_clans[k]:
         body.append("<h2>Clans</h2><p>" + ", ".join(f'{clan_html(t, 1)} <span class="muted">({c} game{"s" * (c != 1)})</span>'
                                                    for t, c in player_clans[k].most_common()) + "</p>")

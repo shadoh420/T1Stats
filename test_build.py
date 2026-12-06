@@ -143,6 +143,8 @@ class BuildTest(unittest.TestCase):
         self.assertEqual(page.count('class="flag"'), 2); self.assertIn('data-name="Cyd.1"', page)
         self.assertIn('id="smurf-open"', page); self.assertIn('<script src="../flags.js" defer></script>', page)
         self.assertNotIn('class="flag"', self.player("Bo")[1])  # one name: nothing to flag, smurf report only
+        self.assertIn("<b>Assumed</b>", page); self.assertNotIn("<b>Confirmed</b>", page)  # the note explains only what's shown
+        self.assertNotIn("not this player", re.sub(r"<button.*?</button>", "", self.player("Bo")[1]))
         self.assertTrue((self.out / "flags.js").exists())
         home = (self.out / "index.html").read_text(encoding="utf-8")  # search: tick players, mark them as one
         self.assertIn('id="same-save"', home); self.assertIn('className: "same"', home); self.assertIn('<script src="flags.js" defer>', home)
