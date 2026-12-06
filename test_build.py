@@ -59,6 +59,11 @@ class BuildTest(unittest.TestCase):
         self.assertEqual([c["id"] for c in kept[0]["copies"]], ["bbbbbbbbbbbb-0"])
         self.assertEqual(len(list((self.out / "m").glob("*.html"))), 2)
 
+    def test_servers(self):
+        page = (self.out / "servers.html").read_text(encoding="utf-8")
+        self.assertEqual(re.findall(r"<td>(\d+)</td><td>\d+</td><td>(\w+)</td>", page), [("1", "Raindance"), ("1", "Bridge")])  # the copy counts once
+        self.assertEqual(len(list((self.out / "s").glob("*.html"))), 2)
+
     def test_players(self):
         ann, page = self.player("Ann")
         self.assertEqual((sorted(ann["names"]), len(ann["games"]), ann["tot"]["Kills"], ann["tot"]["Caps"]), (["Ann", "Ann.x"], 2, 8, 1))
@@ -79,8 +84,8 @@ class BuildTest(unittest.TestCase):
         page = (self.out / "m" / "aaaaaaaaaaaa-0.html").read_text(encoding="utf-8")
         self.assertNotIn("<b>Evil", page); self.assertIn("&lt;b&gt;Evil", page)
         self.assertIn("Duck-3</span> <span class=\"muted\">(bot)", page)
-        names = dict(json.loads((self.out / "names.json").read_text(encoding="utf-8")))
-        self.assertEqual(names["Ann"], names["Ann.x"])
+        search = json.loads((self.out / "names.json").read_text(encoding="utf-8"))  # one row per player, most games first
+        self.assertEqual(search[0][0], "Ann"); self.assertEqual((search[0][2], sorted(search[0][3])), (2, ["Ann", "Ann.x"]))
         for p in self.out.rglob("*.html"):  # every link inside the site points at a page that exists
             for href in re.findall(r'href="([^"#:]+)"', p.read_text(encoding="utf-8")):
                 with self.subTest(page=p.name, href=href): self.assertTrue((p.parent / href).resolve().exists())

@@ -114,12 +114,15 @@ def page(title, body, depth):
     return (f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
             f'<title>{esc(title)} · Tribes 1 stats</title><link rel="stylesheet" href="{up}stats.css"></head><body>'
             f'<header><a class="logo" href="{up}index.html">Tribes 1 stats</a><a href="{up}players.html">Players</a>'
-            f'<a href="{up}matches.html">Matches</a><a href="{up}{"../" if STATS else ""}{REVIEW + "/" if REVIEW else ""}index.html">Help sort who\'s who</a></header>'
+            f'<a href="{up}matches.html">Matches</a><a href="{up}servers.html">Servers</a><a href="{up}{"../" if STATS else ""}{REVIEW + "/" if REVIEW else ""}index.html">Help sort who\'s who</a></header>'
             f'<main>{body}</main></body></html>\n')
 def name_html(n, depth):
     k = person(n); text = f'<span class="name">{esc(n)}</span>'
     if k is not None and k in players: return f'<a href="{"../" * depth}p/{page_id(k)}.html">{text}</a>'
     return text + (' <span class="muted">(bot)</span>' if BOT.match(n) else "")  # a bot, or only ever watching
+def server_id(host): return hashlib.sha1(host.encode("utf-8")).hexdigest()[:10]
+def server_html(host, depth):
+    return f'<a href="{"../" * depth}s/{server_id(host)}.html">{esc(host) or "?"}</a>'
 def mins(ms): return f"{ms / 60000:.0f}"
 def title_of(m): return m["source"][0] or m["id"]
 def result_of(m):
@@ -127,7 +130,7 @@ def result_of(m):
 
 out = SITE / STATS if STATS else SITE
 if SITE.exists(): shutil.rmtree(SITE)
-(out / "m").mkdir(parents=True); (out / "p").mkdir()
+(out / "m").mkdir(parents=True); (out / "p").mkdir(); (out / "s").mkdir()
 shutil.copy(here / "stats.css", out / "stats.css")
 for f in ("index.html", "candidates.json", "decisions.jsonl"):
     if (here / f).exists(): (SITE / REVIEW).mkdir(parents=True, exist_ok=True); shutil.copy(here / f, SITE / REVIEW / f)
@@ -136,7 +139,7 @@ for m in kept:
     body = [f'<h1>{esc(m["mission"])} <span class="muted">{esc(m["type"])}</span></h1>',
             f'<p class="lead">{result_of(m) or "No score recorded"}</p><table class="kv">',
             *(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in [
-                ("Server", esc(m["host"]) or "?"), ("Mod", esc(m["mods"]) or "?"), ("Length", mins(m["ms"]) + " min"),
+                ("Server", server_html(m["host"], 1)), ("Mod", esc(m["mods"]) or "?"), ("Length", mins(m["ms"]) + " min"),
                 ("Recorded by", name_html(m["recorder"], 1) if m["recorder"] else "?"),
                 ("Demo file", f'<a href="{esc(urllib.parse.quote(m["source"][1], safe=":/"))}">{esc(m["source"][0])}</a>' if m["source"][1] else "?")] if v),
             "</table>"]
@@ -180,7 +183,7 @@ for k, pl in players.items():
     body.append('<h2>Games</h2><div class="tw"><table class="data"><tr><th>Game</th><th>Map</th><th>Server</th><th>Result</th>'
                 "<th>Kills</th><th>Deaths</th><th>Caps</th></tr>"
                 + "".join(f'<tr><td><a href="../m/{m["id"]}.html">{esc(title_of(m))}</a></td><td>{esc(m["mission"])}</td>'
-                          f'<td>{esc(m["host"])}</td><td>{res}</td><td>{gt["Kills"]}</td><td>{gt["Deaths"]}</td><td>{gt["Caps"]}</td></tr>'
+                          f'<td>{server_html(m["host"], 1)}</td><td>{res}</td><td>{gt["Kills"]}</td><td>{gt["Deaths"]}</td><td>{gt["Caps"]}</td></tr>'
                           for m, team, res, gt in pl["games"]) + "</table></div>")
     (out / "p" / f"{page_id(k)}.html").write_text(page(display(k), "".join(body), 1), encoding="utf-8")
 
@@ -192,25 +195,50 @@ def player_row(k):
 head = "<tr><th>Player</th><th>Games</th><th>Kills</th><th>Deaths</th><th>Caps</th><th>Names</th></tr>"
 (out / "players.html").write_text(page("Players", f"<h1>Players</h1><p>{len(players)} players, by games played.</p>"
     f'<div class="tw"><table class="data">{head}' + "".join(map(player_row, ranked)) + "</table></div>", 0), encoding="utf-8")
-(out / "matches.html").write_text(page("Matches", f"<h1>Matches</h1><p>{len(kept)} games.</p>"
-    '<div class="tw"><table class="data"><tr><th>Game</th><th>Map</th><th>Type</th><th>Server</th><th>Result</th><th>Players</th></tr>'
-    + "".join(f'<tr><td><a href="m/{m["id"]}.html">{esc(title_of(m))}</a></td><td>{esc(m["mission"])}</td><td>{esc(m["type"])}</td>'
-              f'<td>{esc(m["host"])}</td><td>{result_of(m)}</td><td>{len(m["rows"])}</td></tr>' for m in kept) + "</table></div>", 0), encoding="utf-8")
-names = sorted({(x, page_id(k)) for k, pl in players.items() for x in pl["names"]}, key=lambda x: x[0].lower())
-(out / "names.json").write_text(json.dumps(names, ensure_ascii=False), encoding="utf-8")
+def match_rows(ms, depth):
+    up = "../" * depth
+    return ('<div class="tw"><table class="data"><tr><th>Game</th><th>Map</th><th>Type</th><th>Server</th><th>Result</th><th>Players</th></tr>'
+            + "".join(f'<tr><td><a href="{up}m/{m["id"]}.html">{esc(title_of(m))}</a></td><td>{esc(m["mission"])}</td><td>{esc(m["type"])}</td>'
+                      f'<td>{server_html(m["host"], depth)}</td><td>{result_of(m)}</td><td>{len(m["rows"])}</td></tr>' for m in ms) + "</table></div>")
+(out / "matches.html").write_text(page("Matches", f"<h1>Matches</h1><p>{len(kept)} games.</p>" + match_rows(kept, 0), 0), encoding="utf-8")
+by_server = collections.defaultdict(list)
+for m in kept: by_server[m["host"]].append(m)
+def server_people(ms): return len({k for m in ms for row in m["rows"] if (k := person(row["Name"])) in players})
+for host, ms in by_server.items():
+    maps = collections.Counter(m["mission"] for m in ms).most_common(5)
+    (out / "s" / f"{server_id(host)}.html").write_text(page(host or "Unknown server",
+        f'<h1>{esc(host) or "Unknown server"}</h1><p class="lead">{len(ms)} game{"s" * (len(ms) != 1)} · {server_people(ms)} players · '
+        f'{mins(sum(m["ms"] for m in ms))} minutes</p><p>Most played maps: ' + ", ".join(f"{esc(k)} ({v})" for k, v in maps) + "</p>"
+        + match_rows(ms, 1), 1), encoding="utf-8")
+(out / "servers.html").write_text(page("Servers", f"<h1>Servers</h1><p>{len(by_server)} servers, by games recorded on them.</p>"
+    '<div class="tw"><table class="data"><tr><th>Server</th><th>Games</th><th>Players</th><th>Most played map</th></tr>'
+    + "".join(f'<tr><td>{server_html(h, 0)}</td><td>{len(ms)}</td><td>{server_people(ms)}</td>'
+              f'<td>{esc(collections.Counter(m["mission"] for m in ms).most_common(1)[0][0])}</td></tr>'
+              for h, ms in sorted(by_server.items(), key=lambda x: (-len(x[1]), x[0].lower()))) + "</table></div>", 0), encoding="utf-8")
+# Search: one row per player, [shown name, page, games, all names (most used first)], most games first.
+search = [[display(k), page_id(k), len(players[k]["games"]), [x for x, _ in players[k]["names"].most_common()]] for k in ranked]
+(out / "names.json").write_text(json.dumps(search, ensure_ascii=False), encoding="utf-8")
 (out / "index.html").write_text(page("Home", f"""<h1>Tribes 1 stats</h1>
 <p class="lead">{len(kept):,} games and {len(players):,} players from {recordings:,} old demos
 (TribesArchive and the TribalWar demo archive). One game recorded by several people counts once.</p>
 <p><input id="q" type="search" placeholder="Find a player" autofocus></p><ul id="hits"></ul>
 <h2>Most games played</h2><div class="tw"><table class="data">{head}{''.join(map(player_row, ranked[:25]))}</table></div>
 <script>
-let names = [];
-fetch("names.json").then(r => r.json()).then(n => {{ names = n; }});
+let people = [];  // [shown name, page, games, names]
+fetch("names.json").then(r => r.json()).then(p => {{ people = p; }});
 document.getElementById("q").oninput = e => {{
   const q = e.target.value.trim().toLowerCase(), hits = document.getElementById("hits");
-  hits.replaceChildren(...(q ? names.filter(([n]) => n.toLowerCase().includes(q)).slice(0, 50) : []).map(([n, id]) => {{
-    const li = document.createElement("li"), a = document.createElement("a");
-    a.href = "p/" + id + ".html"; a.className = "name"; a.textContent = n; li.append(a); return li; }}));
+  // A match at the start of a name or after a tag ("[E5] TSI") comes before one inside a word ("Lightside").
+  const start = new RegExp("(^|[^a-z0-9])" + q.replace(/[.*+?^${{}}()|[\\]\\\\]/g, "\\\\$&"), "i");
+  const found = !q ? [] : people.map(p => {{ const m = p[3].filter(n => n.toLowerCase().includes(q)); return m.length && {{ p, m, s: m.some(n => start.test(n)) }}; }})
+    .filter(Boolean).sort((a, b) => b.s - a.s || b.p[2] - a.p[2]).slice(0, 40);
+  hits.replaceChildren(...found.map(({{ p, m }}) => {{
+    const li = document.createElement("li"), a = document.createElement("a"), info = document.createElement("span");
+    a.href = "p/" + p[1] + ".html"; a.className = "name"; a.textContent = p[0];
+    const also = p[3].filter(n => n !== p[0]);
+    info.className = "muted";
+    info.textContent = ` · ${{p[2]}} game${{p[2] === 1 ? "" : "s"}}` + (also.length ? ` · also ${{also.slice(0, 6).join(", ")}}${{also.length > 6 ? ` and ${{also.length - 6}} more` : ""}}` : "");
+    li.append(a, info); return li; }}));
 }};
 </script>""", 0), encoding="utf-8")
 print(f"{len(kept)} games ({len(matches) - len(kept)} extra recordings counted once), {len(players)} players -> {SITE}")
