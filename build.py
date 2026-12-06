@@ -10,7 +10,7 @@ One game recorded by several people counts once: matches on the same mission tha
 kills (killer, victim, weapon) are one game, and the copy with the most kills is kept. Matches with fewer than two
 players on teams (practice) are left out.
 """
-import collections, hashlib, html, itertools, json, math, os, re, runpy, shutil, tempfile, urllib.parse
+import collections, hashlib, html, itertools, json, math, os, re, runpy, shutil, statistics, tempfile, urllib.parse
 from pathlib import Path
 
 here = Path(__file__).resolve().parent
@@ -208,6 +208,39 @@ for (pool, month), ms in sorted(periods.items(), key=lambda x: x[0][1]):
 rated_pools = collections.defaultdict(list)
 for k, pool in history: rated_pools[k].append(pool)
 
+# The other ranking: TrueSkill (Herbrich, Minka and Graepel 2007) on team results alone, in the same pools and with the
+# same players, one game at a time in date order. Two teams have an exact closed form, so no factor graph is needed.
+# Defaults as the trueskill package has them: mu 25, sigma 25/3, beta sigma/2, tau sigma/100, 10% draws.
+TS_MU, TS_SIGMA = 25.0, 25 / 3; TS_BETA, TS_TAU, TS_DRAW = TS_SIGMA / 2, TS_SIGMA / 100, 0.10
+NORMAL = statistics.NormalDist()
+def trueskill(win, lose, drawn=False):
+    """One game: win and lose are lists of [mu, sigma], updated in place (on a draw the order doesn't matter)."""
+    for p in win + lose: p[1] = math.sqrt(p[1] ** 2 + TS_TAU ** 2)
+    n = len(win) + len(lose)
+    c = math.sqrt(sum(p[1] ** 2 for p in win + lose) + n * TS_BETA ** 2)
+    t = (sum(p[0] for p in win) - sum(p[0] for p in lose)) / c
+    e = NORMAL.inv_cdf((TS_DRAW + 1) / 2) * math.sqrt(n) * TS_BETA / c
+    if drawn:
+        a, b = e - abs(t), -e - abs(t); den = NORMAL.cdf(a) - NORMAL.cdf(b)
+        v = (NORMAL.pdf(b) - NORMAL.pdf(a)) / den * (-1 if t < 0 else 1); w = v * v + (a * NORMAL.pdf(a) - b * NORMAL.pdf(b)) / den
+    else:
+        v = NORMAL.pdf(t - e) / NORMAL.cdf(t - e); w = v * (v + t - e)
+    for sign, team in ((1, win), (-1, lose)):
+        for p in team:
+            p[0] += sign * p[1] ** 2 / c * v
+            p[1] = math.sqrt(p[1] ** 2 * max(1 - p[1] ** 2 / c ** 2 * w, 1e-4))
+ts = {}  # (person, pool) -> [mu, sigma, games]
+for m in sorted((m for ms in periods.values() for m in ms), key=lambda m: (m["date"], m["id"])):
+    teams = collections.defaultdict(list)
+    for k, (team, _) in m["rated"].items(): teams[str(team)].append(ts.setdefault((k, m["pool"]), [TS_MU, TS_SIGMA, 0]))
+    if len(teams) != 2 or set(teams) != set(m["scores"]): continue  # no result for both teams
+    (ta, a), (tb, b) = teams.items()
+    if m["scores"][ta] < m["scores"][tb]: a, b = b, a
+    trueskill(a, b, m["scores"][ta] == m["scores"][tb])
+    for p in a + b: p[2] += 1
+ts = {key: v for key, v in ts.items() if v[2]}  # everyone here is in a Glicko pool too: same players, same games
+def ts_skill(k, pool): return ts[(k, pool)][0] - 3 * ts[(k, pool)][1]  # the usual conservative estimate
+
 # Pages.
 def page(title, body, depth):
     up = "../" * depth
@@ -232,13 +265,20 @@ def peak(k, mod): return max(history[(k, mod)], key=lambda h: h[1])
 def ranked_in(mod):  # by rating minus twice the RD: a high rating from a few games doesn't top the list
     return sorted((k for (k, md) in rating if md == mod and rated_games(k, md) >= MIN_RATED),
                   key=lambda k: -(rating[(k, mod)][0] - 2 * rating[(k, mod)][1]))
-def rating_table(mod, depth, limit):
+def rating_table(mod, depth, limit):  # both rankings; the "Rank by" switch shows one (Glicko-2 without script)
     who = ranked_in(mod)[:limit]
-    return ('<div class="tw"><table class="data"><tr><th>#</th><th>Player</th><th>Rating</th><th>RD</th><th>Peak</th><th>Rated games</th>'
+    by_ts = sorted((k for (k, md) in ts if md == mod and ts[(k, md)][2] >= MIN_RATED), key=lambda k: -ts_skill(k, mod))[:limit]
+    return ('<div class="tw by-glicko"><table class="data"><tr><th>#</th><th>Player</th><th>Rating</th><th>RD</th><th>Peak</th><th>Rated games</th>'
             '<th>Last rated</th></tr>' + "".join(
                 f'<tr><td>{i}</td><td>{name_html(display(k), depth)}</td><td>{rating[(k, mod)][0]:.0f}</td><td>{rating[(k, mod)][1]:.0f}</td>'
                 f'<td>{peak(k, mod)[1]:.0f} <span class="muted">({ym(peak(k, mod)[0])})</span></td><td>{rated_games(k, mod)}</td>'
-                f'<td>{ym(rating[(k, mod)][3])}</td></tr>' for i, k in enumerate(who, 1)) + "</table></div>")
+                f'<td>{ym(rating[(k, mod)][3])}</td></tr>' for i, k in enumerate(who, 1)) + "</table></div>"
+            '<div class="tw by-trueskill"><table class="data"><tr><th>#</th><th>Player</th><th>Skill (μ − 3σ)</th><th>μ</th><th>σ</th>'
+            '<th>Games</th></tr>' + "".join(
+                f'<tr><td>{i}</td><td>{name_html(display(k), depth)}</td><td>{ts_skill(k, mod):.1f}</td><td>{ts[(k, mod)][0]:.1f}</td>'
+                f'<td>{ts[(k, mod)][1]:.1f}</td><td>{ts[(k, mod)][2]}</td></tr>' for i, k in enumerate(by_ts, 1)) + "</table></div>")
+RANK_BY = ('<p class="rank-by">Rank by: <button type="button" data-pick="glicko">Glicko-2</button>'
+           '<button type="button" data-pick="trueskill">TrueSkill</button></p>')
 def mins(ms): return f"{ms / 60000:.0f}"
 def title_of(m): return m["source"][0] or m["id"]
 def result_of(m):  # the winner in bold
@@ -305,11 +345,16 @@ for k, pl in players.items():
                           for mod, c in sorted(pl["bymod"].items(), key=lambda x: -x[1]["games"])) + "</table></div>")
     mine = sorted(rated_pools[k], key=lambda mod: -rated_games(k, mod))
     if mine:
-        body.append('<h2>Ratings</h2><p class="muted">Glicko-2, one per mod and game mode, from how each game went against every opponent: see <a href="../ratings.html">how</a>.</p>'
-                    '<div class="tw"><table class="data"><tr><th>Mod</th><th>Rating</th><th>RD</th><th>Peak</th><th>Rated games</th><th>Last rated</th></tr>'
+        def ts_cells(mod):
+            if (k, mod) not in ts: return '<td>–</td><td>–</td>'
+            return f'<td>{ts_skill(k, mod):.1f} <span class="muted">({ts[(k, mod)][0]:.1f} ± {ts[(k, mod)][1]:.1f})</span></td><td>{ts[(k, mod)][2]}</td>'
+        body.append('<h2>Ratings</h2><p class="muted">Glicko-2, one per mod and game mode, from how each game went against every opponent; '
+                    'TrueSkill from team wins and losses alone: see <a href="../ratings.html">how</a>.</p>'
+                    '<div class="tw"><table class="data"><tr><th>Mod</th><th>Rating</th><th>RD</th><th>Peak</th><th>Rated games</th><th>Last rated</th>'
+                    '<th>TrueSkill (μ ± σ)</th><th>TrueSkill games</th></tr>'
                     + "".join(f'<tr><td>{pool_html(mod, 1)}</td><td>{rating[(k, mod)][0]:.0f}</td><td>{rating[(k, mod)][1]:.0f}</td>'
                               f'<td>{peak(k, mod)[1]:.0f} <span class="muted">({ym(peak(k, mod)[0])})</span></td><td>{rated_games(k, mod)}</td>'
-                              f'<td>{ym(rating[(k, mod)][3])}</td></tr>' for mod in mine) + "</table></div>")
+                              f'<td>{ym(rating[(k, mod)][3])}</td>{ts_cells(mod)}</tr>' for mod in mine) + "</table></div>")
         for mod in mine:
             body.append(f'<details><summary>{esc(mod)} rating by month</summary><div class="tw"><table class="data"><tr><th>Month</th>'
                         "<th>Rating</th><th>RD</th><th>Games</th></tr>" + "".join(f"<tr><td>{ym(mo)}</td><td>{r_:.0f}</td><td>{rd_:.0f}</td><td>{n_}</td></tr>"
@@ -362,8 +407,9 @@ for mod, ms in by_mod.items():
     (out / "mod" / f"{server_id(mod)}.html").write_text(page(mod,
         f'<h1>{esc(mod)}</h1><p class="lead">{len(ms)} game{"s" * (len(ms) != 1)} · {len(who)} players · '
         f'{mins(sum(m["ms"] for m in ms))} minutes</p><p>Most played maps: ' + ", ".join(f"{esc(k)} ({v})" for k, v in maps) + "</p>"
-        + "".join(f'<h2>{esc(pool[len(mod) + 1:])} ratings</h2><p class="muted">Players with {MIN_RATED}+ rated games, by rating '
-                  f'minus twice the RD. <a href="../ratings.html">How ratings work</a>.</p>' + rating_table(pool, 1, 50)
+        + (RANK_BY if any(pool_mod[p] == mod and ranked_in(p) for p in pool_mod) else "")
+        + "".join(f'<h2>{esc(pool[len(mod) + 1:])} ratings</h2><p class="muted">Players with {MIN_RATED}+ rated games, by Glicko-2 rating '
+                  f'minus twice the RD, or by TrueSkill μ − 3σ. <a href="../ratings.html">How ratings work</a>.</p>' + rating_table(pool, 1, 50)
                   for pool in sorted(pool_mod) if pool_mod[pool] == mod and ranked_in(pool))
         + '<h2>Players</h2><div class="tw"><table class="data"><tr><th>Player</th><th>Games</th><th>Won</th><th>Lost</th><th>Kills</th><th>Deaths</th><th>Caps</th></tr>'
         + "".join(f'<tr><td>{name_html(display(k), 1)}</td>' + "".join(f"<td>{players[k]['bymod'][mod][s]}</td>" for s in ("games", "W", "L", "Kills", "Deaths", "Caps"))
@@ -394,9 +440,13 @@ weights = ", ".join(f"{w} kill {v}" for w, v in KILL_WEIGHT.items())
     "Damage and midairs count in the new stats scripts, but recordings this old don't carry them. RD is the uncertainty: "
     "about ±2 RD around the rating. Lists show players with " + str(MIN_RATED) + "+ rated games, ranked by rating minus "
     "twice the RD.</p>"
+    "<h2>TrueSkill</h2><p>The switch below ranks by TrueSkill instead: the same pools and players, but it only knows "
+    "which team won, lost or tied each game (in date order, one game at a time). How a player played doesn't count, so "
+    "it rewards being on winning teams. μ is the skill estimate (25 to start), σ the uncertainty (8.3 to start); lists rank "
+    f"by μ − 3σ, among players with {MIN_RATED}+ games that had a result.</p>"
     f'<p class="muted">{sum(rated_n.values()):,} of {len(kept):,} games rated; the rest have no date, are shorter than 10 '
     "minutes, or are a mode not rated yet (C&amp;H, D&amp;D and others). Only recorded games count, and recordings are a "
-    "small, uneven sample of what was played.</p>"
+    "small, uneven sample of what was played.</p>" + RANK_BY
     + "".join(f'<h2>{pool_html(pool, 0)} <span class="muted">{rated_n[pool]} rated games</span></h2>' + rating_table(pool, 0, 10)
               for pool in sorted(rated_n, key=lambda p: -rated_n[p]) if ranked_in(pool)), 0), encoding="utf-8")
 # Search: one row per player, [shown name, page, games, all names (most used first)], most games first.

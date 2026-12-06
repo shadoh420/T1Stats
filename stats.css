@@ -23,3 +23,7 @@ tr.total td { font-weight: 600; border-top: 2px solid var(--line); }
 .won { color: #2e8b57; font-size: .8em; } .lost { color: #c0392b; font-size: .8em; }
 th.sortable { cursor: pointer; user-select: none; } th.sortable:hover { color: var(--accent); }
 th[data-dir=asc]::after { content: " \25B2"; font-size: .7em; } th[data-dir=desc]::after { content: " \25BC"; font-size: .7em; }
+.by-trueskill, html[data-rating=trueskill] .by-glicko { display: none; } html[data-rating=trueskill] .by-trueskill { display: block; }
+.rank-by button { font: inherit; color: inherit; background: var(--card); border: 1px solid var(--line); padding: 4px 10px; cursor: pointer; }
+.rank-by button + button { border-left: 0; }
+html:not([data-rating=trueskill]) .rank-by [data-pick=glicko], html[data-rating=trueskill] .rank-by [data-pick=trueskill] { background: var(--accent); color: #fff; border-color: var(--accent); }

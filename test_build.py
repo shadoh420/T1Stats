@@ -85,6 +85,15 @@ class BuildTest(unittest.TestCase):
         r, rd, vol = self.g["glicko2"](1500, 200, 0.06, [(1400, 30, 1), (1550, 100, 0), (1700, 300, 0)])
         self.assertAlmostEqual(r, 1464.06, delta=0.015); self.assertAlmostEqual(rd, 151.52, delta=0.01); self.assertAlmostEqual(vol, 0.05999, delta=1e-5)
 
+    def test_trueskill(self):  # the trueskill package's 1v1 at defaults: 29.396/7.171 and 20.604/7.171; a draw 25.000/6.458
+        a, b = [25, 25 / 3], [25, 25 / 3]; self.g["trueskill"]([a], [b])
+        self.assertEqual([round(x, 3) for x in a + b], [29.396, 7.171, 20.604, 7.171])
+        a, b = [25, 25 / 3], [25, 25 / 3]; self.g["trueskill"]([a], [b], drawn=True)
+        self.assertEqual([round(x, 3) for x in a + b], [25.0, 6.458, 25.0, 6.458])
+        ts, ann, bo = self.g["ts"], self.g["person"]("Ann"), self.g["person"]("Bo")
+        self.assertGreater(ts[(ann, "Base CTF")][0], 25); self.assertLess(ts[(bo, "Base CTF")][0], 25)  # only who won counts
+        self.assertIn('data-pick="trueskill"', (self.out / "ratings.html").read_text(encoding="utf-8"))
+
     def test_ratings(self):
         rating, ann = self.g["rating"], self.g["person"]("Ann")
         self.assertEqual(self.g["kept"][0]["date"], "2000-01-05")  # the kept copy is undated; the other copy's date counts

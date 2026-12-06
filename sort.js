@@ -1,3 +1,12 @@
+// The "Rank by" switch on rating lists: Glicko-2 or TrueSkill, remembered between pages.
+(function () {
+  var pick = function (r) { document.documentElement.dataset.rating = r; try { localStorage.rating = r; } catch (e) {} };
+  try { if (localStorage.rating) pick(localStorage.rating); } catch (e) {}
+  document.querySelectorAll("button[data-pick]").forEach(function (b) {
+    b.addEventListener("click", function () { pick(b.dataset.pick); });
+  });
+})();
+
 // Click a table heading to sort by that column; click again to reverse. Numbers sort as numbers (highest first),
 // text and months ("2000-07") alphabetically. A team total row stays at the bottom.
 document.querySelectorAll("table.data").forEach(function (table) {
