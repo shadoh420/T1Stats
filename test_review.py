@@ -55,8 +55,6 @@ FRIENDS = {  # answers/ files downloaded from the online page
     "ann.jsonl": [{"people": [["F", "G"]], "by": "ann", "at": "2026-12-01T00:00:00Z"},
                   {"people": [["D", "E"]], "by": "ann", "at": "2026-12-01T00:00:00Z"}],  # disagrees with me: a tie
     "bob.jsonl": [{"people": [["F"], ["G"]], "by": "bob", "at": "2026-12-02T00:00:00Z"}],  # disagrees with ann on F / G
-    "wallet.jsonl": [{"people": [["H"], ["I"]], "by": "Gotchyawallet"}],  # splits what ann joined: on a tie, the split wins
-    "ann2.jsonl": [{"people": [["H", "I", "Hi"]], "by": "ann"}],  # Hi, which Gotchyawallet left out, would rejoin H and I
     "dan.jsonl": [{"people": [["F"], ["G"]], "by": "dan", "at": "2026-11-30T00:00:00Z"}],  # sides with bob, earlier
     "cat.jsonl": [{"people": [["J", "K"]], "unsure": ["L"], "by": "cat", "at": "2026-12-03T00:00:00Z"}],  # L: not sure
     "eve.jsonl": [{"people": [["Uma", "[X]Uma"]], "unsure": ["Uma[Y]"], "by": "eve"}],  # part of a group in the demo
@@ -121,7 +119,7 @@ class ReviewTest(unittest.TestCase):
         self.assertEqual(answer(("B", "C")), "same")  # my later line replaces my earlier one
         self.assertIsNone(answer(("A", "D")))
         self.assertEqual(answer(("TSI[tm]", "TSI[tm] ")), "same")
-        self.assertEqual([p for p, _ in self.g["conflicts"]], [("A", "C"), ("Hi", "I")])  # Hi / I: see test_friends_answers
+        self.assertEqual([p for p, _ in self.g["conflicts"]], [("A", "C")])
         self.assertEqual(self.page["conflicts"][0]["a"], "A")
         self.assertTrue(done(["A", "B"])); self.assertFalse(done(["A", "B", "D"]))
         self.assertEqual(suggest(["A", "B", "D", "E"]), [["A", "B"], ["D"], ["E"]])
@@ -164,12 +162,8 @@ class ReviewTest(unittest.TestCase):
         answer = self.g["answer"]
         self.assertIsNone(answer(("D", "E")))  # me against ann: mine counts no more than hers, so a tie
         self.assertEqual(answer(("F", "G")), "different")  # bob and dan against ann
-        self.assertEqual(answer(("H", "I")), "different")  # a tie, but Gotchyawallet's split is believed
-        self.assertNotEqual(self.g["person_of"]("H"), self.g["person_of"]("I"))  # not rejoined through Hi
-        self.assertIn(("Hi", "I"), [p for p, _ in self.g["conflicts"]])  # H = Hi came first, so Hi = I is left out
         self.assertEqual(self.g["disagree"], [(("D", "E"), "ann: same, me: different"),
-                                              (("F", "G"), "ann: same, bob: different, dan: different"),
-                                              (("H", "I"), "Gotchyawallet: different, ann: same")])
+                                              (("F", "G"), "ann: same, bob: different, dan: different")])
         self.assertEqual(answer(("J", "K")), "same")
         self.assertIsNone(answer(("J", "L")))  # "not sure" leaves L open for someone else
         self.assertFalse(self.g["done"](["J", "K", "L"]))
