@@ -37,5 +37,6 @@ Rebuilt by pipeline.py from manifest.jsonl after each run. `--retry-errors` trie
 | Tribes14.scriptGL2.zip | HTTPError: HTTP Error 404: Not Found | [link](https://files.tribesarchive.org/tribes-1/demos-archive/815c62c161659e2bfe719b3dfecde51d/Tribes14.scriptGL2.zip) |
 | installer_demos.zip | HTTPError: HTTP Error 404: Not Found | [link](https://files.tribesarchive.org/tribes-1/demos-archive/d57bab35277384bd0c7b4db96515f2b6/installer_demos.zip) |
 | pj-pt2-1-25-08-2vdc's.zip | HTTPError: HTTP Error 404: Not Found | [link](https://files.tribesarchive.org/tribes-1/demos-archive/63fb235a9307796ea464c7b8e3b30c8c/pj-pt2-1-25-08-2vdc%27s.zip) |
+| (-ra-)shalafi ravstkb ld on kata.zip | 7z exit 2 on download.zip: ERROR: CRC Failed : (-RA-)shalafi ravstkb ld on kata.rec | [link](https://twdemos.iateyourbaby.com/demos/%28-ra-%29shalafi%20ravstkb%20ld%20on%20kata.zip) |
 
-33 failed.
+34 failed.

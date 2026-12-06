@@ -12,10 +12,14 @@ One of those that doesn't parse, or has no players, is listed under not_recs rat
 
 Resumable: a URL with a manifest line is skipped; --retry-errors tries failed ones, and archives that gave no
 recordings, again (a URL's last line counts).
-Audio (.mp3 shoutcasts) is recorded as skipped without downloading.
+Audio (.mp3 shoutcasts) is recorded as skipped without downloading. Tribes 2 recordings (in TribalWar's archive) are
+recorded with status "tribes2" and not parsed.
 
 Usage: python -I pipeline.py [--out .] [--limit N] [--cap-gb 2] [--pause 3] [--retry-errors]
                              [--list URL-or-file] [--dll path] [--7z path]
+
+The second source, the TribalWar demo archive rehosted by groove (https://twdemos.iateyourbaby.com/demos/; he agreed
+to separate batches): --list tw-list.txt, its 544 files that TribesArchive lacks or holds at another size.
 """
 import argparse, datetime, hashlib, html, json, os, re, shutil, stat, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
@@ -78,8 +82,9 @@ def rec_links(site, url, name, demos, pause):
     return links
 
 def facts_for(dll, rec, facts_dir):
-    sha = hashlib.sha256(rec.read_bytes()).hexdigest()
-    entry = {"sha256": sha, "bytes": rec.stat().st_size}
+    data = rec.read_bytes(); sha = hashlib.sha256(data).hexdigest()
+    entry = {"sha256": sha, "bytes": len(data)}
+    if b"Tribes2 Recording" in data[:32]: return entry | {"status": "tribes2"}  # another game: TribalWar's archive has both
     target = facts_dir / f"{sha}.json"
     if target.exists(): return entry | {"status": "duplicate"}
     p = subprocess.run(["dotnet", str(dll), "--facts", str(rec)], capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=900)
@@ -143,7 +148,9 @@ def main():
                         if notes := extract(a.seven, target, work): row["notes"] = notes
                         target.unlink()
                 except urllib.error.HTTPError as e:
-                    if e.code != 404 or not (links := rec_links(a.site, url, name, demos, a.pause)): raise
+                    # Only TribesArchive's links (in an MD5 folder) have demo pages to fall back on.
+                    if e.code != 404 or not re.fullmatch(r"[0-9a-f]{32}", folder) \
+                            or not (links := rec_links(a.site, url, name, demos, a.pause)): raise
                     row |= {"gone": True, "from": links, "bytes": 0}
                     for n, link in enumerate(links):
                         time.sleep(a.pause)
