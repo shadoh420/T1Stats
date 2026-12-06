@@ -34,8 +34,7 @@
   td.num { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
   .name { white-space: pre; font-family: ui-monospace, Consolas, monospace; }
   .edge { color: var(--muted); opacity: .6; }
-  .person { min-width: 38px; padding: 3px 8px; border-radius: 6px; border: 1px solid var(--line); cursor: pointer;
-            font-weight: 700; background: var(--bg); }
+  select.person { min-width: 52px; padding: 3px 6px; cursor: pointer; font-weight: 700; }
   .tags { color: var(--muted); font-size: 13px; }
   .warn { color: var(--warn); margin: 6px 0; }
   .clues { margin: 4px 0 0; padding-left: 18px; color: var(--muted); font-size: 13px; }
@@ -80,8 +79,9 @@
       <li>Each name has a <strong>letter</strong>. Same letter = same person. Different letters = different people.
         The computer has already filled in its best guess.</li>
       <li>If the guess is right, press <strong>Enter</strong> (or click <strong>Save</strong>). The next group appears.</li>
-      <li>If it's wrong, <strong>click a letter</strong> to change it. Example: click a <strong>B</strong> until it
-        says <strong>A</strong> to put that name with the A's.</li>
+      <li>If it's wrong, <strong>click a letter</strong> and pick another from the list. Example: change a
+        <strong>B</strong> to <strong>A</strong> to put that name with the A's, or to an unused letter to make it
+        someone else.</li>
       <li><strong>Don't know?</strong> Click <strong>Skip</strong> (or press →). Skipping is better than guessing.</li>
       <li id="step-send">When you're done (or need a break), click <strong>Download my answers</strong> and send the
         file to the person who gave you this link. Your answers stay saved in this browser until then, even if you
@@ -128,8 +128,6 @@ function fromPartition(g, partition) {
   partition.forEach((names, p) => names.forEach(n => { if (idx.has(n)) out[idx.get(n)] = p; }));
   const seen = new Map(); return out.map(p => { if (!seen.has(p)) seen.set(p, seen.size); return seen.get(p); });
 }
-// Close gaps but keep each person's order, so a click never relabels the other rows.
-function compact(ps) { const v = [...new Set(ps)].sort((a, b) => a - b); return ps.map(p => v.indexOf(p)); }
 function partitionOf(g) { const out = []; people.forEach((p, i) => (out[p] ||= []).push(g.names[i].name)); return out.filter(Boolean); }
 const bucket = g => { const c = g.label[0]; return c >= "a" && c <= "z" ? BUCKETS.indexOf(c) : 0; };
 
@@ -166,8 +164,10 @@ function show(reset) {
   box.append(title);
 
   const rows = g.names.map((n, i) => {
-    const btn = el("button", {className: "person", textContent: letter(people[i]), title: "Click to change who this is"});
-    btn.onclick = () => { people[i] = (people[i] + 1) % (Math.max(...people) + 2); people = compact(people); show(false); };
+    // Any letter can be picked directly; changing one row never relabels the others.
+    const btn = el("select", {className: "person", title: "Pick who this is"}, ...g.names.map((_, p) => el("option", {value: p, textContent: letter(p)})));
+    btn.value = people[i];
+    btn.onchange = () => { people[i] = +btn.value; show(false); };
     const extra = [n.tags.length ? "clan tag: " + n.tags.join(" ") : "", n.themes.length ? "name theme: " + n.themes.join(" ") : ""];
     return el("tr", {}, el("td", {}, btn), el("td", {}, nameEl(n.name)), el("td", {className: "num", textContent: n.demos}),
       el("td", {className: "num", textContent: n.minutes}), el("td", {className: "tags", textContent: extra.filter(Boolean).join(" · ")}));
