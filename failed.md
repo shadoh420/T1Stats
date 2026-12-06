@@ -35,5 +35,7 @@ Rebuilt by pipeline.py from manifest.jsonl after each run. `--retry-errors` trie
 | Mudvania routes.zip | HTTPError: HTTP Error 404: Not Found | [link](https://files.tribesarchive.org/tribes-1/demos-archive/4011631659323c8872767812b060d024/Mudvania%20routes.zip) |
 | OC3 The Stuffs OC3 routes.zip | HTTPError: HTTP Error 404: Not Found | [link](https://files.tribesarchive.org/tribes-1/demos-archive/84ce4f3b2e7e7c919d86d2d343b1add6/OC3%20The%20Stuffs%20OC3%20routes.zip) |
 | Tribes14.scriptGL2.zip | HTTPError: HTTP Error 404: Not Found | [link](https://files.tribesarchive.org/tribes-1/demos-archive/815c62c161659e2bfe719b3dfecde51d/Tribes14.scriptGL2.zip) |
+| installer_demos.zip | HTTPError: HTTP Error 404: Not Found | [link](https://files.tribesarchive.org/tribes-1/demos-archive/d57bab35277384bd0c7b4db96515f2b6/installer_demos.zip) |
+| pj-pt2-1-25-08-2vdc's.zip | HTTPError: HTTP Error 404: Not Found | [link](https://files.tribesarchive.org/tribes-1/demos-archive/63fb235a9307796ea464c7b8e3b30c8c/pj-pt2-1-25-08-2vdc%27s.zip) |
 
-31 failed.
+33 failed.
