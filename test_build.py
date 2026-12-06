@@ -119,6 +119,13 @@ class BuildTest(unittest.TestCase):
         self.assertEqual(self.g["outcome"](100, 104), 0.5); self.assertEqual(self.g["outcome"](100, 120), 0)
         self.assertIn("Ratings", self.player("Ann")[1])
 
+    def test_reports(self):  # a "not this player" flag on each of two names, the smurf report box, and its script
+        page = self.player("Cyd")[1]
+        self.assertEqual(page.count('class="flag"'), 2); self.assertIn('data-name="Cyd.1"', page)
+        self.assertIn('id="smurf-open"', page); self.assertIn('<script src="../flags.js" defer></script>', page)
+        self.assertNotIn('class="flag"', self.player("Bo")[1])  # one name: nothing to flag, smurf report only
+        self.assertTrue((self.out / "flags.js").exists())
+
     def test_match_page(self):
         page = (self.out / "m" / "aaaaaaaaaaaa-0.html").read_text(encoding="utf-8")
         self.assertIn('<script src="../sort.js" defer></script>', page); self.assertTrue((self.out / "sort.js").exists())

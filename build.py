@@ -311,7 +311,7 @@ def result_of(m):  # the winner in bold
 out = SITE / STATS if STATS else SITE
 if SITE.exists(): shutil.rmtree(SITE)
 (out / "m").mkdir(parents=True); (out / "p").mkdir(); (out / "s").mkdir(); (out / "mod").mkdir()
-shutil.copy(here / "stats.css", out / "stats.css"); shutil.copy(here / "sort.js", out / "sort.js")
+shutil.copy(here / "stats.css", out / "stats.css"); shutil.copy(here / "sort.js", out / "sort.js"); shutil.copy(here / "flags.js", out / "flags.js")
 for f in ("index.html", "candidates.json", "decisions.jsonl"):
     if (here / f).exists(): (SITE / REVIEW).mkdir(parents=True, exist_ok=True); shutil.copy(here / f, SITE / REVIEW / f)
 
@@ -348,14 +348,27 @@ for ns in r["cands"]:
         if ka in players and kb in players and ka != kb and r["answer"]((a, b)) != "different": groupmates[ka].add(b); groupmates[kb].add(a)
 for k, pl in players.items():
     t, n = pl["tot"], len(pl["games"])
-    names = "".join(f"<li>{name_html(x, 1)} <span class='muted'>({c} game{'s' * (c != 1)}{', ' + how[x] if how.get(x) else ''})</span></li>"
+    common = [x for x, _ in pl["names"].most_common()]
+    flag = (lambda x: f' <button type="button" class="flag" data-name="{esc(x)}" title="Report that this name is a different player">not this player</button>'
+            ) if len(common) > 1 else (lambda x: "")
+    names = "".join(f"<li>{name_html(x, 1)} <span class='muted'>({c} game{'s' * (c != 1)}{', ' + how[x] if how.get(x) else ''})</span>{flag(x)}</li>"
                     for x, c in pl["names"].most_common())
+    # Reports (flags.js): a wrong name, or this player as someone else's smurf, saved with the review page's answers.
+    report = (f'<div id="report" class="report" data-main="{esc(common[0])}" data-second="{esc(common[1] if len(common) > 1 else "")}" '
+              f'data-names="{esc(json.dumps(common, ensure_ascii=False))}"><p>Know better? <input id="report-by" placeholder="Your name"> '
+              '<input id="report-note" placeholder="How you know (optional)"> <button type="button" id="smurf-open">Report smurf</button></p>'
+              '<p id="smurf-form" hidden>This player is also <input id="smurf-name" list="smurf-names" placeholder="their name in these stats">'
+              '<datalist id="smurf-names"></datalist> <button type="button" id="smurf-save">Report</button></p>'
+              '<p id="report-status" class="muted"></p><p id="report-sent" hidden><span id="report-count"></span> '
+              '<button type="button" id="report-download">Download them</button> and send the file in, as from the review page.</p></div>'
+              '<script src="../flags.js" defer></script>')
     body = [f'<h1><span class="name">{esc(display(k))}</span></h1>',
             f'<p class="lead">{n} game{"s" * (n != 1)} · {pl["wlt"]["W"]} won, {pl["wlt"]["L"]} lost, {pl["wlt"]["T"]} tied · '
             f'{t["Kills"]} kills, {t["Deaths"]} deaths · {t["Caps"]} caps · {mins(t["TeamMs"])} minutes played</p>',
             "<h2>Names</h2><ul>" + names + "</ul>",
             '<p class="muted">"confirmed": someone who knows said so; "assumed": the computer joined them because every name is '
-            'tied by a strong clue. Wrong? Say so on the <a href="../' + ("../" if STATS else "") + (REVIEW + "/" if REVIEW else "") + 'index.html">review page</a>.</p>']
+            'tied by a strong clue. A name that isn\'t this player? Flag it above. Also see the <a href="../' + ("../" if STATS else "")
+            + (REVIEW + "/" if REVIEW else "") + 'index.html">review page</a>.</p>' + report]
     if groupmates[k]:
         body.append("<h2>Maybe also</h2><p>Names that look alike, not answered yet: "
                     + ", ".join(name_html(x, 1) for x in sorted(groupmates[k])) + "</p>")

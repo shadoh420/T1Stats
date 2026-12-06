@@ -151,6 +151,13 @@ class ReviewTest(unittest.TestCase):
         self.assertIsNone(answer(("Uma", "Uma[Y]")))
         self.assertEqual({g["label"] for g in self.page["groups"] if g["auto"]}, {"kilo", "zed"})
 
+    def test_prefill(self):  # the page's starting guess: one person unless seen playing together; not an assumption
+        prefill = self.g["prefill"]
+        self.assertEqual(prefill(["Pip", "[X]Pip"]), [["Pip", "[X]Pip"]])  # only the name matches: still pre-filled as one
+        self.assertEqual(prefill(["Moe", "[X]Moe"]), [["Moe"], ["[X]Moe"]])  # played at the same time
+        pip = next(g for g in self.page["groups"] if g["label"] == "pip")
+        self.assertEqual((pip["suggest"], pip["auto"]), ([["Pip", "[X]Pip"]], False))
+
     def test_friends_answers(self):
         answer = self.g["answer"]
         self.assertIsNone(answer(("D", "E")))  # me against ann: mine counts no more than hers, so a tie

@@ -27,3 +27,8 @@ th[data-dir=asc]::after { content: " \25B2"; font-size: .7em; } th[data-dir=desc
 .rank-by button { font: inherit; color: inherit; background: var(--card); border: 1px solid var(--line); padding: 4px 10px; cursor: pointer; }
 .rank-by button + button { border-left: 0; }
 html:not([data-rating=trueskill]) .rank-by [data-pick=glicko], html[data-rating=trueskill] .rank-by [data-pick=trueskill] { background: var(--accent); color: #fff; border-color: var(--accent); }
+button.flag { font: inherit; font-size: 11px; color: var(--muted); background: none; border: 1px solid var(--line); border-radius: 4px; padding: 0 6px; margin-left: 6px; cursor: pointer; }
+button.flag:hover { color: var(--accent); border-color: var(--accent); }
+.report { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 4px 12px; margin: 8px 0; }
+.report input { font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; padding: 3px 6px; }
+.report button { font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; padding: 3px 10px; cursor: pointer; }

@@ -393,16 +393,16 @@ def evidence(p, ids=True):
                     "(probably a clan that changed its tag)")
     return "; ".join(bits)
 
-def suggest(ns):
-    """The page's first guess at who is who: answers and same / likely-same evidence join names, unless that would put
-    two names answered different, or seen together, in one person."""
+def suggest(ns, join=lambda p: strength(p) in ("same", "likely same")):
+    """A guess at who is who: answers and same / likely-same evidence join names, unless that would put two names
+    answered different, or seen together, in one person."""
     root = {n: n for n in ns}
     def top(x):
         while root[x] != x: x = root[x]
         return x
     apart = {p for p in itertools.combinations(ns, 2) if answer(p) == "different" or overlap[p]}
     for p in itertools.combinations(ns, 2):
-        if answer(p) == "same" or (answer(p) is None and strength(p) in ("same", "likely same")):
+        if answer(p) == "same" or (answer(p) is None and join(p)):
             ra, rb = top(p[0]), top(p[1])
             if ra != rb and not any(tuple(sorted((x, y))) in apart for x in ns if top(x) == ra for y in ns if top(y) == rb):
                 root[ra] = rb
@@ -417,6 +417,10 @@ def suggest(ns):
 auto = {tuple(ns) for ns in cands if not any(p in reviewers or overlap[p] for p in itertools.combinations(ns, 2))
         and len(suggest(ns)) == 1}
 def assumed(ns): return tuple(sorted(ns)) in auto
+# The review page's pre-filled guess is bolder: every name one person unless answered different or seen playing at the
+# same time. Of shadoh's first 104 answered groups it matched 98 exactly (the clue-only guess: 13); of Gotchyawallet's
+# 85, 35 (clue-only: 20). Only a starting point to confirm or change: it doesn't make a group assumed.
+def prefill(ns): return suggest(ns, join=lambda p: not overlap[p])
 
 ORDER = {"mixed": 0, "different": 1, "likely same": 2, "open": 3, "same": 4}
 cands.sort(key=lambda ns: (ORDER[verdict(ns)[0]], -sum(len(names[n]["demos"]) for n in ns)))
@@ -472,7 +476,7 @@ for ns in cands:
               "playing": activity(p), "answer": answer(p)}
              for p in itertools.combinations(ns, 2) if evidence(p) or answer(p)]
     page["groups"].append({"label": label(ns), "verdict": verdict(ns)[0], "done": done(ns), "auto": assumed(ns),
-                           "later": any(p in later for p in itertools.combinations(ns, 2)), "suggest": suggest(ns), "pairs": pairs,
+                           "later": any(p in later for p in itertools.combinations(ns, 2)), "suggest": prefill(ns), "pairs": pairs,
                            "names": [{"name": n, "demos": len(names[n]["demos"]), "minutes": round(names[n]["ms"] / 60000),
                                       "tags": sorted(tags_of(n)), "themes": themes_of(n)} for n in ns]})
 target = Path(os.environ.get("CANDIDATES") or here / "candidates.json")
