@@ -17,7 +17,7 @@ CASES = [  # name, keys, tags
     ("sDt evolvo", ["evolvo", "sdtevolvo"], ["sdt"]),
     ("Elixir WR", ["elixir", "elixirwr"], ["wr"]),
     ("[IL]-Sharp.wtf?!", ["sharp", "sharpwtf"], ["il", "wtf"]),
-    ("())shadoh))>", ["shadoh"], ["())", "))>"]),  # Crayons
+    ("())shadoh))>", ["shadoh"], ["(()", "))>"]),  # Crayons ("())" kept as its mirror, "(()")
     ("--shadoh-->", ["shadoh"], ["--", "-->"]),  # Arrows
     ("-W- SlotR", ["slotr"], ["w"]),
     ("SlotR|NuTz", ["slotr", "slotrnutz"], ["nutz"]),
@@ -25,7 +25,7 @@ CASES = [  # name, keys, tags
     ("^iG^QuaidPanda", ["quaidpanda"], ["ig"]),
     ("TsN|k3vorkian", ["k3vorkian", "tsnk3vorkian"], ["tsn"]),
     ("Sharp|sitting", ["sharp"], []),  # an away note
-    (":[SpaceGhost]:", ["spaceghost"], [":"]),  # Red Death
+    (":[SpaceGhost]:", ["spaceghost"], [":["]),  # Red Death: ":[" … "]:", not ":<" … ">:"
     ("E|C-Army", ["army"], ["e|c"]),
     ("Fury E|C", ["fury"], ["e|c"]),
     ("HF*|T Incylador", ["incylador"], ["hf|t"]),  # a rank star
@@ -114,6 +114,12 @@ class ReviewTest(unittest.TestCase):
                     self.assertEqual((sorted(self.g["keys"](name)), sorted(self.g["tags_of"](name))), (keys, tags))
         finally:
             partners.clear(); learned.difference_update({"5150", "wc"}); team.pop("NoVA|WC")
+
+    def test_symbol_tags(self):  # a tag of symbols only keeps its shape; its end mirrors its start
+        norm = self.g["norm_tag"]
+        self.assertEqual(norm(":["), norm("]:"))
+        self.assertEqual(len({norm(":["), norm(":<"), norm("(:"), norm(":[]"), norm(":(")}), 5)
+        self.assertEqual(norm("[pEw]"), "pew")
 
     def test_answers(self):
         answer, done, suggest = self.g["answer"], self.g["done"], self.g["suggest"]

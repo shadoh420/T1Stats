@@ -150,7 +150,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `breaker`: mixed (1 same, 1 different, of 91 pairs)
 - `''||''SN-Breaker`: 1 demos, 13 min, tags ['sn']
-- `:[Breaker]:`: 3 demos, 78 min, tags [':']
+- `:[Breaker]:`: 3 demos, 78 min, tags [':[']
 - `<4>Breaker`: 12 demos, 345 min, tags ['4']
 - `>s<-breaker`: 1 demos, 27 min, tags ['s']
 - `BE|breaker`: 2 demos, 22 min, tags ['be']
@@ -210,7 +210,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `*F-RC Cola*`: 4 demos, 121 min, tags ['f', 'rc']
 - `*F-RC Cola*.1`: 1 demos, 0 min, tags ['f', 'rc']
 - `-W- PC-Cola`: 2 demos, 41 min, tags ['pc', 'w']
-- `=-PC-Cola-=`: 1 demos, 23 min, tags ['-=', '=-', 'pc']
+- `=-PC-Cola-=`: 1 demos, 23 min, tags ['-=', 'pc']
 - `MM|RC-Cola`: 1 demos, 23 min, tags ['mm|rc']
 - `PC-Cola`: 2 demos, 87 min, tags ['pc']
 - `PC-Cola -5-`: 2 demos, 55 min, tags ['5', 'pc']
@@ -490,7 +490,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `woohoo`: likely same (0 same, 0 different, of 36 pairs) (answered)
 - `!AHD!Woohoo`: 1 demos, 24 min, tags ['!ahd!']
 - `---[--Woohoo----`: 1 demos, 26 min, tags ['----', '---[--']
-- `=?= Woohoo`: 5 demos, 172 min, tags ['?']
+- `=?= Woohoo`: 5 demos, 172 min, tags ['=?=']
 - `FTB, Woohoo`: 2 demos, 54 min, tags ['ftb,']
 - `Woohoo`: 1 demos, 29 min, tags -
 - `Woohoo of RR`: 16 demos, 341 min, tags ['of rr']
@@ -639,7 +639,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `-W- s K I L L z`: 3 demos, 61 min, tags ['w']
 - `-W- sKILLz`: 41 demos, 1452 min, tags ['w']
 - `-W- sKILLz.1`: 1 demos, 100 min, tags ['w']
-- `=-sKILLz-=`: 2 demos, 45 min, tags ['-=', '=-']
+- `=-sKILLz-=`: 2 demos, 45 min, tags ['-=']
 - `ALL*sKILLz|NuTz`: 2 demos, 37 min, tags ['all', 'nutz']
 - `s K I L L z|NuTz`: 10 demos, 280 min, tags ['nutz']
 - `s-K-I-L-L-z|NuTz`: 1 demos, 35 min, tags ['nutz']
@@ -722,7 +722,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `kirk`: likely same (0 same, 0 different, of 66 pairs) (answered)
 - `-W- Cpt.KirK`: 26 demos, 532 min, tags ['cpt.', 'w']
 - `-W- KirK`: 12 demos, 284 min, tags ['w']
-- `=-Cpt.KirK-=`: 2 demos, 45 min, tags ['-=', '=-', 'cpt.']
+- `=-Cpt.KirK-=`: 2 demos, 45 min, tags ['-=', 'cpt.']
 - `Cpt.KirK > 99%`: 5 demos, 92 min, tags ['99%', 'cpt.']
 - `Cpt.KirK.eh?`: 9 demos, 221 min, tags ['.eh?', 'cpt.']
 - `Cpt.KirK|NuTz`: 16 demos, 379 min, tags ['cpt.', 'nutz']
@@ -745,7 +745,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - shared tags: ['gbd']
 
 ## `raskal`: likely same (0 same, 0 different, of 15 pairs) (answered)
-- `-=USW-Raskal=-`: 16 demos, 507 min, tags ['=-', 'usw']
+- `-=USW-Raskal=-`: 16 demos, 507 min, tags ['-=', 'usw']
 - `=S3= Raskal`: 56 demos, 1445 min, tags ['s3']
 - `=S3w= Raskal`: 6 demos, 162 min, tags ['s3w']
 - `=V= Raskal`: 4 demos, 103 min, tags ['v']
@@ -858,7 +858,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `Abuse|Sammy.1`: 2 demos, 50 min, tags ['abuse']
 - `Sammy (ELITE)`: 2 demos, 43 min, tags ['elite']
 - `The_Sammy[tm]`: 7 demos, 135 min, tags ['the_', 'tm']
-- `[**]-Sammy|$$$`: 1 demos, 38 min, tags ['$$$', '[**]-']
+- `[**]-Sammy|$$$`: 1 demos, 38 min, tags ['$$$', '-[**]']
   - `*Abuse|Sammy*` / `*a.sammy*`: 8 players went from a. to abuse together (probably a clan that changed its tag)
   - `*Abuse|Sammy*` / `Abuse|Sammy`: same name and clan tag: only spacing, capitals or where the tag sits differ
   - `*Abuse|Sammy*` / `Abuse|Sammy.1`: same name and clan tag: only spacing, capitals or where the tag sits differ
@@ -1139,7 +1139,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `Jaymz [INC]`: 1 demos, 2 min, tags ['inc']
 - `Jaymz of RR`: 9 demos, 186 min, tags ['of rr']
 - `Jaymz|Retired`: 1 demos, 25 min, tags ['retired']
-- `[**]-Jaymz`: 1 demos, 6 min, tags ['[**]-']
+- `[**]-Jaymz`: 1 demos, 6 min, tags ['-[**]']
 - `[HT]-Jaymz`: 25 demos, 691 min, tags ['ht']
 - `[KoV]Jaymz`: 8 demos, 166 min, tags ['kov']
   - `*a.Jaymz*` / `-Jaymz.SFA-`: 4 players went from .sfa to a. together (probably a clan that changed its tag)
@@ -1155,7 +1155,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `[HT]-Jaymz` / `[KoV]Jaymz`: 7 players went from ht to kov together (probably a clan that changed its tag)
 
 ## `reddread`: likely same (0 same, 0 different, of 1 pairs) (answered)
-- `-=USW-RedDread=-`: 18 demos, 466 min, tags ['=-', 'usw']
+- `-=USW-RedDread=-`: 18 demos, 466 min, tags ['-=', 'usw']
 - `|5150|RedDread`: 70 demos, 1744 min, tags ['5150']
   - `-=USW-RedDread=-` / `|5150|RedDread`: 3 players went from 5150 to usw together (probably a clan that changed its tag)
 
@@ -1262,7 +1262,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `Dr.SnickerS` / `Rn.SnickerS`: 7 players went from dr. to rn together (probably a clan that changed its tag)
 
 ## `dabomb`: likely same (0 same, 0 different, of 28 pairs)
-- `-=USW-DaBomb=-`: 7 demos, 174 min, tags ['=-', 'usw']
+- `-=USW-DaBomb=-`: 7 demos, 174 min, tags ['-=', 'usw']
 - `-WsC-DaBomb`: 7 demos, 104 min, tags ['wsc']
 - `=v= DaBomb`: 4 demos, 56 min, tags ['v']
 - `ReZ|DaBomb`: 4 demos, 201 min, tags ['rez']
@@ -1283,7 +1283,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `Avatar`: 6 demos, 144 min, tags -
 - `Avatar_skul`: 29 demos, 852 min, tags ['_skul']
 - `[THE]^AvataR^`: 1 demos, 1 min, tags ['the']
-- `{KBD}Avatar=)`: 33 demos, 976 min, tags ['=)', 'kbd']
+- `{KBD}Avatar=)`: 33 demos, 976 min, tags ['(=', 'kbd']
 - `}x{ Avatar`: 11 demos, 376 min, tags ['x']
   - `[THE]^AvataR^` / `{KBD}Avatar=)`: 2 players went from kbd to the together (probably a clan that changed its tag)
   - `{KBD}Avatar=)` / `}x{ Avatar`: 2 players went from kbd to x together (probably a clan that changed its tag)
@@ -1301,7 +1301,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `iv.Realistik` / `|5150|ReaListik`: 5 players went from 5150 to iv. together (probably a clan that changed its tag)
 
 ## `aestis`: likely same (0 same, 0 different, of 28 pairs)
-- `-=USW-Aestis=-`: 10 demos, 321 min, tags ['=-', 'usw']
+- `-=USW-Aestis=-`: 10 demos, 321 min, tags ['-=', 'usw']
 - `-THB- Aestis`: 3 demos, 63 min, tags ['thb']
 - `Aestis`: 14 demos, 270 min, tags -
 - `Aestis (ELITE)`: 1 demos, 34 min, tags ['elite']
@@ -1323,7 +1323,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `surefire`: likely same (0 same, 0 different, of 36 pairs) (answered)
 - `-W- SuReFiRe`: 2 demos, 43 min, tags ['w']
 - `-W- surefire`: 31 demos, 729 min, tags ['w']
-- `=-SuReFiRe-=`: 2 demos, 45 min, tags ['-=', '=-']
+- `=-SuReFiRe-=`: 2 demos, 45 min, tags ['-=']
 - `SuReFiRe|NuTz|`: 7 demos, 183 min, tags ['nutz']
 - `cRaZy^SuReFiRe`: 2 demos, 42 min, tags ['crazy']
 - `i$: SuReFiRe`: 13 demos, 383 min, tags ['i$:']
@@ -1717,7 +1717,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `*a.Shag*`: 1 demos, 29 min, tags ['a.']
 - `*a.Shag-r*`: 2 demos, 55 min, tags ['a.', 'r']
 - `*a.Shag|J*`: 6 demos, 140 min, tags ['a.', 'j']
-- `-=USW-Shag|J=-`: 6 demos, 194 min, tags ['=-', 'j', 'usw']
+- `-=USW-Shag|J=-`: 6 demos, 194 min, tags ['-=', 'j', 'usw']
 - `COWS|Shag`: 2 demos, 63 min, tags ['cows']
 - `Shag (R)`: 5 demos, 140 min, tags ['r']
 - `[E5] Shag`: 7 demos, 187 min, tags ['e5']
@@ -2048,7 +2048,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `WSBN|Strega` / `i$: Strega`: 2 players went from i$: to wsbn together (probably a clan that changed its tag)
 
 ## `nemesis`: likely same (0 same, 0 different, of 153 pairs)
-- `:[NeMeSiS]:`: 1 demos, 16 min, tags [':']
+- `:[NeMeSiS]:`: 1 demos, 16 min, tags [':[']
 - `NeMeSiS =X=`: 1 demos, 23 min, tags ['x']
 - `NeMeSiS!`: 1 demos, 14 min, tags -
 - `NeMeSiS! =X=`: 4 demos, 86 min, tags ['x']
@@ -2225,7 +2225,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `*F-MysT*`: 8 demos, 176 min, tags ['f']
 - `-W- MysT`: 29 demos, 638 min, tags ['w']
 - `-W- MysT.1`: 4 demos, 103 min, tags ['w']
-- `=-MysT-=`: 2 demos, 44 min, tags ['-=', '=-']
+- `=-MysT-=`: 2 demos, 44 min, tags ['-=']
 - `=I= MysT`: 1 demos, 23 min, tags ['i']
 - `MysT.666`: 1 demos, 24 min, tags -
 - `MysT|NuTz`: 1 demos, 44 min, tags ['nutz']
@@ -2332,7 +2332,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `/7/ J.W.Gacy ` / `^iG^J.W.Gacy`: 2 players went from /7/ to ig together (probably a clan that changed its tag)
 
 ## `valheru`: likely same (0 same, 0 different, of 15 pairs) (answered)
-- `-=USW-Valheru=-`: 8 demos, 155 min, tags ['=-', 'usw']
+- `-=USW-Valheru=-`: 8 demos, 155 min, tags ['-=', 'usw']
 - `Valheru`: 1 demos, 10 min, tags -
 - `Valheru.666`: 4 demos, 107 min, tags -
 - `[Valheru-RG-]`: 28 demos, 861 min, tags ['rg']
@@ -2787,7 +2787,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `n$.Ares`: 5 demos, 84 min, tags ['n$.']
 - `n$.PwP-Ares`: 1 demos, 8 min, tags ['n$.', 'pwp']
 - `n$.ares`: 5 demos, 139 min, tags ['n$.']
-- `{KBD}Ares=)`: 1 demos, 25 min, tags ['=)', 'kbd']
+- `{KBD}Ares=)`: 1 demos, 25 min, tags ['(=', 'kbd']
 - `{KBD}Ares|E`: 1 demos, 28 min, tags ['e', 'kbd']
 - `{SiN}Ares`: 2 demos, 67 min, tags ['sin']
   - `(HPB) Ares` / `Ares         *S*`: 2 players went from hpb to s together (probably a clan that changed its tag)
@@ -2901,7 +2901,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `^i^Gabriel` / `{USR}Gabriel`: 2 players went from i to usr together (probably a clan that changed its tag)
 
 ## `pax`: likely same (0 same, 0 different, of 6 pairs) (answered)
-- `-=USW-Pax=-`: 20 demos, 530 min, tags ['=-', 'usw']
+- `-=USW-Pax=-`: 20 demos, 530 min, tags ['-=', 'usw']
 - `=S3w= Pax`: 4 demos, 124 min, tags ['s3w']
 - `Dr.Pax`: 18 demos, 473 min, tags ['dr.']
 - `Dr.Pax|USW`: 3 demos, 122 min, tags ['dr.', 'usw']
@@ -2934,7 +2934,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `atomic`: likely same (0 same, 0 different, of 66 pairs)
 - `*F-Atomic*`: 10 demos, 293 min, tags ['f']
-- `=-Atomic-=`: 2 demos, 45 min, tags ['-=', '=-']
+- `=-Atomic-=`: 2 demos, 45 min, tags ['-=']
 - `Atomic`: 2 demos, 70 min, tags -
 - `ReZ|Atomic`: 3 demos, 54 min, tags ['rez']
 - `TsN-Atomic`: 5 demos, 150 min, tags ['tsn']
@@ -3255,7 +3255,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `Sammyrocks of RR`: 1 demos, 29 min, tags ['of rr']
 - `Sammyrocks[OxY]`: 19 demos, 598 min, tags ['oxy']
 - `Sammyrocks[tm]`: 3 demos, 79 min, tags ['tm']
-- `[**]-Sammyrocks`: 1 demos, 25 min, tags ['[**]-']
+- `[**]-Sammyrocks`: 1 demos, 25 min, tags ['-[**]']
 - `[E5] Sammyrocks`: 1 demos, 26 min, tags ['e5']
   - `*a.sammyrocks*` / `-sammyrocks.SFA-`: 4 players went from .sfa to a. together (probably a clan that changed its tag)
   - `*a.sammyrocks*` / `Sammyrocks of RR`: 4 players went from a. to of rr together (probably a clan that changed its tag)
@@ -3290,7 +3290,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `T-Cyanide-11`: 1 demos, 11 min, tags ['11', 't']
 - `T-cyanidE-86`: 2 demos, 37 min, tags ['86', 't']
 - `T-cyanide-86`: 2 demos, 31 min, tags ['86', 't']
-- `[**]-cyanide`: 2 demos, 3 min, tags ['[**]-']
+- `[**]-cyanide`: 2 demos, 3 min, tags ['-[**]']
 - `[HT]-Cyanide`: 1 demos, 90 min, tags ['ht']
 - `cyanide`: 1 demos, 27 min, tags -
 - `cyanide of RR`: 3 demos, 76 min, tags ['of rr']
@@ -3422,7 +3422,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `Raven |OdT|`: 6 demos, 167 min, tags ['odt']
 - `Raven.vdp`: 2 demos, 43 min, tags ['.vdp']
 - `Raven|E`: 1 demos, 21 min, tags ['e']
-- `[!] Raven [:]`: 3 demos, 56 min, tags ['!', ':']
+- `[!] Raven [:]`: 3 demos, 56 min, tags ['[!]', '[:]']
 - `[N]Raven`: 1 demos, 35 min, tags ['n']
 - `[Raven-X]`: 1 demos, 0 min, tags ['x']
 - `]CkB[Raven`: 4 demos, 84 min, tags ['ckb']
@@ -3524,7 +3524,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `{$o$}SILENCER` / `{KBD}SILENCER`: 2 players went from $o$ to kbd together (probably a clan that changed its tag)
 
 ## `venom`: likely same (0 same, 0 different, of 120 pairs)
-- `:[] VeNoM`: 2 demos, 60 min, tags [':']
+- `:[] VeNoM`: 2 demos, 60 min, tags [':[]']
 - `BF_Venom`: 1 demos, 8 min, tags ['bf']
 - `K[VeNoM]R`: 2 demos, 29 min, tags ['k', 'r']
 - `NRC-Venom`: 1 demos, 30 min, tags ['nrc']
@@ -3726,7 +3726,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `pper`: likely same (0 same, 0 different, of 15 pairs)
 - `-W- Fl!pper`: 14 demos, 403 min, tags ['fl', 'w']
-- `-]Fl!pper[-`: 10 demos, 190 min, tags ['-]', '[-', 'fl']
+- `-]Fl!pper[-`: 10 demos, 190 min, tags ['-]', 'fl']
 - `-w- Fl!pper`: 1 demos, 23 min, tags ['fl', 'w']
 - `[USA] Fl!pper`: 6 demos, 262 min, tags ['fl', 'usa']
 - `zZz|Fl!pper`: 2 demos, 26 min, tags ['fl', 'zzz']
@@ -3760,7 +3760,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `midnj`: likely same (0 same, 0 different, of 36 pairs)
 - `Fallen|Midnj`: 2 demos, 43 min, tags ['fallen']
 - `Midnj`: 1 demos, 25 min, tags -
-- `Midnj-=CTF=-`: 1 demos, 0 min, tags ['=-', 'ctf']
+- `Midnj-=CTF=-`: 1 demos, 0 min, tags ['-=', 'ctf']
 - `Midnj-=VuP=-`: 24 demos, 623 min, tags ['vup']
 - `Rn.Midnj`: 1 demos, 12 min, tags ['rn']
 - `[E5] Midnj`: 1 demos, 17 min, tags ['e5']
@@ -3810,15 +3810,15 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `Jammer |NuTz|.1`: 1 demos, 15 min, tags ['nutz']
 - `[n202] Jammer.1`: 2 demos, 70 min, tags ['n202']
 - `{Rk|Jammer}`: 1 demos, 58 min, tags ['rk']
-- `{VV}-=Jammer=-`: 4 demos, 99 min, tags ['-=', '=-', 'vv']
+- `{VV}-=Jammer=-`: 4 demos, 99 min, tags ['-=', 'vv']
 - `|NuTz|Jammer|CCR`: 6 demos, 183 min, tags ['ccr', 'nutz']
   - `Jammer |NuTz|` / `Jammer |NuTz|.1`: same name and clan tag: only spacing, capitals or where the tag sits differ
 
 ## `terror`: likely same (0 same, 0 different, of 78 pairs)
 - `-W- TeRRoR`: 9 demos, 187 min, tags ['w']
 - `-w- TeRRoR`: 1 demos, 13 min, tags ['w']
-- `:[T_e_R_R_o_R]:`: 1 demos, 18 min, tags [':']
-- `:[TeRRoR]:`: 2 demos, 50 min, tags [':']
+- `:[T_e_R_R_o_R]:`: 1 demos, 18 min, tags [':[']
+- `:[TeRRoR]:`: 2 demos, 50 min, tags [':[']
 - `TeRRoR`: 1 demos, 24 min, tags -
 - `TeRRoR^Virus`: 1 demos, 96 min, tags ['virus'], theme ['Virus']
 - `[-AF-]Terror`: 2 demos, 58 min, tags ['af']
@@ -3962,7 +3962,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `strider`: likely same (0 same, 0 different, of 3 pairs)
 - `.Strider`: 1 demos, 27 min, tags -
-- `Strider [!]`: 1 demos, 10 min, tags ['!']
+- `Strider [!]`: 1 demos, 10 min, tags ['[!]']
 - `[Strider-RG-]`: 32 demos, 973 min, tags ['rg']
   - `.Strider` / `Strider [!]`: same name: only spacing, capitals or punctuation differ
 
@@ -4068,7 +4068,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `gring0`: likely same (0 same, 0 different, of 10 pairs)
 - `*a.Gring0*`: 8 demos, 164 min, tags ['a.']
-- `-=USW-Gring0=-`: 2 demos, 58 min, tags ['=-', 'usw']
+- `-=USW-Gring0=-`: 2 demos, 58 min, tags ['-=', 'usw']
 - `<Gring0>`: 4 demos, 115 min, tags -
 - `WSBN|Gring0`: 10 demos, 405 min, tags ['wsbn']
 - `[FTM]Gring0`: 9 demos, 266 min, tags ['ftm']
@@ -4081,7 +4081,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `casanova`: likely same (0 same, 0 different, of 15 pairs)
 - `Casanova`: 1 demos, 7 min, tags -
 - `[HOD] Casanova`: 2 demos, 100 min, tags ['hod']
-- `casanova-=vup=-`: 1 demos, 30 min, tags ['=-', 'vup']
+- `casanova-=vup=-`: 1 demos, 30 min, tags ['-=', 'vup']
 - `casanova...`: 11 demos, 213 min, tags ['...']
 - `{ASK}Casanova`: 17 demos, 520 min, tags ['ask']
 - `{ask}Casanova`: 1 demos, 21 min, tags ['ask']
@@ -4131,14 +4131,14 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `Vacas_Mad_Dog`: 4 demos, 93 min, tags ['vacas_']
 - `[AKA]*Cpl*Maddog`: 1 demos, 31 min, tags ['aka]*cpl']
 - `[RT]Mad_Dog`: 1 demos, 3 min, tags ['rt']
-- `f-r|MADDOG:)`: 1 demos, 16 min, tags [':', 'f-r']
+- `f-r|MADDOG:)`: 1 demos, 16 min, tags ['(:', 'f-r']
 - `|OdT| MadDog TPG`: 4 demos, 121 min, tags ['odt', 'tpg']
   - `=S|S= MaD-DoG` / `=|rL|= MaD-DoG`: 3 players went from rl to s|s together (probably a clan that changed its tag)
   - `=|rL|= MaD-DoG` / `[RT]Mad_Dog`: 2 players went from rl to rt together (probably a clan that changed its tag)
   - `MadDog[OdT][TPG]` / `|OdT| MadDog TPG`: same name and clan tag: only spacing, capitals or where the tag sits differ
   - `Maddog[Inq]` / `[RT]Mad_Dog`: 2 players went from inq to rt together (probably a clan that changed its tag)
 
-## `tnine`: likely same (0 same, 0 different, of 45 pairs)
+## `ninet`: likely same (0 same, 0 different, of 45 pairs)
 - `(i-NiNe-t-NiNe)`: 2 demos, 38 min, tags ['i', 'nine']
 - `*a.NiNe-t-NiNe*`: 1 demos, 19 min, tags ['a.', 'nine']
 - `-W- NiNe-t-NiNe`: 16 demos, 356 min, tags ['nine', 'w']
@@ -4576,7 +4576,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `Gon|GDL|S`: 1 demos, 26 min, tags ['gdl', 's']
 - `[AV] Gon`: 10 demos, 145 min, tags ['av']
 - `[CETKWNROH]Gon`: 1 demos, 56 min, tags ['cetkwnroh']
-- `[IE]-gon :(`: 1 demos, 23 min, tags [':', 'ie']
+- `[IE]-gon :(`: 1 demos, 23 min, tags ['):', 'ie']
 - `[kov]gon`: 1 demos, 27 min, tags ['kov']
 - `i$: gon`: 3 demos, 99 min, tags ['i$:']
 - `team2.Gon`: 1 demos, 21 min, tags ['team2.']
@@ -4587,7 +4587,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `[kov]gon` / `i$: gon`: 4 players went from i$: to kov together (probably a clan that changed its tag)
 
 ## `viking`: likely same (0 same, 0 different, of 6 pairs)
-- `-=VIKING=-`: 1 demos, 4 min, tags ['-=', '=-']
+- `-=VIKING=-`: 1 demos, 4 min, tags ['-=']
 - `Viking`: 1 demos, 31 min, tags -
 - `{KBD}S.Viking`: 26 demos, 642 min, tags ['kbd', 's']
 - `{KBD}S.Viking|E`: 1 demos, 20 min, tags ['e', 'kbd', 's']
@@ -5001,7 +5001,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `eV-AzaruS`: 1 demos, 27 min, tags ['ev']
 - `i$: AzaruS`: 3 demos, 44 min, tags ['i$:']
 - `i$: AzaruS|BC`: 3 demos, 62 min, tags ['bc', 'i$:']
-- `|$|azarus|$|`: 1 demos, 39 min, tags ['$']
+- `|$|azarus|$|`: 1 demos, 39 min, tags ['|$|']
 - `|EM|AzaruS|TA`: 1 demos, 57 min, tags ['em', 'ta']
   - `-Fo- azarus.1` / `-W- azarus`: 2 players went from fo to w together (probably a clan that changed its tag)
   - `-Fo- azarus.1` / `azarus[tm]`: 2 players went from fo to tm together (probably a clan that changed its tag)
@@ -5032,7 +5032,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `golbez`: likely same (0 same, 0 different, of 6 pairs) (assumed one person)
 - `*F-Golbez*`: 6 demos, 116 min, tags ['f']
-- `-=USW-Golbez=-`: 6 demos, 19 min, tags ['=-', 'usw']
+- `-=USW-Golbez=-`: 6 demos, 19 min, tags ['-=', 'usw']
 - `[Golbez-RG-]`: 15 demos, 349 min, tags ['rg']
 - `[Golbez-RG-].1`: 1 demos, 27 min, tags ['rg']
   - `*F-Golbez*` / `-=USW-Golbez=-`: 3 players went from f to usw together (probably a clan that changed its tag)
@@ -5645,7 +5645,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `SE|draconix|XY`: 2 demos, 60 min, tags ['se', 'xy']
 - `Stars|Draconix`: 12 demos, 342 min, tags ['stars']
 - `{IR}Draconix`: 2 demos, 66 min, tags ['ir']
-- `|$|Draconix|$|`: 2 demos, 40 min, tags ['$']
+- `|$|Draconix|$|`: 2 demos, 40 min, tags ['|$|']
 - `|:SoS:|Draconix`: 4 demos, 146 min, tags [':sos:']
   - `{IR}Draconix` / `|:SoS:|Draconix`: 2 players went from :sos: to ir together (probably a clan that changed its tag)
 
@@ -5691,7 +5691,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `E|C-Sergei` / `[HT]-Sergei`: 2 players went from e|c to ht together (probably a clan that changed its tag)
 
 ## `torment`: likely same (0 same, 0 different, of 10 pairs)
-- `:[Torment]:`: 8 demos, 176 min, tags [':']
+- `:[Torment]:`: 8 demos, 176 min, tags [':[']
 - `Torment...`: 7 demos, 127 min, tags ['...']
 - `[i]-Torment`: 1 demos, 26 min, tags ['i']
 - `[r].Torment`: 5 demos, 109 min, tags ['r].']
@@ -5708,7 +5708,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `emu`: likely same (0 same, 0 different, of 10 pairs)
 - `*F-Emu*`: 5 demos, 167 min, tags ['f']
 - `-#1#-Emu`: 3 demos, 92 min, tags ['#1#']
-- `-=USW-Emu=-`: 12 demos, 253 min, tags ['=-', 'usw']
+- `-=USW-Emu=-`: 12 demos, 253 min, tags ['-=', 'usw']
 - `sL)Emu`: 1 demos, 29 min, tags ['sl']
 - `{d-i}Emu`: 3 demos, 159 min, tags ['d-i']
   - `*F-Emu*` / `-=USW-Emu=-`: 3 players went from f to usw together (probably a clan that changed its tag)
@@ -5812,7 +5812,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `z2.RifT` / `zX-RifT`: 5 players went from z2. to zx together (probably a clan that changed its tag)
 
 ## `chocobo`: likely same (0 same, 0 different, of 10 pairs)
-- `(_;_)Chocobo`: 3 demos, 64 min, tags ['_;_']
+- `(_;_)Chocobo`: 3 demos, 64 min, tags ['(_;_)']
 - `=USE= Chocobo`: 8 demos, 230 min, tags ['use']
 - `]I[ Chocobo`: 8 demos, 274 min, tags ['i']
 - `z2.Chocobo`: 2 demos, 66 min, tags ['z2.']
@@ -5890,7 +5890,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `PING KILLER` / `PiNG|KiLLeR`: same name and clan tag: only spacing, capitals or where the tag sits differ
 
 ## `perrin`: likely same (0 same, 0 different, of 3 pairs)
-- `(8)-->---<Perrin`: 2 demos, 45 min, tags ['->-', '->---<', '8']
+- `(8)-->---<Perrin`: 2 demos, 45 min, tags ['-<-', '->---<', '8']
 - `ReZ|Perrin`: 1 demos, 1 min, tags ['rez']
 - `[THE]Perrin`: 20 demos, 454 min, tags ['the']
   - `ReZ|Perrin` / `[THE]Perrin`: 3 players went from rez to the together (probably a clan that changed its tag)
@@ -6280,7 +6280,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `Lithium af Nord` / `eu.Lithium`: 2 players went from af nord to eu. together (probably a clan that changed its tag)
 
 ## `chris`: likely same (0 same, 0 different, of 28 pairs)
-- `-=USW-Chris=-`: 7 demos, 107 min, tags ['=-', 'usw']
+- `-=USW-Chris=-`: 7 demos, 107 min, tags ['-=', 'usw']
 - `-W- Chris`: 2 demos, 46 min, tags ['w']
 - `=V= Chris`: 6 demos, 175 min, tags ['v']
 - `Chris@glensclub`: 2 demos, 58 min, tags ['@glensclub']
@@ -6479,7 +6479,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - shared servers: 1 (["5150's Competition East Server II (DS-3 OC-12)"])
 
 ## `spin`: likely same (0 same, 0 different, of 10 pairs)
-- `-=SpiN=-`: 1 demos, 12 min, tags ['-=', '=-']
+- `-=SpiN=-`: 1 demos, 12 min, tags ['-=']
 - `SS[Rclaw]-SpiN`: 2 demos, 76 min, tags ['ss[rclaw']
 - `SpiN -=VuP=-`: 5 demos, 130 min, tags ['vup']
 - `[EoF]SpiN`: 2 demos, 54 min, tags ['eof']
@@ -6587,7 +6587,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `[ROC] BaM` / `bam-=VuP=-`: 3 players went from roc to vup together (probably a clan that changed its tag)
 
 ## `khanrak`: likely same (0 same, 0 different, of 21 pairs)
-- `=-Khanrak-=`: 2 demos, 46 min, tags ['-=', '=-']
+- `=-Khanrak-=`: 2 demos, 46 min, tags ['-=']
 - `Khanrak`: 2 demos, 43 min, tags -
 - `Khanrak      ?E?`: 1 demos, 22 min, tags ['?e?']
 - `TF_Khanrak`: 1 demos, 25 min, tags ['tf_']
@@ -6864,7 +6864,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `merlin`: likely same (0 same, 0 different, of 15 pairs)
 - `+NC-Merlin+`: 4 demos, 111 min, tags ['+nc']
-- `:[Merlin]:`: 7 demos, 159 min, tags [':']
+- `:[Merlin]:`: 7 demos, 159 min, tags [':[']
 - `GFA|Merlin`: 1 demos, 51 min, tags ['gfa']
 - `Merlin+GoD+`: 1 demos, 33 min, tags ['+god+']
 - `{ASK} Merlin`: 1 demos, 2 min, tags ['ask']
@@ -6872,7 +6872,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `+NC-Merlin+` / `|WC|Merlin`: 6 players went from +nc to wc together (probably a clan that changed its tag)
 
 ## `gringo`: likely same (0 same, 0 different, of 3 pairs) (assumed one person)
-- `-=USW-Gringo=-`: 7 demos, 162 min, tags ['=-', 'usw']
+- `-=USW-Gringo=-`: 7 demos, 162 min, tags ['-=', 'usw']
 - `WSBN|Gringo`: 2 demos, 37 min, tags ['wsbn']
 - `[FTM]Gringo`: 10 demos, 266 min, tags ['ftm']
   - `-=USW-Gringo=-` / `WSBN|Gringo`: 5 players went from usw to wsbn together (probably a clan that changed its tag)
@@ -7033,7 +7033,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `night`: likely same (0 same, 0 different, of 21 pairs)
 - `=WA= Night-X-.1`: 1 demos, 29 min, tags ['wa', 'x']
 - `Night-X-`: 1 demos, 17 min, tags ['x']
-- `Night-X- - :(`: 3 demos, 129 min, tags [':', 'x']
+- `Night-X- - :(`: 3 demos, 129 min, tags ['): -', 'x']
 - `Night-X-.1`: 1 demos, 21 min, tags ['x']
 - `Night-X-{d-i}`: 5 demos, 1 min, tags ['d-i', 'x']
 - `Night[ETW]`: 6 demos, 143 min, tags ['etw']
@@ -7065,7 +7065,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `fearme`: likely same (0 same, 0 different, of 3 pairs)
 - `fearme =X=`: 13 demos, 227 min, tags ['x']
-- `|$|fearme|$|`: 1 demos, 39 min, tags ['$']
+- `|$|fearme|$|`: 1 demos, 39 min, tags ['|$|']
 - `|:SoS:|fearme`: 4 demos, 88 min, tags [':sos:']
   - `fearme =X=` / `|:SoS:|fearme`: 2 players went from :sos: to x together (probably a clan that changed its tag)
 
@@ -7462,7 +7462,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `crazynick`: likely same (0 same, 0 different, of 10 pairs) (answered)
 - `-W- crazynick`: 2 demos, 51 min, tags ['w']
-- `=-crazynick-=`: 2 demos, 46 min, tags ['-=', '=-']
+- `=-crazynick-=`: 2 demos, 46 min, tags ['-=']
 - `=I= crazynick`: 2 demos, 32 min, tags ['i']
 - `>s<-crazynick`: 2 demos, 54 min, tags ['s']
 - `[FTM]crazynick`: 9 demos, 267 min, tags ['ftm']
@@ -7535,7 +7535,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `bizzy`: likely same (0 same, 0 different, of 45 pairs)
 - `*iW*bizzy`: 2 demos, 36 min, tags ['iw']
-- `:[BizZy]:`: 2 demos, 46 min, tags [':']
+- `:[BizZy]:`: 2 demos, 46 min, tags [':[']
 - `B  i  Z  z  Y`: 2 demos, 62 min, tags -
 - `BiZzY -sL-`: 2 demos, 55 min, tags ['sl']
 - `^iG^BiZzY`: 1 demos, 60 min, tags ['ig']
@@ -7577,7 +7577,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `OuTLaW` / `outlaw`: same name: only spacing, capitals or punctuation differ
 
 ## `chaotik`: likely same (0 same, 0 different, of 15 pairs)
-- `-=USW-Chaotik=-`: 3 demos, 90 min, tags ['=-', 'usw']
+- `-=USW-Chaotik=-`: 3 demos, 90 min, tags ['-=', 'usw']
 - `ChAoTiK|E`: 1 demos, 34 min, tags ['e']
 - `Chaotik`: 3 demos, 79 min, tags -
 - `Chaotik      *S*`: 1 demos, 42 min, tags ['s']
@@ -7620,7 +7620,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `furious`: likely same (0 same, 0 different, of 6 pairs)
 - `:|NS|: Furious`: 8 demos, 214 min, tags [':|ns|:']
-- `=?= furious`: 5 demos, 172 min, tags ['?']
+- `=?= furious`: 5 demos, 172 min, tags ['=?=']
 - `=|rL|= FuRiOuS`: 2 demos, 51 min, tags ['rl']
 - `Furious`: 1 demos, 3 min, tags -
   - `=?= furious` / `Furious`: same name: only spacing, capitals or punctuation differ
@@ -7863,7 +7863,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `redwing[JAMZ]` / `|SCRUBS|redwing`: 2 players went from jamz to scrubs together (probably a clan that changed its tag)
 
 ## `desert`: likely same (0 same, 0 different, of 15 pairs)
-- `:[] Desert-Storm`: 2 demos, 60 min, tags [':', 'storm']
+- `:[] Desert-Storm`: 2 demos, 60 min, tags [':[]', 'storm']
 - `RS_Desert`: 4 demos, 128 min, tags ['rs_']
 - `RS_Desert.`: 1 demos, 55 min, tags ['rs_']
 - `ReZ| DesertStorm`: 1 demos, 46 min, tags ['rez']
@@ -7977,7 +7977,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `[HO]Pain` / `[OCA]Pain`: 2 players went from ho to oca together (probably a clan that changed its tag)
 
 ## `vesuv`: likely same (0 same, 0 different, of 6 pairs)
-- `:[] vesuv`: 2 demos, 59 min, tags [':']
+- `:[] vesuv`: 2 demos, 59 min, tags [':[]']
 - `Rev.vesuv`: 2 demos, 57 min, tags ['rev.']
 - `vesuv`: 10 demos, 349 min, tags -
 - `{VV}vesuv`: 1 demos, 29 min, tags ['vv']
@@ -8046,7 +8046,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `krush`: likely same (0 same, 0 different, of 15 pairs)
 - `-w- krush`: 1 demos, 26 min, tags ['w']
-- `:[Krush]:`: 2 demos, 36 min, tags [':']
+- `:[Krush]:`: 2 demos, 36 min, tags [':[']
 - `[S=A]Krush`: 1 demos, 1 min, tags ['s=a']
 - `[SES] krush`: 1 demos, 26 min, tags ['ses']
 - `krush`: 3 demos, 81 min, tags -
@@ -8202,7 +8202,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `[E5] Transfix` / `[E5m] Transfix`: 13 players went from e5 to e5m together (probably a clan that changed its tag)
 
 ## `moab`: likely same (0 same, 0 different, of 6 pairs)
-- `:[moab]:`: 2 demos, 49 min, tags [':']
+- `:[moab]:`: 2 demos, 49 min, tags [':[']
 - `RS_moab`: 9 demos, 224 min, tags ['rs_']
 - `RS_moab|BJ`: 1 demos, 14 min, tags ['bj', 'rs_']
 - `[E|moab]`: 3 demos, 86 min, tags ['e']
@@ -8368,10 +8368,10 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `TsN|Magus` / `[USR]Magus`: 3 players went from tsn to usr together (probably a clan that changed its tag)
 
 ## `havok`: likely same (0 same, 0 different, of 21 pairs)
-- `-HaVoK - :(`: 3 demos, 128 min, tags [':']
-- `-HaVoK - ;)`: 1 demos, 11 min, tags [';']
+- `-HaVoK - :(`: 3 demos, 128 min, tags ['): -']
+- `-HaVoK - ;)`: 1 demos, 11 min, tags ['(;']
 - `-HaVoK-`: 1 demos, 3 min, tags -
-- `<)?(>HaVoK`: 1 demos, 25 min, tags ['?']
+- `<)?(>HaVoK`: 1 demos, 25 min, tags ['<)?(>']
 - `Havok[OxY]`: 6 demos, 103 min, tags ['oxy']
 - `Mg12|Havok`: 1 demos, 32 min, tags ['mg12']
 - `[RoF]Havok_`: 1 demos, 5 min, tags ['rof']
@@ -8432,8 +8432,8 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `man`: likely same (0 same, 0 different, of 10 pairs)
 - `G-Man`: 1 demos, 38 min, tags ['g']
 - `[ASS] Man`: 3 demos, 42 min, tags ['ass']
-- `[VDI]G-man>>--->`: 1 demos, 12 min, tags ['>>--->', 'g', 'vdi']
-- `[VDI]G-man>>>->`: 7 demos, 141 min, tags ['>>>->', 'g', 'vdi']
+- `[VDI]G-man>>--->`: 1 demos, 12 min, tags ['<---<<', 'g', 'vdi']
+- `[VDI]G-man>>>->`: 7 demos, 141 min, tags ['<-<<<', 'g', 'vdi']
 - `|aYg.-ill-man|`: 2 demos, 120 min, tags ['ayg.', 'ill']
   - `[VDI]G-man>>--->` / `[VDI]G-man>>>->`: same name and clan tag: only spacing, capitals or where the tag sits differ
 
@@ -8462,8 +8462,8 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `diablo`: likely same (0 same, 0 different, of 28 pairs)
 - `)KoTC( Diablo`: 1 demos, 41 min, tags ['kotc']
 - `CX-Diablo.1`: 1 demos, 12 min, tags ['cx']
-- `DIABLO(_)`: 1 demos, 0 min, tags ['_']
-- `DIABLO(_)[sd`: 4 demos, 134 min, tags ['_', 'sd']
+- `DIABLO(_)`: 1 demos, 0 min, tags ['(_)']
+- `DIABLO(_)[sd`: 4 demos, 134 min, tags ['(_)', 'sd']
 - `Diablo`: 1 demos, 16 min, tags -
 - `[BFG] Diablo`: 3 demos, 55 min, tags ['bfg']
 - `{FSC}Diablo -PTT`: 1 demos, 50 min, tags ['fsc', 'ptt']
@@ -8512,7 +8512,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `[VDI]PoRnStAr`: 1 demos, 26 min, tags ['vdi']
 - `[VDI]PorNstaR`: 1 demos, 4 min, tags ['vdi']
 - `[VDI]PornStar`: 3 demos, 64 min, tags ['vdi'], theme ['Star']
-- `[VDI]|PoRnStAr|*`: 2 demos, 3 min, tags ['vdi', '|*']
+- `[VDI]|PoRnStAr|*`: 2 demos, 3 min, tags ['*|', 'vdi']
   - `PoRnStAr|RT` / `[VDI]PoRnStAr`: 3 players went from rt to vdi together (probably a clan that changed its tag)
   - `PoRnStAr|RT` / `[VDI]PorNstaR`: 3 players went from rt to vdi together (probably a clan that changed its tag)
   - `PoRnStAr|RT` / `[VDI]PornStar`: 3 players went from rt to vdi together (probably a clan that changed its tag)
@@ -8635,7 +8635,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `swordfish`: likely same (0 same, 0 different, of 6 pairs)
 - `=KW= Swordfish`: 1 demos, 0 min, tags ['kw']
 - `Swordfish`: 5 demos, 332 min, tags -
-- `Swordfish [_|_]`: 1 demos, 84 min, tags ['_|_']
+- `Swordfish [_|_]`: 1 demos, 84 min, tags ['[_|_]']
 - `|SoV| Swordfish`: 6 demos, 209 min, tags ['sov']
   - `Swordfish` / `Swordfish [_|_]`: same name: only spacing, capitals or punctuation differ
 
@@ -8904,7 +8904,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `mrfuji`: likely same (0 same, 0 different, of 6 pairs)
 - `$PwP$MrFuji`: 2 demos, 58 min, tags ['$pwp$']
 - `MrFuji`: 2 demos, 69 min, tags -
-- `]?[MrFuji`: 8 demos, 96 min, tags ['?']
+- `]?[MrFuji`: 8 demos, 96 min, tags [']?[']
 - `sb.MrFuji`: 1 demos, 14 min, tags ['sb']
   - `MrFuji` / `]?[MrFuji`: same name: only spacing, capitals or punctuation differ
 
@@ -8946,7 +8946,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `kyro`: likely same (0 same, 0 different, of 15 pairs)
 - `(S)-kyro`: 1 demos, 25 min, tags ['s']
-- `:[] kyro`: 2 demos, 57 min, tags [':']
+- `:[] kyro`: 2 demos, 57 min, tags [':[]']
 - `[i]-kyro`: 2 demos, 52 min, tags ['i']
 - `cRaZy^kYrO`: 2 demos, 29 min, tags ['crazy']
 - `kyro`: 4 demos, 55 min, tags -
@@ -9005,7 +9005,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `-U-Redneck90` / `LoS-Redneck90`: 3 players went from los to u together (probably a clan that changed its tag)
 
 ## `snow`: likely same (0 same, 0 different, of 6 pairs)
-- `=?= snow`: 5 demos, 172 min, tags ['?']
+- `=?= snow`: 5 demos, 172 min, tags ['=?=']
 - `FTB, snow`: 2 demos, 54 min, tags ['ftb,']
 - `[57th]Snow`: 2 demos, 63 min, tags ['57th']
 - `snow`: 3 demos, 156 min, tags -
@@ -9128,7 +9128,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `TKB|Smack Dab` / `[57th-A]SmackDab`: 2 players went from 57th-a to tkb together (probably a clan that changed its tag)
 
 ## `hunter`: likely same (0 same, 0 different, of 21 pairs)
-- `><#><Hunter`: 2 demos, 91 min, tags ['#']
+- `><#><Hunter`: 2 demos, 91 min, tags ['><#><']
 - `HUNTER`: 1 demos, 11 min, tags -
 - `Void|Hunter`: 5 demos, 110 min, tags ['void']
 - `Void|Hunter|SM`: 1 demos, 20 min, tags ['sm', 'void']
@@ -9249,7 +9249,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `?E?BuffNBlu` / `[FTM]BuffNBlu`: 2 players went from ?e? to ftm together (probably a clan that changed its tag)
 
 ## `darkness`: likely same (0 same, 0 different, of 6 pairs)
-- `[-|-]Darkness`: 1 demos, 26 min, tags ['[-', '|-]']
+- `[-|-]Darkness`: 1 demos, 26 min, tags ['-]', '[-|']
 - `[Malks] Darkness`: 3 demos, 106 min, tags ['malks']
 - `[SES] Darkness`: 7 demos, 186 min, tags ['ses']
 - `[UPL]Darkness`: 1 demos, 54 min, tags ['upl']
@@ -9458,8 +9458,8 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `Dingle.no` / `[AV] Dingle`: 3 players went from .no to av together (probably a clan that changed its tag)
 
 ## `zemesis`: likely same (0 same, 0 different, of 15 pairs)
-- `:[ZemesiS]:`: 1 demos, 16 min, tags [':']
-- `:[zemesis]:`: 2 demos, 63 min, tags [':']
+- `:[ZemesiS]:`: 1 demos, 16 min, tags [':[']
+- `:[zemesis]:`: 2 demos, 63 min, tags [':[']
 - `E|C-ZemesiS`: 3 demos, 68 min, tags ['e|c']
 - `Zemesis`: 1 demos, 1 min, tags -
 - `|WC|-zemesis.cs`: 3 demos, 87 min, tags ['.cs', 'wc']
@@ -9562,7 +9562,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `[POE]-Animal` / `zX-Animal`: 3 players went from poe to zx together (probably a clan that changed its tag)
 
 ## `shaggy`: likely same (0 same, 0 different, of 3 pairs)
-- `><#><Shaggy`: 1 demos, 62 min, tags ['#']
+- `><#><Shaggy`: 1 demos, 62 min, tags ['><#><']
 - `Shaggy`: 3 demos, 69 min, tags -
 - `[S=A]Shaggy-Z`: 7 demos, 249 min, tags ['s=a', 'z']
   - `><#><Shaggy` / `Shaggy`: same name: only spacing, capitals or punctuation differ
@@ -9642,7 +9642,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `daydreamer`: likely same (0 same, 0 different, of 3 pairs) (assumed one person)
 - `DayDreamer`: 1 demos, 25 min, tags -
-- `]?[daydreamer`: 9 demos, 325 min, tags ['?']
+- `]?[daydreamer`: 9 demos, 325 min, tags [']?[']
 - `daydreamer?`: 1 demos, 18 min, tags -
   - `DayDreamer` / `]?[daydreamer`: same name: only spacing, capitals or punctuation differ
   - `DayDreamer` / `daydreamer?`: same name: only spacing, capitals or punctuation differ
@@ -9689,7 +9689,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `stingr`: likely same (0 same, 0 different, of 10 pairs)
 - `*FoA*stingR`: 2 demos, 1 min, tags ['foa']
 - `STINGr`: 2 demos, 43 min, tags -
-- `STINGr - >=)`: 4 demos, 141 min, tags ['>=)']
+- `STINGr - >=)`: 4 demos, 141 min, tags ['(=<']
 - `eV-STINGr`: 1 demos, 30 min, tags ['ev']
 - `sb.STINGr`: 1 demos, 2 min, tags ['sb']
   - `STINGr` / `STINGr - >=)`: same name: only spacing, capitals or punctuation differ
@@ -9881,7 +9881,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `^i^Core` / `v!v Core`: 3 players went from i to v!v together (probably a clan that changed its tag)
 
 ## `wyrd`: likely same (0 same, 0 different, of 10 pairs)
-- `(_;_)Wyrd-Ass`: 3 demos, 64 min, tags ['_;_', 'ass']
+- `(_;_)Wyrd-Ass`: 3 demos, 64 min, tags ['(_;_)', 'ass']
 - `CR: Wyrd |MERC|`: 1 demos, 5 min, tags ['cr:', 'merc']
 - `CR:Wyrd[MERC]`: 2 demos, 62 min, tags ['cr:', 'merc']
 - `[USR]Wyrd`: 1 demos, 38 min, tags ['usr']
@@ -9912,7 +9912,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `BoonDock[sd` / `BoonDock]sd`: same name and clan tag: only spacing, capitals or where the tag sits differ
 
 ## `rosdower`: likely same (0 same, 0 different, of 15 pairs)
-- `(:Rosdower:)`: 2 demos, 49 min, tags [':']
+- `(:Rosdower:)`: 2 demos, 49 min, tags ['(:']
 - `-R- Rosdower`: 1 demos, 20 min, tags ['r']
 - `INH*Rosdower`: 2 demos, 32 min, tags ['inh']
 - `Rosdower`: 1 demos, 25 min, tags -
@@ -10293,7 +10293,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `iohcyah`: likely same (0 same, 0 different, of 6 pairs)
 - `*F-Iohcyah*`: 1 demos, 29 min, tags ['f']
 - `*F-iohcyah*`: 6 demos, 189 min, tags ['f']
-- `>-iohcyah`: 1 demos, 26 min, tags ['>-']
+- `>-iohcyah`: 1 demos, 26 min, tags ['-<']
 - `iohcyah`: 1 demos, 13 min, tags -
   - `*F-Iohcyah*` / `*F-iohcyah*`: same name and clan tag: only spacing, capitals or where the tag sits differ
   - `>-iohcyah` / `iohcyah`: same name: only spacing, capitals or punctuation differ
@@ -10733,7 +10733,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `[i]-XCat` / `{VV}XCat`: 3 players went from i to vv together (probably a clan that changed its tag)
 
 ## `endoftheline`: likely same (0 same, 0 different, of 6 pairs)
-- `:[] EndOfTheLine`: 2 demos, 60 min, tags [':']
+- `:[] EndOfTheLine`: 2 demos, 60 min, tags [':[]']
 - `[i]-EndOfTheLine`: 3 demos, 80 min, tags ['i']
 - `[r].EndOfTheLine`: 2 demos, 59 min, tags ['r].']
 - `nR|EndOfTheLine`: 1 demos, 31 min, tags ['nr']
@@ -10747,7 +10747,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - shared servers: 1 (['A.S.K. Server 1 {ASK}'])
 
 ## `3nc0re`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
-- `.:|3nc0re`: 7 demos, 174 min, tags ['.:']
+- `.:|3nc0re`: 7 demos, 174 min, tags ['.:|']
 - `::3nc0re`: 1 demos, 28 min, tags ['::']
   - `.:|3nc0re` / `::3nc0re`: same name: only spacing, capitals or punctuation differ
 
@@ -11260,7 +11260,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `Newbie` / `newbie`: same name: only spacing, capitals or punctuation differ
 
 ## `suga`: likely same (0 same, 0 different, of 10 pairs)
-- `-] S u g a' [-`: 3 demos, 58 min, tags ['-]', '[-']
+- `-] S u g a' [-`: 3 demos, 58 min, tags ['-]']
 - `=PT= S u g a'`: 1 demos, 11 min, tags ['pt']
 - `E|C- S u g a'`: 1 demos, 4 min, tags ['e|c']
 - `S  u  g  a'_`: 1 demos, 26 min, tags -
@@ -11310,7 +11310,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `jive`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
 - `^iG^Jive`: 6 demos, 93 min, tags ['ig']
-- `c=||Jive>>`: 1 demos, 22 min, tags ['>>', 'c']
+- `c=||Jive>>`: 1 demos, 22 min, tags ['<<', 'c']
   - `^iG^Jive` / `c=||Jive>>`: 2 players went from c to ig together (probably a clan that changed its tag)
 
 ## `moistyman`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
@@ -11352,7 +11352,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - shared tags: ['ask']
 
 ## `prophecy`: likely same (0 same, 0 different, of 3 pairs)
-- `[**]-Prophecy`: 2 demos, 50 min, tags ['[**]-']
+- `[**]-Prophecy`: 2 demos, 50 min, tags ['-[**]']
 - `[n202] Prophecy`: 1 demos, 0 min, tags ['n202']
 - `|OPs|Prophecy`: 4 demos, 58 min, tags ['ops']
   - `[n202] Prophecy` / `|OPs|Prophecy`: 3 players went from n202 to ops together (probably a clan that changed its tag)
@@ -11476,7 +11476,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - shared tags: ['tkb']
 
 ## `arthug`: likely same (0 same, 0 different, of 6 pairs)
-- `=-arThuG-=`: 2 demos, 18 min, tags ['-=', '=-']
+- `=-arThuG-=`: 2 demos, 18 min, tags ['-=']
 - `arThuG`: 3 demos, 140 min, tags -
 - `arThuG -sL-`: 1 demos, 24 min, tags ['sl']
 - `va.arThuG`: 1 demos, 24 min, tags ['va.']
@@ -11523,7 +11523,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `arbiter`: likely same (0 same, 0 different, of 3 pairs)
 - `Arbiter|L`: 4 demos, 97 min, tags ['l']
 - `Arbiter|L|`: 2 demos, 65 min, tags ['l']
-- `[GF]-*Arbiter*-`: 1 demos, 20 min, tags ['*-', '-*', 'gf']
+- `[GF]-*Arbiter*-`: 1 demos, 20 min, tags ['*-', 'gf']
   - `Arbiter|L` / `Arbiter|L|`: same name and clan tag: only spacing, capitals or where the tag sits differ
 
 ## `lethal`: likely same (0 same, 0 different, of 10 pairs)
@@ -11572,7 +11572,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `{III}-Un4given` / `|TIA|Un4given`: 2 players went from iii to tia together (probably a clan that changed its tag)
 
 ## `kold`: likely same (0 same, 0 different, of 3 pairs)
-- `[?]-kold?`: 3 demos, 91 min, tags ['?']
+- `[?]-kold?`: 3 demos, 91 min, tags ['-[?]']
 - `kold?`: 3 demos, 52 min, tags -
 - `nF|kold?`: 1 demos, 25 min, tags ['nf']
   - `[?]-kold?` / `kold?`: same name: only spacing, capitals or punctuation differ
@@ -11585,7 +11585,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `ChaoStar^Virus` / `^iG^ChaoStar`: 2 players went from ig to virus together (probably a clan that changed its tag)
 
 ## `dman`: likely same (0 same, 0 different, of 6 pairs)
-- `:<Dman>:`: 1 demos, 34 min, tags [':']
+- `:<Dman>:`: 1 demos, 34 min, tags [':<']
 - `Dman`: 1 demos, 30 min, tags -
 - `td|Dman`: 2 demos, 38 min, tags ['td']
 - `|-R-|Dman`: 3 demos, 43 min, tags ['r']
@@ -11683,7 +11683,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `Oldman` / `oldman`: same name: only spacing, capitals or punctuation differ
 
 ## `rootb33r`: likely same (0 same, 0 different, of 6 pairs)
-- `:[rootb33r]:`: 1 demos, 4 min, tags [':']
+- `:[rootb33r]:`: 1 demos, 4 min, tags [':[']
 - `F]:rootb33r:[R`: 1 demos, 4 min, tags ['f', 'r']
 - `F]rootb33r[R`: 2 demos, 105 min, tags ['f', 'r']
 - `wtf-rootb33r`: 2 demos, 105 min, tags ['wtf']
@@ -11769,7 +11769,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `-K-zLuRsOaK` / `[Khorne]zLuRsOaK`: 7 players went from k to khorne together (probably a clan that changed its tag)
 
 ## `panther`: likely same (0 same, 0 different, of 10 pairs)
-- `:<Panther>:`: 1 demos, 31 min, tags [':']
+- `:<Panther>:`: 1 demos, 31 min, tags [':<']
 - `Panther`: 2 demos, 27 min, tags -
 - `Panther<GSU>`: 1 demos, 14 min, tags ['gsu']
 - `Panther[OO]`: 1 demos, 9 min, tags ['oo']
@@ -11839,7 +11839,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `RS_Godfather` / `{FSC}Godfather`: 2 players went from fsc to rs_ together (probably a clan that changed its tag)
 
 ## `ironman`: likely same (0 same, 0 different, of 6 pairs)
-- `><#><IronMan`: 1 demos, 39 min, tags ['#']
+- `><#><IronMan`: 1 demos, 39 min, tags ['><#><']
 - `SdB| IRONMAN`: 2 demos, 43 min, tags ['sdb']
 - `[SDB] IRONMAN`: 2 demos, 62 min, tags ['sdb']
 - `{CrM} Ironman`: 1 demos, 0 min, tags ['crm']
@@ -11868,7 +11868,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `headhunter`: likely same (0 same, 0 different, of 6 pairs)
 - `HeadhunteR`: 1 demos, 25 min, tags -
-- `HeadhunteR - >)`: 2 demos, 18 min, tags ['>)']
+- `HeadhunteR - >)`: 2 demos, 18 min, tags ['(<']
 - `[HEADHUNTER]`: 1 demos, 0 min, tags -
 - `[UPL]HeadhunteR`: 2 demos, 62 min, tags ['upl']
   - `HeadhunteR` / `HeadhunteR - >)`: same name: only spacing, capitals or punctuation differ
@@ -11879,17 +11879,17 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `Arson`: 1 demos, 7 min, tags -
 - `bwt.ArsoN`: 1 demos, 19 min, tags ['bwt.']
 - `cRaZy^ArsoN`: 2 demos, 55 min, tags ['crazy']
-- `|$|arson|$|`: 2 demos, 17 min, tags ['$']
+- `|$|arson|$|`: 2 demos, 17 min, tags ['|$|']
   - `Arson` / `|$|arson|$|`: same name: only spacing, capitals or punctuation differ
 
 ## `shot`: likely same (0 same, 0 different, of 3 pairs)
 - `-69- shot`: 1 demos, 1 min, tags ['69']
-- `:[S h o T]:`: 2 demos, 41 min, tags [':']
-- `:[Shot]:`: 3 demos, 51 min, tags [':']
+- `:[S h o T]:`: 2 demos, 41 min, tags [':[']
+- `:[Shot]:`: 3 demos, 51 min, tags [':[']
   - `:[S h o T]:` / `:[Shot]:`: same name: only spacing, capitals or punctuation differ
 
 ## `spaceghost`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
-- `:[SpaceGhost]:`: 5 demos, 96 min, tags [':']
+- `:[SpaceGhost]:`: 5 demos, 96 min, tags [':[']
 - `SpaceGhost`: 1 demos, 19 min, tags -
   - `:[SpaceGhost]:` / `SpaceGhost`: same name: only spacing, capitals or punctuation differ
 
@@ -11911,7 +11911,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `[ether]-Zombie-`: 1 demos, 14 min, tags ['ether']
 - `{IBZ}Zombie`: 2 demos, 28 min, tags ['ibz']
 - `{MXK}Zombie`: 1 demos, 5 min, tags ['mxk']
-- `|$|ZomBie|$|`: 1 demos, 39 min, tags ['$']
+- `|$|ZomBie|$|`: 1 demos, 39 min, tags ['|$|']
   - `<Zombie>` / `|$|ZomBie|$|`: same name: only spacing, capitals or punctuation differ
 
 ## `aliengirls`: likely same (0 same, 0 different, of 3 pairs)
@@ -12156,7 +12156,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `-KT-Labatyd` / `[ENG]Labatyd`: 3 players went from eng to kt together (probably a clan that changed its tag)
 
 ## `leif`: likely same (0 same, 0 different, of 3 pairs) (assumed one person)
-- `:[Leif|A]:`: 1 demos, 62 min, tags [':', 'a']
+- `:[Leif|A]:`: 1 demos, 62 min, tags [':[', 'a']
 - `|Ei|LEIF.aa`: 3 demos, 112 min, tags ['.aa', 'ei']
 - `|iN|LEIF`: 1 demos, 36 min, tags ['in']
   - `:[Leif|A]:` / `|Ei|LEIF.aa`: 2 players went from .aa/ei to a together (probably a clan that changed its tag)
@@ -12249,7 +12249,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `tweak`: likely same (0 same, 0 different, of 3 pairs)
 - `Dr.Tweak`: 2 demos, 46 min, tags ['dr.']
 - `Tweak`: 1 demos, 1 min, tags -
-- `[!] Tweak [:]`: 2 demos, 75 min, tags ['!', ':']
+- `[!] Tweak [:]`: 2 demos, 75 min, tags ['[!]', '[:]']
   - `Tweak` / `[!] Tweak [:]`: same name: only spacing, capitals or punctuation differ
 
 ## `koyaanis`: likely same (0 same, 0 different, of 3 pairs)
@@ -12377,7 +12377,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `nemisis`: likely same (0 same, 0 different, of 6 pairs)
 - ` Nemisis{DOGG}`: 2 demos, 52 min, tags ['dogg']
-- `(:)= -NemisiS-`: 1 demos, 2 min, tags [')=', ':']
+- `(:)= -NemisiS-`: 1 demos, 2 min, tags ['(:', ')=']
 - `Nemisis`: 1 demos, 16 min, tags -
 - `nemisis`: 1 demos, 15 min, tags -
   - `(:)= -NemisiS-` / `Nemisis`: same name: only spacing, capitals or punctuation differ
@@ -12412,7 +12412,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `{CG}Hellsfury` / `{cg}Hellsfury`: same name and clan tag: only spacing, capitals or where the tag sits differ
 
 ## `dev`: likely same (0 same, 0 different, of 3 pairs)
-- `/dev/.`: 1 demos, 15 min, tags ['/.']
+- `/dev/.`: 1 demos, 15 min, tags ['./']
 - `UX|-dEv-`: 2 demos, 63 min, tags ['ux']
 - `|MX3| dev`: 2 demos, 126 min, tags ['mx3']
   - `UX|-dEv-` / `|MX3| dev`: 2 players went from mx3 to ux together (probably a clan that changed its tag)
@@ -12435,8 +12435,8 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `perro`: likely same (0 same, 0 different, of 6 pairs)
 - `ES PERRO!`: 1 demos, 0 min, tags ['es']
 - `perro`: 1 demos, 32 min, tags -
-- `|$|E|$|_PERRO!`: 1 demos, 18 min, tags ['$', 'e']
-- `|$|perro|$|`: 2 demos, 67 min, tags ['$']
+- `|$|E|$|_PERRO!`: 1 demos, 18 min, tags ['e', '|$|']
+- `|$|perro|$|`: 2 demos, 67 min, tags ['|$|']
   - `perro` / `|$|perro|$|`: same name: only spacing, capitals or punctuation differ
 
 ## `kermit`: likely same (0 same, 0 different, of 3 pairs) (answered)
@@ -12446,7 +12446,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `KermiT` / `Kermit`: same name: only spacing, capitals or punctuation differ
 
 ## `lightside`: likely same (0 same, 0 different, of 6 pairs)
-- `:[Lightside|A]:`: 1 demos, 1 min, tags [':', 'a']
+- `:[Lightside|A]:`: 1 demos, 1 min, tags [':[', 'a']
 - `ETF-Lightside`: 1 demos, 3 min, tags ['etf']
 - `[AI] Lightside`: 2 demos, 70 min, tags ['ai']
 - `{ask}Lightside`: 1 demos, 40 min, tags ['ask']
@@ -12467,8 +12467,8 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `abot`: likely same (0 same, 0 different, of 3 pairs)
 - `aCs-Ki||abot`: 2 demos, 76 min, tags ['acs', 'ki']
-- `|$|Ki||abot*|$|`: 1 demos, 17 min, tags ['$', 'ki']
-- `|$|Ki||abot|$|`: 2 demos, 69 min, tags ['$', 'ki']
+- `|$|Ki||abot*|$|`: 1 demos, 17 min, tags ['ki', '|$|']
+- `|$|Ki||abot|$|`: 2 demos, 69 min, tags ['ki', '|$|']
   - `|$|Ki||abot*|$|` / `|$|Ki||abot|$|`: same name and clan tag: only spacing, capitals or where the tag sits differ
   - shared tags: ['ki']
 
@@ -12491,7 +12491,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `cutie`: likely same (0 same, 0 different, of 6 pairs)
 - `Cutie`: 1 demos, 1 min, tags -
 - `Princess Cutie`: 2 demos, 41 min, tags ['princess']
-- `[BOS]Cutie =)))`: 1 demos, 1 min, tags ['=)))', 'bos']
+- `[BOS]Cutie =)))`: 1 demos, 1 min, tags ['(((=', 'bos']
 - `cutie`: 1 demos, 2 min, tags -
   - `Cutie` / `cutie`: same name: only spacing, capitals or punctuation differ
 
@@ -12512,16 +12512,16 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `{d-i}Softstepa` / `{d-i}softstepa`: same name and clan tag: only spacing, capitals or where the tag sits differ
 
 ## `jees`: likely same (0 same, 0 different, of 3 pairs)
-- `(:)= Jees`: 1 demos, 3 min, tags [')=', ':']
+- `(:)= Jees`: 1 demos, 3 min, tags ['(:', ')=']
 - `Jees`: 1 demos, 16 min, tags -
 - `Jees.dk`: 3 demos, 109 min, tags ['.dk']
   - `(:)= Jees` / `Jees`: same name: only spacing, capitals or punctuation differ
 
 ## `lypse`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
-- `*:ApoC|LypSe:/`: 4 demos, 94 min, tags [':', ':/', 'apoc']
-- `*:ApoC|LypSe:/.1`: 1 demos, 11 min, tags [':', ':/', 'apoc']
+- `*:ApoC|LypSe:/`: 4 demos, 94 min, tags ['*:', '/:', 'apoc']
+- `*:ApoC|LypSe:/.1`: 1 demos, 11 min, tags ['*:', '/:', 'apoc']
   - `*:ApoC|LypSe:/` / `*:ApoC|LypSe:/.1`: same name and clan tag: only spacing, capitals or where the tag sits differ
-  - shared tags: [':', ':/', 'apoc']
+  - shared tags: ['*:', '/:', 'apoc']
 
 ## `shadowhand`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
 - `KOL-ShadowHand`: 2 demos, 30 min, tags ['kol']
@@ -12562,7 +12562,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `drakon`: likely same (0 same, 0 different, of 6 pairs)
 - `-bTk-Drakon`: 1 demos, 18 min, tags ['btk']
-- `:[DrakoN]:`: 1 demos, 16 min, tags [':']
+- `:[DrakoN]:`: 1 demos, 16 min, tags [':[']
 - `Drakon`: 1 demos, 3 min, tags -
 - `{FSC-}Drakon`: 2 demos, 49 min, tags ['fsc']
   - `:[DrakoN]:` / `Drakon`: same name: only spacing, capitals or punctuation differ
@@ -12689,7 +12689,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `ibyu4dola`: likely same (0 same, 0 different, of 6 pairs)
 - `IByU4Dola`: 1 demos, 27 min, tags -
 - `IByU4Dola?`: 1 demos, 0 min, tags -
-- `[?]IByU4Dola[?]`: 1 demos, 7 min, tags ['?']
+- `[?]IByU4Dola[?]`: 1 demos, 7 min, tags ['[?]']
 - `{VV}IByU4Dola`: 2 demos, 47 min, tags ['vv']
   - `IByU4Dola` / `IByU4Dola?`: same name: only spacing, capitals or punctuation differ
   - `IByU4Dola` / `[?]IByU4Dola[?]`: same name: only spacing, capitals or punctuation differ
@@ -12719,11 +12719,11 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `Navox` / `Navox.1`: same name: only spacing, capitals or punctuation differ
 
 ## `wheat`: likely same (0 same, 0 different, of 3 pairs)
-- `:[Wheat-Thin]:`: 3 demos, 136 min, tags [':', 'thin']
-- `:[Wheat]:`: 1 demos, 8 min, tags [':']
-- `:[wheat-thin]:`: 1 demos, 31 min, tags [':', 'thin']
+- `:[Wheat-Thin]:`: 3 demos, 136 min, tags [':[', 'thin']
+- `:[Wheat]:`: 1 demos, 8 min, tags [':[']
+- `:[wheat-thin]:`: 1 demos, 31 min, tags [':[', 'thin']
   - `:[Wheat-Thin]:` / `:[wheat-thin]:`: same name and clan tag: only spacing, capitals or where the tag sits differ
-  - shared tags: [':']
+  - shared tags: [':[']
 
 ## `stephen`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
 - `-W- Stephen`: 3 demos, 74 min, tags ['w']
@@ -12786,7 +12786,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `[GER]ZiPPoID` / `ea.ZiPPoID`: 7 players went from ea. to ger together (probably a clan that changed its tag)
 
 ## `homer`: likely same (0 same, 0 different, of 3 pairs)
-- `HoMeR :-)`: 1 demos, 1 min, tags [':']
+- `HoMeR :-)`: 1 demos, 1 min, tags ['(-:']
 - `Homer`: 2 demos, 34 min, tags -
 - `[THE]Sir_Homer`: 1 demos, 20 min, tags ['sir', 'the']
   - `HoMeR :-)` / `Homer`: same name: only spacing, capitals or punctuation differ
@@ -12894,7 +12894,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `pagy`: likely same (0 same, 0 different, of 3 pairs)
 - `/AV/Pagy`: 2 demos, 11 min, tags ['/av/']
-- `Pagy ((V))`: 1 demos, 18 min, tags ['))', 'v']
+- `Pagy ((V))`: 1 demos, 18 min, tags ['((', 'v']
 - `{ASK}Pagy`: 1 demos, 19 min, tags ['ask']
   - `Pagy ((V))` / `{ASK}Pagy`: 4 players went from ask to v together (probably a clan that changed its tag)
 
@@ -12908,7 +12908,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `wesley`: likely same (0 same, 0 different, of 6 pairs)
 - `Wesley`: 1 demos, 37 min, tags -
-- `[-Wesley.310+]`: 1 demos, 18 min, tags ['+', '310', '[-']
+- `[-Wesley.310+]`: 1 demos, 18 min, tags ['+]', '-]', '310']
 - `[USR] Wesley`: 1 demos, 29 min, tags ['usr']
 - `[USR]Wesley`: 1 demos, 1 min, tags ['usr']
   - `[USR] Wesley` / `[USR]Wesley`: same name and clan tag: only spacing, capitals or where the tag sits differ
@@ -12948,7 +12948,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `strazi`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
 - `strazi`: 1 demos, 1 min, tags -
-- `|$|strazi|$|`: 3 demos, 107 min, tags ['$']
+- `|$|strazi|$|`: 3 demos, 107 min, tags ['|$|']
   - `strazi` / `|$|strazi|$|`: same name: only spacing, capitals or punctuation differ
 
 ## `fyreknight`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
@@ -12968,7 +12968,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `foxxx`: likely same (0 same, 0 different, of 3 pairs)
 - `(Foxxx.exe)`: 1 demos, 14 min, tags ['exe']
-- `><#><Foxxx`: 2 demos, 73 min, tags ['#']
+- `><#><Foxxx`: 2 demos, 73 min, tags ['><#><']
 - `Foxxx`: 1 demos, 18 min, tags -
   - `><#><Foxxx` / `Foxxx`: same name: only spacing, capitals or punctuation differ
 
@@ -13138,7 +13138,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `madoka`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
 - `Madoka?`: 3 demos, 70 min, tags -
-- `[?]Madoka`: 1 demos, 26 min, tags ['?']
+- `[?]Madoka`: 1 demos, 26 min, tags ['[?]']
   - `Madoka?` / `[?]Madoka`: same name: only spacing, capitals or punctuation differ
   - shared servers: 1 (["The Wolf's Den"])
 
@@ -13158,8 +13158,8 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `dispatch`: likely same (0 same, 0 different, of 3 pairs)
 - `{FB} Dispatch`: 1 demos, 127 min, tags ['fb']
-- `||.:.|| Dispatch`: 2 demos, 3 min, tags ['.:.']
-- `||.:.||Dispatch.`: 1 demos, 11 min, tags ['.:.']
+- `||.:.|| Dispatch`: 2 demos, 3 min, tags ['|.:.|', '||.:.||']
+- `||.:.||Dispatch.`: 1 demos, 11 min, tags ['|.:.|', '||.:.||']
   - `||.:.|| Dispatch` / `||.:.||Dispatch.`: same name: only spacing, capitals or punctuation differ
 
 ## `capaholic`: likely same (0 same, 0 different, of 3 pairs)
@@ -13230,7 +13230,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `|Ei|RadiantSoul` / `|iN|RadiantSoul`: 2 players went from ei to in together (probably a clan that changed its tag)
 
 ## `avenger`: likely same (0 same, 0 different, of 3 pairs)
-- `-=Avenger=-`: 1 demos, 0 min, tags ['-=', '=-']
+- `-=Avenger=-`: 1 demos, 0 min, tags ['-=']
 - `Avenger`: 1 demos, 15 min, tags -
 - `[OO]SG_Avenger`: 1 demos, 32 min, tags ['oo', 'sg']
   - `-=Avenger=-` / `Avenger`: same name: only spacing, capitals or punctuation differ
@@ -13257,7 +13257,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `horty`: likely same (0 same, 0 different, of 3 pairs)
 - `(S)-$HoRtY`: 1 demos, 25 min, tags ['s']
 - `BH}_$HoRtY`: 1 demos, 38 min, tags ['bh}_']
-- `BH}_*.$HoRtY.*`: 1 demos, 10 min, tags ['.', 'bh}_']
+- `BH}_*.$HoRtY.*`: 1 demos, 10 min, tags ['*.', 'bh}_']
   - `BH}_$HoRtY` / `BH}_*.$HoRtY.*`: same name and clan tag: only spacing, capitals or where the tag sits differ
 
 ## `pillager`: likely same (0 same, 0 different, of 3 pairs)
@@ -13369,7 +13369,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `vort`: likely same (0 same, 0 different, of 3 pairs)
 - `-w- VorT`: 1 demos, 21 min, tags ['w']
 - `VorT`: 1 demos, 61 min, tags -
-- `[-VorT+]?`: 1 demos, 19 min, tags ['[-']
+- `[-VorT+]?`: 1 demos, 19 min, tags ['-]']
   - `VorT` / `[-VorT+]?`: same name: only spacing, capitals or punctuation differ
 
 ## `skyline`: likely same (0 same, 0 different, of 3 pairs)
@@ -13429,7 +13429,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `akula`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
 - `|WC|Akula`: 1 demos, 24 min, tags ['wc']
-- `|WC|akula:)`: 2 demos, 49 min, tags [':', 'wc']
+- `|WC|akula:)`: 2 demos, 49 min, tags ['(:', 'wc']
   - `|WC|Akula` / `|WC|akula:)`: same name and clan tag: only spacing, capitals or where the tag sits differ
   - shared tags: ['wc']
 
@@ -13466,7 +13466,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `booya`: likely same (0 same, 0 different, of 3 pairs)
 - `BOOYA`: 1 demos, 14 min, tags -
 - `Booya`: 1 demos, 7 min, tags -
-- `|$|BOOYA|$|-r`: 1 demos, 28 min, tags ['$', 'r']
+- `|$|BOOYA|$|-r`: 1 demos, 28 min, tags ['r', '|$|']
   - `BOOYA` / `Booya`: same name: only spacing, capitals or punctuation differ
 
 ## `drtorture`: likely same (0 same, 0 different, of 3 pairs)
@@ -13493,10 +13493,10 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - shared tags: ['tkb']
 
 ## `larsin`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
-- `><#><LARSIN`: 1 demos, 4 min, tags ['#']
-- `LARSIN ><#><`: 2 demos, 63 min, tags ['#']
+- `><#><LARSIN`: 1 demos, 4 min, tags ['><#><']
+- `LARSIN ><#><`: 2 demos, 63 min, tags ['<#>', '><#><']
   - `><#><LARSIN` / `LARSIN ><#><`: same name: only spacing, capitals or punctuation differ
-  - shared tags: ['#']
+  - shared tags: ['><#><']
   - shared servers: 1 (['OLA-NJ 2 Public on OC3'])
 
 ## `unipuma`: likely same (0 same, 0 different, of 3 pairs)
@@ -13507,12 +13507,12 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `legohead`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
 - `LegoHead?`: 1 demos, 34 min, tags -
-- `[?]-LegoHead?`: 2 demos, 70 min, tags ['?']
+- `[?]-LegoHead?`: 2 demos, 70 min, tags ['-[?]']
   - `LegoHead?` / `[?]-LegoHead?`: same name: only spacing, capitals or punctuation differ
 
 ## `tripplex`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
 - `TrippleX`: 2 demos, 2 min, tags -
-- `[-|-] TrippleX`: 1 demos, 26 min, tags ['[-', '|-]']
+- `[-|-] TrippleX`: 1 demos, 26 min, tags ['-]', '[-|']
   - `TrippleX` / `[-|-] TrippleX`: same name: only spacing, capitals or punctuation differ
 
 ## `dauthi`: likely same (0 same, 0 different, of 3 pairs) (assumed one person)
@@ -13686,7 +13686,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `Liquid Snake[*]` / `liquid snake`: same name: only spacing, capitals or punctuation differ
 
 ## `lizard`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
-- `:<LizarD>:`: 1 demos, 38 min, tags [':']
+- `:<LizarD>:`: 1 demos, 38 min, tags [':<']
 - `Lizard`: 2 demos, 26 min, tags -
   - `:<LizarD>:` / `Lizard`: same name: only spacing, capitals or punctuation differ
 
@@ -13803,11 +13803,11 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `konkel`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
 - `konkeL*`: 2 demos, 35 min, tags -
-- `konkel^**`: 1 demos, 10 min, tags ['^**']
+- `konkel^**`: 1 demos, 10 min, tags ['**^']
   - `konkeL*` / `konkel^**`: same name: only spacing, capitals or punctuation differ
 
 ## `rolos`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
-- `-=USW-RoloS=-`: 1 demos, 25 min, tags ['=-', 'usw']
+- `-=USW-RoloS=-`: 1 demos, 25 min, tags ['-=', 'usw']
 - `C|RoloS|C`: 2 demos, 67 min, tags ['c']
   - `-=USW-RoloS=-` / `C|RoloS|C`: 2 players went from c to usw together (probably a clan that changed its tag)
 
@@ -14009,7 +14009,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `kokopelli`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
 - `kokopelli`: 1 demos, 1 min, tags -
-- `kokopelli-*`: 1 demos, 1 min, tags ['-*']
+- `kokopelli-*`: 1 demos, 1 min, tags ['*-']
   - `kokopelli` / `kokopelli-*`: same name: only spacing, capitals or punctuation differ
 
 ## `longfang`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
@@ -14149,7 +14149,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `PILSNER` / `Pilsner`: same name: only spacing, capitals or punctuation differ
 
 ## `crust`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
-- `><#>< Crust`: 1 demos, 22 min, tags ['#']
+- `><#>< Crust`: 1 demos, 22 min, tags ['><#><']
 - `Crust`: 1 demos, 3 min, tags -
   - `><#>< Crust` / `Crust`: same name: only spacing, capitals or punctuation differ
 
@@ -14357,16 +14357,15 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `[Macdaddy-rg-]` / `[R]Macdaddy`: 2 players went from r to rg together (probably a clan that changed its tag)
 
 ## `erad`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
-- `><#>< ERAD`: 1 demos, 62 min, tags ['#']
-- `><#><ERAD`: 1 demos, 22 min, tags ['#']
+- `><#>< ERAD`: 1 demos, 62 min, tags ['><#><']
+- `><#><ERAD`: 1 demos, 22 min, tags ['><#><']
   - `><#>< ERAD` / `><#><ERAD`: same name: only spacing, capitals or punctuation differ
-  - shared tags: ['#']
+  - shared tags: ['><#><']
 
 ## `valcron`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
-- `:<Valcron>:`: 1 demos, 38 min, tags [':']
-- `:|Valcron|:`: 1 demos, 23 min, tags [':']
+- `:<Valcron>:`: 1 demos, 38 min, tags [':<']
+- `:|Valcron|:`: 1 demos, 23 min, tags [':|']
   - `:<Valcron>:` / `:|Valcron|:`: same name: only spacing, capitals or punctuation differ
-  - shared tags: [':']
 
 ## `thecrow`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
 - `TheCrow`: 1 demos, 2 min, tags -
@@ -14376,7 +14375,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `guigsy`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
 - `[=W=]Guigsy.1`: 1 demos, 2 min, tags ['w']
-- `[WTc]=|Guigsy|=`: 1 demos, 13 min, tags ['wtc', '|=']
+- `[WTc]=|Guigsy|=`: 1 demos, 13 min, tags ['=|', 'wtc']
   - `[=W=]Guigsy.1` / `[WTc]=|Guigsy|=`: 2 players went from w to wtc together (probably a clan that changed its tag)
 
 ## `lazysmurf`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
@@ -14392,7 +14391,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `Momophobia` / `momophobia`: same name: only spacing, capitals or punctuation differ
 
 ## `wally`: likely same (0 same, 0 different, of 1 pairs) (assumed one person)
-- `:[wally]:`: 1 demos, 31 min, tags [':']
+- `:[wally]:`: 1 demos, 31 min, tags [':[']
 - `wally`: 1 demos, 4 min, tags -
   - `:[wally]:` / `wally`: same name: only spacing, capitals or punctuation differ
 
@@ -14613,7 +14612,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `[FotP] Crusher`: 1 demos, 12 min, tags ['fotp']
 - `crusher mode`: 4 demos, 68 min, tags ['mode']
 - `{$o$}Crusher`: 7 demos, 252 min, tags ['$o$']
-- `|$|Crusher|$|`: 1 demos, 28 min, tags ['$']
+- `|$|Crusher|$|`: 1 demos, 28 min, tags ['|$|']
 
 ## `237`: open (0 same, 0 different, of 3 pairs)
 - `2:37`: 9 demos, 149 min, tags ['2']
@@ -14676,7 +14675,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `gotmilk`: open (0 same, 0 different, of 3 pairs)
 - `Got Milk?`: 27 demos, 330 min, tags -
 - `|EM|GotMilk`: 3 demos, 123 min, tags ['em']
-- `})SF({GotMilk`: 1 demos, 18 min, tags ['sf', '})']
+- `})SF({GotMilk`: 1 demos, 18 min, tags ['({', 'sf']
 
 ## `stigmata`: open (0 same, 0 different, of 1 pairs)
 - `[E5] Stigmata`: 2 demos, 37 min, tags ['e5']
@@ -14841,7 +14840,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `nightmare`: open (0 same, 0 different, of 15 pairs)
 - `-IL-Nightmare`: 3 demos, 80 min, tags ['il']
 - `[xi] Nightmare`: 5 demos, 70 min, tags ['xi']
-- `]?[NightMare`: 12 demos, 386 min, tags ['?']
+- `]?[NightMare`: 12 demos, 386 min, tags [']?[']
 - `nF|NightMare`: 1 demos, 27 min, tags ['nf']
 - `{SiN}Nightmare`: 1 demos, 23 min, tags ['sin']
 - `|$PwP$|NightMare`: 1 demos, 0 min, tags ['$pwp$']
@@ -14951,7 +14950,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `|TC|Cobra[SS-SM]`: 2 demos, 91 min, tags ['ss-sm', 'tc']
 
 ## `superior`: open (0 same, 0 different, of 10 pairs)
-- `=?= superior`: 5 demos, 173 min, tags ['?']
+- `=?= superior`: 5 demos, 173 min, tags ['=?=']
 - `G2||08 Superior`: 8 demos, 223 min, tags ['08', 'g2']
 - `K[Superior]R`: 1 demos, 16 min, tags ['k', 'r']
 - `aE|-Superior`: 2 demos, 58 min, tags ['ae']
@@ -15002,7 +15001,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - shared servers: 1 (["  |GBD|'s T1 Bat Cave"])
 
 ## `miller`: open (0 same, 0 different, of 6 pairs)
-- `-=MiLLeR=-`: 1 demos, 0 min, tags ['-=', '=-']
+- `-=MiLLeR=-`: 1 demos, 0 min, tags ['-=']
 - `Miller_Time`: 1 demos, 34 min, tags ['time']
 - `Mr.Miller`: 14 demos, 331 min, tags ['mr.']
 - `|Xr8|-Miller`: 2 demos, 71 min, tags ['xr8']
@@ -15028,7 +15027,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `themack`: open (0 same, 0 different, of 10 pairs)
 - `-7- TheMack`: 2 demos, 65 min, tags ['7']
 - `666|TheMack`: 4 demos, 99 min, tags ['666']
-- `:[TheMack]:`: 9 demos, 269 min, tags [':']
+- `:[TheMack]:`: 9 demos, 269 min, tags [':[']
 - `[SES] TheMack`: 2 demos, 28 min, tags ['ses']
 - `]G[-TheMack`: 1 demos, 30 min, tags ['g']
 
@@ -15109,13 +15108,13 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `{OTS}Doc`: 6 demos, 115 min, tags ['ots']
 
 ## `xiaoninja`: open (0 same, 0 different, of 6 pairs)
-- `=?= xiaoninja|`: 5 demos, 172 min, tags ['?']
+- `=?= xiaoninja|`: 5 demos, 172 min, tags ['=?=']
 - `FTB, xiaoninja|`: 2 demos, 54 min, tags ['ftb,']
 - `G2||24 xiaoNinja`: 7 demos, 213 min, tags ['24', 'g2']
 - `aE|-xiaoNinja`: 2 demos, 58 min, tags ['ae']
 
 ## `vip3r`: open (0 same, 0 different, of 3 pairs)
-- `=?= Vip3R`: 5 demos, 171 min, tags ['?']
+- `=?= Vip3R`: 5 demos, 171 min, tags ['=?=']
 - `=|rL|=Vip3R`: 5 demos, 144 min, tags ['rl']
 - `Vip3r.exe`: 6 demos, 146 min, tags ['.exe']
 
@@ -15457,7 +15456,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `F|Notik - =]`: 1 demos, 17 min, tags ['=]', 'f']
 - `[UPL]Notik|MD`: 1 demos, 8 min, tags ['md', 'upl']
 - `[UPL]notik`: 2 demos, 62 min, tags ['upl']
-- `notik - :/`: 1 demos, 12 min, tags [':/']
+- `notik - :/`: 1 demos, 12 min, tags ['/:']
 
 ## `cyvax`: open (0 same, 0 different, of 1 pairs)
 - `:|NS|: CyVaX`: 9 demos, 221 min, tags [':|ns|:']
@@ -15484,7 +15483,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `|o-bot| Napalm`: 2 demos, 75 min, tags ['o-bot']
 
 ## `veerappan`: open (0 same, 0 different, of 3 pairs)
-- `.#1#.Veerappan`: 4 demos, 98 min, tags ['.#', '1']
+- `.#1#.Veerappan`: 4 demos, 98 min, tags ['#.', '1']
 - `Veerappan`: 1 demos, 0 min, tags -
 - `{ASK}Veerappan`: 8 demos, 243 min, tags ['ask']
 
@@ -15544,7 +15543,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `macrooeno`: 1 demos, 25 min, tags -
 
 ## `mascot`: open (0 same, 0 different, of 6 pairs)
-- `(:)= Mascot`: 1 demos, 1 min, tags [')=', ':']
+- `(:)= Mascot`: 1 demos, 1 min, tags ['(:', ')=']
 - `[N]Mascot[DTM]`: 1 demos, 2 min, tags ['dtm', 'n']
 - `mascot.no`: 9 demos, 267 min, tags ['.no']
 - `|OC|Mascot`: 1 demos, 4 min, tags ['oc']
@@ -15564,7 +15563,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `hitman`: open (0 same, 0 different, of 6 pairs)
 - `FOG|Mr.Hitman`: 7 demos, 211 min, tags ['fog', 'mr.']
-- `[!] Hitman [=]`: 2 demos, 71 min, tags ['!', '[=]']
+- `[!] Hitman [=]`: 2 demos, 71 min, tags ['[!]', '[=]']
 - `[RZA]-Hitman`: 1 demos, 17 min, tags ['rza']
 - `|aYg.Hitman|`: 2 demos, 59 min, tags ['ayg.']
 
@@ -15943,16 +15942,16 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `=ACE= Navy`: 6 demos, 123 min, tags ['ace']
 - `=ACE=Navy-r`: 1 demos, 69 min, tags ['ace', 'r']
 - `Navy`: 2 demos, 73 min, tags -
-- `c=||Navy>>`: 1 demos, 4 min, tags ['>>', 'c']
+- `c=||Navy>>`: 1 demos, 4 min, tags ['<<', 'c']
 
 ## `twiggy`: open (0 same, 0 different, of 1 pairs)
-- `[?]-twiggy`: 9 demos, 301 min, tags ['?']
+- `[?]-twiggy`: 9 demos, 301 min, tags ['-[?]']
 - `twiggy|nF`: 1 demos, 17 min, tags ['nf']
 
 ## `pepper`: open (0 same, 0 different, of 3 pairs)
 - `F]PePpEr[R`: 6 demos, 85 min, tags ['f', 'r']
 - `[SES] Dr. Pepper`: 2 demos, 66 min, tags ['dr.', 'ses']
-- `]?[PePpEr`: 2 demos, 51 min, tags ['?']
+- `]?[PePpEr`: 2 demos, 51 min, tags [']?[']
 
 ## `racer`: open (0 same, 0 different, of 6 pairs)
 - `Racer-X[tSr]`: 1 demos, 32 min, tags ['tsr', 'x']
@@ -16023,7 +16022,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `gital`: open (0 same, 0 different, of 1 pairs)
 - `[EMAA]GITAL`: 6 demos, 215 min, tags ['emaa']
-- `[EMA]GITAL>>>`: 3 demos, 57 min, tags ['>>>', 'ema']
+- `[EMA]GITAL>>>`: 3 demos, 57 min, tags ['<<<', 'ema']
 
 ## `g0blin`: open (0 same, 0 different, of 1 pairs)
 - `[DJ] G0blin`: 6 demos, 142 min, tags ['dj']
@@ -16163,7 +16162,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `dyna[tm]`: 1 demos, 26 min, tags ['tm']
 
 ## `pr0nigy`: open (0 same, 0 different, of 1 pairs)
-- `:[Pr0nigy]:`: 7 demos, 214 min, tags [':']
+- `:[Pr0nigy]:`: 7 demos, 214 min, tags [':[']
 - `[i]-pr0nigy`: 1 demos, 28 min, tags ['i']
 
 ## `money`: open (0 same, 0 different, of 10 pairs)
@@ -16318,7 +16317,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `spOOge =X=`: 6 demos, 120 min, tags ['x']
 
 ## `precision`: open (0 same, 0 different, of 3 pairs)
-- `PrecisioN - :(`: 3 demos, 129 min, tags [':']
+- `PrecisioN - :(`: 3 demos, 129 min, tags ['): -']
 - `|5k|-Precision`: 2 demos, 67 min, tags ['5k']
 - `|GPG|PrecisioN`: 3 demos, 61 min, tags ['gpg']
 
@@ -16450,12 +16449,12 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `Void|Versatile`: 1 demos, 32 min, tags ['void']
 
 ## `xeno`: open (0 same, 0 different, of 1 pairs)
-- `=?= xeno`: 5 demos, 172 min, tags ['?']
+- `=?= xeno`: 5 demos, 172 min, tags ['=?=']
 - `|o-bot|Xeno`: 2 demos, 75 min, tags ['o-bot']
 
 ## `yem`: open (0 same, 0 different, of 1 pairs)
 - `=NZ= yem`: 5 demos, 112 min, tags ['nz']
-- `[!] yem [:]`: 2 demos, 75 min, tags ['!', ':']
+- `[!] yem [:]`: 2 demos, 75 min, tags ['[!]', '[:]']
 
 ## `scourge`: open (0 same, 0 different, of 6 pairs)
 - `Scourge`: 4 demos, 42 min, tags -
@@ -16473,7 +16472,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `[xKx]Oblivion`: 6 demos, 119 min, tags ['xkx']
 
 ## `jag`: open (0 same, 0 different, of 1 pairs)
-- `JaG - :/`: 1 demos, 12 min, tags [':/']
+- `JaG - :/`: 1 demos, 12 min, tags ['/:']
 - `[DRL]Jag_12`: 6 demos, 144 min, tags ['12', 'drl']
 
 ## `common`: open (0 same, 0 different, of 3 pairs)
@@ -16598,7 +16597,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `cid`: open (0 same, 0 different, of 3 pairs)
 - `@cid`: 1 demos, 3 min, tags -
 - `Cid - :D`: 4 demos, 141 min, tags [':d']
-- `F|Cid <*|:-)`: 2 demos, 55 min, tags [':', 'f']
+- `F|Cid <*|:-)`: 2 demos, 55 min, tags ['(-:|>', 'f']
 
 ## `eccy`: open (0 same, 0 different, of 1 pairs)
 - `[KoV]Eccy`: 1 demos, 27 min, tags ['kov']
@@ -16625,7 +16624,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `zenobeus`: open (0 same, 0 different, of 3 pairs)
 - `-R- Zenobeus`: 1 demos, 20 min, tags ['r']
-- `:[Zenobeus]:`: 5 demos, 143 min, tags [':']
+- `:[Zenobeus]:`: 5 demos, 143 min, tags [':[']
 - `Zenobeus PR`: 1 demos, 0 min, tags ['pr']
 
 ## `socrates`: open (0 same, 0 different, of 1 pairs)
@@ -16725,7 +16724,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `Light O`: 1 demos, 10 min, tags ['o']
 - `[E|LightEmUp]`: 2 demos, 52 min, tags ['e']
 - `light'emup*`: 1 demos, 14 min, tags ['emup']
-- `|?|LightEmUp|?|`: 2 demos, 64 min, tags ['?']
+- `|?|LightEmUp|?|`: 2 demos, 64 min, tags ['|?|']
 
 ## `nexus`: open (0 same, 0 different, of 3 pairs)
 - `[EL]neXus`: 5 demos, 136 min, tags ['el']
@@ -16750,7 +16749,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `skeptic`: open (0 same, 0 different, of 6 pairs)
 - `*iW*Skeptic`: 1 demos, 19 min, tags ['iw']
-- `:[] Skeptic`: 2 demos, 60 min, tags [':']
+- `:[] Skeptic`: 2 demos, 60 min, tags [':[]']
 - `BH}_Skeptic`: 1 demos, 33 min, tags ['bh}_']
 - `|RFW|-Skeptic`: 2 demos, 56 min, tags ['rfw']
 
@@ -16897,7 +16896,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `TF_Diox`: 5 demos, 73 min, tags ['tf_']
 
 ## `nookie`: open (0 same, 0 different, of 6 pairs)
-- `NooKiE- <]:-)`: 3 demos, 129 min, tags [':']
+- `NooKiE- <]:-)`: 3 demos, 129 min, tags ['(-:[>']
 - `[TW]NooKiE`: 1 demos, 31 min, tags ['tw']
 - `_-_NoOkiE|E_-_`: 1 demos, 15 min, tags ['e']
 - `nookie|retired`: 1 demos, 11 min, tags ['retired']
@@ -16938,7 +16937,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `[HC]Gonzo`: 1 demos, 12 min, tags ['hc']
 
 ## `broadside`: open (0 same, 0 different, of 1 pairs)
-- `:[Broadside]:`: 3 demos, 90 min, tags [':']
+- `:[Broadside]:`: 3 demos, 90 min, tags [':[']
 - `|WC|Broadside`: 3 demos, 83 min, tags ['wc']
 
 ## `slamscape`: open (0 same, 0 different, of 1 pairs)
@@ -17046,7 +17045,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `mack`: open (0 same, 0 different, of 3 pairs)
 - `-69- Mack`: 3 demos, 106 min, tags ['69']
-- `:[LiL'Mack]:`: 1 demos, 16 min, tags [':', 'lil']
+- `:[LiL'Mack]:`: 1 demos, 16 min, tags [':[', 'lil']
 - `mack`: 2 demos, 22 min, tags -
 
 ## `phantasma`: open (0 same, 0 different, of 3 pairs)
@@ -17178,7 +17177,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `purge`: open (0 same, 0 different, of 1 pairs)
 - `PuRgE|BeErBaROn`: 2 demos, 2 min, tags ['beerbaron']
-- `[-1-PuRgE]`: 3 demos, 87 min, tags ['1', '[-']
+- `[-1-PuRgE]`: 3 demos, 87 min, tags ['-]', '1']
   - shared servers: 1 (["Clan_S3's tribal Bearclaw"])
 
 ## `smiley`: open (0 same, 0 different, of 1 pairs)
@@ -17404,11 +17403,11 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `zZz|Nihility`: 2 demos, 69 min, tags ['zzz']
 
 ## `av0n`: open (0 same, 0 different, of 1 pairs)
-- `:[av0n]:`: 4 demos, 33 min, tags [':']
+- `:[av0n]:`: 4 demos, 33 min, tags [':[']
 - `[HT]-av0n`: 1 demos, 14 min, tags ['ht']
 
 ## `ur6an`: open (0 same, 0 different, of 1 pairs)
-- `:[Ur6an]:`: 3 demos, 68 min, tags [':']
+- `:[Ur6an]:`: 3 demos, 68 min, tags [':[']
 - `=V= Ur6an`: 2 demos, 61 min, tags ['v']
 
 ## `smokie`: open (0 same, 0 different, of 1 pairs)
@@ -17427,7 +17426,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `jjlit`: open (0 same, 0 different, of 3 pairs)
 - `JJLIT.mass`: 1 demos, 101 min, tags ['mass']
 - `[T=R]*JJLIT`: 3 demos, 60 min, tags ['t=r']
-- `|$|JJLIT|$|`: 1 demos, 39 min, tags ['$']
+- `|$|JJLIT|$|`: 1 demos, 39 min, tags ['|$|']
 
 ## `hellx`: open (0 same, 0 different, of 1 pairs)
 - `HellX`: 2 demos, 86 min, tags -
@@ -17452,7 +17451,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `bunny`: open (0 same, 0 different, of 1 pairs)
 - `Bunny-)ZoO(`: 4 demos, 98 min, tags ['zoo']
-- `|GBD|-bunny :]`: 1 demos, 29 min, tags [':', 'gbd']
+- `|GBD|-bunny :]`: 1 demos, 29 min, tags [':]', 'gbd']
 
 ## `ufuf`: open (0 same, 0 different, of 1 pairs)
 - `[E5] UFUF`: 3 demos, 71 min, tags ['e5']
@@ -17481,7 +17480,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - shared servers: 1 (["5150's Competition East Server (DS-3 OC-12)"])
 
 ## `triscuit`: open (0 same, 0 different, of 1 pairs)
-- `:[] triscuit`: 2 demos, 60 min, tags [':']
+- `:[] triscuit`: 2 demos, 60 min, tags [':[]']
 - `n$.triscuit`: 3 demos, 32 min, tags ['n$.']
 
 ## `cornberg`: open (0 same, 0 different, of 1 pairs)
@@ -17570,7 +17569,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `[SES] Blotter`: 2 demos, 36 min, tags ['ses']
 
 ## `goober`: open (0 same, 0 different, of 3 pairs)
-- `-{Mr.Goober})-->`: 3 demos, 99 min, tags ['-{', 'mr', '})-->']
+- `-{Mr.Goober})-->`: 3 demos, 99 min, tags ['-{', '<--({', 'mr']
 - `=AoA= Goober`: 1 demos, 48 min, tags ['aoa']
 - `Mr.Goober`: 1 demos, 1 min, tags ['mr.']
 
@@ -17619,7 +17618,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - shared tags: ['abuse']
 
 ## `h2o`: open (0 same, 0 different, of 3 pairs)
-- `-=USW-h2o=-`: 3 demos, 27 min, tags ['=-', 'usw']
+- `-=USW-h2o=-`: 3 demos, 27 min, tags ['-=', 'usw']
 - `T:V-h2o|WRH|`: 1 demos, 24 min, tags ['t:v', 'wrh']
 - `[h2o]`: 1 demos, 40 min, tags -
 
@@ -17647,7 +17646,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `rabbit`: open (0 same, 0 different, of 3 pairs)
 - `Mr.Rabbit@100`: 1 demos, 23 min, tags ['@100', 'mr.']
-- `Rabbit>>->`: 1 demos, 27 min, tags ['>>->']
+- `Rabbit>>->`: 1 demos, 27 min, tags ['<-<<']
 - `{d-i}D.Rabbit`: 2 demos, 95 min, tags ['d', 'd-i']
 
 ## `insano`: open (0 same, 0 different, of 1 pairs)
@@ -17788,7 +17787,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `bY-AfterShock`: 1 demos, 29 min, tags ['by']
 
 ## `aza`: open (0 same, 0 different, of 1 pairs)
-- `[!] Aza [:]`: 2 demos, 75 min, tags ['!', ':']
+- `[!] Aza [:]`: 2 demos, 75 min, tags ['[!]', '[:]']
 - `|Xr8|-AzA`: 2 demos, 45 min, tags ['xr8']
 
 ## `displacer`: open (0 same, 0 different, of 3 pairs)
@@ -17925,7 +17924,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `T-axehole-999`: 3 demos, 79 min, tags ['999', 't']
 
 ## `deeznutz`: open (0 same, 0 different, of 1 pairs)
-- `-] Deez NutZ [-`: 3 demos, 58 min, tags ['-]', '[-']
+- `-] Deez NutZ [-`: 3 demos, 58 min, tags ['-]']
 - `zZz| DeeZ-NutZ`: 1 demos, 25 min, tags ['zzz']
 
 ## `sack316`: open (0 same, 0 different, of 3 pairs)
@@ -18058,11 +18057,11 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `snakeeyes`: open (0 same, 0 different, of 3 pairs)
 - `F|SnakeEyes|C`: 1 demos, 34 min, tags ['c', 'f']
 - `[E|SnakeEyes]`: 1 demos, 29 min, tags ['e']
-- `]?[SnakeEyes`: 2 demos, 60 min, tags ['?']
+- `]?[SnakeEyes`: 2 demos, 60 min, tags [']?[']
 
 ## `crazycraig`: open (0 same, 0 different, of 3 pairs)
 - `AA|CrazyCraig`: 2 demos, 73 min, tags ['aa']
-- `F|CrazyCraig:)-K`: 1 demos, 25 min, tags [':', 'f', 'k']
+- `F|CrazyCraig:)-K`: 1 demos, 25 min, tags ['(:', 'f', 'k']
 - `iBK|crazycraig`: 1 demos, 29 min, tags ['ibk']
 
 ## `supercrub`: open (0 same, 0 different, of 1 pairs)
@@ -18301,7 +18300,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `]|sh|[ TroLL`: 2 demos, 48 min, tags [']|', 'sh']
 
 ## `munch`: open (0 same, 0 different, of 3 pairs)
-- `F|munch - >=)`: 2 demos, 54 min, tags ['>=)', 'f']
+- `F|munch - >=)`: 2 demos, 54 min, tags ['(=<', 'f']
 - `MuNcH`: 1 demos, 0 min, tags -
 - `a51|munch`: 1 demos, 28 min, tags ['a51']
 
@@ -18318,7 +18317,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `sid`: 1 demos, 9 min, tags -
 
 ## `d0ughb0y`: open (0 same, 0 different, of 1 pairs)
-- `:[d0ughB0Y]:`: 3 demos, 56 min, tags [':']
+- `:[d0ughB0Y]:`: 3 demos, 56 min, tags [':[']
 - `n$.d0ughB0Y`: 1 demos, 26 min, tags ['n$.']
 
 ## `blank`: open (0 same, 0 different, of 1 pairs)
@@ -18360,7 +18359,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `{WM}DeathAngel`: 1 demos, 21 min, tags ['wm']
 
 ## `pringles`: open (0 same, 0 different, of 1 pairs)
-- `Pringles-Eater:)`: 1 demos, 1 min, tags [':', 'eater']
+- `Pringles-Eater:)`: 1 demos, 1 min, tags ['(:', 'eater']
 - `[SES] Pringles`: 3 demos, 45 min, tags ['ses']
   - shared servers: 1 (['South Eastern Slayers'])
 
@@ -18418,7 +18417,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `gotsex`: open (0 same, 0 different, of 6 pairs)
 - `Got SeX?_[THE]`: 1 demos, 4 min, tags ['the']
-- `Got_SeX?     =) `: 1 demos, 25 min, tags ['=)']
+- `Got_SeX?     =) `: 1 demos, 25 min, tags ['(=']
 - `[NL]-Got_SeX?`: 1 demos, 27 min, tags ['nl']
 - `sb.Got_SeX?`: 1 demos, 37 min, tags ['sb', 'sex']
 
@@ -18441,7 +18440,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `Hammer_101`: 1 demos, 3 min, tags ['101']
 
 ## `beerbaron`: open (0 same, 0 different, of 1 pairs)
-- `:[BeerBaron-r]:`: 2 demos, 64 min, tags [':', 'r']
+- `:[BeerBaron-r]:`: 2 demos, 64 min, tags [':[', 'r']
 - `Prev|BeerBaron`: 1 demos, 11 min, tags ['prev']
 
 ## `oo7`: open (0 same, 0 different, of 1 pairs)
@@ -18451,7 +18450,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `shaft`: open (0 same, 0 different, of 3 pairs)
 - `Shaft`: 1 demos, 18 min, tags -
 - `|i| Shaft`: 1 demos, 25 min, tags ['i']
-- `})SF({ Shaft`: 1 demos, 18 min, tags ['sf', '})']
+- `})SF({ Shaft`: 1 demos, 18 min, tags ['({', 'sf']
 
 ## `someguy`: open (0 same, 0 different, of 1 pairs)
 - `=bl= Someguy`: 1 demos, 0 min, tags ['bl']
@@ -18642,7 +18641,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `riddler`: open (0 same, 0 different, of 1 pairs)
 - `[PoE]RIDDLER`: 2 demos, 54 min, tags ['poe']
-- `]?[Riddler`: 1 demos, 18 min, tags ['?']
+- `]?[Riddler`: 1 demos, 18 min, tags [']?[']
 
 ## `boogieman`: open (0 same, 0 different, of 3 pairs)
 - `)KoTC(BooGieMaN`: 1 demos, 41 min, tags ['kotc']
@@ -18738,7 +18737,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - shared tags: ['g']
 
 ## `ae2486`: open (0 same, 0 different, of 1 pairs)
-- `:[] a$e2486`: 2 demos, 60 min, tags [':']
+- `:[] a$e2486`: 2 demos, 60 min, tags [':[]']
 - `Fallen|a$e2486`: 1 demos, 21 min, tags ['fallen']
 
 ## `whatever`: open (0 same, 0 different, of 3 pairs)
@@ -18797,7 +18796,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `[dof]Laza`: 2 demos, 46 min, tags ['dof']
 
 ## `nurp`: open (0 same, 0 different, of 1 pairs)
-- `:[] nurp`: 2 demos, 33 min, tags [':']
+- `:[] nurp`: 2 demos, 33 min, tags [':[]']
 - `[E5] nurp`: 1 demos, 17 min, tags ['e5']
 
 ## `drunk`: open (0 same, 0 different, of 3 pairs)
@@ -18947,7 +18946,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `anshurr`: open (0 same, 0 different, of 1 pairs)
 - `AnshurR`: 1 demos, 4 min, tags -
-- `F|AnshurR  (*_*)`: 2 demos, 60 min, tags ['_', 'f']
+- `F|AnshurR  (*_*)`: 2 demos, 60 min, tags ['(*_*)', 'f']
 
 ## `kellymonaco`: open (0 same, 0 different, of 1 pairs)
 - `KellyMonaco|RT`: 1 demos, 32 min, tags ['rt']
@@ -19028,7 +19027,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `trendkill`: open (0 same, 0 different, of 1 pairs)
 - `aCs-TrendKill`: 2 demos, 73 min, tags ['acs']
-- `|$|TrendKill|$|`: 1 demos, 13 min, tags ['$']
+- `|$|TrendKill|$|`: 1 demos, 13 min, tags ['|$|']
 
 ## `gingerman`: open (0 same, 0 different, of 1 pairs)
 - `-Ai-gingerman(T)`: 2 demos, 65 min, tags ['ai', 't']
@@ -19063,7 +19062,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `^DOM^Granny`: 1 demos, 23 min, tags ['dom']
 
 ## `steel`: open (0 same, 0 different, of 1 pairs)
-- `:[Steel]:`: 2 demos, 64 min, tags [':']
+- `:[Steel]:`: 2 demos, 64 min, tags [':[']
 - `[AKA]*Sgt*Steel`: 1 demos, 31 min, tags ['aka', 'sgt']
 
 ## `nas`: open (0 same, 0 different, of 1 pairs)
@@ -19119,7 +19118,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `|USMC|Phar||Side`: 2 demos, 31 min, tags ['usmc']
 
 ## `archimedes`: open (0 same, 0 different, of 1 pairs)
-- `:[] aRcHiMeDeS`: 2 demos, 60 min, tags [':']
+- `:[] aRcHiMeDeS`: 2 demos, 60 min, tags [':[]']
 - `|-R-|Archimedes`: 1 demos, 18 min, tags ['r']
 
 ## `snoopy`: open (0 same, 0 different, of 3 pairs)
@@ -19306,7 +19305,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `Ms.Piggy-MUP`: 2 demos, 35 min, tags ['ms', 'mup']
 
 ## `hypnos`: open (0 same, 0 different, of 1 pairs)
-- `:[HyPnOs]:`: 1 demos, 17 min, tags [':']
+- `:[HyPnOs]:`: 1 demos, 17 min, tags [':[']
 - `[OAG]HyPnOs`: 2 demos, 42 min, tags ['oag']
 
 ## `masochist`: open (0 same, 0 different, of 1 pairs)
@@ -19493,7 +19492,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `[S=A]Puck`: 2 demos, 19 min, tags ['s=a']
 
 ## `vagrant`: open (0 same, 0 different, of 1 pairs)
-- `F|VagranT - :*)`: 1 demos, 27 min, tags [':', 'f']
+- `F|VagranT - :*)`: 1 demos, 27 min, tags ['(*:', 'f']
 - `cRaZy^VaGrAnT`: 2 demos, 29 min, tags ['crazy']
 
 ## `matrix`: open (0 same, 0 different, of 3 pairs)
@@ -19709,9 +19708,9 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `Natasha`: 1 demos, 37 min, tags -
 
 ## `me2ez`: open (0 same, 0 different, of 1 pairs)
-- `Me2Ez|+|[dance]`: 1 demos, 1 min, tags ['+', 'dance']
-- `Me2Ez||+||`: 1 demos, 44 min, tags ['+']
-  - shared tags: ['+']
+- `Me2Ez|+|[dance]`: 1 demos, 1 min, tags ['dance', '|+|']
+- `Me2Ez||+||`: 1 demos, 44 min, tags ['|+|', '||+||']
+  - shared tags: ['|+|']
 
 ## `beerboy`: open (0 same, 0 different, of 1 pairs)
 - `435_BeerBoy`: 1 demos, 43 min, tags ['435_']
@@ -19796,7 +19795,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `galahad`: open (0 same, 0 different, of 1 pairs)
 - `Galahad`: 1 demos, 26 min, tags -
-- `[E5]-*Galahad*`: 1 demos, 29 min, tags ['-*', 'e5']
+- `[E5]-*Galahad*`: 1 demos, 29 min, tags ['*-', 'e5']
 
 ## `ahra`: open (0 same, 0 different, of 1 pairs)
 - `604|Ahra`: 1 demos, 25 min, tags ['604']
@@ -19921,7 +19920,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `|FF|Scratch`: 1 demos, 55 min, tags ['ff']
 
 ## `xxgodxx`: open (0 same, 0 different, of 1 pairs)
-- `:|XxGoDxX|:`: 1 demos, 16 min, tags [':']
+- `:|XxGoDxX|:`: 1 demos, 16 min, tags [':|']
 - `[TA]-XxGoDxX`: 1 demos, 18 min, tags ['ta']
 
 ## `fooshz`: open (0 same, 0 different, of 1 pairs)
@@ -20039,7 +20038,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `[MR] Rogers`: 1 demos, 11 min, tags ['mr']
 
 ## `vermin`: open (0 same, 0 different, of 1 pairs)
-- `()verMin|)`: 1 demos, 10 min, tags ['|)']
+- `()verMin|)`: 1 demos, 10 min, tags ['(|']
 - `{F.U.2}VERMIN`: 1 demos, 24 min, tags ['f.u.2']
 
 ## `professor`: open (0 same, 0 different, of 1 pairs)
@@ -20048,7 +20047,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `acidburner`: open (0 same, 0 different, of 1 pairs)
 - `=VI=AcidBurner`: 1 demos, 0 min, tags ['vi']
-- `[-|-]AcidBurner`: 1 demos, 26 min, tags ['[-', '|-]']
+- `[-|-]AcidBurner`: 1 demos, 26 min, tags ['-]', '[-|']
 
 ## `nevar`: open (0 same, 0 different, of 1 pairs)
 - `=BL=Nevar`: 1 demos, 1 min, tags ['bl']
@@ -20083,7 +20082,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `SGT Mute`: 1 demos, 1 min, tags ['sgt']
 
 ## `blackwidow`: open (0 same, 0 different, of 1 pairs)
-- `<!>BlackWidow`: 1 demos, 26 min, tags ['!']
+- `<!>BlackWidow`: 1 demos, 26 min, tags ['<!>']
 - `|DS|Black_Widow`: 1 demos, 19 min, tags ['ds']
 
 ## `fearfactor`: open (0 same, 0 different, of 1 pairs)
@@ -20146,8 +20145,8 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `Fireal`: 1 demos, 12 min, tags -
 
 ## `mebad`: open (0 same, 0 different, of 1 pairs)
-- `-=MeBaD=-`: 1 demos, 17 min, tags ['-=', '=-']
-- `WSBN-:[MeBaD]:`: 1 demos, 13 min, tags [':', 'wsbn']
+- `-=MeBaD=-`: 1 demos, 17 min, tags ['-=']
+- `WSBN-:[MeBaD]:`: 1 demos, 13 min, tags [':[', 'wsbn']
 
 ## `pimpintom`: open (0 same, 0 different, of 1 pairs)
 - `PimpinTom`: 1 demos, 1 min, tags -
@@ -20396,9 +20395,9 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `HOTA-Freakshow`: 1 demos, 4 min, tags ['hota']
 
 ## `raxx`: open (0 same, 0 different, of 1 pairs)
-- `|)raxx`: 1 demos, 0 min, tags ['|)']
-- `|)raxx =CK=`: 1 demos, 5 min, tags ['ck', '|)']
-  - shared tags: ['|)']
+- `|)raxx`: 1 demos, 0 min, tags ['(|']
+- `|)raxx =CK=`: 1 demos, 5 min, tags ['(|', 'ck']
+  - shared tags: ['(|']
 
 ## `fastattack`: open (0 same, 0 different, of 1 pairs)
 - `FastAttack`: 1 demos, 14 min, tags -
@@ -20532,8 +20531,8 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `|WC|ItzSoFat`: 1 demos, 64 min, tags ['wc']
 
 ## `makim`: open (0 same, 0 different, of 1 pairs)
-- `-]Makim[-`: 1 demos, 26 min, tags ['-]', '[-']
-- `[OO]MaKiM:)`: 1 demos, 9 min, tags [':', 'oo']
+- `-]Makim[-`: 1 demos, 26 min, tags ['-]']
+- `[OO]MaKiM:)`: 1 demos, 9 min, tags ['(:', 'oo']
 
 ## `siphon`: open (0 same, 0 different, of 1 pairs)
 - `SipHoN`: 1 demos, 29 min, tags -
@@ -20577,7 +20576,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `{BRr}9mm`: 1 demos, 0 min, tags ['brr']
 
 ## `rabbi`: open (0 same, 0 different, of 1 pairs)
-- `..:rabbi:..`: 1 demos, 2 min, tags ['..:', ':..']
+- `..:rabbi:..`: 1 demos, 2 min, tags ['..:']
 - `Rabbi|Jew|`: 1 demos, 34 min, tags ['jew']
 
 ## `minigun`: open (0 same, 0 different, of 1 pairs)
@@ -20625,7 +20624,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `BigPete (AFO)`: 1 demos, 7 min, tags ['afo']
 
 ## `dream`: open (0 same, 0 different, of 1 pairs)
-- `><#>< Dream`: 1 demos, 25 min, tags ['#']
+- `><#>< Dream`: 1 demos, 25 min, tags ['><#><']
 - `{BEE}Dream.W[SL]`: 1 demos, 16 min, tags ['bee', 'sl', 'w']
 
 ## `420`: open (0 same, 0 different, of 1 pairs)
@@ -20697,11 +20696,11 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `brain_sick`: 1 demos, 0 min, tags ['sick']
 
 ## `spacecowboy`: open (0 same, 0 different, of 1 pairs)
-- `]}Space cowboy{[`: 1 demos, 7 min, tags [']}', '{[']
+- `]}Space cowboy{[`: 1 demos, 7 min, tags [']}']
 - `{YBH}SpaceCowboy`: 1 demos, 22 min, tags ['ybh']
 
 ## `shotgunlss`: open (0 same, 0 different, of 1 pairs)
-- `:[ShotGunlss]:`: 1 demos, 32 min, tags [':']
+- `:[ShotGunlss]:`: 1 demos, 32 min, tags [':[']
 - `{KFP}ShotGunlss`: 1 demos, 46 min, tags ['kfp']
 
 ## `setanta`: open (0 same, 0 different, of 1 pairs)
@@ -20825,7 +20824,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `[M]Onedog`: 1 demos, 17 min, tags ['m']
 
 ## `darknessfall`: open (0 same, 0 different, of 1 pairs)
-- `:<Darknessfall>:`: 1 demos, 27 min, tags [':']
+- `:<Darknessfall>:`: 1 demos, 27 min, tags [':<']
 - `Darknessfall|GDL`: 1 demos, 48 min, tags ['gdl']
 
 ## `mechanic`: open (0 same, 0 different, of 1 pairs)
@@ -20882,8 +20881,8 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `bluenose`: same (1 same, 0 different, of 28 pairs)
 - `*BlueNose*CA*`: 1 demos, 0 min, tags ['ca']
-- `-=USW-BlueNose=-`: 24 demos, 631 min, tags ['=-', 'usw']
-- `-=USW-BlueNose=-.1`: 1 demos, 7 min, tags ['=-', 'usw']
+- `-=USW-BlueNose=-`: 24 demos, 631 min, tags ['-=', 'usw']
+- `-=USW-BlueNose=-.1`: 1 demos, 7 min, tags ['-=', 'usw']
 - `-WsC- BlueNose`: 2 demos, 37 min, tags ['wsc'], theme ['Nose']
 - `=S3= BlueNose`: 153 demos, 3725 min, tags ['s3'], theme ['Nose']
 - `=S3=BlueNose`: 15 demos, 234 min, tags ['s3'], theme ['Nose']
@@ -20906,8 +20905,8 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `=S3=BlueNose` / `=V= BlueNose`: 11 players went from s3 to v together (probably a clan that changed its tag)
 
 ## `madbomber`: same (1 same, 0 different, of 10 pairs)
-- `[**]-madbomber`: 2 demos, 12 min, tags ['[**]-']
-- `[**]-madbomber.1`: 1 demos, 38 min, tags ['[**]-']
+- `[**]-madbomber`: 2 demos, 12 min, tags ['-[**]']
+- `[**]-madbomber.1`: 1 demos, 38 min, tags ['-[**]']
 - `madbomber`: 3 demos, 73 min, tags -
 - `wtf-madbomber`: 2 demos, 105 min, tags ['wtf']
 - `|GBD|-madbomber`: 186 demos, 5210 min, tags ['gbd']
@@ -20917,7 +20916,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `wtf-madbomber` / `|GBD|-madbomber`: 2 players went from gbd to wtf together (probably a clan that changed its tag)
 
 ## `farm`: same (1 same, 0 different, of 28 pairs) (assumed one person)
-- `-=USW-farm=-`: 12 demos, 361 min, tags ['=-', 'usw']
+- `-=USW-farm=-`: 12 demos, 361 min, tags ['-=', 'usw']
 - `-WsC- farm`: 2 demos, 26 min, tags ['wsc']
 - `=S3= farm`: 140 demos, 3535 min, tags ['s3']
 - `=S3= farm.1`: 4 demos, 128 min, tags ['s3']
@@ -21320,7 +21319,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `[HT]-GrayFox`: 4 demos, 83 min, tags ['ht']
 - `[r].Gray-Fox`: 7 demos, 172 min, tags ['fox', 'r].']
 - `n$.Gray-Fox`: 11 demos, 249 min, tags ['fox', 'n$.']
-- `n$.Gray-Fox:)`: 1 demos, 26 min, tags [':', 'fox', 'n$.']
+- `n$.Gray-Fox:)`: 1 demos, 26 min, tags ['(:', 'fox', 'n$.']
 - `va.Gray-Fox`: 1 demos, 26 min, tags ['fox', 'va.']
 - `})FA|Gray-Fox`: 6 demos, 88 min, tags ['fa', 'fox']
   - `GrayFox =X=` / `GrayFox[JAMZ]`: 5 players went from jamz to x together (probably a clan that changed its tag)
@@ -21496,7 +21495,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `[USR]RabidLeper.1` / `{USR}RabidLeper`: same name and clan tag: only spacing, capitals or where the tag sits differ
 
 ## `ruffian`: same (1 same, 0 different, of 45 pairs)
-- `-=USW-Ruffian=-`: 21 demos, 508 min, tags ['=-', 'usw']
+- `-=USW-Ruffian=-`: 21 demos, 508 min, tags ['-=', 'usw']
 - `Dr.Ruffian`: 18 demos, 530 min, tags ['dr.']
 - `Dr.Ruffian|USW`: 3 demos, 121 min, tags ['dr.', 'usw']
 - `Ruffian`: 3 demos, 28 min, tags -
@@ -21615,9 +21614,9 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `{iii}-thorin` / `|V|-Thorin`: 2 players went from iii to v together (probably a clan that changed its tag)
 
 ## `hazard`: same (1 same, 0 different, of 21 pairs)
-- `(:Hazard:)`: 1 demos, 15 min, tags [':']
-- `:[Hazard]:`: 7 demos, 177 min, tags [':']
-- `:[Hazard]:.1`: 1 demos, 12 min, tags [':']
+- `(:Hazard:)`: 1 demos, 15 min, tags ['(:']
+- `:[Hazard]:`: 7 demos, 177 min, tags [':[']
+- `:[Hazard]:.1`: 1 demos, 12 min, tags [':[']
 - `{VV}Hazard`: 2 demos, 56 min, tags ['vv']
 - `|GBD-r|-HazarD`: 3 demos, 72 min, tags ['gbd-r']
 - `|GBD|-Hazard`: 43 demos, 1152 min, tags ['gbd']
@@ -21768,7 +21767,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `eldee-=VuP=-.1` / `|5150|eldee`: 3 players went from 5150 to vup together (probably a clan that changed its tag)
 
 ## `razor`: same (1 same, 0 different, of 45 pairs)
-- `-=USW-Razor=-`: 9 demos, 120 min, tags ['=-', 'usw']
+- `-=USW-Razor=-`: 9 demos, 120 min, tags ['-=', 'usw']
 - `RaZor-|Wolf|`: 1 demos, 28 min, tags ['wolf']
 - `Razor`: 2 demos, 59 min, tags -
 - `[FTM]Razor`: 32 demos, 827 min, tags ['ftm']
@@ -21984,7 +21983,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `n$.FireStorm!` / `{SiN{Firestorm`: 2 players went from n$. to sin together (probably a clan that changed its tag)
 
 ## `danky`: same (2 same, 0 different, of 28 pairs)
-- `-]Danky[-`: 8 demos, 157 min, tags ['-]', '[-']
+- `-]Danky[-`: 8 demos, 157 min, tags ['-]']
 - `-sB- DanKy`: 3 demos, 82 min, tags ['sb']
 - `DaNky`: 4 demos, 124 min, tags -
 - `Danky`: 11 demos, 517 min, tags -
@@ -22365,7 +22364,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `-W- Notorious`: 2 demos, 35 min, tags ['w']
 - `-W- notorious`: 6 demos, 71 min, tags ['w']
 - `-W- notorious.1`: 3 demos, 35 min, tags ['w']
-- `=-NoToRiOuS-=`: 2 demos, 46 min, tags ['-=', '=-']
+- `=-NoToRiOuS-=`: 2 demos, 46 min, tags ['-=']
 - `AA|Notorious`: 5 demos, 135 min, tags ['aa']
 - `AA|Notorious.fl`: 7 demos, 200 min, tags ['aa', 'fl']
 - `|NuTz|NoToRiOuS`: 9 demos, 231 min, tags ['nutz']
@@ -22414,7 +22413,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `|GBD-r|-Zoidberg` / `|GBD|-Zoidberg`: 6 players went from gbd to gbd-r together (probably a clan that changed its tag)
 
 ## `groove`: same (1 same, 0 different, of 36 pairs)
-- `($)-Groove`: 1 demos, 171 min, tags ['$']
+- `($)-Groove`: 1 demos, 171 min, tags ['($)']
 - `(S)-Groove`: 1 demos, 22 min, tags ['s']
 - `Farmer Groove`: 6 demos, 137 min, tags ['farmer']
 - `Groove`: 15 demos, 1028 min, tags -
@@ -22527,7 +22526,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `i$:*Calric` / `rez|Calric`: 2 players went from i$: to rez together (probably a clan that changed its tag)
 
 ## `madcat`: same (1 same, 0 different, of 36 pairs)
-- `-=USW-MadCat=-`: 8 demos, 144 min, tags ['=-', 'usw']
+- `-=USW-MadCat=-`: 8 demos, 144 min, tags ['-=', 'usw']
 - `CO|MadCat`: 1 demos, 26 min, tags ['co']
 - `MadCat`: 6 demos, 173 min, tags -
 - `MadCat-=VuP=-`: 1 demos, 1 min, tags ['vup']
@@ -22614,7 +22613,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - shared servers: 2 (['The Sanctuary', 'hackington chicago'])
 
 ## `thor`: same (2 same, 0 different, of 105 pairs)
-- `-*Thor*-`: 1 demos, 32 min, tags ['*-', '-*']
+- `-*Thor*-`: 1 demos, 32 min, tags ['*-']
 - `-Ai-Thor`: 3 demos, 90 min, tags ['ai']
 - `-Ai-Thor.1`: 1 demos, 14 min, tags ['ai']
 - `ETF-Thor`: 3 demos, 76 min, tags ['etf']
@@ -22622,7 +22621,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `HOTA-THoR`: 2 demos, 30 min, tags ['hota']
 - `Thor of Ooz`: 1 demos, 14 min, tags ['of ooz']
 - `Thor^erik`: 2 demos, 54 min, tags ['erik']
-- `[!] al'Thor [:]`: 2 demos, 75 min, tags ['!', ':', 'al']
+- `[!] al'Thor [:]`: 2 demos, 75 min, tags ['[!]', '[:]', 'al']
 - `[BFG] THOR`: 1 demos, 48 min, tags ['bfg']
 - `[BFG]THOR`: 7 demos, 145 min, tags ['bfg']
 - `[ETL]Thor`: 1 demos, 26 min, tags ['etl']
@@ -22657,7 +22656,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `pepsi`: same (1 same, 0 different, of 28 pairs)
 - `!S! Pepsi`: 4 demos, 102 min, tags ['!s!']
-- `=-Pepsi-=`: 1 demos, 26 min, tags ['-=', '=-']
+- `=-Pepsi-=`: 1 demos, 26 min, tags ['-=']
 - `NuTz|XXX@Pepsi`: 1 demos, 2 min, tags ['nutz', 'xxx']
 - `Pepsi`: 1 demos, 42 min, tags -
 - `Pepsi=ND= `: 1 demos, 18 min, tags ['nd']
@@ -22695,7 +22694,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `*F-Mojo*`: 6 demos, 141 min, tags ['f']
 - `-W- Mojo`: 1 demos, 3 min, tags ['w']
 - `-W- Mojo.1`: 1 demos, 2 min, tags ['w']
-- `=-Mojo-=`: 2 demos, 23 min, tags ['-=', '=-']
+- `=-Mojo-=`: 2 demos, 23 min, tags ['-=']
 - `Mo Jo`: 1 demos, 0 min, tags -
 - `Mojo`: 6 demos, 236 min, tags -
 - `Mojo.1`: 1 demos, 26 min, tags -
@@ -22875,7 +22874,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 
 ## `krash`: same (1 same, 0 different, of 78 pairs)
 - `(|) Krash`: 1 demos, 17 min, tags ['(|)']
-- `:{Krash}:`: 1 demos, 32 min, tags [':']
+- `:{Krash}:`: 1 demos, 32 min, tags [':{']
 - `Krash`: 3 demos, 59 min, tags -
 - `Krash.1`: 1 demos, 6 min, tags -
 - `Krash[tm]`: 9 demos, 196 min, tags ['tm']
@@ -22963,8 +22962,8 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `[TIFF]rtcLL`: 2 demos, 94 min, tags ['tiff']
 - `rtcLL*`: 15 demos, 392 min, tags -
 - `rtcLL*.1`: 1 demos, 122 min, tags -
-- `rtcll :]`: 5 demos, 99 min, tags [':']
-- `rtcll :].1`: 2 demos, 27 min, tags [':']
+- `rtcll :]`: 5 demos, 99 min, tags [':]']
+- `rtcll :].1`: 2 demos, 27 min, tags [':]']
 - `rtcll|255`: 1 demos, 18 min, tags ['255']
   - `RtcLL` / `rtcLL*`: same name: only spacing, capitals or punctuation differ
   - `RtcLL` / `rtcLL*.1`: same name: only spacing, capitals or punctuation differ
@@ -23086,8 +23085,8 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `mouse_.1`: 1 demos, 14 min, tags -
 - `s_mouse.cs`: 1 demos, 33 min, tags ['.cs', 's_']
 - `s_mouse.cs.1`: 2 demos, 29 min, tags ['.cs', 's_']
-- `|$|Mouse|$|`: 2 demos, 83 min, tags ['$']
-- `|$|mouse|$|`: 1 demos, 27 min, tags ['$']
+- `|$|Mouse|$|`: 2 demos, 83 min, tags ['|$|']
+- `|$|mouse|$|`: 1 demos, 27 min, tags ['|$|']
 - `|T| Mouse`: 1 demos, 25 min, tags ['t']
   - `-Mouse-` / `..::Mouse`: same name: only spacing, capitals or punctuation differ
   - `-Mouse-` / `Mouse`: same name: only spacing, capitals or punctuation differ
@@ -23166,12 +23165,12 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `[KoV]SuckyAndrew` / `[KoV]SuckyAndrew.1`: dropped and reconnected in the same game (3 demos) ['2397247d7ba9', '268810bf84a2', '69b3c04c269b']; same name and clan tag: only spacing, capitals or where the tag sits differ
 
 ## `milkman`: same (1 same, 0 different, of 45 pairs)
-- `-]Milk-Man[-`: 5 demos, 119 min, tags ['-]', '[-', 'man']
+- `-]Milk-Man[-`: 5 demos, 119 min, tags ['-]', 'man']
 - `MILK-MAN`: 1 demos, 52 min, tags ['man']
 - `Milk`: 1 demos, 51 min, tags -
 - `Milk-Man`: 2 demos, 131 min, tags ['man']
 - `Milk-Man.1`: 1 demos, 32 min, tags ['man']
-- `[;)*]MiLkMaN`: 1 demos, 16 min, tags [';']
+- `[;)*]MiLkMaN`: 1 demos, 16 min, tags ['[*(;]']
 - `[OCA]Milkman`: 1 demos, 4 min, tags ['oca']
 - `milkman`: 9 demos, 7 min, tags -
 - `{YBH}Milk`: 3 demos, 45 min, tags ['ybh']
@@ -23203,7 +23202,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `Blade[st]`: 1 demos, 29 min, tags ['st']
 - `CkB_Blade of Ooz`: 1 demos, 14 min, tags ['ckb', 'of ooz']
 - `Death|Blade`: 1 demos, 10 min, tags ['death']
-- `[!] BladE [:]`: 2 demos, 75 min, tags ['!', ':']
+- `[!] BladE [:]`: 2 demos, 75 min, tags ['[!]', '[:]']
 - `[EL] Blade`: 5 demos, 169 min, tags ['el']
 - `[EL]Blade[TPG]`: 2 demos, 35 min, tags ['el', 'tpg']
 - `[EL]Blade[TPG].1`: 2 demos, 37 min, tags ['el', 'tpg']
@@ -23297,7 +23296,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `uA|Flux` / `uA|Flux.1`: same name and clan tag: only spacing, capitals or where the tag sits differ
 
 ## `omicron`: same (1 same, 0 different, of 10 pairs)
-- `=BL*=-=OmiCroN=-`: 1 demos, 53 min, tags ['=-', 'bl']
+- `=BL*=-=OmiCroN=-`: 1 demos, 53 min, tags ['-=', 'bl']
 - `=BL*=OMICRON`: 2 demos, 28 min, tags ['bl']
 - `=BL=OMICRON`: 17 demos, 448 min, tags ['bl']
 - `=BL=OMICRON.1`: 1 demos, 23 min, tags ['bl']
@@ -23358,10 +23357,10 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `[SES] Half` / `[SES] Half.1`: dropped and reconnected in the same game (1 demo) ['b4abcf696c37']; same name and clan tag: only spacing, capitals or where the tag sits differ
 
 ## `ofjustice`: same (1 same, 0 different, of 1 pairs) (assumed one person)
-- `[||]=ofJustice==`: 20 demos, 1602 min, tags ['==', '[||]=']
-- `[||]=ofJustice==.1`: 1 demos, 0 min, tags ['==', '[||]=']
+- `[||]=ofJustice==`: 20 demos, 1602 min, tags ['==', '=[||]']
+- `[||]=ofJustice==.1`: 1 demos, 0 min, tags ['==', '=[||]']
   - `[||]=ofJustice==` / `[||]=ofJustice==.1`: dropped and reconnected in the same game (1 demo) ['a4c8156f613f']; same name: only spacing, capitals or punctuation differ
-  - shared tags: ['==', '[||]=']
+  - shared tags: ['==', '=[||]']
   - shared servers: 1 (['The Sanctuary'])
 
 ## `riddle`: same (1 same, 0 different, of 45 pairs)
@@ -23531,8 +23530,8 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `inviz`: same (1 same, 0 different, of 45 pairs)
 - `-K-InViZ`: 1 demos, 12 min, tags ['k']
 - `DJ-InViZ`: 2 demos, 43 min, tags ['dj']
-- `InViZ   >=/`: 1 demos, 12 min, tags ['/']
-- `InViZ- ^_^`: 2 demos, 6 min, tags ['_']
+- `InViZ   >=/`: 1 demos, 12 min, tags ['/=<']
+- `InViZ- ^_^`: 2 demos, 6 min, tags ['^_^']
 - `[InViZ-X]`: 1 demos, 28 min, tags ['x']
 - `iBK|InViZ`: 1 demos, 18 min, tags ['ibk']
 - `iBK|InViZ.1`: 1 demos, 1 min, tags ['ibk']
@@ -23905,7 +23904,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - `[TPG]Asymptote.1` / `|JDi|-Asymptote`: 2 players went from jdi to tpg together (probably a clan that changed its tag)
 
 ## `swerve`: same (1 same, 0 different, of 10 pairs)
-- `[!] SwErVe [:]`: 2 demos, 26 min, tags ['!', ':']
+- `[!] SwErVe [:]`: 2 demos, 26 min, tags ['[!]', '[:]']
 - `|JDi| SwErVe`: 1 demos, 16 min, tags ['jdi']
 - `|JDi| SwErVe.1`: 1 demos, 32 min, tags ['jdi']
 - `|SpS| SwErVe`: 7 demos, 198 min, tags ['sps']
@@ -24014,8 +24013,8 @@ Answered same, though both names played at the same time: an impostor, or a seco
 ## `puwwuw`: same (1 same, 0 different, of 6 pairs)
 - `PuwWuw`: 3 demos, 45 min, tags -
 - `[TS]PuwWuw`: 1 demos, 20 min, tags ['ts']
-- `|$|PuwWuw|$|`: 5 demos, 115 min, tags ['$']
-- `|$|PuwWuw|$|.1`: 1 demos, 26 min, tags ['$']
+- `|$|PuwWuw|$|`: 5 demos, 115 min, tags ['|$|']
+- `|$|PuwWuw|$|.1`: 1 demos, 26 min, tags ['|$|']
   - `PuwWuw` / `|$|PuwWuw|$|`: same name: only spacing, capitals or punctuation differ
   - `PuwWuw` / `|$|PuwWuw|$|.1`: same name: only spacing, capitals or punctuation differ
   - `|$|PuwWuw|$|` / `|$|PuwWuw|$|.1`: dropped and reconnected in the same game (1 demo) ['85cd473d4ba7']; same name: only spacing, capitals or punctuation differ
@@ -24134,7 +24133,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
 - `JET.1`: 1 demos, 0 min, tags -
 - `TF_Jet`: 3 demos, 84 min, tags ['tf_']
 - `]I[ Jet`: 2 demos, 57 min, tags ['i']
-- `j( . )e( . )t`: 1 demos, 14 min, tags ['.']
+- `j( . )e( . )t`: 1 demos, 14 min, tags ['( . )']
   - `CO|Jet` / `]I[ Jet`: 2 players went from co to i together (probably a clan that changed its tag)
   - `JET` / `JET.1`: dropped and reconnected in the same game (1 demo) ['2e9add7cf798']; same name: only spacing, capitals or punctuation differ
   - `JET` / `j( . )e( . )t`: same name: only spacing, capitals or punctuation differ
@@ -24558,7 +24557,7 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - shared servers: 2 (["Clan_s3's tribal donut", '[POE] Pissed Off Ewoks'])
 
 ## `lastsin`: same (1 same, 0 different, of 6 pairs)
-- `:<LaStSiN>:`: 1 demos, 38 min, tags [':']
+- `:<LaStSiN>:`: 1 demos, 38 min, tags [':<']
 - `LaStSiN`: 1 demos, 23 min, tags -
 - `[TR:g]-LaStSiN`: 1 demos, 45 min, tags ['tr:g']
 - `[TR:g]-LaStSiN.1`: 1 demos, 14 min, tags ['tr:g']
@@ -24804,10 +24803,10 @@ Answered same, though both names played at the same time: an impostor, or a seco
   - shared servers: 1 (['[BFG]  Vision Computers/CYBERLYNK Server'])
 
 ## `s7jive`: same (1 same, 0 different, of 1 pairs) (assumed one person)
-- `[-s7Jive-]`: 1 demos, 17 min, tags ['-]', '[-']
-- `[-s7Jive-].1`: 1 demos, 6 min, tags ['-]', '[-']
+- `[-s7Jive-]`: 1 demos, 17 min, tags ['-]']
+- `[-s7Jive-].1`: 1 demos, 6 min, tags ['-]']
   - `[-s7Jive-]` / `[-s7Jive-].1`: dropped and reconnected in the same game (1 demo) ['1c191e9a9843']; same name: only spacing, capitals or punctuation differ
-  - shared tags: ['-]', '[-']
+  - shared tags: ['-]']
   - shared servers: 1 (['HomeLAN Alliance - =I= Intensive Arena =I='])
 
 ## `anomaly`: same (1 same, 0 different, of 1 pairs) (assumed one person)
@@ -24990,8 +24989,8 @@ Tag, where it sits, demos, members seen.
 - `*a.` (start): 139 demos, 100 members, e.g. ['*a.(V)ephisto*', '*a.Agent-009*', '*a.Agent009*']
 - `[POE]-` (start): 110 demos, 66 members, e.g. ['[POE]-4545', '[POE]-Agentskil', '[POE]-Aly']
 - `[E5] ` (start): 101 demos, 105 members, e.g. ['[E5] ()nyxWulf', '[E5] *g*', '[E5] -JeSuS-']
-- `|5150|` (start): 96 demos, 46 members, e.g. ['|5150| Freestyle', '|5150|$hitHeaD', '|5150|$mokingMan']
 - `[KoV]` (start): 96 demos, 91 members, e.g. ['[KoV]1242', '[KoV]2421', '[KoV]4212']
+- `|5150|` (start): 96 demos, 46 members, e.g. ['|5150| Freestyle', '|5150|$hitHeaD', '|5150|$mokingMan']
 - `|NuTz` (end): 83 demos, 42 members, e.g. ['ALL*sKILLz|NuTz', 'Armageddon|NuTz', 'Arma|NuTz']
 - `-RG-]` (end): 80 demos, 53 members, e.g. ['[Andy-RG-]', '[Ascetic-RG-]', '[Assassin-RG-]']
 - `TF_` (start): 78 demos, 62 members, e.g. ['TF_()nyxWulf', 'TF_Aldolan', 'TF_Ashlar']
@@ -25013,915 +25012,915 @@ Tag, where it sits, demos, members seen.
 - `=ACE= ` (start): 40 demos, 30 members, e.g. ['=ACE= 25centslut', '=ACE= AstroMace', '=ACE= AtomicRISK']
 - ` =X=` (end): 38 demos, 58 members, e.g. ['$uper$wank   =X=', '$wank    =X=', '$wank   =X=']
 - `{FSC}` (start): 37 demos, 58 members, e.g. ['{FSC} Grey -PTT-', '{FSC} Imposter', '{FSC} Koyaanis']
-- `[SES] ` (start): 36 demos, 49 members, e.g. ['[SES] -marie-', '[SES] -slint-', '[SES] ArthurCid']
 - `T-` (start): 36 demos, 70 members, e.g. ['T-Axeofblood-999', 'T-Bage-46', 'T-Bzotch-00']
+- `[SES] ` (start): 36 demos, 49 members, e.g. ['[SES] -marie-', '[SES] -slint-', '[SES] ArthurCid']
 - `/RV/ ` (start): 35 demos, 5 members, e.g. ['/RV/ Cyclops', '/RV/ GKFC', '/RV/ Marv']
 - `=ACE=` (start): 35 demos, 39 members, e.g. ['=ACE= 25centslut', '=ACE= AstroMace', '=ACE= AtomicRISK']
 - `[EL]` (start): 34 demos, 49 members, e.g. ['[EL] AoD', '[EL] Blade', '[EL] DUKETTE']
 - `=S3w= ` (start): 33 demos, 14 members, e.g. ['=S3w= Adel', '=S3w= Chronic', '=S3w= Cruz']
 - `=VuP=` (end): 32 demos, 20 members, e.g. ['Apothem=VuP=', 'AtomicRISK=VuP=', 'AttritioN=VuP=']
 - `[tm]` (end): 31 demos, 41 members, e.g. ['25centslut[tm]', 'Adrenaline[tm]', 'Anemix[tm]']
-- `CoNsT|` (start): 31 demos, 27 members, e.g. ['CoNsT|Aquarius', 'CoNsT|Aquila', 'CoNsT|Aries']
-- `=-` (end): 31 demos, 48 members, e.g. ['(V)oX-=VuP=-', '-=USW-Aestis=-', '-=USW-BlueNose=-']
 - `z2.` (start): 31 demos, 44 members, e.g. ['z2.AkumA', 'z2.Antonio', 'z2.Banshee']
+- `=-` (end): 31 demos, 48 members, e.g. ['(V)oX-=VuP=-', '-=USW-Aestis=-', '-=USW-BlueNose=-']
+- `CoNsT|` (start): 31 demos, 27 members, e.g. ['CoNsT|Aquarius', 'CoNsT|Aquila', 'CoNsT|Aries']
 - `[JAMZ]` (end): 30 demos, 39 members, e.g. ['AtomicRISK[JAMZ]', 'BarB[JAMZ]', 'Degenerate[JAMZ]']
-- `-]` (end): 30 demos, 73 members, e.g. ['[-s7Ardrid-]', '[-s7Brittney-]', '[-s7CaSpEr-]']
 - `[USR]` (start): 30 demos, 28 members, e.g. ['[USR] Wesley', '[USR]Asmodeus', '[USR]Bacchus']
+- `-]` (end): 30 demos, 73 members, e.g. ['[-s7Ardrid-]', '[-s7Brittney-]', '[-s7CaSpEr-]']
 - `[OxY]` (end): 29 demos, 31 members, e.g. ['Annie[OxY]', 'Bohica[OxY]', 'Bonzai[OxY]']
-- `[TPG]` (end): 29 demos, 34 members, e.g. ['<AUST>Lance[TPG]', '<AUST>Rav[TPG]', '=2K= Echo [TPG]']
 - `[THE]` (start): 29 demos, 67 members, e.g. ['[THE] Bud Baron', '[THE] Budz', '[THE] Cali-Grrl']
+- `[TPG]` (end): 29 demos, 34 members, e.g. ['<AUST>Lance[TPG]', '<AUST>Rav[TPG]', '=2K= Echo [TPG]']
 - `{T5}` (start): 28 demos, 3 members, e.g. ['{T5}Deathdealer', '{T5}SSX', '{T5}SarBuze|drnk']
+- `_skul` (end): 28 demos, 9 members, e.g. ['Avatar_skul', 'Tef_skul', 'Wadmaasi_skul']
 - `[T5]` (start): 28 demos, 7 members, e.g. ['[T5]FugaZni', '[T5]Gen. LimpDic', '[T5]PapaSnuff']
 - `[T5]RS_` (start): 28 demos, 3 members, e.g. ['[T5]RS_NVader', '[T5]RS_PurpleHaz', '[T5]RS_Ravenous']
-- `_skul` (end): 28 demos, 9 members, e.g. ['Avatar_skul', 'Tef_skul', 'Wadmaasi_skul']
 - `Fallen|` (start): 27 demos, 57 members, e.g. ['Fallen|AllanC', 'Fallen|Ammit', 'Fallen|Argus']
 - `RS_` (start): 26 demos, 48 members, e.g. ['RS_@udiO', 'RS_AngelOfDeath', 'RS_Annihilator']
 - `[HT]-` (start): 26 demos, 44 members, e.g. ['[HT]-$efried', '[HT]-$ergei', '[HT]-$wank']
 - `[E5m] ` (start): 25 demos, 23 members, e.g. ['[E5m] 44Caliber', '[E5m] Belin DDS', '[E5m] BoosT']
 - `|5150|$` (start): 25 demos, 2 members, e.g. ['|5150|$hitHeaD', '|5150|$mokingMan']
+- `[VDI]` (start): 24 demos, 43 members, e.g. ['[VDI] - eXcess', '[VDI] Cha|n', '[VDI] Tibor']
 - `  =X=` (end): 24 demos, 9 members, e.g. ['$uper$wank   =X=', '$wank    =X=', '$wank   =X=']
 - `-=USW-` (start): 24 demos, 25 members, e.g. ['-=USW-Aestis=-', '-=USW-AlmondjoY=', '-=USW-BlueNose=-']
-- `[VDI]` (start): 24 demos, 43 members, e.g. ['[VDI] - eXcess', '[VDI] Cha|n', '[VDI] Tibor']
 - `[THE] ` (start): 23 demos, 19 members, e.g. ['[THE] Bud Baron', '[THE] Budz', '[THE] Cali-Grrl']
 - `-PIE` (end): 23 demos, 23 members, e.g. ['!*TheNINO*!-PIE', 'Assassin-PIE', 'BudSmoke-PIE']
+- `[EL] ` (start): 22 demos, 11 members, e.g. ['[EL] AoD', '[EL] Blade', '[EL] Doc Matrix']
 - `*iW*` (start): 22 demos, 27 members, e.g. ['*iW*   *chump', '*iW* nelps*', '*iW*Coheed']
 - `*F-` (start): 22 demos, 34 members, e.g. ['*F-12*', '*F-Atomic*', '*F-Aurora*']
-- `[EL] ` (start): 22 demos, 11 members, e.g. ['[EL] AoD', '[EL] Blade', '[EL] Doc Matrix']
 - `n$.` (start): 21 demos, 49 members, e.g. ['n$. PH@N@K@P@N', 'n$.25centslut', 'n$.Adrenaline']
 - `Miles O'` (start): 21 demos, 49 members, e.g. ["Miles O'1337Pach", "Miles O'Ac3rBiTy", "Miles O'AcerbiTY"]
-- `|E` (end): 20 demos, 19 members, e.g. ['Deathguru|E', 'T-Crusher-41|E', 'T-Doctaluv-19|E']
 - `^iG^` (start): 20 demos, 44 members, e.g. ['^iG^All$tar', '^iG^AllStar', '^iG^AnGy|FreeAng']
-- `[FX]` (start): 20 demos, 45 members, e.g. ['[FX] Doc [TPG]', '[FX] KJ [TPG]', '[FX] Org [TPG]']
+- `|E` (end): 20 demos, 19 members, e.g. ['Deathguru|E', 'T-Crusher-41|E', 'T-Doctaluv-19|E']
 - `[GF]` (start): 20 demos, 40 members, e.g. ['[GF] p r .Y. n t', '[GF]*Armada*', '[GF]-*Arbiter*-']
+- `[FX]` (start): 20 demos, 45 members, e.g. ['[FX] Doc [TPG]', '[FX] KJ [TPG]', '[FX] Org [TPG]']
+- `{SiR}` (start): 19 demos, 18 members, e.g. ['{SiR}4U2C', '{SiR}Baskins', '{SiR}BillyBob']
+- `=X=` (end): 19 demos, 39 members, e.g. ['$uper$wank   =X=', '$wank    =X=', '$wank   =X=']
+- `SuN*` (start): 19 demos, 30 members, e.g. ['SuN*BE*', 'SuN*BO*', 'SuN*CT*']
+- `[AV] ` (start): 19 demos, 22 members, e.g. ['[AV] Antarion', '[AV] Bear', '[AV] Chosen']
 - `]CkB[` (start): 19 demos, 39 members, e.g. [']CkB[4aDayHoovie', ']CkB[Amplitude', ']CkB[Avox']
 - `<|>` (end): 19 demos, 41 members, e.g. ['<|>AkumA<|>', '<|>Asmo<|>', '<|>Asmodeus<|>']
-- `=X=` (end): 19 demos, 39 members, e.g. ['$uper$wank   =X=', '$wank    =X=', '$wank   =X=']
-- `-=h_b=-` (start): 19 demos, 9 members, e.g. ['-=h_b=- Rufus', '-=h_b=-Dare', '-=h_b=-Stork']
 - `[ROC] ` (start): 19 demos, 16 members, e.g. ['[ROC] Asharru', '[ROC] BaM', '[ROC] Banshee']
-- `{SiR}` (start): 19 demos, 18 members, e.g. ['{SiR}4U2C', '{SiR}Baskins', '{SiR}BillyBob']
-- `[AV] ` (start): 19 demos, 22 members, e.g. ['[AV] Antarion', '[AV] Bear', '[AV] Chosen']
+- `-=h_b=-` (start): 19 demos, 9 members, e.g. ['-=h_b=- Rufus', '-=h_b=-Dare', '-=h_b=-Stork']
 - `<|>` (start): 19 demos, 42 members, e.g. ['<|>AkumA<|>', '<|>Asmo<|>', '<|>Asmodeus<|>']
-- `SuN*` (start): 19 demos, 30 members, e.g. ['SuN*BE*', 'SuN*BO*', 'SuN*CT*']
 - `Mr.` (start): 18 demos, 18 members, e.g. ['Mr.Bayani', 'Mr.Breiddal', 'Mr.Buel']
-- `td|` (start): 18 demos, 30 members, e.g. ['td| INT', 'td|*Chump', 'td|Apotheosis']
 - `|C` (end): 18 demos, 53 members, e.g. ['A|CadburyEggi|C', 'A|DeviL|C', 'A|GoDiVa|C']
-- `(i.` (start): 18 demos, 25 members, e.g. ['(i.Ares-Prayer)', '(i.Autopsy)', '(i.Balls)']
 - `Void|` (start): 18 demos, 43 members, e.g. ['Void| Sal T Nutz', 'Void| Twelve', 'Void|-Junxtapose']
+- `(i.` (start): 18 demos, 25 members, e.g. ['(i.Ares-Prayer)', '(i.Autopsy)', '(i.Balls)']
+- `td|` (start): 18 demos, 30 members, e.g. ['td| INT', 'td|*Chump', 'td|Apotheosis']
 - ` of RR` (end): 18 demos, 30 members, e.g. ['$wank of RR', 'Andrew of RR', 'BARNCORE of RR']
 - `[Rclaw]-` (start): 18 demos, 22 members, e.g. ['[Rclaw]-(V)oX', '[Rclaw]-BClinton', '[Rclaw]-Babydoll']
-- `-THB- ` (start): 17 demos, 15 members, e.g. ['-THB- Aestis', '-THB- Aly', '-THB- Bourbon']
-- `=V= ` (start): 17 demos, 18 members, e.g. ['=V= BlueNose', '=V= Chris', '=V= Coolio']
-- `.enD` (end): 17 demos, 33 members, e.g. ['Daywalker.enD', 'Dazed.enD', 'Deback.enD']
-- `[xKx]` (start): 17 demos, 20 members, e.g. ['[xKx]-MacroOeno', '[xKx]Alchemist', '[xKx]Apache']
-- `...` (end): 17 demos, 36 members, e.g. ['44Caliber...', 'Andy...', 'Anemix...']
 - `E|C-` (start): 17 demos, 44 members, e.g. ['E|C- iEl Toyo!', 'E|C- toY!', 'E|C-666']
+- `[xKx]` (start): 17 demos, 20 members, e.g. ['[xKx]-MacroOeno', '[xKx]Alchemist', '[xKx]Apache']
+- `.enD` (end): 17 demos, 33 members, e.g. ['Daywalker.enD', 'Dazed.enD', 'Deback.enD']
+- `-THB- ` (start): 17 demos, 15 members, e.g. ['-THB- Aestis', '-THB- Aly', '-THB- Bourbon']
 - `[RZA]-` (start): 17 demos, 51 members, e.g. ['[RZA]-Alchemist', '[RZA]-B r e a K', '[RZA]-B-BoY']
 - `|RT` (end): 17 demos, 42 members, e.g. ['31073|RT', 'Airdog|RT', 'CHIQ|RT']
-- `[S=A]` (start): 16 demos, 65 members, e.g. ['[S=A] Aztek', '[S=A] Catalyst', '[S=A] Darkblade']
-- `{IR}` (start): 16 demos, 27 members, e.g. ['{IR} Fleche', '{IR}AnArKi', '{IR}Arma']
-- `=S3=` (start): 16 demos, 27 members, e.g. ['=S3=     tihkal', '=S3=   ATR', '=S3= ANIMOSITY']
+- `...` (end): 17 demos, 36 members, e.g. ['44Caliber...', 'Andy...', 'Anemix...']
+- `=V= ` (start): 17 demos, 18 members, e.g. ['=V= BlueNose', '=V= Chris', '=V= Coolio']
 - `|OdT| ` (start): 16 demos, 29 members, e.g. ['|OdT| /2aven', '|OdT| AstrO', '|OdT| Cheney']
-- `[OCA]` (start): 16 demos, 28 members, e.g. ['[OCA]Aurora', '[OCA]Celestial', '[OCA]Clock']
 - `[ROC]` (start): 16 demos, 21 members, e.g. ['[ROC] Asharru', '[ROC] BaM', '[ROC] Banshee']
+- `[S=A]` (start): 16 demos, 65 members, e.g. ['[S=A] Aztek', '[S=A] Catalyst', '[S=A] Darkblade']
 - `AA|` (start): 16 demos, 34 members, e.g. ['AA|Beowulf', 'AA|Caramelle-r', 'AA|CrazyCraig']
-- `<3cg` (end): 15 demos, 10 members, e.g. ['2:37<3cg', 'Generator <3cg', 'Whitewhale.<3cg']
-- `<4>` (start): 15 demos, 17 members, e.g. ['<4> l i c k s', '<4>Breaker', '<4>FigeonPucking']
-- `<AvA>` (start): 15 demos, 35 members, e.g. ['<AvA> Sir Reg', '<AvA>Bevski', '<AvA>BoMBeR']
-- `b|*` (start): 15 demos, 8 members, e.g. ['b|* Dr. nazgul', 'b|*Anemix', 'b|*Chump']
-- `.fi` (end): 15 demos, 22 members, e.g. ['Ange.fi', 'Aranis.fi', 'D-Day.fi']
+- `=S3=` (start): 16 demos, 27 members, e.g. ['=S3=     tihkal', '=S3=   ATR', '=S3= ANIMOSITY']
+- `[OCA]` (start): 16 demos, 28 members, e.g. ['[OCA]Aurora', '[OCA]Celestial', '[OCA]Clock']
+- `{IR}` (start): 16 demos, 27 members, e.g. ['{IR} Fleche', '{IR}AnArKi', '{IR}Arma']
 - `.<3cg` (end): 15 demos, 6 members, e.g. ['Whitewhale.<3cg', 'brad.<3cg', 'k.<3cg']
+- `|V` (end): 15 demos, 10 members, e.g. ["[MMC]Cap'nKaos|V", '[MMC]O2Fix |V', '[MMC]Ruiner|V']
 - `' * ' ` (start): 15 demos, 14 members, e.g. ["' * ' DaWar", "' * ' Fettuccini", "' * ' GeneWilder"]
 - `|TA` (end): 15 demos, 12 members, e.g. ['BabyBackRibs|TA', 'BaconCheese|TA', 'CuteWaitress|TA']
-- `|V` (end): 15 demos, 10 members, e.g. ["[MMC]Cap'nKaos|V", '[MMC]O2Fix |V', '[MMC]Ruiner|V']
+- `<AvA>` (start): 15 demos, 35 members, e.g. ['<AvA> Sir Reg', '<AvA>Bevski', '<AvA>BoMBeR']
+- `.fi` (end): 15 demos, 22 members, e.g. ['Ange.fi', 'Aranis.fi', 'D-Day.fi']
+- `b|*` (start): 15 demos, 8 members, e.g. ['b|* Dr. nazgul', 'b|*Anemix', 'b|*Chump']
 - `.eh?` (end): 15 demos, 29 members, e.g. ['*chump.eh?', 'Adroit.eh?', 'Atlas.eh?']
+- `<4>` (start): 15 demos, 17 members, e.g. ['<4> l i c k s', '<4>Breaker', '<4>FigeonPucking']
+- `<3cg` (end): 15 demos, 10 members, e.g. ['2:37<3cg', 'Generator <3cg', 'Whitewhale.<3cg']
 - `[E5]` (start): 15 demos, 39 members, e.g. ['[E5] ()nyxWulf', '[E5] -JeSuS-', '[E5] Beastyman']
-- `[Khorne]` (start): 14 demos, 23 members, e.g. ['[Khorne] E.B.', '[Khorne] Flash', '[Khorne] Nazghul']
 - `[S=A] ` (start): 14 demos, 18 members, e.g. ['[S=A] Aztek', '[S=A] Catalyst', '[S=A] Darkblade']
-- `|RT| ` (start): 14 demos, 4 members, e.g. ['|RT| Evan', '|RT| UltraLPB', '|RT| XOOEY']
-- `zX.` (start): 14 demos, 8 members, e.g. ["zX.Death's Head", 'zX.Got AC?', 'zX.Got Lag?']
-- `[ELF] ` (start): 14 demos, 12 members, e.g. ['[ELF] ABZD', '[ELF] Andrew', '[ELF] Generator']
-- `-e.` (start): 14 demos, 10 members, e.g. ['-e.CruelVenom-', '-e.DaWar', '-e.DaWar-']
-- `[PoE]` (start): 14 demos, 36 members, e.g. ['[PoE]Anthem', '[PoE]BigBrown', '[PoE]Bitch Stick']
 - `=bl=` (start): 14 demos, 15 members, e.g. ['=bl= Mongoose', '=bl= NicFit', '=bl=Caramelle']
-- `=BL= ` (start): 14 demos, 6 members, e.g. ['=BL= 1iBandit', '=BL= GreenHornet', '=BL= LandWaster']
-- `|L` (end): 14 demos, 31 members, e.g. ['::A::|L', '::A::||L', '::S::|||L']
-- `[Rclaw]` (start): 14 demos, 20 members, e.g. ['[Rclaw]-(V)oX', '[Rclaw]-BClinton', '[Rclaw]-Babydoll']
+- `|RT| ` (start): 14 demos, 4 members, e.g. ['|RT| Evan', '|RT| UltraLPB', '|RT| XOOEY']
+- `[ELF] ` (start): 14 demos, 12 members, e.g. ['[ELF] ABZD', '[ELF] Andrew', '[ELF] Generator']
 - `[ETW]` (end): 14 demos, 23 members, e.g. ['AstroMace [ETW]', 'Blade[ETW]', 'Cali-Grrl [ETW]']
-- `[Khorne] ` (start): 14 demos, 5 members, e.g. ['[Khorne] E.B.', '[Khorne] Flash', '[Khorne] Nazghul']
+- `zX.` (start): 14 demos, 8 members, e.g. ["zX.Death's Head", 'zX.Got AC?', 'zX.Got Lag?']
+- `[Khorne]` (start): 14 demos, 23 members, e.g. ['[Khorne] E.B.', '[Khorne] Flash', '[Khorne] Nazghul']
+- `[Rclaw]` (start): 14 demos, 20 members, e.g. ['[Rclaw]-(V)oX', '[Rclaw]-BClinton', '[Rclaw]-Babydoll']
+- `=BL= ` (start): 14 demos, 6 members, e.g. ['=BL= 1iBandit', '=BL= GreenHornet', '=BL= LandWaster']
+- `[PoE]` (start): 14 demos, 36 members, e.g. ['[PoE]Anthem', '[PoE]BigBrown', '[PoE]Bitch Stick']
 - `eM.` (start): 14 demos, 25 members, e.g. ['eM.Argon', 'eM.Atomic', 'eM.Caesium']
-- `[Inq]` (end): 13 demos, 41 members, e.g. ['*PornoGordo[Inq]', 'Audie[Inq]', 'Carpie[Inq]']
-- `|V|` (start): 13 demos, 3 members, e.g. ['|V|', '|V|eLLrAiSr', '|V|ector']
-- `C (` (start): 13 demos, 19 members, e.g. ['C (Absolute)', 'C (Anvil)', 'C (BurnYaBad)']
+- `[Khorne] ` (start): 14 demos, 5 members, e.g. ['[Khorne] E.B.', '[Khorne] Flash', '[Khorne] Nazghul']
+- `-e.` (start): 14 demos, 10 members, e.g. ['-e.CruelVenom-', '-e.DaWar', '-e.DaWar-']
+- `|L` (end): 14 demos, 31 members, e.g. ['::A::|L', '::A::||L', '::S::|||L']
+- ` [ETW]` (end): 13 demos, 8 members, e.g. ['AstroMace [ETW]', 'Cali-Grrl [ETW]', 'Colossus [ETW]']
 - `[GER]` (start): 13 demos, 19 members, e.g. ['[GER]Arkon', '[GER]CommAndeR', '[GER]Dragon']
 - `{CG}` (start): 13 demos, 18 members, e.g. ['{CG}Bantha', '{CG}Capaholic', '{CG}ChronicPanda']
+- `[Inq]` (end): 13 demos, 41 members, e.g. ['*PornoGordo[Inq]', 'Audie[Inq]', 'Carpie[Inq]']
+- `C (` (start): 13 demos, 19 members, e.g. ['C (Absolute)', 'C (Anvil)', 'C (BurnYaBad)']
+- `|V|` (start): 13 demos, 3 members, e.g. ['|V|', '|V|eLLrAiSr', '|V|ector']
 - `-rg-]` (end): 13 demos, 17 members, e.g. ['[Celestial-rg-]', '[Dozer-rg-]', '[FuFu-rg-]']
-- ` [ETW]` (end): 13 demos, 8 members, e.g. ['AstroMace [ETW]', 'Cali-Grrl [ETW]', 'Colossus [ETW]']
-- `8) ` (start): 12 demos, 11 members, e.g. ['8) Fool', '8) HardLuck', '8) Khyron']
 - `[r].` (start): 12 demos, 30 members, e.g. ['[r]. ricky', '[r].Belin', '[r].Dutch']
-- `-bTk-` (start): 12 demos, 35 members, e.g. ['-bTk- Bruiser', '-bTk-Anvil', '-bTk-AtomicRiSK']
-- `}x{ ` (start): 12 demos, 25 members, e.g. ['}x{ Avatar', '}x{ BoneSaw', '}x{ Dash']
+- `{$o$}` (start): 12 demos, 21 members, e.g. ['{$o$} Freak', '{$o$} HardLuck', '{$o$}15bullets']
+- `8) ` (start): 12 demos, 11 members, e.g. ['8) Fool', '8) HardLuck', '8) Khyron']
 - `-mL- ` (start): 12 demos, 7 members, e.g. ['-mL- Dumbo', '-mL- Ryu', '-mL- Serenity']
 - `/7/ ` (start): 12 demos, 12 members, e.g. ['/7/ El Mariachi', '/7/ Eleven|RJ', '/7/ HellFx']
-- `{$o$}` (start): 12 demos, 21 members, e.g. ['{$o$} Freak', '{$o$} HardLuck', '{$o$}15bullets']
-- `[7] ` (start): 11 demos, 23 members, e.g. ['[7] Angel', '[7] Anger', '[7] Charity']
-- `[VDI] ` (start): 11 demos, 4 members, e.g. ['[VDI] - eXcess', '[VDI] Cha|n', '[VDI] Tibor']
-- ` (2:37)` (end): 11 demos, 2 members, e.g. ['Generator (2:37)', 'XU1 (2:37)']
-- `=USE= ` (start): 11 demos, 22 members, e.g. ['=USE= AgnoStick', '=USE= Bacardi', '=USE= Chocobo']
-- `[cF]` (start): 11 demos, 21 members, e.g. ['[cF] Alex', '[cF] FireMAN', '[cF] Kalma']
-- `-U-` (start): 11 demos, 15 members, e.g. ['-U- Versatile', '-U-Artist', '-U-BobJackson']
+- `}x{ ` (start): 12 demos, 25 members, e.g. ['}x{ Avatar', '}x{ BoneSaw', '}x{ Dash']
+- `-bTk-` (start): 12 demos, 35 members, e.g. ['-bTk- Bruiser', '-bTk-Anvil', '-bTk-AtomicRiSK']
+- `AST| ` (start): 11 demos, 5 members, e.g. ['AST| Cyclops', 'AST| ImPaLoR', 'AST| danger']
 - `-]` (start): 11 demos, 8 members, e.g. ['-] Deez NutZ [-', "-] S u g a' [-", '-] acrO [-']
-- `}x{` (start): 11 demos, 33 members, e.g. ['}x{ Avatar', '}x{ BoneSaw', '}x{ Dash']
-- `[TIFF]` (start): 11 demos, 5 members, e.g. ['[TIFF]Mad Onion', '[TIFF]RaNus', '[TIFF]Sharp']
-- `[BFG]` (start): 11 demos, 40 members, e.g. ['[BFG] Aeolus', '[BFG] Apollo', '[BFG] Atlas']
-- `[ELF]` (start): 11 demos, 13 members, e.g. ['[ELF] ABZD', '[ELF] Andrew', '[ELF] Generator']
-- `[57th]` (start): 11 demos, 36 members, e.g. ['[57th]:alai', '[57th]APOLLO', '[57th]AcidKronix']
-- `F|` (start): 11 demos, 40 members, e.g. ['F|$talker 8^) ', 'F|Angel Face|C', 'F|AnshurR  (*_*)']
 - `KOL-` (start): 11 demos, 25 members, e.g. ['KOL-AnythinG', 'KOL-Ares-Prayer', 'KOL-ArthurCid']
 - `||L` (end): 11 demos, 18 members, e.g. ['::A::||L', '::S::|||L', 'Apocalypse||L']
-- `Stars|` (start): 11 demos, 10 members, e.g. ['Stars|Draconix', 'Stars|JoMomma', 'Stars|Mowat']
+- `[VDI] ` (start): 11 demos, 4 members, e.g. ['[VDI] - eXcess', '[VDI] Cha|n', '[VDI] Tibor']
+- `[BFG]` (start): 11 demos, 40 members, e.g. ['[BFG] Aeolus', '[BFG] Apollo', '[BFG] Atlas']
+- `F|` (start): 11 demos, 40 members, e.g. ['F|$talker 8^) ', 'F|Angel Face|C', 'F|AnshurR  (*_*)']
 - `eu.` (start): 11 demos, 26 members, e.g. ['eu.$lick', 'eu.ArkhoN', 'eu.Carcas']
-- `Son of ` (start): 11 demos, 18 members, e.g. ['Son of A Hooker', 'Son of Alistair', 'Son of Anemix']
+- `[7] ` (start): 11 demos, 23 members, e.g. ['[7] Angel', '[7] Anger', '[7] Charity']
 - `|TPG|` (end): 11 demos, 9 members, e.g. ['ParadoX|TPG|', 'zX-Buffy|TPG|', 'zX-Slayer|TPG|']
-- `(2:37)` (end): 11 demos, 5 members, e.g. ['2:37(2:37)', 'Generator (2:37)', 'UltraLPB(2:37)']
-- `|||L` (end): 11 demos, 6 members, e.g. ['::S::|||L', 'Macros|||L', 'MullaXul|||L']
 - `[-` (end): 11 demos, 8 members, e.g. ['-] Deez NutZ [-', "-] S u g a' [-", '-] acrO [-']
-- `AST| ` (start): 11 demos, 5 members, e.g. ['AST| Cyclops', 'AST| ImPaLoR', 'AST| danger']
+- `(2:37)` (end): 11 demos, 5 members, e.g. ['2:37(2:37)', 'Generator (2:37)', 'UltraLPB(2:37)']
+- `[57th]` (start): 11 demos, 36 members, e.g. ['[57th]:alai', '[57th]APOLLO', '[57th]AcidKronix']
+- `|||L` (end): 11 demos, 6 members, e.g. ['::S::|||L', 'Macros|||L', 'MullaXul|||L']
+- `-U-` (start): 11 demos, 15 members, e.g. ['-U- Versatile', '-U-Artist', '-U-BobJackson']
+- `Son of ` (start): 11 demos, 18 members, e.g. ['Son of A Hooker', 'Son of Alistair', 'Son of Anemix']
+- `[TIFF]` (start): 11 demos, 5 members, e.g. ['[TIFF]Mad Onion', '[TIFF]RaNus', '[TIFF]Sharp']
+- `}x{` (start): 11 demos, 33 members, e.g. ['}x{ Avatar', '}x{ BoneSaw', '}x{ Dash']
+- `=USE= ` (start): 11 demos, 22 members, e.g. ['=USE= AgnoStick', '=USE= Bacardi', '=USE= Chocobo']
+- `Stars|` (start): 11 demos, 10 members, e.g. ['Stars|Draconix', 'Stars|JoMomma', 'Stars|Mowat']
+- `[cF]` (start): 11 demos, 21 members, e.g. ['[cF] Alex', '[cF] FireMAN', '[cF] Kalma']
 - `=AU= ` (start): 11 demos, 18 members, e.g. ['=AU= BORG', '=AU= Banzai', '=AU= Bloody']
-- `[VDI]|` (start): 10 demos, 4 members, e.g. ['[VDI]|Iscandar|$', '[VDI]|PoRnStAr|*', '[VDI]|Raistlin|']
+- `[ELF]` (start): 11 demos, 13 members, e.g. ['[ELF] ABZD', '[ELF] Andrew', '[ELF] Generator']
+- ` (2:37)` (end): 11 demos, 2 members, e.g. ['Generator (2:37)', 'XU1 (2:37)']
 - `{DP}` (start): 10 demos, 19 members, e.g. ['{DP}AcE^DoG', '{DP}Attack^Dog', '{DP}AzN^DoG']
-- `:[` (start): 10 demos, 34 members, e.g. [':[BeerBaron-r]:', ':[BizZy]:', ':[Breaker]:']
-- `})FA|` (start): 10 demos, 26 members, e.g. ['})FA| #1 Stunna', '})FA| JanitorBob', '})FA| PK Special']
-- `^DoG` (end): 10 demos, 20 members, e.g. ['SmoKe^DoG', '{DP}AcE^DoG', '{DP}AzN^DoG']
-- `FOG|` (start): 10 demos, 27 members, e.g. ['FOG|Adrenaline', 'FOG|Aeon', 'FOG|Beelzy']
-- `[BFG] ` (start): 10 demos, 12 members, e.g. ['[BFG] Aeolus', '[BFG] Apollo', '[BFG] Atlas']
-- ` |RT|` (end): 10 demos, 4 members, e.g. ['DaMo |RT|', 'Xyouone |RT|', 'aristo- |RT|']
 - `+GoD+` (end): 10 demos, 20 members, e.g. ['Chunda+GoD+', 'Dexen+GoD+', 'Dutch+GoD+']
-- `AE. ` (start): 10 demos, 25 members, e.g. ['AE. Affligo', 'AE. Andariel', 'AE. BigJobs']
 - `]:` (end): 10 demos, 34 members, e.g. [':[BeerBaron-r]:', ':[BizZy]:', ':[Breaker]:']
-- `|Fang|` (start): 10 demos, 28 members, e.g. ['|Fang|AlphaWolf', '|Fang|AlterWolf', '|Fang|ArcticWolf']
-- `[aZ]` (start): 10 demos, 17 members, e.g. ['[aZ] E><ecutor', '[aZ]-(V)oX', '[aZ]-Asharru']
-- `(i-` (start): 10 demos, 16 members, e.g. ['(i-0wnj00)', '(i-Ares-Prayer)', '(i-BobaShatt)']
+- `AE. ` (start): 10 demos, 25 members, e.g. ['AE. Affligo', 'AE. Andariel', 'AE. BigJobs']
+- `[BFG] ` (start): 10 demos, 12 members, e.g. ['[BFG] Aeolus', '[BFG] Apollo', '[BFG] Atlas']
 - `=USE=` (start): 10 demos, 21 members, e.g. ['=USE= AgnoStick', '=USE= Bacardi', '=USE= Chocobo']
-- `]?[` (start): 10 demos, 9 members, e.g. [']?[ J-F', ']?[ JayEff', ']?[MrFuji']
+- `FOG|` (start): 10 demos, 27 members, e.g. ['FOG|Adrenaline', 'FOG|Aeon', 'FOG|Beelzy']
 - `[aZ]-` (start): 10 demos, 15 members, e.g. ['[aZ]-(V)oX', '[aZ]-Asharru', '[aZ]-Carnage']
+- `(i-` (start): 10 demos, 16 members, e.g. ['(i-0wnj00)', '(i-Ares-Prayer)', '(i-BobaShatt)']
+- `^DoG` (end): 10 demos, 20 members, e.g. ['SmoKe^DoG', '{DP}AcE^DoG', '{DP}AzN^DoG']
+- ` |RT|` (end): 10 demos, 4 members, e.g. ['DaMo |RT|', 'Xyouone |RT|', 'aristo- |RT|']
+- `:[` (start): 10 demos, 34 members, e.g. [':[BeerBaron-r]:', ':[BizZy]:', ':[Breaker]:']
+- `[VDI]|` (start): 10 demos, 4 members, e.g. ['[VDI]|Iscandar|$', '[VDI]|PoRnStAr|*', '[VDI]|Raistlin|']
+- `})FA|` (start): 10 demos, 26 members, e.g. ['})FA| #1 Stunna', '})FA| JanitorBob', '})FA| PK Special']
+- `]?[` (start): 10 demos, 9 members, e.g. [']?[ J-F', ']?[ JayEff', ']?[MrFuji']
+- `[aZ]` (start): 10 demos, 17 members, e.g. ['[aZ] E><ecutor', '[aZ]-(V)oX', '[aZ]-Asharru']
 - `i$:` (start): 10 demos, 47 members, e.g. ['i$: 7uP|BC', 'i$: Apollo', 'i$: AzaruS']
+- `|Fang|` (start): 10 demos, 28 members, e.g. ['|Fang|AlphaWolf', '|Fang|AlterWolf', '|Fang|ArcticWolf']
+- `F]` (start): 9 demos, 36 members, e.g. ['F]AngelKiss[R', 'F]BBQ[R', 'F]Blood[R']
 - `.no` (end): 9 demos, 11 members, e.g. ['Alzheimer.no', 'Dingle.no', 'Freaky.no']
-- `TD-` (start): 9 demos, 10 members, e.g. ['TD-Biscuits', 'TD-BusBoy', 'TD-FryingPan']
-- `[Celt]` (start): 9 demos, 13 members, e.g. ['[Celt] GRiLLA', '[Celt] Kattanga', '[Celt] Scouse']
-- `*Abuse|` (start): 9 demos, 12 members, e.g. ['*Abuse|009*', '*Abuse|Boots*', '*Abuse|EaSt*']
-- `C|` (start): 9 demos, 22 members, e.g. ['C|100GranD|C', 'C|Almondjoy|C', 'C|BooStumS|C']
-- `>s<-` (start): 9 demos, 41 members, e.g. ['>s<-$ o G i', '>s<-$reaker', '>s<-Alchemist']
-- `tA.` (start): 9 demos, 2 members, e.g. ['tA.ChickenTender', 'tA.SpecialSauce']
-- `BE|` (start): 9 demos, 14 members, e.g. ['BE| l u k i e', 'BE|*chump', 'BE|AlandoTucker']
-- ` (R)` (end): 9 demos, 16 members, e.g. ['Atlas        (R)', 'Beatstick  (R)', 'Blah (R)']
 - `[TR]` (start): 9 demos, 26 members, e.g. ['[TR] Doc', '[TR] Fyre Knight', '[TR] Jetteva']
 - `|3` (end): 9 demos, 2 members, e.g. ['1|Banshee|3', '1|Ravenous|3']
 - `[R` (end): 9 demos, 35 members, e.g. ['F]AngelKiss[R', 'F]BBQ[R', 'F]Blood[R']
-- `F]` (start): 9 demos, 36 members, e.g. ['F]AngelKiss[R', 'F]BBQ[R', 'F]Blood[R']
-- `13.` (start): 9 demos, 8 members, e.g. ['13. O.M.A.C.', '13.Asharru', '13.Ceiling_Fan']
-- `<T>` (start): 9 demos, 26 members, e.g. ['<T>+Savage', '<T>Banditman', '<T>Cekybo']
-- `{USR}` (start): 9 demos, 13 members, e.g. ['{USR}Biz', '{USR}DocZ', '{USR}Eagle']
-- `MM|` (start): 9 demos, 21 members, e.g. ['MM|=P', 'MM|Beth', 'MM|Cyanide']
-- `|DBC|` (start): 9 demos, 24 members, e.g. ['|DBC| Clamsoda', '|DBC| REVIDFFUM', '|DBC|Biz@rro']
+- `TD-` (start): 9 demos, 10 members, e.g. ['TD-Biscuits', 'TD-BusBoy', 'TD-FryingPan']
 - `  (R)` (end): 9 demos, 8 members, e.g. ['Atlas        (R)', 'Beatstick  (R)', 'G33kB0n!X    (R)']
 - `1|` (start): 9 demos, 2 members, e.g. ['1|Banshee|3', '1|Ravenous|3']
-- `[Celt] ` (start): 9 demos, 5 members, e.g. ['[Celt] GRiLLA', '[Celt] Kattanga', '[Celt] Scouse']
+- `MM|` (start): 9 demos, 21 members, e.g. ['MM|=P', 'MM|Beth', 'MM|Cyanide']
+- ` (R)` (end): 9 demos, 16 members, e.g. ['Atlas        (R)', 'Beatstick  (R)', 'Blah (R)']
+- `C|` (start): 9 demos, 22 members, e.g. ['C|100GranD|C', 'C|Almondjoy|C', 'C|BooStumS|C']
+- `*Abuse|` (start): 9 demos, 12 members, e.g. ['*Abuse|009*', '*Abuse|Boots*', '*Abuse|EaSt*']
+- `>s<-` (start): 9 demos, 41 members, e.g. ['>s<-$ o G i', '>s<-$reaker', '>s<-Alchemist']
 - `|BC` (end): 9 demos, 3 members, e.g. ['i$: 7uP|BC', 'i$: AzaruS|BC', 'i$: Jolt|BC']
-- ` Master` (end): 8 demos, 5 members, e.g. ['Disc Master', 'Kill Master', 'Ski Master']
-- `:|NS|:` (start): 8 demos, 12 members, e.g. [':|NS|: CyVaX', ':|NS|: Cybertron', ':|NS|: Furious']
-- `|SdB` (end): 8 demos, 6 members, e.g. ["APOL'LYON|SdB", 'SilverLobo|SdB', 'VIRUS|SdB']
-- `cRaZy^` (start): 8 demos, 26 members, e.g. ['cRaZy^ARMS', 'cRaZy^ArsoN', 'cRaZy^CaLriC|L']
-- `|TW` (end): 8 demos, 6 members, e.g. ['Monkey_b|TW', 'Ratorasniki|TW', 'Rayn|TW']
-- `[AI] ` (start): 8 demos, 22 members, e.g. ['[AI] AmmoDawg', '[AI] Auger', '[AI] Chimera']
-- `Lil'` (start): 8 demos, 12 members, e.g. ["Lil'Agno", "Lil'Corvus", "Lil'Dyna"]
-- `[T=R]` (start): 8 demos, 19 members, e.g. ['[T=R] STATIC', '[T=R]$tarEagle', '[T=R]*JJLIT']
-- `const|` (start): 8 demos, 6 members, e.g. ['const|Ara', 'const|Eridanus', 'const|LittleDipr']
-- `(9-` (start): 8 demos, 18 members, e.g. ['(9-Aries)', '(9-Elite)', '(9-Fiction)']
+- `[Celt]` (start): 9 demos, 13 members, e.g. ['[Celt] GRiLLA', '[Celt] Kattanga', '[Celt] Scouse']
+- `13.` (start): 9 demos, 8 members, e.g. ['13. O.M.A.C.', '13.Asharru', '13.Ceiling_Fan']
+- `tA.` (start): 9 demos, 2 members, e.g. ['tA.ChickenTender', 'tA.SpecialSauce']
+- `BE|` (start): 9 demos, 14 members, e.g. ['BE| l u k i e', 'BE|*chump', 'BE|AlandoTucker']
+- `[Celt] ` (start): 9 demos, 5 members, e.g. ['[Celt] GRiLLA', '[Celt] Kattanga', '[Celt] Scouse']
+- `{USR}` (start): 9 demos, 13 members, e.g. ['{USR}Biz', '{USR}DocZ', '{USR}Eagle']
+- `<T>` (start): 9 demos, 26 members, e.g. ['<T>+Savage', '<T>Banditman', '<T>Cekybo']
+- `|DBC|` (start): 9 demos, 24 members, e.g. ['|DBC| Clamsoda', '|DBC| REVIDFFUM', '|DBC|Biz@rro']
 - `{d-i}` (start): 8 demos, 25 members, e.g. ['{d-i}.Autobahn', '{d-i}AceyDeuce', '{d-i}AssMuffin']
-- `=M=` (start): 8 demos, 19 members, e.g. ['=M= Kvadril', '=M= Odie', '=M= Org [TPG]']
-- `[DEV]` (start): 8 demos, 2 members, e.g. ['[DEV] BigDevDawg', '[DEV]KidneyThief']
-- `!S! ` (start): 8 demos, 25 members, e.g. ['!S! 7uP', '!S! 7uP|BC', '!S! A&W']
-- `()|)` (start): 8 demos, 21 members, e.g. ['()|) Brett Favre', '()|) By-Tor', '()|) Dago']
-- `^Virus` (end): 8 demos, 29 members, e.g. ['Astro^Virus', 'Athirat^Virus', 'Blackice^Virus']
 - ` M` (end): 8 demos, 4 members, e.g. ['{ASK}Erik M', '{ASK}Lyle M', '{ask}Erik M']
-- `:|NS|: ` (start): 8 demos, 9 members, e.g. [':|NS|: CyVaX', ':|NS|: Cybertron', ':|NS|: Furious']
-- `[DTM]` (end): 8 demos, 15 members, e.g. ['-LoS-DruMAX[DTM]', 'LoS-SkyHawk[DTM]', '[N] LOT [DTM]']
-- `SdB|` (start): 8 demos, 15 members, e.g. ['SdB| IRONMAN', 'SdB|Die Hard!!', 'SdB|Feyd-Rautha']
-- `|Oi|` (start): 8 demos, 23 members, e.g. ['|Oi|   tidbit', '|Oi|*$heex*', '|Oi|*:alai:*']
-- `[AI]` (start): 8 demos, 31 members, e.g. ['[AI] AmmoDawg', '[AI] Auger', '[AI] Chimera']
+- ` Master` (end): 8 demos, 5 members, e.g. ['Disc Master', 'Kill Master', 'Ski Master']
+- `!S! ` (start): 8 demos, 25 members, e.g. ['!S! 7uP', '!S! 7uP|BC', '!S! A&W']
+- `cRaZy^` (start): 8 demos, 26 members, e.g. ['cRaZy^ARMS', 'cRaZy^ArsoN', 'cRaZy^CaLriC|L']
+- `[AI] ` (start): 8 demos, 22 members, e.g. ['[AI] AmmoDawg', '[AI] Auger', '[AI] Chimera']
 - `|AoW|` (start): 8 demos, 11 members, e.g. ['|AoW|BettleBum', '|AoW|Calipso', '|AoW|GheTToBoY']
-- `|S` (end): 8 demos, 11 members, e.g. ['Dr.Boston|S', 'Dr.Cripple|S', 'Dr.Eggi|S']
-- `[T2]` (start): 8 demos, 20 members, e.g. ['[T2]-BoBBiT', '[T2]-D_Scratchy', '[T2]-Disciple']
+- `(9-` (start): 8 demos, 18 members, e.g. ['(9-Aries)', '(9-Elite)', '(9-Fiction)']
+- `[AI]` (start): 8 demos, 31 members, e.g. ['[AI] AmmoDawg', '[AI] Auger', '[AI] Chimera']
 - `|WC|` (start): 8 demos, 29 members, e.g. ['|WC| Evil Rabbit', '|WC|-Red Leader', '|WC|-zemesis.cs']
+- `[T2]` (start): 8 demos, 20 members, e.g. ['[T2]-BoBBiT', '[T2]-D_Scratchy', '[T2]-Disciple']
+- `SdB|` (start): 8 demos, 15 members, e.g. ['SdB| IRONMAN', 'SdB|Die Hard!!', 'SdB|Feyd-Rautha']
+- `:|NS|:` (start): 8 demos, 12 members, e.g. [':|NS|: CyVaX', ':|NS|: Cybertron', ':|NS|: Furious']
+- `()|)` (start): 8 demos, 21 members, e.g. ['()|) Brett Favre', '()|) By-Tor', '()|) Dago']
+- `[DEV]` (start): 8 demos, 2 members, e.g. ['[DEV] BigDevDawg', '[DEV]KidneyThief']
+- `Lil'` (start): 8 demos, 12 members, e.g. ["Lil'Agno", "Lil'Corvus", "Lil'Dyna"]
+- `[DTM]` (end): 8 demos, 15 members, e.g. ['-LoS-DruMAX[DTM]', 'LoS-SkyHawk[DTM]', '[N] LOT [DTM]']
+- `|SdB` (end): 8 demos, 6 members, e.g. ["APOL'LYON|SdB", 'SilverLobo|SdB', 'VIRUS|SdB']
+- `|TW` (end): 8 demos, 6 members, e.g. ['Monkey_b|TW', 'Ratorasniki|TW', 'Rayn|TW']
+- `|Oi|` (start): 8 demos, 23 members, e.g. ['|Oi|   tidbit', '|Oi|*$heex*', '|Oi|*:alai:*']
 - `()|) ` (start): 8 demos, 12 members, e.g. ['()|) Brett Favre', '()|) By-Tor', '()|) Dago']
-- `=M= ` (start): 7 demos, 4 members, e.g. ['=M= Kvadril', '=M= Odie', '=M= Org [TPG]']
-- `[DRL]` (start): 7 demos, 9 members, e.g. ['[DRL] Boomer', '[DRL] MiNiOn', '[DRL] VoOdOo']
-- `[WYDA]` (end): 7 demos, 20 members, e.g. ['Biggies69[WYDA]', 'BitPlane[WYDA]', 'Blu_Blod[WYDA]']
-- ` !OT!` (end): 7 demos, 27 members, e.g. ['Anguish !OT!', 'Crippler !OT!', 'Doc  B. !OT!']
-- `Hak|` (start): 7 demos, 22 members, e.g. ['Hak|Aiken', 'Hak|Bishamon', 'Hak|Daikaku']
-- `[M]` (start): 7 demos, 29 members, e.g. ['[M] Don Corleone', '[M] MoPsTaH', '[M] Unyun']
-- `<NV> ` (start): 7 demos, 14 members, e.g. ['<NV> Azoth', '<NV> DeathLace', '<NV> Devil']
-- `MONSTERSQUAD-` (start): 7 demos, 8 members, e.g. ['MONSTERSQUAD-CV', 'MONSTERSQUAD-FET', 'MONSTERSQUAD-ICE']
-- `.tc` (end): 7 demos, 5 members, e.g. ['Crackpipe.tc', 'Fult}{rotle.tc', 'i$: Clamsoda.tc']
-- `G2||` (start): 7 demos, 14 members, e.g. ['G2||01 Narcos|s', 'G2||08 Superior', 'G2||09 Stalwart']
-- `[n202]` (start): 7 demos, 15 members, e.g. ['[n202] Bootsie', '[n202] Droop', '[n202] Jammer']
-- `{OTS}` (start): 7 demos, 28 members, e.g. ['{OTS} Cartman', '{OTS} Pol@LCG', '{OTS}AlottaBallz']
-- `-69- ` (start): 7 demos, 24 members, e.g. ['-69- AgnoStick', '-69- Amber', '-69- Azlea']
-- `[cF] ` (start): 7 demos, 3 members, e.g. ['[cF] FireMAN', '[cF] Kalma', '[cF] OroX']
-- `     (R)` (end): 7 demos, 2 members, e.g. ['Atlas        (R)', 'Locke355     (R)']
-- `|PSS` (end): 7 demos, 2 members, e.g. ['Kelster|PSS', 'Rifter|PSS']
-- `[.c]` (end): 7 demos, 8 members, e.g. ['AceMaster[.c]', 'Lost[.c]', 'MasterAce[.c]']
-- `CO|` (start): 7 demos, 33 members, e.g. ["CO|''(slint)''", 'CO|(slint)*', 'CO|10$trip']
-- `-WsC-` (start): 7 demos, 9 members, e.g. ['-WsC- BlueNose', '-WsC- Chrisaveli', '-WsC- farm']
-- `)R(-` (start): 7 demos, 22 members, e.g. [')R(-AlmonDJoY', ')R(-Bizzle-', ')R(-Bo Peep-']
-- `{YBH}` (start): 7 demos, 39 members, e.g. ['{YBH} e', '{YBH}$LiPkNoT', '{YBH}Angiush']
-- `!OT!` (end): 7 demos, 32 members, e.g. ['Anguish !OT!', 'Crippler !OT!', 'Doc  B. !OT!']
-- `[CL]` (start): 7 demos, 21 members, e.g. ['[CL] Magnox', '[CL] Marky Boy', '[CL] n!fty']
-- `[eU-` (start): 7 demos, 26 members, e.g. ['[eU-Apexx]', '[eU-Bugger]', '[eU-ChAoTiK]']
-- `KBD|` (start): 7 demos, 4 members, e.g. ['KBD|Guymelef', 'KBD|JediMaster|T', 'KBD|PrplNrpl']
+- `|S` (end): 8 demos, 11 members, e.g. ['Dr.Boston|S', 'Dr.Cripple|S', 'Dr.Eggi|S']
+- `:|NS|: ` (start): 8 demos, 9 members, e.g. [':|NS|: CyVaX', ':|NS|: Cybertron', ':|NS|: Furious']
+- `const|` (start): 8 demos, 6 members, e.g. ['const|Ara', 'const|Eridanus', 'const|LittleDipr']
+- `[T=R]` (start): 8 demos, 19 members, e.g. ['[T=R] STATIC', '[T=R]$tarEagle', '[T=R]*JJLIT']
+- `=M=` (start): 8 demos, 19 members, e.g. ['=M= Kvadril', '=M= Odie', '=M= Org [TPG]']
+- `^Virus` (end): 8 demos, 29 members, e.g. ['Astro^Virus', 'Athirat^Virus', 'Blackice^Virus']
 - `[LAW]` (end): 7 demos, 11 members, e.g. ['Aranis[LAW]', 'Fang[LAW]', 'Gwyneth P.[LAW]']
+- `[WYDA]` (end): 7 demos, 20 members, e.g. ['Biggies69[WYDA]', 'BitPlane[WYDA]', 'Blu_Blod[WYDA]']
+- `Hak|` (start): 7 demos, 22 members, e.g. ['Hak|Aiken', 'Hak|Bishamon', 'Hak|Daikaku']
+- `MONSTERSQUAD-` (start): 7 demos, 8 members, e.g. ['MONSTERSQUAD-CV', 'MONSTERSQUAD-FET', 'MONSTERSQUAD-ICE']
+- `-WsC-` (start): 7 demos, 9 members, e.g. ['-WsC- BlueNose', '-WsC- Chrisaveli', '-WsC- farm']
+- `CO|` (start): 7 demos, 33 members, e.g. ["CO|''(slint)''", 'CO|(slint)*', 'CO|10$trip']
+- `[cF] ` (start): 7 demos, 3 members, e.g. ['[cF] FireMAN', '[cF] Kalma', '[cF] OroX']
+- `[CL]` (start): 7 demos, 21 members, e.g. ['[CL] Magnox', '[CL] Marky Boy', '[CL] n!fty']
+- `{OTS}` (start): 7 demos, 28 members, e.g. ['{OTS} Cartman', '{OTS} Pol@LCG', '{OTS}AlottaBallz']
+- `{YBH}` (start): 7 demos, 39 members, e.g. ['{YBH} e', '{YBH}$LiPkNoT', '{YBH}Angiush']
 - `{ask}` (start): 7 demos, 10 members, e.g. ['{ask}.Aerobahn', '{ask}CHriSaVeLi', '{ask}Erik M']
-- `AE.` (start): 7 demos, 14 members, e.g. ['AE. Andariel', 'AE. Dogbolta', 'AE. F|lth']
+- `[.c]` (end): 7 demos, 8 members, e.g. ['AceMaster[.c]', 'Lost[.c]', 'MasterAce[.c]']
+- `!OT!` (end): 7 demos, 32 members, e.g. ['Anguish !OT!', 'Crippler !OT!', 'Doc  B. !OT!']
+- `.tc` (end): 7 demos, 5 members, e.g. ['Crackpipe.tc', 'Fult}{rotle.tc', 'i$: Clamsoda.tc']
+- `-69- ` (start): 7 demos, 24 members, e.g. ['-69- AgnoStick', '-69- Amber', '-69- Azlea']
+- ` !OT!` (end): 7 demos, 27 members, e.g. ['Anguish !OT!', 'Crippler !OT!', 'Doc  B. !OT!']
+- `<NV> ` (start): 7 demos, 14 members, e.g. ['<NV> Azoth', '<NV> DeathLace', '<NV> Devil']
+- `=M= ` (start): 7 demos, 4 members, e.g. ['=M= Kvadril', '=M= Odie', '=M= Org [TPG]']
 - `bY-` (start): 7 demos, 21 members, e.g. ['bY-AfterShock', 'bY-AntiHero', 'bY-CORDOVA']
-- `[BRO]` (start): 6 demos, 12 members, e.g. ['[BRO]Abby', '[BRO]DjarumBlack', '[BRO]FireKast']
+- `G2||` (start): 7 demos, 14 members, e.g. ['G2||01 Narcos|s', 'G2||08 Superior', 'G2||09 Stalwart']
+- `[M]` (start): 7 demos, 29 members, e.g. ['[M] Don Corleone', '[M] MoPsTaH', '[M] Unyun']
+- `KBD|` (start): 7 demos, 4 members, e.g. ['KBD|Guymelef', 'KBD|JediMaster|T', 'KBD|PrplNrpl']
+- `|PSS` (end): 7 demos, 2 members, e.g. ['Kelster|PSS', 'Rifter|PSS']
+- `)R(-` (start): 7 demos, 22 members, e.g. [')R(-AlmonDJoY', ')R(-Bizzle-', ')R(-Bo Peep-']
+- `[DRL]` (start): 7 demos, 9 members, e.g. ['[DRL] Boomer', '[DRL] MiNiOn', '[DRL] VoOdOo']
+- `[eU-` (start): 7 demos, 26 members, e.g. ['[eU-Apexx]', '[eU-Bugger]', '[eU-ChAoTiK]']
+- `AE.` (start): 7 demos, 14 members, e.g. ['AE. Andariel', 'AE. Dogbolta', 'AE. F|lth']
+- `     (R)` (end): 7 demos, 2 members, e.g. ['Atlas        (R)', 'Locke355     (R)']
+- `[n202]` (start): 7 demos, 15 members, e.g. ['[n202] Bootsie', '[n202] Droop', '[n202] Jammer']
 - `[TKB]` (end): 6 demos, 24 members, e.g. ['Arkmon [TKB]', 'Chaos [TKB]', 'Commie[TKB]']
-- `)R(` (start): 6 demos, 26 members, e.g. [')R( - KabaJoe -', ')R( - z i p -', ')R( -Zen-']
-- `FA|` (start): 6 demos, 10 members, e.g. ['FA|DataBase', 'FA|DeviL', 'FA|Mr.Pink']
-- `    (R)` (end): 6 demos, 3 members, e.g. ['Atlas        (R)', 'G33kB0n!X    (R)', 'Locke355     (R)']
-- `.SFA-` (end): 6 demos, 15 members, e.g. ['-Andrew.SFA-', '-CruelVenom.SFA-', '-FireStorm!.SFA-']
-- `|GBDr|-` (start): 6 demos, 5 members, e.g. ['|GBDr|-Lynx', '|GBDr|-Shiver', '|GBDr|-Stellar']
 - `{VV}` (start): 6 demos, 26 members, e.g. ['{VV} S', '{VV}-=Jammer=-', '{VV}At0m|c']
-- `]I[` (start): 6 demos, 22 members, e.g. [']I[ 32bitwhore', ']I[ Akasha', ']I[ Ares*']
+- `<NV>` (start): 6 demos, 20 members, e.g. ['<NV> Azoth', '<NV> DeathLace', '<NV> Devil']
+- `.exe` (end): 6 demos, 8 members, e.g. ['Bloody.exe', 'Crisis.exe', 'Hm.exe']
+- `.SFA-` (end): 6 demos, 15 members, e.g. ['-Andrew.SFA-', '-CruelVenom.SFA-', '-FireStorm!.SFA-']
+- `]I[ ` (start): 6 demos, 13 members, e.g. [']I[ 32bitwhore', ']I[ Akasha', ']I[ Ares*']
+- `[DRL] ` (start): 6 demos, 4 members, e.g. ['[DRL] Boomer', '[DRL] MiNiOn', '[DRL] VoOdOo']
+- `|GBDr|-` (start): 6 demos, 5 members, e.g. ['|GBDr|-Lynx', '|GBDr|-Shiver', '|GBDr|-Stellar']
+- `TsN-` (start): 6 demos, 9 members, e.g. ['TsN-Atomic', 'TsN-Beatstick', 'TsN-Chrisaveli']
+- `|OdT|` (end): 6 demos, 6 members, e.g. ['BORG-|OdT|', 'Grand Pipe |OdT|', 'Raven |OdT|']
+- `[UB] ` (start): 6 demos, 11 members, e.g. ['[UB] BladeDaMan', '[UB] Dea', '[UB] Gene']
+- `Farmer ` (start): 6 demos, 20 members, e.g. ['Farmer 25', 'Farmer Buddha', 'Farmer FincH']
+- `[kov]` (start): 6 demos, 3 members, e.g. ['[kov]Mug', '[kov]apothem', '[kov]dave g']
 - `TsN|` (start): 6 demos, 3 members, e.g. ['TsN|LiquiDBlazE', 'TsN|Pubknight1', 'TsN|Tass']
+- `|SM` (end): 6 demos, 21 members, e.g. ['SM|UNREAL|SM', 'Void|ByTor|SM', 'Void|DanGeR|SM']
+- `>SWE>` (start): 6 demos, 14 members, e.g. ['>SWE> Barracuda', '>SWE> BigPike', '>SWE> Blowfish']
+- `    (R)` (end): 6 demos, 3 members, e.g. ['Atlas        (R)', 'G33kB0n!X    (R)', 'Locke355     (R)']
+- `)R(` (start): 6 demos, 26 members, e.g. [')R( - KabaJoe -', ')R( - z i p -', ')R( -Zen-']
+- ` [TKB]` (end): 6 demos, 16 members, e.g. ['Arkmon [TKB]', 'Chaos [TKB]', 'Freebird [TKB]']
+- `=WA= ` (start): 6 demos, 26 members, e.g. ['=WA= 7of9', '=WA= Anubis', '=WA= Bjork']
+- `>SWE> ` (start): 6 demos, 8 members, e.g. ['>SWE> Barracuda', '>SWE> BigPike', '>SWE> Blowfish']
 - `=PT=` (start): 6 demos, 39 members, e.g. ['=PT= Birdy', '=PT= Charko', '=PT= Mortis']
+- `[7]` (start): 6 demos, 24 members, e.g. ['[7] Angel', '[7] Anger', '[7] Charity']
+- ` |OdT|` (end): 6 demos, 3 members, e.g. ['Grand Pipe |OdT|', 'Raven |OdT|', 'squirrel |OdT|']
+- `[BRO]` (start): 6 demos, 12 members, e.g. ['[BRO]Abby', '[BRO]DjarumBlack', '[BRO]FireKast']
+- ` af Nord` (end): 6 demos, 16 members, e.g. ['Borati af Nord', 'DemonYak af Nord', 'Ghost af Nord']
+- `NorCal|` (start): 6 demos, 24 members, e.g. ['NorCal|BisoN', 'NorCal|Cheech', 'NorCal|Dew']
+- `]TTG[` (start): 6 demos, 16 members, e.g. [']TTG[ArMoRdIlO', ']TTG[BlueGal', ']TTG[Chainey']
+- `|Xr8|-` (start): 6 demos, 17 members, e.g. ['|Xr8|-AzA', '|Xr8|-BladeDemon', '|Xr8|-Enties']
 - `[HT]` (start): 6 demos, 14 members, e.g. ['[HT]-Bionic', '[HT]-CeeMoney', '[HT]-DeadlySnake']
-- `[Malks] ` (start): 6 demos, 13 members, e.g. ['[Malks] 344', '[Malks] Darkness', '[Malks] Deth']
+- `FA|` (start): 6 demos, 10 members, e.g. ['FA|DataBase', 'FA|DeviL', 'FA|Mr.Pink']
 - ` *S*` (end): 6 demos, 25 members, e.g. ['Ares         *S*', 'Atlas        *S*', 'BurnYaBad    *S*']
 - `[EMAA]` (start): 6 demos, 11 members, e.g. ['[EMAA] L. I. G. ', '[EMAA]Apocalypse', '[EMAA]Courtesy']
-- `[kov]` (start): 6 demos, 3 members, e.g. ['[kov]Mug', '[kov]apothem', '[kov]dave g']
-- `.cs` (end): 6 demos, 13 members, e.g. ['+OPs+Happy.cs', '+OPs+autoAIM.cs', 'bY-Daecon.cs']
-- ` [TKB]` (end): 6 demos, 16 members, e.g. ['Arkmon [TKB]', 'Chaos [TKB]', 'Freebird [TKB]']
-- `[DRL] ` (start): 6 demos, 4 members, e.g. ['[DRL] Boomer', '[DRL] MiNiOn', '[DRL] VoOdOo']
-- `@glensclub` (end): 6 demos, 14 members, e.g. ['Bri2@glensclub', 'Brian@glensclub', 'Chris@glensclub']
-- `[7]` (start): 6 demos, 24 members, e.g. ['[7] Angel', '[7] Anger', '[7] Charity']
-- `.exe` (end): 6 demos, 8 members, e.g. ['Bloody.exe', 'Crisis.exe', 'Hm.exe']
-- `>SWE> ` (start): 6 demos, 8 members, e.g. ['>SWE> Barracuda', '>SWE> BigPike', '>SWE> Blowfish']
-- ` |OdT|` (end): 6 demos, 3 members, e.g. ['Grand Pipe |OdT|', 'Raven |OdT|', 'squirrel |OdT|']
-- `[UB] ` (start): 6 demos, 11 members, e.g. ['[UB] BladeDaMan', '[UB] Dea', '[UB] Gene']
-- `]I[ ` (start): 6 demos, 13 members, e.g. [']I[ 32bitwhore', ']I[ Akasha', ']I[ Ares*']
-- `>SWE>` (start): 6 demos, 14 members, e.g. ['>SWE> Barracuda', '>SWE> BigPike', '>SWE> Blowfish']
-- `NorCal|` (start): 6 demos, 24 members, e.g. ['NorCal|BisoN', 'NorCal|Cheech', 'NorCal|Dew']
-- `|Xr8|-` (start): 6 demos, 17 members, e.g. ['|Xr8|-AzA', '|Xr8|-BladeDemon', '|Xr8|-Enties']
-- ` af Nord` (end): 6 demos, 16 members, e.g. ['Borati af Nord', 'DemonYak af Nord', 'Ghost af Nord']
-- `]TTG[` (start): 6 demos, 16 members, e.g. [']TTG[ArMoRdIlO', ']TTG[BlueGal', ']TTG[Chainey']
-- `=WA= ` (start): 6 demos, 26 members, e.g. ['=WA= 7of9', '=WA= Anubis', '=WA= Bjork']
-- `|SM` (end): 6 demos, 21 members, e.g. ['SM|UNREAL|SM', 'Void|ByTor|SM', 'Void|DanGeR|SM']
-- `<NV>` (start): 6 demos, 20 members, e.g. ['<NV> Azoth', '<NV> DeathLace', '<NV> Devil']
-- `?E?` (start): 6 demos, 21 members, e.g. ['?E? -Jg-', '?E? AzaruS', '?E? DemoS-A']
-- `|OdT|` (end): 6 demos, 6 members, e.g. ['BORG-|OdT|', 'Grand Pipe |OdT|', 'Raven |OdT|']
+- `[Malks] ` (start): 6 demos, 13 members, e.g. ['[Malks] 344', '[Malks] Darkness', '[Malks] Deth']
 - `+NC-` (start): 6 demos, 14 members, e.g. ['+NC-AkShun+ |E', '+NC-Bagilicious+', '+NC-Cyborg+']
-- `Farmer ` (start): 6 demos, 20 members, e.g. ['Farmer 25', 'Farmer Buddha', 'Farmer FincH']
-- `TsN-` (start): 6 demos, 9 members, e.g. ['TsN-Atomic', 'TsN-Beatstick', 'TsN-Chrisaveli']
-- `[xi] ` (start): 5 demos, 8 members, e.g. ['[xi] BlueShift', '[xi] GTR', '[xi] MJ']
-- `[L]` (start): 5 demos, 2 members, e.g. ['[L]Macc10[ETW]', '[L]XpiEtoE [ETW]']
-- `[KH]` (start): 5 demos, 15 members, e.g. ['[KH]-RC', '[KH]AssFauLt', '[KH]Blank']
-- `u238|` (start): 5 demos, 23 members, e.g. ['u238|Blueholio', 'u238|CrazedKilla', 'u238|Crue']
-- `=S|S= ` (start): 5 demos, 9 members, e.g. ['=S|S= Garb0*', '=S|S= GreenBean', '=S|S= MaD-DoG']
-- `=|rL|= ` (start): 5 demos, 10 members, e.g. ['=|rL|= ArTisT', '=|rL|= Cabana', '=|rL|= FuRiOuS']
-- `[52nd]` (end): 5 demos, 21 members, e.g. ['Biggs [52nd]', 'Booster [52nd]', 'HandySmurf[52nd]']
-- `=BL**` (start): 5 demos, 3 members, e.g. ['=BL***= Seether', '=BL**=12pack', '=BL**=Bionic']
-- `=|rL|=` (start): 5 demos, 14 members, e.g. ['=|rL|= ArTisT', '=|rL|= Cabana', '=|rL|= FuRiOuS']
-- `|FF|` (start): 5 demos, 25 members, e.g. ['|FF| Nothra Bin', '|FF| Phisher', '|FF|$eeker']
-- `-a.` (start): 5 demos, 15 members, e.g. ['-a. R u f u s-', '-a.Anemix-', '-a.Mashdar-']
-- `aZ|` (start): 5 demos, 13 members, e.g. ['aZ|(V)oX', 'aZ|CroniK', 'aZ|Dogmatix']
-- ` > 99%` (end): 5 demos, 6 members, e.g. ['Anemix > 99%', 'Cpt.KirK > 99%', 'Rufus > 99%']
-- `   =X=` (end): 5 demos, 5 members, e.g. ['$uper$wank   =X=', '$wank   =X=', 'InSane    =X=']
-- ` -=VuP=-` (end): 5 demos, 3 members, e.g. ['JodoFett -=VuP=-', 'Zed      -=VuP=-', 'zed     -=VuP=-']
-- `=NZ=` (start): 5 demos, 17 members, e.g. ['=NZ= FiReForGe', '=NZ= Grimble', '=NZ= HardMan']
-- `-)ZoO(` (end): 5 demos, 20 members, e.g. ['Aly-)ZoO(', 'Bunny-)ZoO(', 'Gon-)ZoO(']
-- `[HoS]` (start): 5 demos, 23 members, e.g. ['[HoS]BsGrandpa|S', '[HoS]BurnYaBad', '[HoS]DarkPiece']
-- `=?= ` (start): 5 demos, 10 members, e.g. ['=?= Kevan', '=?= Vip3R', '=?= Woohoo']
-- `|GBD|` (start): 5 demos, 16 members, e.g. ['|GBD| Don B.', '|GBD|-Alvarez', '|GBD|-Annoying']
-- `[n202]` (end): 5 demos, 7 members, e.g. ['#1 Dude [n202]', 'BaSe[n202]', 'Dimmer[n202]']
-- `[st]` (end): 5 demos, 4 members, e.g. ['Blade[st]', 'Masta[st]', 'MasterMakey[st]']
-- `:tA` (end): 5 demos, 3 members, e.g. ['|GPG|MeSlayer:tA', '|GPG|Mimic:tA', '|GPG|Schitzo:tA']
-- `[AV]` (start): 5 demos, 16 members, e.g. ['[AV] Chosen', '[AV] Conan', '[AV] Dingle']
-- `]A[-` (start): 5 demos, 17 members, e.g. [']A[-$ainT', ']A[-After', ']A[-CdoubleU']
-- `|CCR` (end): 5 demos, 2 members, e.g. ['Fallen|Splat|CCR', '|NuTz|Jammer|CCR']
-- `|OdT|` (start): 5 demos, 14 members, e.g. ['|OdT| Cheney', '|OdT| DK |TPG|', '|OdT| Draclich']
+- `.cs` (end): 6 demos, 13 members, e.g. ['+OPs+Happy.cs', '+OPs+autoAIM.cs', 'bY-Daecon.cs']
+- `@glensclub` (end): 6 demos, 14 members, e.g. ['Bri2@glensclub', 'Brian@glensclub', 'Chris@glensclub']
+- `?E?` (start): 6 demos, 21 members, e.g. ['?E? -Jg-', '?E? AzaruS', '?E? DemoS-A']
+- `]I[` (start): 6 demos, 22 members, e.g. [']I[ 32bitwhore', ']I[ Akasha', ']I[ Ares*']
 - `[E|` (start): 5 demos, 26 members, e.g. ['[E|Beener]', '[E|Cacophobia]', '[E|CroniK]']
-- `[Malks]` (start): 5 demos, 16 members, e.g. ['[Malks] 344', '[Malks] Darkness', '[Malks] Deth']
+- `[xi] ` (start): 5 demos, 8 members, e.g. ['[xi] BlueShift', '[xi] GTR', '[xi] MJ']
+- `]A[-` (start): 5 demos, 17 members, e.g. [']A[-$ainT', ']A[-After', ']A[-CdoubleU']
+- `[KH]` (start): 5 demos, 15 members, e.g. ['[KH]-RC', '[KH]AssFauLt', '[KH]Blank']
+- `[TSK]` (start): 5 demos, 4 members, e.g. ['[TSK]Chosen|LaN', '[TSK]Rocko|LaN', '[TSK]Serpent|LaN']
+- `[st]` (end): 5 demos, 4 members, e.g. ['Blade[st]', 'Masta[st]', 'MasterMakey[st]']
+- `|OdT|` (start): 5 demos, 14 members, e.g. ['|OdT| Cheney', '|OdT| DK |TPG|', '|OdT| Draclich']
+- `    *S*` (end): 5 demos, 27 members, e.g. ['-JeSuS-    *S*', 'Ares         *S*', 'Atlas        *S*']
+- `{A}` (start): 5 demos, 23 members, e.g. ['{A}Agony', '{A}Angst', '{A}Anguish']
+- `|CCR` (end): 5 demos, 2 members, e.g. ['Fallen|Splat|CCR', '|NuTz|Jammer|CCR']
+- `|LaN` (end): 5 demos, 11 members, e.g. ['Gon of MnO|LaN', 'Sinpusher|LaN', 'Spike|LaN']
+- `[n202]` (end): 5 demos, 7 members, e.g. ['#1 Dude [n202]', 'BaSe[n202]', 'Dimmer[n202]']
+- `-a.` (start): 5 demos, 15 members, e.g. ['-a. R u f u s-', '-a.Anemix-', '-a.Mashdar-']
+- `=S|S= ` (start): 5 demos, 9 members, e.g. ['=S|S= Garb0*', '=S|S= GreenBean', '=S|S= MaD-DoG']
+- `|Jew|` (end): 5 demos, 21 members, e.g. ['1337|Jew|', 'Adamsandler|Jew|', 'Christian|Jew|']
+- `[N]` (start): 5 demos, 27 members, e.g. ['[N] LOT [DTM]', '[N]ArcAnglX[DTM]', '[N]Bulletmit']
+- `:tA` (end): 5 demos, 3 members, e.g. ['|GPG|MeSlayer:tA', '|GPG|Mimic:tA', '|GPG|Schitzo:tA']
+- `|GBD|` (start): 5 demos, 16 members, e.g. ['|GBD| Don B.', '|GBD|-Alvarez', '|GBD|-Annoying']
 - `=NZ= ` (start): 5 demos, 10 members, e.g. ['=NZ= FiReForGe', '=NZ= Grimble', '=NZ= HardMan']
 - `[EMA]` (start): 5 demos, 16 members, e.g. ['[EMA] MLFIRE', '[EMA]$G$', '[EMA]ADAM']
-- `{A}` (start): 5 demos, 23 members, e.g. ['{A}Agony', '{A}Angst', '{A}Anguish']
-- `|PE| ` (start): 5 demos, 9 members, e.g. ['|PE| Anemix', '|PE| Beener', '|PE| ChUmP']
-- `[N]` (start): 5 demos, 27 members, e.g. ['[N] LOT [DTM]', '[N]ArcAnglX[DTM]', '[N]Bulletmit']
-- `})FA|*` (start): 5 demos, 2 members, e.g. ['})FA|*PK*SpeciaL', '})FA|*Wendy-Fox?']
-- `[BOs]` (start): 5 demos, 12 members, e.g. ['[BOs] HellioN', '[BOs] WestFace', '[BOs]AOL Sucks']
-- `|LaN` (end): 5 demos, 11 members, e.g. ['Gon of MnO|LaN', 'Sinpusher|LaN', 'Spike|LaN']
-- `        *S*` (end): 5 demos, 11 members, e.g. ['Ares         *S*', 'Atlas        *S*', 'DV8          *S*']
 - `|MX3| ` (start): 5 demos, 22 members, e.g. ['|MX3| Banzai', '|MX3| DOX', '|MX3| Dog']
-- `|Jew|` (end): 5 demos, 21 members, e.g. ['1337|Jew|', 'Adamsandler|Jew|', 'Christian|Jew|']
 - `=S|S=` (start): 5 demos, 11 members, e.g. ['=S|S= Garb0*', '=S|S= GreenBean', '=S|S= MaD-DoG']
+- `|PE| ` (start): 5 demos, 9 members, e.g. ['|PE| Anemix', '|PE| Beener', '|PE| ChUmP']
+- ` -=VuP=-` (end): 5 demos, 3 members, e.g. ['JodoFett -=VuP=-', 'Zed      -=VuP=-', 'zed     -=VuP=-']
+- `[Malks]` (start): 5 demos, 16 members, e.g. ['[Malks] 344', '[Malks] Darkness', '[Malks] Deth']
+- `u238|` (start): 5 demos, 23 members, e.g. ['u238|Blueholio', 'u238|CrazedKilla', 'u238|Crue']
+- `[HoS]` (start): 5 demos, 23 members, e.g. ['[HoS]BsGrandpa|S', '[HoS]BurnYaBad', '[HoS]DarkPiece']
+- `        *S*` (end): 5 demos, 11 members, e.g. ['Ares         *S*', 'Atlas        *S*', 'DV8          *S*']
+- `-)ZoO(` (end): 5 demos, 20 members, e.g. ['Aly-)ZoO(', 'Bunny-)ZoO(', 'Gon-)ZoO(']
+- `[BOs]` (start): 5 demos, 12 members, e.g. ['[BOs] HellioN', '[BOs] WestFace', '[BOs]AOL Sucks']
+- `=?= ` (start): 5 demos, 10 members, e.g. ['=?= Kevan', '=?= Vip3R', '=?= Woohoo']
+- `|FF|` (start): 5 demos, 25 members, e.g. ['|FF| Nothra Bin', '|FF| Phisher', '|FF|$eeker']
+- `=BL**` (start): 5 demos, 3 members, e.g. ['=BL***= Seether', '=BL**=12pack', '=BL**=Bionic']
+- `[52nd]` (end): 5 demos, 21 members, e.g. ['Biggs [52nd]', 'Booster [52nd]', 'HandySmurf[52nd]']
 - `|GPG|` (start): 5 demos, 13 members, e.g. ["|GPG|Bethul'Ga", '|GPG|Calamari', '|GPG|DeadBang']
-- `[TSK]` (start): 5 demos, 4 members, e.g. ['[TSK]Chosen|LaN', '[TSK]Rocko|LaN', '[TSK]Serpent|LaN']
+- `[AV]` (start): 5 demos, 16 members, e.g. ['[AV] Chosen', '[AV] Conan', '[AV] Dingle']
+- `=NZ=` (start): 5 demos, 17 members, e.g. ['=NZ= FiReForGe', '=NZ= Grimble', '=NZ= HardMan']
+- `})FA|*` (start): 5 demos, 2 members, e.g. ['})FA|*PK*SpeciaL', '})FA|*Wendy-Fox?']
+- `   =X=` (end): 5 demos, 5 members, e.g. ['$uper$wank   =X=', '$wank   =X=', 'InSane    =X=']
+- ` > 99%` (end): 5 demos, 6 members, e.g. ['Anemix > 99%', 'Cpt.KirK > 99%', 'Rufus > 99%']
+- `=|rL|=` (start): 5 demos, 14 members, e.g. ['=|rL|= ArTisT', '=|rL|= Cabana', '=|rL|= FuRiOuS']
 - `Wail of ` (start): 5 demos, 9 members, e.g. ['Wail of BorGir', 'Wail of DaKyy', 'Wail of Kharon']
-- `    *S*` (end): 5 demos, 27 members, e.g. ['-JeSuS-    *S*', 'Ares         *S*', 'Atlas        *S*']
-- `Vacas_` (start): 4 demos, 14 members, e.g. ['Vacas_Addict', 'Vacas_After', 'Vacas_Anubis']
-- `|$|` (end): 4 demos, 16 members, e.g. ['|$|Crusher|$|', '|$|Draconix|$|', '|$|JJLIT|$|']
-- `[PLoW] ` (start): 4 demos, 9 members, e.g. ['[PLoW] Blaster', '[PLoW] Gold', '[PLoW] Hubsta']
-- `|187| ` (start): 4 demos, 6 members, e.g. ['|187| $l@m(h0p$', '|187| EMnEM', '|187| Novastryk']
-- `[sd` (end): 4 demos, 13 members, e.g. ['BoonDock[sd', 'Collision|L-r[sd', 'DIABLO(_)[sd']
-- `=VI=` (start): 4 demos, 20 members, e.g. ['=VI=Azaro', '=VI=Base10', '=VI=CruiseNipple']
-- `|BMF| ` (start): 4 demos, 7 members, e.g. ['|BMF| Atomic Dog', '|BMF| Balefire', '|BMF| Cinderz']
-- `[ENG]` (start): 4 demos, 15 members, e.g. ['[ENG] Stamper', '[ENG] Waylander', '[ENG] ruWank']
-- `^i^` (start): 4 demos, 22 members, e.g. ['^i^Archer', '^i^Azrael', '^i^Calamari']
-- `[OdT]` (end): 4 demos, 2 members, e.g. ['Kappin K [OdT]', 'frodo[OdT]']
-- ` mode` (end): 4 demos, 5 members, e.g. ['Adroit mode', 'Pool mode', 'crusher mode']
-- `[ITA]` (start): 4 demos, 16 members, e.g. ['[ITA] Fek', '[ITA] Renegade77', '[ITA] Ulisse']
-- ` (ELITE)` (end): 4 demos, 18 members, e.g. ['Aestis (ELITE)', 'CTD (ELITE)', 'Caj (ELITE)']
-- `[TNT]` (start): 4 demos, 17 members, e.g. ['[TNT] Aly', '[TNT] Gold', '[TNT] _ZaRCoN']
-- ` [TPG]` (end): 4 demos, 2 members, e.g. ['=M= Org [TPG]', '=M= Ruby [TPG]']
-- `     *S*` (end): 4 demos, 21 members, e.g. ['Ares         *S*', 'Atlas        *S*', 'Chaotik      *S*']
-- `|BMF|` (start): 4 demos, 9 members, e.g. ['|BMF| Atomic Dog', '|BMF| Balefire', '|BMF| Cinderz']
-- `[ENG] ` (start): 4 demos, 3 members, e.g. ['[ENG] Stamper', '[ENG] Waylander', '[ENG] ruWank']
-- `|aYg.` (start): 4 demos, 24 members, e.g. ['|aYg.-ill-man|', '|aYg.??Guess??|', '|aYg.Artemis|']
-- `::` (start): 4 demos, 2 members, e.g. ['::A::|L', '::S::|||L']
-- `-w- ` (start): 4 demos, 10 members, e.g. ['-w- Fl!pper', '-w- I R I S H', '-w- NiNe-t-NiNe']
-- `-K-` (start): 4 demos, 14 members, e.g. ['-K-    Dran', '-K- Pr0ph3T-OnE', '-K- n3gative']
-- `]R` (end): 4 demos, 20 members, e.g. ['K[Blaze]R', 'K[Bloodbag]R', 'K[BowDown]R']
-- `[BOs] ` (start): 4 demos, 4 members, e.g. ['[BOs] HellioN', '[BOs] Rip Curl', '[BOs] Slasher']
-- `-=` (start): 4 demos, 10 members, e.g. ['-=USW-AlmondjoY=', '-=USW-BlueNose=-', '-=USW-DaBomb=-']
-- `WRH_` (start): 4 demos, 19 members, e.g. ['WRH_ArmoredSaint', 'WRH_BlueLion', 'WRH_CKnite']
-- `}DK{ ` (start): 4 demos, 2 members, e.g. ['}DK{ OneHit', '}DK{ Scrazz']
-- `DDE|` (start): 4 demos, 17 members, e.g. ['DDE|Bloodshot', 'DDE|Cata', 'DDE|Cinder']
+- `[L]` (start): 5 demos, 2 members, e.g. ['[L]Macc10[ETW]', '[L]XpiEtoE [ETW]']
+- `=|rL|= ` (start): 5 demos, 10 members, e.g. ['=|rL|= ArTisT', '=|rL|= Cabana', '=|rL|= FuRiOuS']
+- `aZ|` (start): 5 demos, 13 members, e.g. ['aZ|(V)oX', 'aZ|CroniK', 'aZ|Dogmatix']
 - `|ESM|` (start): 4 demos, 19 members, e.g. ['|ESM|CountryBoy', '|ESM|DEATHPENIS', '|ESM|Falcon']
-- `><#><` (start): 4 demos, 14 members, e.g. ['><#>< Crust', '><#>< ERAD', '><#><-DaRkRiDeR']
-- `|HH|` (start): 4 demos, 16 members, e.g. ['|HH|Alice D', '|HH|Bacardi', '|HH|BigBunny']
-- `}DK{` (start): 4 demos, 14 members, e.g. ['}DK{ OneHit', '}DK{ Scrazz', '}DK{Amock']
-- `:)` (end): 4 demos, 10 members, e.g. ['(:BridalWear:)', '(:CorningWear:)', '(:DigitalWear:)']
-- `[POE*]-` (start): 4 demos, 5 members, e.g. ['[POE*]-Bleed', '[POE*]-Dagg', '[POE*]-DataBase']
-- `-IL-` (start): 4 demos, 15 members, e.g. ['-IL- Hex', '-IL- Mafiozo', '-IL- SKiD']
-- `-IL- ` (start): 4 demos, 8 members, e.g. ['-IL- Hex', '-IL- Mafiozo', '-IL- SKiD']
-- `[USA]` (start): 4 demos, 12 members, e.g. ['[USA] Fettuccini', '[USA] Fl!pper', '[USA] aerobahn']
-- `[foo]` (start): 4 demos, 13 members, e.g. ['[foo]AxiS', '[foo]Corwin', '[foo]FearFactory']
-- `.vdp` (end): 4 demos, 14 members, e.g. ['Aero.vdp', 'Chugs.vdp', 'CygnusX-1.vdp']
-- `|ns|` (end): 4 demos, 9 members, e.g. ['Bl!Nd |ns|', 'Doc Matrix |ns|', 'Impalor |ns|']
-- `.ny` (end): 4 demos, 14 members, e.g. ['Adelphi.ny', 'Briarwood.ny', 'Brooklyn.ny']
-- `[SES]` (start): 4 demos, 19 members, e.g. ['[SES] ArthurCid', '[SES] BaNsHee', '[SES] BaN|LaN']
-- `[WTc]` (start): 4 demos, 15 members, e.g. ['[WTc] Cerberus', '[WTc]=Cop=', '[WTc]=|Guigsy|=']
-- `|$|` (start): 4 demos, 18 members, e.g. ['|$|BOOYA|$|-r', '|$|Crusher|$|', '|$|Draconix|$|']
-- `[tpg]` (end): 4 demos, 8 members, e.g. ['=Aw=Plasma[tpg]', '=V=OLO[tpg]', '[EL] Tzar [tpg]']
-- `iv.` (start): 4 demos, 18 members, e.g. ['iv.Aestis', 'iv.Banana Man', 'iv.Beatstick']
-- `[ASS]` (start): 4 demos, 10 members, e.g. ['[ASS] Invader', '[ASS] Leakage', '[ASS] Man']
-- `||BMF|| ` (start): 4 demos, 3 members, e.g. ['||BMF|| Mist', '||BMF|| Mongo', '||BMF|| UberBob']
-- `-Fo- ` (start): 4 demos, 17 members, e.g. ['-Fo- B-Money', '-Fo- Dr.Flanetix', '-Fo- Elrond']
-- `FSB-` (start): 4 demos, 3 members, e.g. ['FSB-KC@NJ', 'FSB-KJ@NJ', 'FSB-SPY@NJ']
-- `(:` (start): 4 demos, 10 members, e.g. ['(:BridalWear:)', '(:CorningWear:)', '(:DigitalWear:)']
+- `]R` (end): 4 demos, 20 members, e.g. ['K[Blaze]R', 'K[Bloodbag]R', 'K[BowDown]R']
 - `|996|` (start): 4 demos, 21 members, e.g. ['|996| Analog', '|996|AOLlama', '|996|All_Ping']
-- `[FX] ` (start): 4 demos, 2 members, e.g. ['[FX] Org [TPG]', '[FX] Schick']
-- `666|` (start): 4 demos, 14 members, e.g. ['666|    champion', '666|HH', '666|Imposter']
-- `[FRA] ` (start): 4 demos, 6 members, e.g. ['[FRA] Al3x', '[FRA] CeD', '[FRA] FaB']
-- `WSBN-` (start): 4 demos, 5 members, e.g. ['WSBN-Flash', 'WSBN-Gallium', 'WSBN-Magnus']
-- `[UPL]` (start): 4 demos, 26 members, e.g. ['[UPL]Arizul', '[UPL]Avail', '[UPL]CroniK']
-- `.aa` (end): 4 demos, 8 members, e.g. ['{KFP}Cajin.aa', '{KFP}Sack316.aa', '|Ei| DocTheta.aa']
-- `[u]` (start): 4 demos, 25 members, e.g. ['[u]$tarlight', '[u]ANIMOSITY', '[u]AppleCider']
-- `, OH` (end): 4 demos, 3 members, e.g. ['Cleveland, OH', 'Lakewood, OH', 'Solon, OH']
-- `|SpS|` (start): 4 demos, 21 members, e.g. ['|SpS| Ammo', '|SpS| AsKani', '|SpS| Capon3']
-- `-KT-` (start): 4 demos, 17 members, e.g. ["-KT-Al'Akarn", '-KT-Ego', '-KT-Jones']
 - `uA|` (start): 4 demos, 3 members, e.g. ['uA|Flux', 'uA|Phat', 'uA|aXiS']
-- `-69-` (start): 4 demos, 19 members, e.g. ['-69- AgnoStick', '-69- Amber', '-69- Azlea']
-- `=BL*` (start): 4 demos, 6 members, e.g. ['=BL***= Seether', '=BL**=12pack', '=BL**=Bionic']
-- `@NJ` (end): 4 demos, 11 members, e.g. ['Chaos@NJ', 'Cygnus@NJ', 'Dionysus@NJ']
-- `       *S*` (end): 4 demos, 12 members, e.g. ['Ares         *S*', 'Atlas        *S*', 'Guyver       *S*']
-- `:D` (end): 4 demos, 4 members, e.g. ['=PT=G u M b Y :D', '=PT=sharpy:D', 'Cid - :D']
-- `-r` (end): 4 demos, 6 members, e.g. ['=ACE=Methus-r', '=ACE=Navy-r', 'AA|Caramelle-r']
-- `K[` (start): 4 demos, 20 members, e.g. ['K[Blaze]R', 'K[Bloodbag]R', 'K[BowDown]R']
-- ` |ns|` (end): 4 demos, 8 members, e.g. ['Bl!Nd |ns|', 'Doc Matrix |ns|', 'Impalor |ns|']
-- ` [52nd]` (end): 4 demos, 10 members, e.g. ['Biggs [52nd]', 'Booster [52nd]', 'Hardz [52nd]']
 - `=AB=` (start): 4 demos, 12 members, e.g. ['=AB= $ouLjah TPG', '=AB= Das', '=AB= EXODU5']
-- `=AB= ` (start): 4 demos, 4 members, e.g. ['=AB= $ouLjah TPG', '=AB= Das', '=AB= EXODU5']
+- `iv.` (start): 4 demos, 18 members, e.g. ['iv.Aestis', 'iv.Banana Man', 'iv.Beatstick']
+- `WRH_` (start): 4 demos, 19 members, e.g. ['WRH_ArmoredSaint', 'WRH_BlueLion', 'WRH_CKnite']
+- `|187| ` (start): 4 demos, 6 members, e.g. ['|187| $l@m(h0p$', '|187| EMnEM', '|187| Novastryk']
+- `-IL-` (start): 4 demos, 15 members, e.g. ['-IL- Hex', '-IL- Mafiozo', '-IL- SKiD']
+- `[foo]` (start): 4 demos, 13 members, e.g. ['[foo]AxiS', '[foo]Corwin', '[foo]FearFactory']
+- `-Fo- ` (start): 4 demos, 17 members, e.g. ['-Fo- B-Money', '-Fo- Dr.Flanetix', '-Fo- Elrond']
+- `[USA]` (start): 4 demos, 12 members, e.g. ['[USA] Fettuccini', '[USA] Fl!pper', '[USA] aerobahn']
+- `[PLoW] ` (start): 4 demos, 9 members, e.g. ['[PLoW] Blaster', '[PLoW] Gold', '[PLoW] Hubsta']
+- `[tpg]` (end): 4 demos, 8 members, e.g. ['=Aw=Plasma[tpg]', '=V=OLO[tpg]', '[EL] Tzar [tpg]']
+- `.ny` (end): 4 demos, 14 members, e.g. ['Adelphi.ny', 'Briarwood.ny', 'Brooklyn.ny']
 - `[FRA]` (start): 4 demos, 15 members, e.g. ['[FRA] Al3x', '[FRA] CeD', '[FRA] FaB']
-- `=S3w=` (start): 3 demos, 2 members, e.g. ['=S3w= Stupid.', '=S3w=FuFu']
-- `}dArK{` (start): 3 demos, 10 members, e.g. ['}dArK{Assassin', '}dArK{Defiler', '}dArK{Geezer']
-- `[ASS]` (end): 3 demos, 2 members, e.g. ['Kicking[ASS]', 'Smelly[ASS]']
-- `|TC|` (start): 3 demos, 22 members, e.g. ['|TC|Beesting', '|TC|Capster', '|TC|Cobra[DC-SM]']
-- `$PwP$` (start): 3 demos, 7 members, e.g. ['$PwP$00CrayonZ', '$PwP$Capaholic', '$PwP$Cheerio']
-- `|V|-` (start): 3 demos, 9 members, e.g. ['|V|-Cl4Wh4mM3r', '|V|-SHINRYUU', '|V|-Thorin']
-- `|THAT|` (start): 3 demos, 11 members, e.g. ['|THAT| Jax', '|THAT| Key Rage', '|THAT| The Bear']
-- `[NSF]-` (start): 3 demos, 12 members, e.g. ['[NSF]-Arma', '[NSF]-Callisto', '[NSF]-FedZ']
-- `[ASS] ` (start): 3 demos, 3 members, e.g. ['[ASS] Invader', '[ASS] Leakage', '[ASS] Man']
+- `(:` (start): 4 demos, 10 members, e.g. ['(:BridalWear:)', '(:CorningWear:)', '(:DigitalWear:)']
+- ` |ns|` (end): 4 demos, 8 members, e.g. ['Bl!Nd |ns|', 'Doc Matrix |ns|', 'Impalor |ns|']
+- ` [TPG]` (end): 4 demos, 2 members, e.g. ['=M= Org [TPG]', '=M= Ruby [TPG]']
+- `|BMF| ` (start): 4 demos, 7 members, e.g. ['|BMF| Atomic Dog', '|BMF| Balefire', '|BMF| Cinderz']
+- `[FX] ` (start): 4 demos, 2 members, e.g. ['[FX] Org [TPG]', '[FX] Schick']
+- `[SES]` (start): 4 demos, 19 members, e.g. ['[SES] ArthurCid', '[SES] BaNsHee', '[SES] BaN|LaN']
+- `[FRA] ` (start): 4 demos, 6 members, e.g. ['[FRA] Al3x', '[FRA] CeD', '[FRA] FaB']
+- `-KT-` (start): 4 demos, 17 members, e.g. ["-KT-Al'Akarn", '-KT-Ego', '-KT-Jones']
+- `-r` (end): 4 demos, 6 members, e.g. ['=ACE=Methus-r', '=ACE=Navy-r', 'AA|Caramelle-r']
+- `[ASS]` (start): 4 demos, 10 members, e.g. ['[ASS] Invader', '[ASS] Leakage', '[ASS] Man']
+- `[u]` (start): 4 demos, 25 members, e.g. ['[u]$tarlight', '[u]ANIMOSITY', '[u]AppleCider']
+- `Vacas_` (start): 4 demos, 14 members, e.g. ['Vacas_Addict', 'Vacas_After', 'Vacas_Anubis']
+- `-K-` (start): 4 demos, 14 members, e.g. ['-K-    Dran', '-K- Pr0ph3T-OnE', '-K- n3gative']
+- `[UPL]` (start): 4 demos, 26 members, e.g. ['[UPL]Arizul', '[UPL]Avail', '[UPL]CroniK']
+- `}DK{` (start): 4 demos, 14 members, e.g. ['}DK{ OneHit', '}DK{ Scrazz', '}DK{Amock']
+- `.vdp` (end): 4 demos, 14 members, e.g. ['Aero.vdp', 'Chugs.vdp', 'CygnusX-1.vdp']
+- `-69-` (start): 4 demos, 19 members, e.g. ['-69- AgnoStick', '-69- Amber', '-69- Azlea']
+- `[ITA]` (start): 4 demos, 16 members, e.g. ['[ITA] Fek', '[ITA] Renegade77', '[ITA] Ulisse']
+- `||BMF|| ` (start): 4 demos, 3 members, e.g. ['||BMF|| Mist', '||BMF|| Mongo', '||BMF|| UberBob']
+- `[sd` (end): 4 demos, 13 members, e.g. ['BoonDock[sd', 'Collision|L-r[sd', 'DIABLO(_)[sd']
+- `[TNT]` (start): 4 demos, 17 members, e.g. ['[TNT] Aly', '[TNT] Gold', '[TNT] _ZaRCoN']
+- `     *S*` (end): 4 demos, 21 members, e.g. ['Ares         *S*', 'Atlas        *S*', 'Chaotik      *S*']
+- `-w- ` (start): 4 demos, 10 members, e.g. ['-w- Fl!pper', '-w- I R I S H', '-w- NiNe-t-NiNe']
+- `[POE*]-` (start): 4 demos, 5 members, e.g. ['[POE*]-Bleed', '[POE*]-Dagg', '[POE*]-DataBase']
+- ` (ELITE)` (end): 4 demos, 18 members, e.g. ['Aestis (ELITE)', 'CTD (ELITE)', 'Caj (ELITE)']
+- `K[` (start): 4 demos, 20 members, e.g. ['K[Blaze]R', 'K[Bloodbag]R', 'K[BowDown]R']
+- ` mode` (end): 4 demos, 5 members, e.g. ['Adroit mode', 'Pool mode', 'crusher mode']
+- `:)` (end): 4 demos, 10 members, e.g. ['(:BridalWear:)', '(:CorningWear:)', '(:DigitalWear:)']
+- `=AB= ` (start): 4 demos, 4 members, e.g. ['=AB= $ouLjah TPG', '=AB= Das', '=AB= EXODU5']
+- `WSBN-` (start): 4 demos, 5 members, e.g. ['WSBN-Flash', 'WSBN-Gallium', 'WSBN-Magnus']
+- `[BOs] ` (start): 4 demos, 4 members, e.g. ['[BOs] HellioN', '[BOs] Rip Curl', '[BOs] Slasher']
+- `FSB-` (start): 4 demos, 3 members, e.g. ['FSB-KC@NJ', 'FSB-KJ@NJ', 'FSB-SPY@NJ']
+- `|$|` (end): 4 demos, 16 members, e.g. ['|$|Crusher|$|', '|$|Draconix|$|', '|$|JJLIT|$|']
+- `=VI=` (start): 4 demos, 20 members, e.g. ['=VI=Azaro', '=VI=Base10', '=VI=CruiseNipple']
+- `[OdT]` (end): 4 demos, 2 members, e.g. ['Kappin K [OdT]', 'frodo[OdT]']
+- `DDE|` (start): 4 demos, 17 members, e.g. ['DDE|Bloodshot', 'DDE|Cata', 'DDE|Cinder']
+- `, OH` (end): 4 demos, 3 members, e.g. ['Cleveland, OH', 'Lakewood, OH', 'Solon, OH']
+- `::` (start): 4 demos, 2 members, e.g. ['::A::|L', '::S::|||L']
+- `=BL*` (start): 4 demos, 6 members, e.g. ['=BL***= Seether', '=BL**=12pack', '=BL**=Bionic']
+- `[ENG]` (start): 4 demos, 15 members, e.g. ['[ENG] Stamper', '[ENG] Waylander', '[ENG] ruWank']
+- `[ENG] ` (start): 4 demos, 3 members, e.g. ['[ENG] Stamper', '[ENG] Waylander', '[ENG] ruWank']
+- `:D` (end): 4 demos, 4 members, e.g. ['=PT=G u M b Y :D', '=PT=sharpy:D', 'Cid - :D']
+- `|$|` (start): 4 demos, 18 members, e.g. ['|$|BOOYA|$|-r', '|$|Crusher|$|', '|$|Draconix|$|']
+- `^i^` (start): 4 demos, 22 members, e.g. ['^i^Archer', '^i^Azrael', '^i^Calamari']
+- `-IL- ` (start): 4 demos, 8 members, e.g. ['-IL- Hex', '-IL- Mafiozo', '-IL- SKiD']
+- `|ns|` (end): 4 demos, 9 members, e.g. ['Bl!Nd |ns|', 'Doc Matrix |ns|', 'Impalor |ns|']
+- `-=` (start): 4 demos, 10 members, e.g. ['-=USW-AlmondjoY=', '-=USW-BlueNose=-', '-=USW-DaBomb=-']
+- `.aa` (end): 4 demos, 8 members, e.g. ['{KFP}Cajin.aa', '{KFP}Sack316.aa', '|Ei| DocTheta.aa']
+- `|HH|` (start): 4 demos, 16 members, e.g. ['|HH|Alice D', '|HH|Bacardi', '|HH|BigBunny']
+- ` [52nd]` (end): 4 demos, 10 members, e.g. ['Biggs [52nd]', 'Booster [52nd]', 'Hardz [52nd]']
+- `|BMF|` (start): 4 demos, 9 members, e.g. ['|BMF| Atomic Dog', '|BMF| Balefire', '|BMF| Cinderz']
+- `       *S*` (end): 4 demos, 12 members, e.g. ['Ares         *S*', 'Atlas        *S*', 'Guyver       *S*']
+- `[WTc]` (start): 4 demos, 15 members, e.g. ['[WTc] Cerberus', '[WTc]=Cop=', '[WTc]=|Guigsy|=']
+- `|aYg.` (start): 4 demos, 24 members, e.g. ['|aYg.-ill-man|', '|aYg.??Guess??|', '|aYg.Artemis|']
+- `@NJ` (end): 4 demos, 11 members, e.g. ['Chaos@NJ', 'Cygnus@NJ', 'Dionysus@NJ']
+- `|SpS|` (start): 4 demos, 21 members, e.g. ['|SpS| Ammo', '|SpS| AsKani', '|SpS| Capon3']
+- `}DK{ ` (start): 4 demos, 2 members, e.g. ['}DK{ OneHit', '}DK{ Scrazz']
+- `><#><` (start): 4 demos, 14 members, e.g. ['><#>< Crust', '><#>< ERAD', '><#><-DaRkRiDeR']
+- `666|` (start): 4 demos, 14 members, e.g. ['666|    champion', '666|HH', '666|Imposter']
 - ` Bear` (end): 3 demos, 19 members, e.g. ['Grumpy Bear', 'Love-A-Lot Bear', "[GC]-'lil Bear"]
-- `|Ei|` (start): 3 demos, 27 members, e.g. ['|Ei|   -=Natasty', '|Ei| DocTheta.aa', '|Ei| EB DOG']
-- `{DDT}` (start): 3 demos, 20 members, e.g. ['{DDT} LORD HEFE', '{DDT}ADAM', '{DDT}ASMODEUS']
-- `[57th-A]` (start): 3 demos, 6 members, e.g. ['[57th-A]Abductor', '[57th-A]Dibs', '[57th-A]Jew']
-- `[E5m]` (start): 3 demos, 6 members, e.g. ['[E5m] LongJon', '[E5m] PL', '[E5m] inbred_jed']
-- `-Ai-` (start): 3 demos, 13 members, e.g. ['-Ai- G-Blank', '-Ai-BiSoN', '-Ai-Blastek']
-- `5150|` (start): 3 demos, 4 members, e.g. ['5150|RetireD-SPY', '5150|RetireDsLaM', '5150|RetiredJMan']
-- `.InK` (end): 3 demos, 4 members, e.g. ['Mischa.InK', 'Stellar.InK', 'StorkSooFly.InK']
-- `-CDC` (end): 3 demos, 7 members, e.g. ['KELHP-CDC', 'Kenny7sccr-CDC', 'StorkSoo-CDC']
-- `|THAT|-` (start): 3 demos, 7 members, e.g. ['|THAT|-Blade', '|THAT|-CowBoy', '|THAT|-Dredge']
-- `-] ` (start): 3 demos, 2 members, e.g. ['-] Deez NutZ [-', "-] S u g a' [-"]
-- `=Sk= ` (start): 3 demos, 5 members, e.g. ['=Sk= Alkaline', '=Sk= Thomas', '=Sk= Xiang']
-- ` - :(` (end): 3 demos, 3 members, e.g. ['-HaVoK - :(', 'Night-X- - :(', 'PrecisioN - :(']
-- `|rt` (end): 3 demos, 4 members, e.g. ['JCONYv2.0 |rt', 'airdog|rt', 'paradork|rt']
-- `kZ|` (start): 3 demos, 13 members, e.g. ['kZ|AdreNaLiNe', 'kZ|Beatstick', 'kZ|Chaos']
-- `-#1#-` (start): 3 demos, 7 members, e.g. ['-#1#- Sup', '-#1#-Emu', '-#1#-MeesaEggi']
-- `|TIA| ` (start): 3 demos, 9 members, e.g. ['|TIA| Dr Moocowz', '|TIA| GABRIEL', '|TIA| Kuririn']
-- `  *S*` (end): 3 demos, 10 members, e.g. ['BurnYaBad    *S*', 'Darkhawk    *S*', 'Excalibur    *S*']
-- `(_;_)` (end): 3 demos, 2 members, e.g. ['(_;_)PapaSs(_;_)', '(_;_)iNVAss(_;_)']
-- `SE|` (start): 3 demos, 12 members, e.g. ['SE|deathguru|XY', 'SE|draconix|XY', 'SE|draco|XY']
-- `[TR]-` (start): 3 demos, 12 members, e.g. ['[TR]-Fantastic', '[TR]-Fyre Knight', '[TR]-GUINNESS']
-- `( o )` (end): 3 demos, 11 members, e.g. ['( o )Av=)( o )', '( o )Benbo( o )', '( o )Donutz( o )']
-- `|USA` (end): 3 demos, 4 members, e.g. ['=PT=GotAim?|USA', '=PT=Tiger|USA', 'DocHolliday|USA']
+- `[=W=]` (start): 3 demos, 9 members, e.g. ['[=W=] N^G', '[=W=]-SieFly-', '[=W=]Chadman']
 - `[i]-` (start): 3 demos, 21 members, e.g. ['[i]-44Caliber', '[i]-Akinaga', '[i]-Aries']
-- `|USW` (end): 3 demos, 2 members, e.g. ['Dr.Pax|USW', 'Dr.Ruffian|USW']
-- `Abuse|` (start): 3 demos, 5 members, e.g. ['Abuse|Bohica', 'Abuse|KG', 'Abuse|Love']
-- `[BFG]-` (start): 3 demos, 3 members, e.g. ['[BFG]-AetheR', '[BFG]-Horus', '[BFG]-Sobek']
-- `[USA] ` (start): 3 demos, 7 members, e.g. ['[USA] Fettuccini', '[USA] Fl!pper', '[USA] aerobahn']
-- `.dk` (end): 3 demos, 17 members, e.g. ['Bigfoot.dk', 'Borati.dk', 'Damrod.dk']
-- `[**]-` (start): 3 demos, 10 members, e.g. ['[**]-FallenGD', '[**]-Hueyz', '[**]-Prophecy']
-- `HOTA-` (start): 3 demos, 19 members, e.g. ['HOTA-Arlo-{A}', 'HOTA-Cstantech', 'HOTA-Defiler']
-- `|XY` (end): 3 demos, 12 members, e.g. ['SE|deathguru|XY', 'SE|draconix|XY', 'SE|draco|XY']
-- `[SS-` (start): 3 demos, 28 members, e.g. ['[SS-01]Blade', '[SS-01]Coyote', '[SS-02] I}eowulf']
-- `=2K= ` (start): 3 demos, 13 members, e.g. ['=2K= BadMutha', '=2K= Disposable ', '=2K= Echo']
-- `|EM|` (start): 3 demos, 15 members, e.g. ['|EM| KODIAK', '|EM|AzaruS|TA', '|EM|Chonjo Bonjo']
-- `[TR:g]` (start): 3 demos, 2 members, e.g. ['[TR:g]GreatOne', '[TR:g]Sin.']
-- `|o-bot|` (start): 3 demos, 11 members, e.g. ['|o-bot| Napalm', '|o-bot| fenir', '|o-bot|FurryCrew']
-- `s_` (start): 3 demos, 9 members, e.g. ['s_RingoStar.cs', 's_cott.cs', 's_mouse.cs']
-- `|THAT| ` (start): 3 demos, 3 members, e.g. ['|THAT| Jax', '|THAT| Key Rage', '|THAT| The Bear']
-- `*Abuse-` (start): 3 demos, 5 members, e.g. ['*Abuse-Boots*', '*Abuse-EaSt*', '*Abuse-Lotus*']
-- `MEN|` (start): 3 demos, 9 members, e.g. ['MEN|*mums*', 'MEN|AngyPanda', 'MEN|Brofam']
-- `@100` (end): 3 demos, 11 members, e.g. ['Eeyore@100', 'Heffalump@100', 'Kanga@100']
-- `[BMF]` (start): 3 demos, 3 members, e.g. ['[BMF] buddy', '[BMF]Sne/|keR', '[BMF]Zolaris']
-- `nope|` (start): 3 demos, 12 members, e.g. ['nope|apothem', 'nope|april-fool', 'nope|bulletmit']
-- `[ITA] ` (start): 3 demos, 5 members, e.g. ['[ITA] Fek', '[ITA] Renegade77', '[ITA] Ulisse']
-- `|RT|` (start): 3 demos, 2 members, e.g. ['|RT| UltraTHC', '|RT|Generator<3c']
-- ` -sL-` (end): 3 demos, 17 members, e.g. ['Arma -sL-', 'Baal -sL-', 'Bhodie -sL-']
-- `=SK=` (start): 3 demos, 6 members, e.g. ['=SK= DaGambler', "=SK= Smoke 'em", '=SK=Crazy Carpet']
-- `|TIA|` (start): 3 demos, 17 members, e.g. ['|TIA| Dr Moocowz', '|TIA| GABRIEL', '|TIA| Kuririn']
-- `-|DBG|` (end): 3 demos, 8 members, e.g. ['atehTcoD-|DBG|', 'ecafretni-|DBG|', 'edinaysP-|DBG|']
-- `@SCS` (end): 3 demos, 16 members, e.g. ['*}{e||2P@Y*@SCS', '-Gumby@SCS', '-KnightRider@SCS']
-- `|604` (end): 3 demos, 8 members, e.g. ['$wank|604', ':F FireStorm|604', ':R $wank|604']
-- `[ses] ` (start): 3 demos, 4 members, e.g. ['[ses] MaLicE', '[ses] Macros', '[ses] Mitsubishi']
-- `?E? ` (start): 3 demos, 7 members, e.g. ['?E? -Jg-', '?E? AzaruS', '?E? DemoS-A']
-- `Drink|` (start): 3 demos, 15 members, e.g. ["Drink|'57chevy", 'Drink|AfterShock', 'Drink|AnTiFrEeZe']
-- `{ASK}.` (start): 3 demos, 2 members, e.g. ['{ASK}.44Caliber', '{ASK}.Aerobahn']
-- `*f.` (start): 3 demos, 2 members, e.g. ['*f.MysTaveli*', '*f.V*']
-- `[PEN]` (start): 3 demos, 15 members, e.g. ['[PEN] ENFORCER', '[PEN] Ghost', '[PEN]*Speedy*']
-- `Mr ` (start): 3 demos, 2 members, e.g. ['Mr Disco [52nd]', 'Mr Tickle|52nd|']
-- ` |NuTz|` (end): 3 demos, 2 members, e.g. ['Jammer |NuTz|', 'sKILLz |NuTz|']
+- `(_;_)` (end): 3 demos, 2 members, e.g. ['(_;_)PapaSs(_;_)', '(_;_)iNVAss(_;_)']
 - `COWS|` (start): 3 demos, 18 members, e.g. ['COWS|     monium', 'COWS|</curse>', 'COWS|ChopBucket']
-- `|ese'` (end): 3 demos, 5 members, e.g. ["7uP|ese'", "Gravy|ese'", "Jolt|ese'"]
-- `{DT}` (start): 3 demos, 17 members, e.g. ["{DT}']['he]3AKER", '{DT}Angler', '{DT}Barvarian']
-- `|TPG` (end): 3 demos, 8 members, e.g. ['<AvA>CantarA|TPG', '=AB=CaSPeR|TPG', '=AB=ChaRisMa|TPG']
-- `[BOS]` (start): 3 demos, 10 members, e.g. ['[BOS]AngelOfdetH', '[BOS]Athena', '[BOS]Lady']
+- `[iD]` (start): 3 demos, 12 members, e.g. ['[iD]ADY', '[iD]Buffy', '[iD]G0blin']
 - `{III}-` (start): 3 demos, 15 members, e.g. ['{III}-ClawhammeR', '{III}-Cup_o_Beer', '{III}-Gimlis[4M]']
-- `-PTT` (end): 3 demos, 6 members, e.g. ['AkaEnder-PTK-PTT', 'Quasipun-PTK-PTT', '{FSC}Diablo -PTT']
-- `{LF}` (start): 3 demos, 4 members, e.g. ['{LF}Charon', '{LF}Deimos', '{LF}Janus']
-- `-sB- ` (start): 3 demos, 6 members, e.g. ['-sB- CozA', '-sB- DanKy', '-sB- MagicToast']
 - `|eX|` (start): 3 demos, 12 members, e.g. ['|eX| Grimrod', '|eX| LiGGyMaN', '|eX|BuCKO']
+- `=SK=` (start): 3 demos, 6 members, e.g. ['=SK= DaGambler', "=SK= Smoke 'em", '=SK=Crazy Carpet']
+- `Drink|` (start): 3 demos, 15 members, e.g. ["Drink|'57chevy", 'Drink|AfterShock', 'Drink|AnTiFrEeZe']
+- `|V|-` (start): 3 demos, 9 members, e.g. ['|V|-Cl4Wh4mM3r', '|V|-SHINRYUU', '|V|-Thorin']
+- `PiNG|` (start): 3 demos, 12 members, e.g. ['PiNG|AaXIsS', 'PiNG|Blah..Blah', 'PiNG|Cin-REV']
+- `?E? ` (start): 3 demos, 7 members, e.g. ['?E? -Jg-', '?E? AzaruS', '?E? DemoS-A']
+- `.InK` (end): 3 demos, 4 members, e.g. ['Mischa.InK', 'Stellar.InK', 'StorkSooFly.InK']
+- `|THAT|` (start): 3 demos, 11 members, e.g. ['|THAT| Jax', '|THAT| Key Rage', '|THAT| The Bear']
+- ` [-` (end): 3 demos, 2 members, e.g. ['-] Deez NutZ [-', "-] S u g a' [-"]
+- `.dk` (end): 3 demos, 17 members, e.g. ['Bigfoot.dk', 'Borati.dk', 'Damrod.dk']
+- `/AV/` (start): 3 demos, 11 members, e.g. ['/AV/AniMaL ChiN', '/AV/C.AnGeL', '/AV/Cowhunter']
+- `|RT|` (start): 3 demos, 2 members, e.g. ['|RT| UltraTHC', '|RT|Generator<3c']
+- `{DT}` (start): 3 demos, 17 members, e.g. ["{DT}']['he]3AKER", '{DT}Angler', '{DT}Barvarian']
+- `[57th-A]` (start): 3 demos, 6 members, e.g. ['[57th-A]Abductor', '[57th-A]Dibs', '[57th-A]Jew']
+- `(_;_)` (start): 3 demos, 9 members, e.g. ['(_;_)BloodHawk', '(_;_)CYGNAss', '(_;_)Chocobo']
 - `{OTSr}` (start): 3 demos, 5 members, e.g. ['{OTSr} |+|uNteR', '{OTSr}Coolguy', '{OTSr}Di$coStu']
 - `rez|` (start): 3 demos, 5 members, e.g. ['rez|Calric', 'rez|G-Force', 'rez|KryptidE ']
-- `i$` (start): 3 demos, 21 members, e.g. ['i$-r: Apollo.ca3', 'i$-r: Non Toxic', 'i$: 7uP|BC']
+- `|TC|` (start): 3 demos, 22 members, e.g. ['|TC|Beesting', '|TC|Capster', '|TC|Cobra[DC-SM]']
+- `kZ|` (start): 3 demos, 13 members, e.g. ['kZ|AdreNaLiNe', 'kZ|Beatstick', 'kZ|Chaos']
+- `}dArK{` (start): 3 demos, 10 members, e.g. ['}dArK{Assassin', '}dArK{Defiler', '}dArK{Geezer']
+- `|rt` (end): 3 demos, 4 members, e.g. ['JCONYv2.0 |rt', 'airdog|rt', 'paradork|rt']
+- ` -sL-` (end): 3 demos, 17 members, e.g. ['Arma -sL-', 'Baal -sL-', 'Bhodie -sL-']
+- `|ese'` (end): 3 demos, 5 members, e.g. ["7uP|ese'", "Gravy|ese'", "Jolt|ese'"]
+- `[SS-` (start): 3 demos, 28 members, e.g. ['[SS-01]Blade', '[SS-01]Coyote', '[SS-02] I}eowulf']
+- `[ASS]` (end): 3 demos, 2 members, e.g. ['Kicking[ASS]', 'Smelly[ASS]']
+- `|THAT| ` (start): 3 demos, 3 members, e.g. ['|THAT| Jax', '|THAT| Key Rage', '|THAT| The Bear']
+- `|o-bot|` (start): 3 demos, 11 members, e.g. ['|o-bot| Napalm', '|o-bot| fenir', '|o-bot|FurryCrew']
+- `|TPG` (end): 3 demos, 8 members, e.g. ['<AvA>CantarA|TPG', '=AB=CaSPeR|TPG', '=AB=ChaRisMa|TPG']
+- ` - :(` (end): 3 demos, 3 members, e.g. ['-HaVoK - :(', 'Night-X- - :(', 'PrecisioN - :(']
+- `[TR:g]` (start): 3 demos, 2 members, e.g. ['[TR:g]GreatOne', '[TR:g]Sin.']
+- `=S3w=` (start): 3 demos, 2 members, e.g. ['=S3w= Stupid.', '=S3w=FuFu']
+- `HOTA-` (start): 3 demos, 19 members, e.g. ['HOTA-Arlo-{A}', 'HOTA-Cstantech', 'HOTA-Defiler']
+- `MEN|` (start): 3 demos, 9 members, e.g. ['MEN|*mums*', 'MEN|AngyPanda', 'MEN|Brofam']
+- `Gh|-` (start): 3 demos, 10 members, e.g. ['Gh|- teQuila-', 'Gh|-Butros', 'Gh|-LeTh@l']
+- `[ASS] ` (start): 3 demos, 3 members, e.g. ['[ASS] Invader', '[ASS] Leakage', '[ASS] Man']
+- `[BMF]` (start): 3 demos, 3 members, e.g. ['[BMF] buddy', '[BMF]Sne/|keR', '[BMF]Zolaris']
+- `|EM|` (start): 3 demos, 15 members, e.g. ['|EM| KODIAK', '|EM|AzaruS|TA', '|EM|Chonjo Bonjo']
+- `  *S*` (end): 3 demos, 10 members, e.g. ['BurnYaBad    *S*', 'Darkhawk    *S*', 'Excalibur    *S*']
+- `|THAT|-` (start): 3 demos, 7 members, e.g. ['|THAT|-Blade', '|THAT|-CowBoy', '|THAT|-Dredge']
+- `|604` (end): 3 demos, 8 members, e.g. ['$wank|604', ':F FireStorm|604', ':R $wank|604']
+- `-|DBG|` (end): 3 demos, 8 members, e.g. ['atehTcoD-|DBG|', 'ecafretni-|DBG|', 'edinaysP-|DBG|']
+- `[**]-` (start): 3 demos, 10 members, e.g. ['[**]-FallenGD', '[**]-Hueyz', '[**]-Prophecy']
+- `{GoD}` (start): 3 demos, 11 members, e.g. ['{GoD}Aiden', '{GoD}Blink', '{GoD}CyKoTiC']
+- `-Ai-` (start): 3 demos, 13 members, e.g. ['-Ai- G-Blank', '-Ai-BiSoN', '-Ai-Blastek']
+- `@100` (end): 3 demos, 11 members, e.g. ['Eeyore@100', 'Heffalump@100', 'Kanga@100']
 - ` |RT` (end): 3 demos, 4 members, e.g. ['A i r d o g |RT', 'J c o n y |RT', 'K i m m y |RT']
-- `(_;_)` (start): 3 demos, 9 members, e.g. ['(_;_)BloodHawk', '(_;_)CYGNAss', '(_;_)Chocobo']
+- `|Ei|` (start): 3 demos, 27 members, e.g. ['|Ei|   -=Natasty', '|Ei| DocTheta.aa', '|Ei| EB DOG']
 - `=SkA=` (start): 3 demos, 5 members, e.g. ['=SkA= Twitch', '=SkA=AssBreath', '=SkA=Chupacabra']
+- `-sB- ` (start): 3 demos, 6 members, e.g. ['-sB- CozA', '-sB- DanKy', '-sB- MagicToast']
+- `Mr ` (start): 3 demos, 2 members, e.g. ['Mr Disco [52nd]', 'Mr Tickle|52nd|']
+- `-PTT` (end): 3 demos, 6 members, e.g. ['AkaEnder-PTK-PTT', 'Quasipun-PTK-PTT', '{FSC}Diablo -PTT']
+- `( o )` (end): 3 demos, 11 members, e.g. ['( o )Av=)( o )', '( o )Benbo( o )', '( o )Donutz( o )']
+- `-] ` (start): 3 demos, 2 members, e.g. ['-] Deez NutZ [-', "-] S u g a' [-"]
+- `|XY` (end): 3 demos, 12 members, e.g. ['SE|deathguru|XY', 'SE|draconix|XY', 'SE|draco|XY']
+- `|TIA| ` (start): 3 demos, 9 members, e.g. ['|TIA| Dr Moocowz', '|TIA| GABRIEL', '|TIA| Kuririn']
+- `nope|` (start): 3 demos, 12 members, e.g. ['nope|apothem', 'nope|april-fool', 'nope|bulletmit']
+- `[BFG]-` (start): 3 demos, 3 members, e.g. ['[BFG]-AetheR', '[BFG]-Horus', '[BFG]-Sobek']
+- `$PwP$` (start): 3 demos, 7 members, e.g. ['$PwP$00CrayonZ', '$PwP$Capaholic', '$PwP$Cheerio']
+- `Abuse|` (start): 3 demos, 5 members, e.g. ['Abuse|Bohica', 'Abuse|KG', 'Abuse|Love']
+- `[TR]-` (start): 3 demos, 12 members, e.g. ['[TR]-Fantastic', '[TR]-Fyre Knight', '[TR]-GUINNESS']
+- `=Sk= ` (start): 3 demos, 5 members, e.g. ['=Sk= Alkaline', '=Sk= Thomas', '=Sk= Xiang']
+- `[ITA] ` (start): 3 demos, 5 members, e.g. ['[ITA] Fek', '[ITA] Renegade77', '[ITA] Ulisse']
 - `[T14]` (start): 3 demos, 10 members, e.g. ['[T14]Ezekiel', '[T14]Flux', '[T14]Fujin']
 - `( o )` (start): 3 demos, 12 members, e.g. ['( o )Av=)( o )', '( o )Benbo( o )', '( o )Donutz( o )']
-- `{GoD}` (start): 3 demos, 11 members, e.g. ['{GoD}Aiden', '{GoD}Blink', '{GoD}CyKoTiC']
-- `/AV/` (start): 3 demos, 11 members, e.g. ['/AV/AniMaL ChiN', '/AV/C.AnGeL', '/AV/Cowhunter']
-- `(SoD)` (start): 3 demos, 5 members, e.g. ['(SoD)ApoCx', '(SoD)Enticing', '(SoD)GaTT']
-- `[iD]` (start): 3 demos, 12 members, e.g. ['[iD]ADY', '[iD]Buffy', '[iD]G0blin']
-- ` [-` (end): 3 demos, 2 members, e.g. ['-] Deez NutZ [-', "-] S u g a' [-"]
-- `PiNG|` (start): 3 demos, 12 members, e.g. ['PiNG|AaXIsS', 'PiNG|Blah..Blah', 'PiNG|Cin-REV']
-- `Gh|-` (start): 3 demos, 10 members, e.g. ['Gh|- teQuila-', 'Gh|-Butros', 'Gh|-LeTh@l']
+- `-CDC` (end): 3 demos, 7 members, e.g. ['KELHP-CDC', 'Kenny7sccr-CDC', 'StorkSoo-CDC']
+- `-#1#-` (start): 3 demos, 7 members, e.g. ['-#1#- Sup', '-#1#-Emu', '-#1#-MeesaEggi']
+- ` |NuTz|` (end): 3 demos, 2 members, e.g. ['Jammer |NuTz|', 'sKILLz |NuTz|']
+- `{DDT}` (start): 3 demos, 20 members, e.g. ['{DDT} LORD HEFE', '{DDT}ADAM', '{DDT}ASMODEUS']
+- `=2K= ` (start): 3 demos, 13 members, e.g. ['=2K= BadMutha', '=2K= Disposable ', '=2K= Echo']
+- `i$` (start): 3 demos, 21 members, e.g. ['i$-r: Apollo.ca3', 'i$-r: Non Toxic', 'i$: 7uP|BC']
+- `[E5m]` (start): 3 demos, 6 members, e.g. ['[E5m] LongJon', '[E5m] PL', '[E5m] inbred_jed']
+- `@SCS` (end): 3 demos, 16 members, e.g. ['*}{e||2P@Y*@SCS', '-Gumby@SCS', '-KnightRider@SCS']
+- `|TIA|` (start): 3 demos, 17 members, e.g. ['|TIA| Dr Moocowz', '|TIA| GABRIEL', '|TIA| Kuririn']
 - `{KiC}` (start): 3 demos, 20 members, e.g. ['{KiC} GREGOR', '{KiC} YYZ', '{KiC}-NITRAS']
-- `[=W=]` (start): 3 demos, 9 members, e.g. ['[=W=] N^G', '[=W=]-SieFly-', '[=W=]Chadman']
+- `|USA` (end): 3 demos, 4 members, e.g. ['=PT=GotAim?|USA', '=PT=Tiger|USA', 'DocHolliday|USA']
+- `s_` (start): 3 demos, 9 members, e.g. ['s_RingoStar.cs', 's_cott.cs', 's_mouse.cs']
+- `[NSF]-` (start): 3 demos, 12 members, e.g. ['[NSF]-Arma', '[NSF]-Callisto', '[NSF]-FedZ']
+- `[USA] ` (start): 3 demos, 7 members, e.g. ['[USA] Fettuccini', '[USA] Fl!pper', '[USA] aerobahn']
+- `(SoD)` (start): 3 demos, 5 members, e.g. ['(SoD)ApoCx', '(SoD)Enticing', '(SoD)GaTT']
+- `{LF}` (start): 3 demos, 4 members, e.g. ['{LF}Charon', '{LF}Deimos', '{LF}Janus']
+- `[ses] ` (start): 3 demos, 4 members, e.g. ['[ses] MaLicE', '[ses] Macros', '[ses] Mitsubishi']
+- `{ASK}.` (start): 3 demos, 2 members, e.g. ['{ASK}.44Caliber', '{ASK}.Aerobahn']
+- `[BOS]` (start): 3 demos, 10 members, e.g. ['[BOS]AngelOfdetH', '[BOS]Athena', '[BOS]Lady']
+- `SE|` (start): 3 demos, 12 members, e.g. ['SE|deathguru|XY', 'SE|draconix|XY', 'SE|draco|XY']
+- `[PEN]` (start): 3 demos, 15 members, e.g. ['[PEN] ENFORCER', '[PEN] Ghost', '[PEN]*Speedy*']
+- `*Abuse-` (start): 3 demos, 5 members, e.g. ['*Abuse-Boots*', '*Abuse-EaSt*', '*Abuse-Lotus*']
+- `|USW` (end): 3 demos, 2 members, e.g. ['Dr.Pax|USW', 'Dr.Ruffian|USW']
+- `5150|` (start): 3 demos, 4 members, e.g. ['5150|RetireD-SPY', '5150|RetireDsLaM', '5150|RetiredJMan']
+- `*f.` (start): 3 demos, 2 members, e.g. ['*f.MysTaveli*', '*f.V*']
+- ` -5-` (end): 2 demos, 7 members, e.g. ['Celestial -5-', 'Keyser -5-', 'PC-Cola -5-']
+- `[MR]` (start): 2 demos, 16 members, e.g. ['[MR] Arch Angel', '[MR] Coffee', '[MR] DEATH']
+- `[Blue]-` (start): 2 demos, 12 members, e.g. ['[Blue]-Banzai', '[Blue]-ClueS', '[Blue]-Dre@mS']
+- `aCs-` (start): 2 demos, 12 members, e.g. ['aCs-Bionic', 'aCs-Freefall', 'aCs-Horror']
+- `T:V-` (start): 2 demos, 13 members, e.g. ['T:V-DipStick', 'T:V-Glazed', 'T:V-Hoo']
+- `[TPG]` (start): 2 demos, 7 members, e.g. ['[TPG]Asymptote', '[TPG]Chickenboo', '[TPG]DaMo']
+- `)R( ` (start): 2 demos, 3 members, e.g. [')R( - KabaJoe -', ')R( -z - i - p- ', ')R( bis0n']
+- ` .e2.` (end): 2 demos, 14 members, e.g. ['FlAtLiNeR .e2.', 'Gray-Fox .e2.', 'HomeSlice .e2.']
+- `CaP-` (start): 2 demos, 11 members, e.g. ['CaP-Abby', 'CaP-Djarum Black', 'CaP-DoubleChin']
+- `[?]-` (start): 2 demos, 3 members, e.g. ['[?]-LegoHead?', '[?]-kold?', '[?]-twiggy']
 - `.Com` (end): 2 demos, 9 members, e.g. ['$qUaSh.Com', 'CyanidePanda.Com', 'Dracos.Com']
 - `$G$-` (start): 2 demos, 9 members, e.g. ['$G$-*kirby*', '$G$-FireStormin!', '$G$-IceCube']
-- `[EoF]` (start): 2 demos, 11 members, e.g. ['[EoF]Booger', '[EoF]Drechsau', '[EoF]Glenkinche']
-- `[TPG]` (start): 2 demos, 7 members, e.g. ['[TPG]Asymptote', '[TPG]Chickenboo', '[TPG]DaMo']
-- `SS[Rclaw]-` (start): 2 demos, 2 members, e.g. ["SS[Rclaw]-Lil'P", 'SS[Rclaw]-SpiN']
-- `[CFC] ` (start): 2 demos, 4 members, e.g. ['[CFC]   -  $  -', '[CFC] K-War', '[CFC] Preacher']
-- `WSBN|` (start): 2 demos, 4 members, e.g. ['WSBN|Guymelef', 'WSBN|Mael', 'WSBN|Warwitch']
-- `(UCN)` (start): 2 demos, 6 members, e.g. ['(UCN)Cyb3rManiak', '(UCN)DeathAngel', '(UCN)Phantom']
-- ` of MnO` (end): 2 demos, 14 members, e.g. ['Alzheimer of MnO', 'Bigfoot of MnO', 'Dauphin of MnO']
-- ` -PTT-` (end): 2 demos, 5 members, e.g. ['Catfish -PTT-', 'Felix -PTT-', 'Rayn -PTT-']
-- `FM-` (start): 2 demos, 9 members, e.g. ['FM-Casper', 'FM-Dr. lax lax', 'FM-DrBeaverSweat']
-- ` =CK=` (end): 2 demos, 12 members, e.g. ['AX =CK=', 'FaceOff =CK=', 'Fascist Pig =CK=']
-- `{USAF}` (start): 2 demos, 10 members, e.g. ['{USAF}Claw', '{USAF}Cobra', '{USAF}Daelin']
-- `aCs-` (start): 2 demos, 12 members, e.g. ['aCs-Bionic', 'aCs-Freefall', 'aCs-Horror']
-- `The_` (start): 2 demos, 2 members, e.g. ['The_Pope[tm]', 'The_Stuff[tm]']
-- `T:V-` (start): 2 demos, 13 members, e.g. ['T:V-DipStick', 'T:V-Glazed', 'T:V-Hoo']
-- ` .e2.` (end): 2 demos, 14 members, e.g. ['FlAtLiNeR .e2.', 'Gray-Fox .e2.', 'HomeSlice .e2.']
-- `=-` (start): 2 demos, 12 members, e.g. ['=-Atomic-=', '=-Cpt.KirK-=', '=-Khanrak-=']
-- `*IDK*` (start): 2 demos, 11 members, e.g. ['*IDK* AOL Sucks', '*IDK* BADBOY', '*IDK* Might']
-- `[t3]-` (start): 2 demos, 3 members, e.g. ['[t3]-Coomanchoo', '[t3]-DreamWorks', '[t3]-JohnWayne']
-- `|o-bot| ` (start): 2 demos, 2 members, e.g. ['|o-bot| Napalm', '|o-bot| fenir']
-- `{iii}-` (start): 2 demos, 4 members, e.g. ['{iii}-Lateralus', '{iii}-Pr', '{iii}-thorin']
-- `*IDK* ` (start): 2 demos, 9 members, e.g. ['*IDK* AOL Sucks', '*IDK* BADBOY', '*IDK* Might']
-- `[L]` (end): 2 demos, 2 members, e.g. ['{KOI}RngrKilo[L]', '{KOI}Vidar[L]']
-- `{OPs}` (start): 2 demos, 3 members, e.g. ['{OPs}BAD BOY', '{OPs}Judicator', '{OPs}NetStalker']
-- `   *S*` (end): 2 demos, 18 members, e.g. ['-JeSuS-    *S*', 'Atlas        *S*', 'Chaotik      *S*']
-- `Princess ` (start): 2 demos, 5 members, e.g. ['Princess Cutie', 'Princess Daisy', 'Princess Fluffy']
-- `[BaM] ` (start): 2 demos, 3 members, e.g. ['[BaM] Albertrud', '[BaM] BadJelly', '[BaM] mac']
-- `({SiR})` (start): 2 demos, 2 members, e.g. ['({SiR})Crillan', '({SiR})Ytsejam']
-- `-r*` (end): 2 demos, 2 members, e.g. ['*a.Ptavv-r*', '*a.Sojourn-r*']
-- `|Narnia|` (start): 2 demos, 10 members, e.g. ['|Narnia| inertia', '|Narnia|Enhanced', '|Narnia|FoXDiE']
-- `[dance]` (end): 2 demos, 6 members, e.g. ['Linc vgx[dance]', 'Me2Ez|+|[dance]', 'ks [dance]']
-- `ea.` (start): 2 demos, 12 members, e.g. ['ea.Arkon', 'ea.CommAndeR', 'ea.Hawk -4S-']
-- `|coBra|` (start): 2 demos, 10 members, e.g. ['|coBra|Claw', '|coBra|EToL', '|coBra|FireLeSS']
-- `(T(-` (start): 2 demos, 8 members, e.g. ['(T(-ARRESS', '(T(-BLAHHTURR', '(T(-DAHRKSOLE']
-- `$$$` (end): 2 demos, 3 members, e.g. ['[**]-Sammy|$$$', '[**]-Sarca$$$$', '[**]-ms|$$$']
-- `-7- ` (start): 2 demos, 10 members, e.g. ['-7- Hoooooooar', '-7- Meklar', '-7- Phant']
-- `CR:` (start): 2 demos, 4 members, e.g. ['CR: Wyrd |MERC|', 'CR:Riddil(MERC)', 'CR:Sleeper[MERC]']
-- `v!v ` (start): 2 demos, 10 members, e.g. ['v!v Core', 'v!v Echo', 'v!v FirePower']
-- `{KOI}` (start): 2 demos, 14 members, e.g. ['{KOI}Cain[S]', '{KOI}FireStrm[K]', '{KOI}Gelflor[TL]']
-- `a_` (start): 2 demos, 10 members, e.g. ['a_Doublechin', 'a_H i S a S H i', 'a_Lethal_E']
-- `^Erik` (end): 2 demos, 2 members, e.g. ['Mort^Erik', 'Odin^Erik']
 - `=cJ= ` (start): 2 demos, 4 members, e.g. ['=cJ= Divine', '=cJ= Flippertit*', '=cJ= Luck']
-- `[CFC]` (start): 2 demos, 17 members, e.g. ['[CFC]   -  $  -', '[CFC] K-War', '[CFC] Preacher']
-- `|H` (end): 2 demos, 2 members, e.g. ['{KBD}BladeSin|H', '{KBD}Splatter|H']
-- `Vicious|` (start): 2 demos, 8 members, e.g. ['Vicious|$ainT', 'Vicious|CapnS', 'Vicious|Mid']
-- `]Dfx[-` (start): 2 demos, 3 members, e.g. [']Dfx[-Dragon', ']Dfx[-Equality', ']Dfx[-LiGht3r']
-- ` [:]` (end): 2 demos, 7 members, e.g. ['[!] 4ng3l [:]', '[!] Aza [:]', '[!] BladE [:]']
-- `)Cow` (end): 2 demos, 7 members, e.g. ['Mad(Albie)Cow', 'Mad(Crunchy)Cow', 'Mad(Ego)Cow']
-- `:|TA|: ` (start): 2 demos, 8 members, e.g. [':|TA|: Hex', ':|TA|: Mister X', ':|TA|: Phobia']
-- `[MMC]` (start): 2 demos, 9 members, e.g. ['[MMC] Anti-Lyfe', '[MMC] Preacher', '[MMC] Yuk Yuk']
-- `[OO]` (start): 2 demos, 10 members, e.g. ['[OO]AniMoSiTy', '[OO]Beatnik', '[OO]BlueThunder']
-- `[HT]-$` (start): 2 demos, 2 members, e.g. ['[HT]-$ergei', '[HT]-$wank']
-- `[R]` (start): 2 demos, 20 members, e.g. ['[R] Bizang', '[R] Rastafari G', '[R]ALIEN']
-- `[?]-` (start): 2 demos, 3 members, e.g. ['[?]-LegoHead?', '[?]-kold?', '[?]-twiggy']
-- `{FSC-}` (start): 2 demos, 3 members, e.g. ['{FSC-}Drakon', '{FSC-}IceMan', '{FSC-}Mousse']
-- `{DOGG}` (end): 2 demos, 11 members, e.g. [' Nemisis{DOGG}', 'DoBaHcI{DOGG}', 'Flyn{DOGG}']
-- `+BOAT+` (end): 2 demos, 4 members, e.g. ['Dutch+BOAT+', 'Fetucinni+BOAT+', 'nazgul+BOAT+']
-- `|USMC|-` (start): 2 demos, 2 members, e.g. ['|USMC|-BuCkO', '|USMC|-MiLKMaN']
-- `|RFW|-` (start): 2 demos, 8 members, e.g. ['|RFW|-  cloWn187', '|RFW|-<(^_^)>', '|RFW|-DiZer0']
-- `()` (start): 2 demos, 10 members, e.g. ['(){)rpm', '()|) Dago', '()|) Guido']
-- `BH}_` (start): 2 demos, 14 members, e.g. ['BH}_*ShortDog*', 'BH}_GrooveDog', 'BH}_Jaspirr']
-- `UX|` (start): 2 demos, 11 members, e.g. ['UX|*Gr33KsTyLeR*', 'UX|-FreeStyler-', 'UX|-dEv-']
-- `^erik` (end): 2 demos, 5 members, e.g. ['Borati^erik', 'Loki^erik', 'Sarg^erik']
-- `[MR]` (start): 2 demos, 16 members, e.g. ['[MR] Arch Angel', '[MR] Coffee', '[MR] DEATH']
-- `|JDi|*` (start): 2 demos, 6 members, e.g. ['|JDi|*Gr00ve', '|JDi|*KuRupT*', '|JDi|*NextWish']
-- `[NL]` (start): 2 demos, 9 members, e.g. ['[NL]-HyeLimit', '[NL]-KriLLaN', '[NL]-Legend']
-- `[TTM]` (start): 2 demos, 10 members, e.g. ['[TTM] EmiNam', '[TTM]DanceGoat', '[TTM]DjarumBlack']
-- `{$o$` (start): 2 demos, 10 members, e.g. ['{$o$]Axeofblood', '{$o$}Beener@GA', '{$o$}Crusher']
-- `[MMC] ` (start): 2 demos, 3 members, e.g. ['[MMC] Anti-Lyfe', '[MMC] Preacher', '[MMC] Yuk Yuk']
-- `-WsC- ` (start): 2 demos, 2 members, e.g. ['-WsC- Chrisaveli', '-WsC- farm']
-- `[kB]` (start): 2 demos, 13 members, e.g. ['[kB] Bear', '[kB] Fluffy', '[kB] Magius']
-- `{$o$} ` (start): 2 demos, 2 members, e.g. ['{$o$} Freak', '{$o$} HardLuck']
-- `Ai-` (start): 2 demos, 2 members, e.g. ['Ai-ConsultantETF', 'Ai-HeliometusMax']
-- `[OAG]` (start): 2 demos, 18 members, e.g. ['[OAG] Aphrodite', '[OAG] Ull', '[OAG]Ah Puch']
-- `KIKC|` (start): 2 demos, 13 members, e.g. ['KIKC|Absolut', 'KIKC|B-Zotch', 'KIKC|Cpt.Morgan']
-- `|:SoS:|` (start): 2 demos, 13 members, e.g. ['|:SoS:| I. Omega', '|:SoS:| Jasmydae', '|:SoS:|DejaVu']
-- `{SiN}` (start): 2 demos, 11 members, e.g. ['{SiN}Ares', '{SiN}BlackFalcon', '{SiN}Gunslinger']
-- `[n202] ` (start): 2 demos, 6 members, e.g. ['[n202] Bootsie', '[n202] Droop', '[n202] Jammer']
-- `[TD]` (start): 2 demos, 12 members, e.g. ['[TD] Stamper', '[TD]-Seek', '[TD]Blackscy']
-- `ReZ-` (start): 2 demos, 2 members, e.g. ['ReZ-R|GhosTeE', "ReZ-r|FSB-'IT'"]
-- `.wP` (end): 2 demos, 2 members, e.g. ['Pleeni$.wP', 'PunKy.wP']
+- `[eu]` (end): 2 demos, 7 members, e.g. ['Asgard[eu]', 'Ch@pel[eu]', 'HAM[eu]']
+- `^Erik` (end): 2 demos, 2 members, e.g. ['Mort^Erik', 'Odin^Erik']
 - `iBK|` (start): 2 demos, 12 members, e.g. ['iBK|AaronTheD', 'iBK|Ace', 'iBK|Hoo_Man']
-- `=CK=` (end): 2 demos, 19 members, e.g. ['AX =CK=', 'Cloud=CK=', 'FaceOff =CK=']
-- `[G$.` (start): 2 demos, 4 members, e.g. ['[G$.KrAcKeR]', '[G$.LiGhT3r]', '[G$.PaM]']
-- `[PEN] ` (start): 2 demos, 2 members, e.g. ['[PEN] ENFORCER', '[PEN] Ghost']
-- `z2.Lil'` (start): 2 demos, 4 members, e.g. ["z2.Lil'Pea", "z2.Lil'Ruff", "z2.Lil'Tef"]
-- `[T3]-` (start): 2 demos, 3 members, e.g. ['[T3]-DannyBoy', '[T3]-GD', '[T3]-SadiStick']
-- `-MUP` (end): 2 demos, 2 members, e.g. ['Ms.Piggy-MUP', 'Rizzo-MUP']
-- `[CAS]` (start): 2 demos, 7 members, e.g. ['[CAS]ActiveAss', '[CAS]Crud', '[CAS]King Friday']
-- `|JDi|-` (start): 2 demos, 3 members, e.g. ['|JDi|-Asymptote', '|JDi|-GKFC', '|JDi|-PepsiGirl*']
-- `----` (start): 2 demos, 3 members, e.g. ['-----<BZZRITZZZT', '-----<BZZSLEEPZT', '----<BZZZFETZZZT']
-- `aE|-` (start): 2 demos, 11 members, e.g. ['aE|-Narcos|s', 'aE|-Poo Poo Pig', 'aE|-Rophy']
-- `|SCRUBS|` (start): 2 demos, 9 members, e.g. ['|SCRUBS|31073', '|SCRUBS|Dagaroth', '|SCRUBS|Fah Q']
-- `WTF-` (start): 2 demos, 2 members, e.g. ['WTF-Brick Wall', 'WTF-SexPistol']
-- `|USMC|` (start): 2 demos, 10 members, e.g. ['|USMC|-BuCkO', '|USMC|-MiLKMaN', '|USMC|Blackheart']
-- `:[] ` (start): 2 demos, 12 members, e.g. [':[] Desert-Storm', ':[] EndOfTheLine', ':[] Nefarious22']
-- `T1-` (start): 2 demos, 9 members, e.g. ['T1-ATF_Iceman', 'T1-Eg111g11i11|S', 'T1-N.A.T.OTarget']
-- `{KFP}` (start): 2 demos, 12 members, e.g. ['{KFP}Cajin.aa', '{KFP}Frglss', '{KFP}Kat']
-- `va.` (start): 2 demos, 16 members, e.g. ['va.Autopsy', 'va.BiZzY', 'va.EvItA']
-- `)R( ` (start): 2 demos, 3 members, e.g. [')R( - KabaJoe -', ')R( -z - i - p- ', ')R( bis0n']
+- `|L@G|` (start): 2 demos, 12 members, e.g. ['|L@G| InViZ', '|L@G|Apothem', '|L@G|Displacer']
+- `=-` (start): 2 demos, 12 members, e.g. ['=-Atomic-=', '=-Cpt.KirK-=', '=-Khanrak-=']
+- `[OO]` (start): 2 demos, 10 members, e.g. ['[OO]AniMoSiTy', '[OO]Beatnik', '[OO]BlueThunder']
+- `[kB] ` (start): 2 demos, 6 members, e.g. ['[kB] Bear', '[kB] Fluffy', '[kB] Magius']
+- `|:SoS:|` (start): 2 demos, 13 members, e.g. ['|:SoS:| I. Omega', '|:SoS:| Jasmydae', '|:SoS:|DejaVu']
+- `|OPs|` (start): 2 demos, 3 members, e.g. ['|OPs| Droop', '|OPs|Big Monkey', '|OPs|Prophecy']
+- `'i'` (start): 2 demos, 2 members, e.g. ["'i'Ezekiel", "'i'Zizuph"]
+- `|H` (end): 2 demos, 2 members, e.g. ['{KBD}BladeSin|H', '{KBD}Splatter|H']
+- `* (R)` (end): 2 demos, 2 members, e.g. ['*F-brouhaha* (R)', '*F-uFu* (R)']
+- `[GC]-` (start): 2 demos, 18 members, e.g. ["[GC]-'lil Bear", '[GC]-Bio Bear', '[GC]-Blaze Bear']
+- `+OPs+` (start): 2 demos, 3 members, e.g. ['+OPs+Chefo', '+OPs+Happy.cs', '+OPs+autoAIM.cs']
+- `{$o$} ` (start): 2 demos, 2 members, e.g. ['{$o$} Freak', '{$o$} HardLuck']
+- `Vicious*|` (start): 2 demos, 5 members, e.g. ['Vicious*|AJ', 'Vicious*|EvlTofu', 'Vicious*|SLaDE']
 - `-ETF` (end): 2 demos, 2 members, e.g. ['-Ai-Trigger-ETF', '[GoD]Chry-ETF']
+- `eV-` (start): 2 demos, 17 members, e.g. ['eV-AzaruS', 'eV-BM', 'eV-Candyman']
+- `[TTM]` (start): 2 demos, 10 members, e.g. ['[TTM] EmiNam', '[TTM]DanceGoat', '[TTM]DjarumBlack']
 - `?e?` (start): 2 demos, 4 members, e.g. ['?e? Harvester', '?e?-Jg-', '?e?Munger']
-- `|Ei| ` (start): 2 demos, 8 members, e.g. ['|Ei|   -=Natasty', '|Ei| DocTheta.aa', '|Ei| EB DOG']
-- `[MR] ` (start): 2 demos, 12 members, e.g. ['[MR] Arch Angel', '[MR] Coffee', '[MR] DEATH']
-- `wtf-` (start): 2 demos, 9 members, e.g. ['wtf-BJork', 'wtf-Corvus', 'wtf-DarthMaul']
-- `-pE-` (end): 2 demos, 14 members, e.g. ['Apoc-pE-', 'Asmodai -pE-', 'BlackFlag -pE-']
-- `|GDL` (end): 2 demos, 15 members, e.g. ['Darknessfall|GDL', 'Demandred|GDL', 'Fate.|GDL']
+- `ea.` (start): 2 demos, 12 members, e.g. ['ea.Arkon', 'ea.CommAndeR', 'ea.Hawk -4S-']
+- `[MMC] ` (start): 2 demos, 3 members, e.g. ['[MMC] Anti-Lyfe', '[MMC] Preacher', '[MMC] Yuk Yuk']
+- `aZ-` (start): 2 demos, 2 members, e.g. ['aZ-R|Colada', 'aZ-r|FREAK']
+- `|GBDr|` (start): 2 demos, 2 members, e.g. ['|GBDr|-Vendetta', '|GBDr|Mitsubishi']
+- `The_` (start): 2 demos, 2 members, e.g. ['The_Pope[tm]', 'The_Stuff[tm]']
+- `BH}_` (start): 2 demos, 14 members, e.g. ['BH}_*ShortDog*', 'BH}_GrooveDog', 'BH}_Jaspirr']
+- `   *S*` (end): 2 demos, 18 members, e.g. ['-JeSuS-    *S*', 'Atlas        *S*', 'Chaotik      *S*']
+- `{DOGG}` (end): 2 demos, 11 members, e.g. [' Nemisis{DOGG}', 'DoBaHcI{DOGG}', 'Flyn{DOGG}']
+- `{Rk|` (start): 2 demos, 15 members, e.g. ['{Rk|-BigMonkey-}', '{Rk|25toLife}', '{Rk|Apoc}']
 - `-Rat` (end): 2 demos, 4 members, e.g. ['8astard-Rat', 'Kash-Rat', 'WaR-Rat']
-- `|Jew|` (start): 2 demos, 6 members, e.g. ['|Jew|Bacca', '|Jew|BuffNBlu', '|Jew|DeusMortis']
-- `{IBZ}` (start): 2 demos, 10 members, e.g. ['{IBZ}ANGELoDEATH', '{IBZ}Bigie', '{IBZ}DeathWolf']
-- `Dys_` (start): 2 demos, 11 members, e.g. ['Dys_Credit', 'Dys_Ea$e ||+||', 'Dys_FuNcti0nal']
-- `*DiF*` (end): 2 demos, 12 members, e.g. ['!RatOfDoom!*DiF*', 'ATaRiMae *DiF*', 'At0MiC *DiF*']
-- `[WYDA` (end): 2 demos, 2 members, e.g. ['Dolla_Bills[WYDA', 'Knightrider[WYDA']
-- `[TW]` (start): 2 demos, 13 members, e.g. ['[TW]Cabal', '[TW]DIVA', '[TW]DVCxPanda']
 - `|PuNkz` (end): 2 demos, 10 members, e.g. ['BlastA.ca3|PuNkz', 'FarmerJohn|PuNkz', 'FuZzY|PuNkz']
 - `{i|2}` (start): 2 demos, 3 members, e.g. ['{i|2}Bomberman', '{i|2}XaN', '{i|2}`NautiuM']
-- `PreV|` (start): 2 demos, 4 members, e.g. ['PreV|Blotter', 'PreV|OatH-OL', 'PreV|SlaSh']
-- `|GBDr|` (start): 2 demos, 2 members, e.g. ['|GBDr|-Vendetta', '|GBDr|Mitsubishi']
-- `[TLI]` (start): 2 demos, 9 members, e.g. ['[TLI]Barney_Bear', '[TLI]Damien', '[TLI]Elder']
-- `[Blue]-` (start): 2 demos, 12 members, e.g. ['[Blue]-Banzai', '[Blue]-ClueS', '[Blue]-Dre@mS']
-- `{BEE}` (start): 2 demos, 12 members, e.g. ['{BEE}Buccaneer', '{BEE}Dream.W[SL]', '{BEE}GRIM[MW]']
-- `[KBD]` (start): 2 demos, 2 members, e.g. ['[KBD] CandyMan', '[KBD]HMERS']
-- `[TR] ` (start): 2 demos, 3 members, e.g. ['[TR] Doc', '[TR] Fyre Knight', '[TR] Jetteva']
-- `v!` (start): 2 demos, 13 members, e.g. ['v!v Core', 'v!v Echo', 'v!v FirePower']
-- `-R- ` (start): 2 demos, 12 members, e.g. ['-R- AgnoStick', '-R- Autopsy', '-R- ChaoStar']
-- `FTB, ` (start): 2 demos, 10 members, e.g. ['FTB, $ q u a L L', 'FTB, Andrew', 'FTB, Generator']
 - `[-` (start): 2 demos, 8 members, e.g. ['[-VorT+]?', '[-crime+]', '[-s7Ardrid-]']
-- `^DoG =X=` (end): 2 demos, 2 members, e.g. ['GhEttO^DoG =X=', 'WaR^DoG =X=']
-- `m3ntrois *` (start): 2 demos, 6 members, e.g. ['m3ntrois * Gnome', 'm3ntrois * Icey', 'm3ntrois * Reap']
-- `* (R)` (end): 2 demos, 2 members, e.g. ['*F-brouhaha* (R)', '*F-uFu* (R)']
-- `[S]` (end): 2 demos, 2 members, e.g. ['{KOI}Cain[S]', '{KOI}Omen[S]']
-- `m3ntrois*` (start): 2 demos, 2 members, e.g. ['m3ntrois*Bounty', 'm3ntrois*Lam']
-- `|SS` (end): 2 demos, 2 members, e.g. ['(USR)Phssthpo|SS', 'C (old_skul)|SS']
-- `[K]` (end): 2 demos, 6 members, e.g. ['{KOI}FireStrm[K]', '{KOI}Lockup[K]', '{KOI}Mosie[K]']
-- ` [MHz]P` (end): 2 demos, 2 members, e.g. ['Makasuro [MHz]P', 'TTYLicker [MHz]P']
-- `|OPs|` (start): 2 demos, 3 members, e.g. ['|OPs| Droop', '|OPs|Big Monkey', '|OPs|Prophecy']
-- ` of Ooz` (end): 2 demos, 13 members, e.g. ['Charlie of Ooz', 'CkB_Blade of Ooz', 'Dea of Ooz']
-- `T3|` (start): 2 demos, 2 members, e.g. ['T3|Node', 'T3|onthelam']
-- `[dof]` (start): 2 demos, 12 members, e.g. ['[dof]Laza', '[dof]Mr. Powers', '[dof]Pretend']
-- `|L@G|` (start): 2 demos, 12 members, e.g. ['|L@G| InViZ', '|L@G|Apothem', '|L@G|Displacer']
-- `{WIA}` (start): 2 demos, 10 members, e.g. ['{WIA}Anarchist', '{WIA}DoOmSdAy316', '{WIA}Jager']
-- `|Pin` (end): 2 demos, 11 members, e.g. ['Alkinoos|Pin', 'Crue|Pin', 'Lecat|Pin']
-- ` [MHz]` (end): 2 demos, 8 members, e.g. ['Coma [MHz]', 'G-spOT [MHz]', 'Goku [MHz]']
-- `@SCS+` (end): 2 demos, 5 members, e.g. ['+Amen-Ra@SCS+', '+CODE3@SCS+', '+CapnCrunch@SCS+']
-- `|v!v` (end): 2 demos, 2 members, e.g. ['Crusher|v!v', 'Wulfen|v!v']
-- `{FSC} ` (start): 2 demos, 4 members, e.g. ['{FSC} Grey -PTT-', '{FSC} Imposter', '{FSC} Koyaanis']
-- `m3ntrois * ` (start): 2 demos, 5 members, e.g. ['m3ntrois * Gnome', 'm3ntrois * Icey', 'm3ntrois * Reap']
-- `[HT]-_` (start): 2 demos, 2 members, e.g. ['[HT]-__c__l_a__m', '[HT]-_s__wa__n_k']
-- `{BZ}` (start): 2 demos, 7 members, e.g. ['{BZ}Biz', '{BZ}FPA', '{BZ}KingKobra']
-- `.ink` (end): 2 demos, 2 members, e.g. ['Fr0.ink', 'pr.ink']
-- `{dHk}` (start): 2 demos, 16 members, e.g. ['{dHk} Malice', '{dHk} RennySam', '{dHk}!SoYbEaNz!']
-- `[!] ` (start): 2 demos, 10 members, e.g. ['[!] 4ng3l [:]', '[!] Aza [:]', '[!] BladE [:]']
-- `Mad(` (start): 2 demos, 8 members, e.g. ['Mad(12-uFo-)', 'Mad(Albie)Cow', 'Mad(Crunchy)Cow']
-- `[cTc]` (start): 2 demos, 15 members, e.g. ['[cTc] Porphyre', '[cTc]Arch-Angel', '[cTc]CONSULTANT']
-- `|L|` (end): 2 demos, 12 members, e.g. ['Arbiter|L|', 'CitizenX|L|', 'Dauthi|L|']
-- `-LN- ` (start): 2 demos, 9 members, e.g. ['-LN- ButterFly', '-LN- Dynamo', '-LN- Ghost']
-- `cX:` (start): 2 demos, 9 members, e.g. ['cX: DeadHead', 'cX: SHINRYUU', 'cX: TrickstyLe']
-- `|iN|` (start): 2 demos, 11 members, e.g. ['|iN|BiZzY', '|iN|Blix', '|iN|Brofam']
-- `[t3]` (start): 2 demos, 4 members, e.g. ['[t3] slint', '[t3]-Coomanchoo', '[t3]-DreamWorks']
-- `ETF-` (start): 2 demos, 8 members, e.g. ['ETF-Defiler', 'ETF-Fokker', 'ETF-Light-Ai-']
-- `{TiT}` (start): 2 demos, 9 members, e.g. ['{TiT} aC3 HoL3', '{TiT}Abby', '{TiT}B1tch']
-- `'s POOP` (end): 2 demos, 11 members, e.g. ["AcErBiS's POOP", "Axem Red's POOP", "Crystal's POOP"]
-- `[NL]-` (start): 2 demos, 8 members, e.g. ['[NL]-HyeLimit', '[NL]-KriLLaN', '[NL]-Legend']
-- `10MV*` (start): 2 demos, 9 members, e.g. ['10MV*Aranis', '10MV*D-Day', '10MV*FoCuS']
-- `[-AF-]` (start): 2 demos, 13 members, e.g. ['[-AF-]Homeboy', '[-AF-]Irithion', '[-AF-]Kevin']
-- `-=` (end): 2 demos, 12 members, e.g. ['=-Atomic-=', '=-Cpt.KirK-=', '=-Khanrak-=']
-- ` -5-` (end): 2 demos, 7 members, e.g. ['Celestial -5-', 'Keyser -5-', 'PC-Cola -5-']
-- `[EI]-` (start): 2 demos, 11 members, e.g. ['[EI]-Beatnick', '[EI]-GoldieVoX', '[EI]-Hose-B']
-- `aZ-` (start): 2 demos, 2 members, e.g. ['aZ-R|Colada', 'aZ-r|FREAK']
-- ` [=]` (end): 2 demos, 2 members, e.g. ['[!] Hitman [=]', '[!] Sh!va [=]']
-- `CR-` (start): 2 demos, 13 members, e.g. ['CR-Corsair(MERC)', 'CR-Curcible', 'CR-Draco']
-- `|AD|` (start): 2 demos, 3 members, e.g. ['|AD| MTX |TPG|', '|AD| Setanta', '|AD|P1aGu3|TPG|']
-- `=WA=` (start): 2 demos, 10 members, e.g. ['=WA= Bjork', '=WA= DarknessSE', '=WA= DreadTitan']
-- `{foXy}` (start): 2 demos, 8 members, e.g. ['{foXy}Bitch', '{foXy}CapnPyro', '{foXy}DaStrangle']
-- ` -4-` (end): 2 demos, 8 members, e.g. ['CandyMan -4-', 'Corsair -4-', 'KinDreD -4-']
-- `|NuTz*` (end): 2 demos, 4 members, e.g. ['Exarkun|NuTz*', 'MysT|NuTz*', 'ZerO|NuTz*']
-- `cX: ` (start): 2 demos, 8 members, e.g. ['cX: DeadHead', 'cX: SHINRYUU', 'cX: TrickstyLe']
-- `eV-` (start): 2 demos, 17 members, e.g. ['eV-AzaruS', 'eV-BM', 'eV-Candyman']
-- `-K` (end): 2 demos, 4 members, e.g. ['|o-bot|MadLep-K', '|o-bot|Omega-K', '|o-bot|Scorch-K']
-- `{bz}` (start): 2 demos, 3 members, e.g. ['{bz}FireBall', '{bz}Zero', '{bz}ZulTheWhackd']
-- `[kB] ` (start): 2 demos, 6 members, e.g. ['[kB] Bear', '[kB] Fluffy', '[kB] Magius']
-- `[MMC|2]` (start): 2 demos, 3 members, e.g. ["[MMC|2]GOD'S", '[MMC|2]MorpheuS', '[MMC|2]WarBuddha']
-- `[BaM]` (start): 2 demos, 8 members, e.g. ['[BaM] Albertrud', '[BaM] BadJelly', '[BaM] mac']
-- `mm|` (start): 2 demos, 2 members, e.g. ['mm|Base-Head-Rat', 'mm|Dionysus']
-- `-PIE@LAN` (end): 2 demos, 6 members, e.g. ['CORDOVA-PIE@LAN', 'Justin-PIE@LAN', 'LOUDJoel-PIE@LAN']
-- `>s<-lil'` (start): 2 demos, 2 members, e.g. [">s<-lil'lugz`", ">s<-lil'mike"]
-- `Cpt.` (start): 2 demos, 2 members, e.g. ['Cpt.KirK|NuTz|', 'Cpt.Picard|NuTz|']
-- `[M] ` (start): 2 demos, 3 members, e.g. ['[M] Don Corleone', '[M] MoPsTaH', '[M] Unyun']
-- `{cg}` (start): 2 demos, 3 members, e.g. ['{cg}BuRner', '{cg}Capaholic', '{cg}Hellsfury']
-- `[GC]-` (start): 2 demos, 18 members, e.g. ["[GC]-'lil Bear", '[GC]-Bio Bear', '[GC]-Blaze Bear']
-- `|Evil|` (start): 2 demos, 3 members, e.g. ['|Evil| IronWolve', '|Evil|$uper$wank', '|Evil|NeMeSiS']
-- `(8)-` (start): 2 demos, 12 members, e.g. ['(8)-->---<Perrin', '(8)-Fodder ATF', '(8)-JonX']
-- `{Rk|` (start): 2 demos, 15 members, e.g. ['{Rk|-BigMonkey-}', '{Rk|25toLife}', '{Rk|Apoc}']
-- `-LN-` (start): 2 demos, 10 members, e.g. ['-LN- ButterFly', '-LN- Dynamo', '-LN- Ghost']
-- `{OZZ}` (start): 2 demos, 2 members, e.g. ['{OZZ}Hiroshima', '{OZZ}Mr. Crowley']
-- `'i'` (start): 2 demos, 2 members, e.g. ["'i'Ezekiel", "'i'Zizuph"]
-- `Vicious*|` (start): 2 demos, 5 members, e.g. ['Vicious*|AJ', 'Vicious*|EvlTofu', 'Vicious*|SLaDE']
-- `CaP-` (start): 2 demos, 11 members, e.g. ['CaP-Abby', 'CaP-Djarum Black', 'CaP-DoubleChin']
-- `[eu]` (end): 2 demos, 7 members, e.g. ['Asgard[eu]', 'Ch@pel[eu]', 'HAM[eu]']
-- `]S3[` (start): 2 demos, 7 members, e.g. [']S3[ Datura -BE-', ']S3[ cHristO', ']S3[ANIMOSITY']
-- `-Fox` (end): 2 demos, 3 members, e.g. ['})FA|Boddah-Fox', '})FA|Gray-Fox', '})FA|Wind-Fox']
-- `|JDi|` (start): 2 demos, 12 members, e.g. ['|JDi| P!aceb0', '|JDi| SwErVe', '|JDi|*Gr00ve']
 - `|Xr8|` (start): 2 demos, 12 members, e.g. ['|Xr8| v3', '|Xr8|-AzA', '|Xr8|-BladeDemon']
+- `{dHk}` (start): 2 demos, 16 members, e.g. ['{dHk} Malice', '{dHk} RennySam', '{dHk}!SoYbEaNz!']
+- `[kB]` (start): 2 demos, 13 members, e.g. ['[kB] Bear', '[kB] Fluffy', '[kB] Magius']
+- `[MR] ` (start): 2 demos, 12 members, e.g. ['[MR] Arch Angel', '[MR] Coffee', '[MR] DEATH']
 - `(E)` (end): 2 demos, 3 members, e.g. ['KOL-ArthurCid(E)', 'KOL-Jester(E)', 'KOL-Rift(E)']
-- ` TPG` (end): 2 demos, 3 members, e.g. ['Stimpak TPG', '|OdT| Cheney TPG', '|OdT| MadDog TPG']
-- `{OTS-r}` (start): 2 demos, 2 members, e.g. ['{OTS-r}Chosen', '{OTS-r}SuReFiRe']
-- `(HPB) ` (start): 2 demos, 9 members, e.g. ['(HPB) Ares', '(HPB) Crusher', '(HPB) EuroTrash']
-- `+OPs+` (start): 2 demos, 3 members, e.g. ['+OPs+Chefo', '+OPs+Happy.cs', '+OPs+autoAIM.cs']
+- `{bz}` (start): 2 demos, 3 members, e.g. ['{bz}FireBall', '{bz}Zero', '{bz}ZulTheWhackd']
+- `-R- ` (start): 2 demos, 12 members, e.g. ['-R- AgnoStick', '-R- Autopsy', '-R- ChaoStar']
+- `{KFP}` (start): 2 demos, 12 members, e.g. ['{KFP}Cajin.aa', '{KFP}Frglss', '{KFP}Kat']
+- `[R]` (start): 2 demos, 20 members, e.g. ['[R] Bizang', '[R] Rastafari G', '[R]ALIEN']
+- `[EoF]` (start): 2 demos, 11 members, e.g. ['[EoF]Booger', '[EoF]Drechsau', '[EoF]Glenkinche']
+- `=CK=` (end): 2 demos, 19 members, e.g. ['AX =CK=', 'Cloud=CK=', 'FaceOff =CK=']
+- `{iii}-` (start): 2 demos, 4 members, e.g. ['{iii}-Lateralus', '{iii}-Pr', '{iii}-thorin']
+- `|USMC|` (start): 2 demos, 10 members, e.g. ['|USMC|-BuCkO', '|USMC|-MiLKMaN', '|USMC|Blackheart']
+- `|RFW|-` (start): 2 demos, 8 members, e.g. ['|RFW|-  cloWn187', '|RFW|-<(^_^)>', '|RFW|-DiZer0']
+- `-K` (end): 2 demos, 4 members, e.g. ['|o-bot|MadLep-K', '|o-bot|Omega-K', '|o-bot|Scorch-K']
+- `(8)-` (start): 2 demos, 12 members, e.g. ['(8)-->---<Perrin', '(8)-Fodder ATF', '(8)-JonX']
+- `-PIE@LAN` (end): 2 demos, 6 members, e.g. ['CORDOVA-PIE@LAN', 'Justin-PIE@LAN', 'LOUDJoel-PIE@LAN']
+- `(T(-` (start): 2 demos, 8 members, e.g. ['(T(-ARRESS', '(T(-BLAHHTURR', '(T(-DAHRKSOLE']
+- `FM-` (start): 2 demos, 9 members, e.g. ['FM-Casper', 'FM-Dr. lax lax', 'FM-DrBeaverSweat']
+- `-WsC- ` (start): 2 demos, 2 members, e.g. ['-WsC- Chrisaveli', '-WsC- farm']
+- `[MMC|2]` (start): 2 demos, 3 members, e.g. ["[MMC|2]GOD'S", '[MMC|2]MorpheuS', '[MMC|2]WarBuddha']
+- `[HT]-$` (start): 2 demos, 2 members, e.g. ['[HT]-$ergei', '[HT]-$wank']
+- `[EI]-` (start): 2 demos, 11 members, e.g. ['[EI]-Beatnick', '[EI]-GoldieVoX', '[EI]-Hose-B']
+- `Mad(` (start): 2 demos, 8 members, e.g. ['Mad(12-uFo-)', 'Mad(Albie)Cow', 'Mad(Crunchy)Cow']
+- `{BEE}` (start): 2 demos, 12 members, e.g. ['{BEE}Buccaneer', '{BEE}Dream.W[SL]', '{BEE}GRIM[MW]']
+- `{$o$` (start): 2 demos, 10 members, e.g. ['{$o$]Axeofblood', '{$o$}Beener@GA', '{$o$}Crusher']
+- `Princess ` (start): 2 demos, 5 members, e.g. ['Princess Cutie', 'Princess Daisy', 'Princess Fluffy']
+- `ReZ-` (start): 2 demos, 2 members, e.g. ['ReZ-R|GhosTeE', "ReZ-r|FSB-'IT'"]
+- `WSBN|` (start): 2 demos, 4 members, e.g. ['WSBN|Guymelef', 'WSBN|Mael', 'WSBN|Warwitch']
+- `]S3[` (start): 2 demos, 7 members, e.g. [']S3[ Datura -BE-', ']S3[ cHristO', ']S3[ANIMOSITY']
+- `{cg}` (start): 2 demos, 3 members, e.g. ['{cg}BuRner', '{cg}Capaholic', '{cg}Hellsfury']
+- `T3|` (start): 2 demos, 2 members, e.g. ['T3|Node', 'T3|onthelam']
+- `{BZ}` (start): 2 demos, 7 members, e.g. ['{BZ}Biz', '{BZ}FPA', '{BZ}KingKobra']
+- `Dys_` (start): 2 demos, 11 members, e.g. ['Dys_Credit', 'Dys_Ea$e ||+||', 'Dys_FuNcti0nal']
+- `*DiF*` (end): 2 demos, 12 members, e.g. ['!RatOfDoom!*DiF*', 'ATaRiMae *DiF*', 'At0MiC *DiF*']
+- `|Jew|` (start): 2 demos, 6 members, e.g. ['|Jew|Bacca', '|Jew|BuffNBlu', '|Jew|DeusMortis']
+- `|Evil|` (start): 2 demos, 3 members, e.g. ['|Evil| IronWolve', '|Evil|$uper$wank', '|Evil|NeMeSiS']
+- `v!v ` (start): 2 demos, 10 members, e.g. ['v!v Core', 'v!v Echo', 'v!v FirePower']
 - `|L![sd` (end): 2 demos, 2 members, e.g. ['SilentFire|L![sd', 'aLaser|L![sd']
-- `_Male` (end): 1 demos, 6 members, e.g. ['Bones_Medic_CMD_Male', 'Data_Sniper_Roam_Male', 'LaForge_Miner_Roam_Male']
-- `|Elite` (end): 1 demos, 3 members, e.g. ['[HPB]KirbZ|Elite', '[HPB]Syrup|Elite', '[HPB]WiZ|Elite']
-- `[dMX]` (start): 1 demos, 3 members, e.g. ['[dMX]WhiteBoy', '[dMX]WidowMaker', '[dMX]locust']
+- `[CAS]` (start): 2 demos, 7 members, e.g. ['[CAS]ActiveAss', '[CAS]Crud', '[CAS]King Friday']
+- `|Pin` (end): 2 demos, 11 members, e.g. ['Alkinoos|Pin', 'Crue|Pin', 'Lecat|Pin']
+- `@SCS+` (end): 2 demos, 5 members, e.g. ['+Amen-Ra@SCS+', '+CODE3@SCS+', '+CapnCrunch@SCS+']
+- `UX|` (start): 2 demos, 11 members, e.g. ['UX|*Gr33KsTyLeR*', 'UX|-FreeStyler-', 'UX|-dEv-']
+- `()` (start): 2 demos, 10 members, e.g. ['(){)rpm', '()|) Dago', '()|) Guido']
+- `[t3]` (start): 2 demos, 4 members, e.g. ['[t3] slint', '[t3]-Coomanchoo', '[t3]-DreamWorks']
+- `[-AF-]` (start): 2 demos, 13 members, e.g. ['[-AF-]Homeboy', '[-AF-]Irithion', '[-AF-]Kevin']
+- `{OPs}` (start): 2 demos, 3 members, e.g. ['{OPs}BAD BOY', '{OPs}Judicator', '{OPs}NetStalker']
+- `Vicious|` (start): 2 demos, 8 members, e.g. ['Vicious|$ainT', 'Vicious|CapnS', 'Vicious|Mid']
+- `(UCN)` (start): 2 demos, 6 members, e.g. ['(UCN)Cyb3rManiak', '(UCN)DeathAngel', '(UCN)Phantom']
+- `[WYDA` (end): 2 demos, 2 members, e.g. ['Dolla_Bills[WYDA', 'Knightrider[WYDA']
+- `[TW]` (start): 2 demos, 13 members, e.g. ['[TW]Cabal', '[TW]DIVA', '[TW]DVCxPanda']
+- `[PEN] ` (start): 2 demos, 2 members, e.g. ['[PEN] ENFORCER', '[PEN] Ghost']
+- `-Fox` (end): 2 demos, 3 members, e.g. ['})FA|Boddah-Fox', '})FA|Gray-Fox', '})FA|Wind-Fox']
+- `[HT]-_` (start): 2 demos, 2 members, e.g. ['[HT]-__c__l_a__m', '[HT]-_s__wa__n_k']
+- `*IDK*` (start): 2 demos, 11 members, e.g. ['*IDK* AOL Sucks', '*IDK* BADBOY', '*IDK* Might']
+- `[BaM]` (start): 2 demos, 8 members, e.g. ['[BaM] Albertrud', '[BaM] BadJelly', '[BaM] mac']
+- `[TD]` (start): 2 demos, 12 members, e.g. ['[TD] Stamper', '[TD]-Seek', '[TD]Blackscy']
+- `|SS` (end): 2 demos, 2 members, e.g. ['(USR)Phssthpo|SS', 'C (old_skul)|SS']
+- `[BaM] ` (start): 2 demos, 3 members, e.g. ['[BaM] Albertrud', '[BaM] BadJelly', '[BaM] mac']
+- `|JDi|*` (start): 2 demos, 6 members, e.g. ['|JDi|*Gr00ve', '|JDi|*KuRupT*', '|JDi|*NextWish']
+- ` -PTT-` (end): 2 demos, 5 members, e.g. ['Catfish -PTT-', 'Felix -PTT-', 'Rayn -PTT-']
+- `WTF-` (start): 2 demos, 2 members, e.g. ['WTF-Brick Wall', 'WTF-SexPistol']
+- `-LN- ` (start): 2 demos, 9 members, e.g. ['-LN- ButterFly', '-LN- Dynamo', '-LN- Ghost']
+- `-LN-` (start): 2 demos, 10 members, e.g. ['-LN- ButterFly', '-LN- Dynamo', '-LN- Ghost']
+- `CR:` (start): 2 demos, 4 members, e.g. ['CR: Wyrd |MERC|', 'CR:Riddil(MERC)', 'CR:Sleeper[MERC]']
+- `{TiT}` (start): 2 demos, 9 members, e.g. ['{TiT} aC3 HoL3', '{TiT}Abby', '{TiT}B1tch']
+- `|NuTz*` (end): 2 demos, 4 members, e.g. ['Exarkun|NuTz*', 'MysT|NuTz*', 'ZerO|NuTz*']
+- `*IDK* ` (start): 2 demos, 9 members, e.g. ['*IDK* AOL Sucks', '*IDK* BADBOY', '*IDK* Might']
+- `-r*` (end): 2 demos, 2 members, e.g. ['*a.Ptavv-r*', '*a.Sojourn-r*']
+- `^erik` (end): 2 demos, 5 members, e.g. ['Borati^erik', 'Loki^erik', 'Sarg^erik']
+- `[CFC] ` (start): 2 demos, 4 members, e.g. ['[CFC]   -  $  -', '[CFC] K-War', '[CFC] Preacher']
+- `z2.Lil'` (start): 2 demos, 4 members, e.g. ["z2.Lil'Pea", "z2.Lil'Ruff", "z2.Lil'Tef"]
+- `Cpt.` (start): 2 demos, 2 members, e.g. ['Cpt.KirK|NuTz|', 'Cpt.Picard|NuTz|']
+- ` [MHz]` (end): 2 demos, 8 members, e.g. ['Coma [MHz]', 'G-spOT [MHz]', 'Goku [MHz]']
+- `{USAF}` (start): 2 demos, 10 members, e.g. ['{USAF}Claw', '{USAF}Cobra', '{USAF}Daelin']
+- `-pE-` (end): 2 demos, 14 members, e.g. ['Apoc-pE-', 'Asmodai -pE-', 'BlackFlag -pE-']
+- ` =CK=` (end): 2 demos, 12 members, e.g. ['AX =CK=', 'FaceOff =CK=', 'Fascist Pig =CK=']
+- `10MV*` (start): 2 demos, 9 members, e.g. ['10MV*Aranis', '10MV*D-Day', '10MV*FoCuS']
+- `v!` (start): 2 demos, 13 members, e.g. ['v!v Core', 'v!v Echo', 'v!v FirePower']
+- `+BOAT+` (end): 2 demos, 4 members, e.g. ['Dutch+BOAT+', 'Fetucinni+BOAT+', 'nazgul+BOAT+']
+- `[S]` (end): 2 demos, 2 members, e.g. ['{KOI}Cain[S]', '{KOI}Omen[S]']
+- `:|TA|: ` (start): 2 demos, 8 members, e.g. [':|TA|: Hex', ':|TA|: Mister X', ':|TA|: Phobia']
+- ` [MHz]P` (end): 2 demos, 2 members, e.g. ['Makasuro [MHz]P', 'TTYLicker [MHz]P']
+- `----` (start): 2 demos, 3 members, e.g. ['-----<BZZRITZZZT', '-----<BZZSLEEPZT', '----<BZZZFETZZZT']
+- `{OTS-r}` (start): 2 demos, 2 members, e.g. ['{OTS-r}Chosen', '{OTS-r}SuReFiRe']
+- `va.` (start): 2 demos, 16 members, e.g. ['va.Autopsy', 'va.BiZzY', 'va.EvItA']
+- `=WA=` (start): 2 demos, 10 members, e.g. ['=WA= Bjork', '=WA= DarknessSE', '=WA= DreadTitan']
+- `|SCRUBS|` (start): 2 demos, 9 members, e.g. ['|SCRUBS|31073', '|SCRUBS|Dagaroth', '|SCRUBS|Fah Q']
+- `cX: ` (start): 2 demos, 8 members, e.g. ['cX: DeadHead', 'cX: SHINRYUU', 'cX: TrickstyLe']
+- `FTB, ` (start): 2 demos, 10 members, e.g. ['FTB, $ q u a L L', 'FTB, Andrew', 'FTB, Generator']
+- `[cTc]` (start): 2 demos, 15 members, e.g. ['[cTc] Porphyre', '[cTc]Arch-Angel', '[cTc]CONSULTANT']
+- `[T3]-` (start): 2 demos, 3 members, e.g. ['[T3]-DannyBoy', '[T3]-GD', '[T3]-SadiStick']
+- `[OAG]` (start): 2 demos, 18 members, e.g. ['[OAG] Aphrodite', '[OAG] Ull', '[OAG]Ah Puch']
+- `wtf-` (start): 2 demos, 9 members, e.g. ['wtf-BJork', 'wtf-Corvus', 'wtf-DarthMaul']
+- `.wP` (end): 2 demos, 2 members, e.g. ['Pleeni$.wP', 'PunKy.wP']
+- ` -4-` (end): 2 demos, 8 members, e.g. ['CandyMan -4-', 'Corsair -4-', 'KinDreD -4-']
+- `PreV|` (start): 2 demos, 4 members, e.g. ['PreV|Blotter', 'PreV|OatH-OL', 'PreV|SlaSh']
+- `{WIA}` (start): 2 demos, 10 members, e.g. ['{WIA}Anarchist', '{WIA}DoOmSdAy316', '{WIA}Jager']
+- `{FSC-}` (start): 2 demos, 3 members, e.g. ['{FSC-}Drakon', '{FSC-}IceMan', '{FSC-}Mousse']
+- `mm|` (start): 2 demos, 2 members, e.g. ['mm|Base-Head-Rat', 'mm|Dionysus']
+- `[NL]-` (start): 2 demos, 8 members, e.g. ['[NL]-HyeLimit', '[NL]-KriLLaN', '[NL]-Legend']
+- `|Ei| ` (start): 2 demos, 8 members, e.g. ['|Ei|   -=Natasty', '|Ei| DocTheta.aa', '|Ei| EB DOG']
+- `[NL]` (start): 2 demos, 9 members, e.g. ['[NL]-HyeLimit', '[NL]-KriLLaN', '[NL]-Legend']
+- `[dance]` (end): 2 demos, 6 members, e.g. ['Linc vgx[dance]', 'Me2Ez|+|[dance]', 'ks [dance]']
+- `-=` (end): 2 demos, 12 members, e.g. ['=-Atomic-=', '=-Cpt.KirK-=', '=-Khanrak-=']
+- `:[] ` (start): 2 demos, 12 members, e.g. [':[] Desert-Storm', ':[] EndOfTheLine', ':[] Nefarious22']
+- `[K]` (end): 2 demos, 6 members, e.g. ['{KOI}FireStrm[K]', '{KOI}Lockup[K]', '{KOI}Mosie[K]']
+- `[n202] ` (start): 2 demos, 6 members, e.g. ['[n202] Bootsie', '[n202] Droop', '[n202] Jammer']
+- `[M] ` (start): 2 demos, 3 members, e.g. ['[M] Don Corleone', '[M] MoPsTaH', '[M] Unyun']
+- `[!] ` (start): 2 demos, 10 members, e.g. ['[!] 4ng3l [:]', '[!] Aza [:]', '[!] BladE [:]']
+- `[L]` (end): 2 demos, 2 members, e.g. ['{KOI}RngrKilo[L]', '{KOI}Vidar[L]']
+- `^DoG =X=` (end): 2 demos, 2 members, e.g. ['GhEttO^DoG =X=', 'WaR^DoG =X=']
+- `|GDL` (end): 2 demos, 15 members, e.g. ['Darknessfall|GDL', 'Demandred|GDL', 'Fate.|GDL']
+- `|AD|` (start): 2 demos, 3 members, e.g. ['|AD| MTX |TPG|', '|AD| Setanta', '|AD|P1aGu3|TPG|']
+- `[TLI]` (start): 2 demos, 9 members, e.g. ['[TLI]Barney_Bear', '[TLI]Damien', '[TLI]Elder']
+- `|v!v` (end): 2 demos, 2 members, e.g. ['Crusher|v!v', 'Wulfen|v!v']
+- `T1-` (start): 2 demos, 9 members, e.g. ['T1-ATF_Iceman', 'T1-Eg111g11i11|S', 'T1-N.A.T.OTarget']
+- `[t3]-` (start): 2 demos, 3 members, e.g. ['[t3]-Coomanchoo', '[t3]-DreamWorks', '[t3]-JohnWayne']
+- `|JDi|-` (start): 2 demos, 3 members, e.g. ['|JDi|-Asymptote', '|JDi|-GKFC', '|JDi|-PepsiGirl*']
+- `-7- ` (start): 2 demos, 10 members, e.g. ['-7- Hoooooooar', '-7- Meklar', '-7- Phant']
+- `>s<-lil'` (start): 2 demos, 2 members, e.g. [">s<-lil'lugz`", ">s<-lil'mike"]
+- `Ai-` (start): 2 demos, 2 members, e.g. ['Ai-ConsultantETF', 'Ai-HeliometusMax']
+- `[dof]` (start): 2 demos, 12 members, e.g. ['[dof]Laza', '[dof]Mr. Powers', '[dof]Pretend']
+- `|L|` (end): 2 demos, 12 members, e.g. ['Arbiter|L|', 'CitizenX|L|', 'Dauthi|L|']
+- `m3ntrois * ` (start): 2 demos, 5 members, e.g. ['m3ntrois * Gnome', 'm3ntrois * Icey', 'm3ntrois * Reap']
+- `ETF-` (start): 2 demos, 8 members, e.g. ['ETF-Defiler', 'ETF-Fokker', 'ETF-Light-Ai-']
+- `|USMC|-` (start): 2 demos, 2 members, e.g. ['|USMC|-BuCkO', '|USMC|-MiLKMaN']
+- `|JDi|` (start): 2 demos, 12 members, e.g. ['|JDi| P!aceb0', '|JDi| SwErVe', '|JDi|*Gr00ve']
+- `m3ntrois *` (start): 2 demos, 6 members, e.g. ['m3ntrois * Gnome', 'm3ntrois * Icey', 'm3ntrois * Reap']
+- `{KOI}` (start): 2 demos, 14 members, e.g. ['{KOI}Cain[S]', '{KOI}FireStrm[K]', '{KOI}Gelflor[TL]']
+- `|Narnia|` (start): 2 demos, 10 members, e.g. ['|Narnia| inertia', '|Narnia|Enhanced', '|Narnia|FoXDiE']
+- `{SiN}` (start): 2 demos, 11 members, e.g. ['{SiN}Ares', '{SiN}BlackFalcon', '{SiN}Gunslinger']
+- ` [=]` (end): 2 demos, 2 members, e.g. ['[!] Hitman [=]', '[!] Sh!va [=]']
+- `cX:` (start): 2 demos, 9 members, e.g. ['cX: DeadHead', 'cX: SHINRYUU', 'cX: TrickstyLe']
+- `)Cow` (end): 2 demos, 7 members, e.g. ['Mad(Albie)Cow', 'Mad(Crunchy)Cow', 'Mad(Ego)Cow']
+- `.ink` (end): 2 demos, 2 members, e.g. ['Fr0.ink', 'pr.ink']
+- `{OZZ}` (start): 2 demos, 2 members, e.g. ['{OZZ}Hiroshima', '{OZZ}Mr. Crowley']
+- `m3ntrois*` (start): 2 demos, 2 members, e.g. ['m3ntrois*Bounty', 'm3ntrois*Lam']
+- `{IBZ}` (start): 2 demos, 10 members, e.g. ['{IBZ}ANGELoDEATH', '{IBZ}Bigie', '{IBZ}DeathWolf']
+- `aE|-` (start): 2 demos, 11 members, e.g. ['aE|-Narcos|s', 'aE|-Poo Poo Pig', 'aE|-Rophy']
+- `SS[Rclaw]-` (start): 2 demos, 2 members, e.g. ["SS[Rclaw]-Lil'P", 'SS[Rclaw]-SpiN']
+- `[G$.` (start): 2 demos, 4 members, e.g. ['[G$.KrAcKeR]', '[G$.LiGhT3r]', '[G$.PaM]']
+- `-MUP` (end): 2 demos, 2 members, e.g. ['Ms.Piggy-MUP', 'Rizzo-MUP']
+- ` TPG` (end): 2 demos, 3 members, e.g. ['Stimpak TPG', '|OdT| Cheney TPG', '|OdT| MadDog TPG']
+- `CR-` (start): 2 demos, 13 members, e.g. ['CR-Corsair(MERC)', 'CR-Curcible', 'CR-Draco']
+- `[KBD]` (start): 2 demos, 2 members, e.g. ['[KBD] CandyMan', '[KBD]HMERS']
+- `]Dfx[-` (start): 2 demos, 3 members, e.g. [']Dfx[-Dragon', ']Dfx[-Equality', ']Dfx[-LiGht3r']
+- `{FSC} ` (start): 2 demos, 4 members, e.g. ['{FSC} Grey -PTT-', '{FSC} Imposter', '{FSC} Koyaanis']
+- `{foXy}` (start): 2 demos, 8 members, e.g. ['{foXy}Bitch', '{foXy}CapnPyro', '{foXy}DaStrangle']
+- `[TR] ` (start): 2 demos, 3 members, e.g. ['[TR] Doc', '[TR] Fyre Knight', '[TR] Jetteva']
+- `(HPB) ` (start): 2 demos, 9 members, e.g. ['(HPB) Ares', '(HPB) Crusher', '(HPB) EuroTrash']
+- ` [:]` (end): 2 demos, 7 members, e.g. ['[!] 4ng3l [:]', '[!] Aza [:]', '[!] BladE [:]']
+- `({SiR})` (start): 2 demos, 2 members, e.g. ['({SiR})Crillan', '({SiR})Ytsejam']
+- `$$$` (end): 2 demos, 3 members, e.g. ['[**]-Sammy|$$$', '[**]-Sarca$$$$', '[**]-ms|$$$']
+- ` of Ooz` (end): 2 demos, 13 members, e.g. ['Charlie of Ooz', 'CkB_Blade of Ooz', 'Dea of Ooz']
+- `a_` (start): 2 demos, 10 members, e.g. ['a_Doublechin', 'a_H i S a S H i', 'a_Lethal_E']
+- `|o-bot| ` (start): 2 demos, 2 members, e.g. ['|o-bot| Napalm', '|o-bot| fenir']
+- `[CFC]` (start): 2 demos, 17 members, e.g. ['[CFC]   -  $  -', '[CFC] K-War', '[CFC] Preacher']
+- `|iN|` (start): 2 demos, 11 members, e.g. ['|iN|BiZzY', '|iN|Blix', '|iN|Brofam']
+- ` of MnO` (end): 2 demos, 14 members, e.g. ['Alzheimer of MnO', 'Bigfoot of MnO', 'Dauphin of MnO']
+- `[MMC]` (start): 2 demos, 9 members, e.g. ['[MMC] Anti-Lyfe', '[MMC] Preacher', '[MMC] Yuk Yuk']
+- `KIKC|` (start): 2 demos, 13 members, e.g. ['KIKC|Absolut', 'KIKC|B-Zotch', 'KIKC|Cpt.Morgan']
+- `'s POOP` (end): 2 demos, 11 members, e.g. ["AcErBiS's POOP", "Axem Red's POOP", "Crystal's POOP"]
+- `|coBra|` (start): 2 demos, 10 members, e.g. ['|coBra|Claw', '|coBra|EToL', '|coBra|FireLeSS']
+- `[team1]` (start): 1 demos, 2 members, e.g. ['[team1] Tuska', '[team1]fluf']
+- `[POE]` (start): 1 demos, 11 members, e.g. ['[POE] ChimChim', '[POE]-BlackRain', '[POE]-JADGAR']
+- `]-n3gative` (end): 1 demos, 2 members, e.g. ['[1L]-n3gative', '[IL]-n3gative']
+- `(DMoT)` (start): 1 demos, 4 members, e.g. ['(DMoT) X', '(DMoT)NoSkillz', '(DMoT)]-[iTM@n']
+- `[DEV] ` (start): 1 demos, 2 members, e.g. ['[DEV] BigDevDawg', '[DEV] DrAwkward']
+- `{PIC}` (start): 1 demos, 2 members, e.g. ['{PIC}Androsynth', '{PIC}Incubus']
+- `|CoS| ` (start): 1 demos, 10 members, e.g. ['|CoS| /2el@pse', '|CoS| AK-47', '|CoS| Capsican']
+- `=PuV=` (start): 1 demos, 2 members, e.g. ['=PuV=teknalB ceS', '=PuV=yadilloHcoD']
+- `(MERC)` (end): 1 demos, 4 members, e.g. ['CR-Corsair(MERC)', 'CR-itzGman(MERC)', 'CR:Riddil(MERC)']
+- `-=VuP*=-` (end): 1 demos, 2 members, e.g. ['Asharru-=VuP*=-', 'LeaF-=VuP*=-']
+- `{TGO} ` (start): 1 demos, 4 members, e.g. ['{TGO} Great One', '{TGO} Potato*Man', '{TGO} RuskieKiD']
+- `[E5*2] ` (start): 1 demos, 2 members, e.g. ['[E5*2] Barefoot', '[E5*2] Jugs']
+- `|EE =X=` (end): 1 demos, 2 members, e.g. ['Hyperi0n|EE =X=', 'NeMeSiS|EE =X=']
+- `[MTW] ` (start): 1 demos, 9 members, e.g. ['[MTW] 187 Sniper', '[MTW] BROKE', '[MTW] Card']
+- `[demo] ` (start): 1 demos, 2 members, e.g. ['[demo] Mercurawr', '[demo] eeltonj']
+- `{Zulu}` (start): 1 demos, 11 members, e.g. ['{Zulu}Ash', '{Zulu}B-Zotch', '{Zulu}Bacardi']
+- `{FtP}` (start): 1 demos, 9 members, e.g. ['{FtP}C4', '{FtP}DeCoYbOy', '{FtP}DiSkEr']
+- `{CyP}` (start): 1 demos, 10 members, e.g. ['{CyP}4thHorseman', '{CyP}FireMage', '{CyP}LilGlover']
+- `[SOO]` (start): 1 demos, 6 members, e.g. ['[SOO]Damrod', '[SOO]Elder', '[SOO]Hel']
+- `=OSB=` (start): 1 demos, 8 members, e.g. ['=OSB= Deathrider', '=OSB= Dr. Fred', '=OSB= IceT']
+- `{*AkC*}` (start): 1 demos, 2 members, e.g. ['{*AkC*}BullDoG', '{*AkC*}PittBull']
+- `{420}` (start): 1 demos, 8 members, e.g. ['{420} Big Mike', '{420} Bubbl3R', '{420} DingoDog']
+- `you@` (start): 1 demos, 2 members, e.g. ['you@myflag.no', 'you@mymortar.yes']
+- `{PSI}` (start): 1 demos, 2 members, e.g. ['{PSI} Siege', '{PSI}El Mariachi']
+- `=IRA=` (end): 1 demos, 12 members, e.g. ['Bagpipe=IRA=', 'Celtic=IRA=', 'Daithi=IRA=']
+- `[GDL]` (start): 1 demos, 7 members, e.g. ['[GDL] Pain', '[GDL]3BlindMice', '[GDL]BioHazard']
+- `[-PoP-]` (start): 1 demos, 6 members, e.g. ['[-PoP-] Servo', '[-PoP-]C-I-A', '[-PoP-]Hamburger']
+- `[SS-19]` (start): 1 demos, 6 members, e.g. ['[SS-19]DaWolf', '[SS-19]FlyChic', '[SS-19]Pyro']
+- `|DBC| ` (start): 1 demos, 2 members, e.g. ['|DBC| Clamsoda', '|DBC| REVIDFFUM']
+- `[RoE] ` (start): 1 demos, 3 members, e.g. ['[RoE] Cayne', '[RoE] Froggy', '[RoE] Pyro']
+- `[TFM]` (start): 1 demos, 7 members, e.g. ['[TFM]Bofferoffer', '[TFM]Kelly', '[TFM]Magoo']
+- `{MC}2` (end): 1 demos, 4 members, e.g. ['BlindOldMan{MC}2', 'CtrlAltDel{MC}2', 'M@rlborO{MC}2']
+- `[SS-18]` (start): 1 demos, 3 members, e.g. ['[SS-18] Avox', '[SS-18]Groo', '[SS-18]Silver']
+- `[TFC]` (start): 1 demos, 2 members, e.g. ['[TFC]Apocalypse', '[TFC]decadent']
+- `{TGO}` (start): 1 demos, 17 members, e.g. ['{TGO} Great One', '{TGO} Potato*Man', '{TGO} RuskieKiD']
+- `|GBD-r|-` (start): 1 demos, 4 members, e.g. ['|GBD-r|-Beowulf', '|GBD-r|-Filter', '|GBD-r|-HazarD']
+- `-|WoLf|-` (end): 1 demos, 8 members, e.g. ['Arctic-|WoLf|-', 'Morbid-|WoLf|-', 'RaBiD-|WoLf|-']
+- `[HPB]` (start): 1 demos, 3 members, e.g. ['[HPB]KirbZ|Elite', '[HPB]Syrup|Elite', '[HPB]WiZ|Elite']
+- `[CETKWNROH]` (start): 1 demos, 5 members, e.g. ['[CETKWNROH]BJ', '[CETKWNROH]Degen', '[CETKWNROH]F4Z3']
+- `[KoV-r]` (start): 1 demos, 2 members, e.g. ['[KoV-r]Opti', '[KoV-r]Qtip']
+- `[DTM` (end): 1 demos, 2 members, e.g. ['[N]Hurricane[DTM', '[N]{striker}[DTM']
+- `[ROC-] ` (start): 1 demos, 2 members, e.g. ['[ROC-] Dementos', '[ROC-] ReGuLaTEr']
+- `[l337]` (end): 1 demos, 2 members, e.g. ['AiR [l337]', 'Atma[l337]']
+- `@SCS*` (end): 1 demos, 2 members, e.g. ['*HipsterDf@SCS*', '*Necron99@SCS*']
+- `]NaWT[` (start): 1 demos, 9 members, e.g. [']NaWT[ Bounty', ']NaWT[ Chobe', ']NaWT[ Lark']
+- `LoS-` (start): 1 demos, 2 members, e.g. ['LoS-Lefurre{FF}', 'LoS-Redneck90']
+- `-TnT- ` (start): 1 demos, 2 members, e.g. ['-TnT- Dr.Evil', '-TnT- Rogue']
+- `[Team1]` (start): 1 demos, 8 members, e.g. ['[Team1] DJ-Nike', '[Team1] Lehma', '[Team1] MrTicky']
+- `|FaTT|` (start): 1 demos, 2 members, e.g. ['|FaTT| SpEcTrE', '|FaTT|TeRRoR']
+- `|URT` (end): 1 demos, 7 members, e.g. ['CrosSer|URT', 'Gargan|URT', 'HOSTILE|URT']
+- `[RoF] ` (start): 1 demos, 2 members, e.g. ['[RoF] Jagmas', '[RoF] Wolverine']
+- `|[ToV]` (start): 1 demos, 8 members, e.g. ['|[ToV]Anushka]|', '|[ToV]Hellkite]|', '|[ToV]Nemesis]|']
+- `|POLICE|` (start): 1 demos, 9 members, e.g. ['|POLICE| BD ', '|POLICE|ACE', '|POLICE|BK']
+- `GFA| ` (start): 1 demos, 3 members, e.g. ['GFA| Abu', 'GFA| Doc', 'GFA| jasmine']
+- `rc23|` (start): 1 demos, 2 members, e.g. ['rc23|CallGenrata', 'rc23|beta3|']
+- `{420} ` (start): 1 demos, 4 members, e.g. ['{420} Big Mike', '{420} Bubbl3R', '{420} DingoDog']
+- `{FRAG}` (start): 1 demos, 3 members, e.g. ['{FRAG} dood', '{FRAG}Crash', '{FRAG}TheCrow']
+- `-=PuV=-` (start): 1 demos, 7 members, e.g. ['-=PuV=-     dez', '-=PuV=-arboC', '-=PuV=-ekans']
+- `[SOO-p]` (start): 1 demos, 2 members, e.g. ['[SOO-p] Pilgrim', '[SOO-p]Gizmo']
+- `va.T.` (start): 1 demos, 2 members, e.g. ['va.T.Donut[JAMZ]', 'va.T.Style[JAMZ]']
 - `KoN.` (start): 1 demos, 2 members, e.g. ['KoN.Maus', 'KoN.Rayban']
-- `Rev.` (start): 1 demos, 10 members, e.g. ['Rev.BL0nDeKiD', 'Rev.Fuji', 'Rev.Jabberwock']
+- `=LsD-` (start): 1 demos, 3 members, e.g. ['=LsD-D*V', '=LsD-DRAMA', '=LsD-Firestorm']
+- `-LoS-` (start): 1 demos, 7 members, e.g. ['-LoS-Anomaly', '-LoS-Dominator', '-LoS-DruMAX[DTM]']
 - `team-` (start): 1 demos, 2 members, e.g. ['team-Eversmann', 'team-Osiris']
 - `|wtf` (end): 1 demos, 5 members, e.g. ['Ice|wtf', 'UnstuckTime|wtf', 'carnova|wtf']
-- `[RoF]` (start): 1 demos, 4 members, e.g. ['[RoF] Jagmas', '[RoF] Wolverine', '[RoF]Havok_']
-- `NOVA|` (start): 1 demos, 4 members, e.g. ['NOVA|Ass Goblin', 'NOVA|Bounty', 'NOVA|BriDuDE|']
-- `[FotP]` (start): 1 demos, 11 members, e.g. ['[FotP] Crusher', '[FotP] DOEBOY', '[FotP] Fried']
-- `[KoV-r]` (start): 1 demos, 2 members, e.g. ['[KoV-r]Opti', '[KoV-r]Qtip']
-- `[AKA]*` (start): 1 demos, 10 members, e.g. ['[AKA]*Cpl*I-Oats', '[AKA]*Cpl*Maddog', '[AKA]*Gen*K-Dogg']
-- `|EE =X=` (end): 1 demos, 2 members, e.g. ['Hyperi0n|EE =X=', 'NeMeSiS|EE =X=']
-- `|HOT|` (start): 1 demos, 10 members, e.g. ['|HOT| Batman', '|HOT| Korn', '|HOT| Legion']
-- `[STW]` (start): 1 demos, 9 members, e.g. ['[STW]AROD', '[STW]Autognosis', '[STW]Blaze']
-- `hustler|` (start): 1 demos, 4 members, e.g. ['hustler|Midnj', 'hustler|dionysus', 'hustler|flyb']
-- `a51|` (start): 1 demos, 3 members, e.g. ['a51|BaM', 'a51|Bean', 'a51|munch']
-- `iBK-` (start): 1 demos, 2 members, e.g. ['iBK-Vizine', 'iBK-uncreative|E']
-- `[vcs]` (start): 1 demos, 4 members, e.g. ['[vcs]Capt. Z', '[vcs]Kayless', '[vcs]LT K']
-- `[ROC-] ` (start): 1 demos, 2 members, e.g. ['[ROC-] Dementos', '[ROC-] ReGuLaTEr']
-- `[OAG] ` (start): 1 demos, 2 members, e.g. ['[OAG] Aphrodite', '[OAG] Ull']
-- `BOAT-` (start): 1 demos, 2 members, e.g. ['BOAT-$$$$gLare$$', 'BOAT-ares']
-- `[SS-19]` (start): 1 demos, 6 members, e.g. ['[SS-19]DaWolf', '[SS-19]FlyChic', '[SS-19]Pyro']
-- `w0n|` (start): 1 demos, 10 members, e.g. ['w0n|Bounty', 'w0n|Cheater', 'w0n|Dredd']
-- `[AKA]*LCpl*` (start): 1 demos, 4 members, e.g. ['[AKA]*LCpl*008', '[AKA]*LCpl*Killa', '[AKA]*LCpl*RudyX']
-- `=VDI=|` (start): 1 demos, 2 members, e.g. ['=VDI=|Rednose|', '=VDI=|eXcess|']
-- `-Rev` (end): 1 demos, 2 members, e.g. ['PiNG|Cobol-Rev', 'Ping|JAVA-Rev']
-- `{the}` (start): 1 demos, 2 members, e.g. ['{the}$LiPkNoT', '{the}Firewall']
-- `KrAzY|` (start): 1 demos, 6 members, e.g. ['KrAzY|CaZzY||+||', 'KrAzY|Cruiser', 'KrAzY|Fu$ioN-T']
-- `[AKA]*Cpl*` (start): 1 demos, 2 members, e.g. ['[AKA]*Cpl*I-Oats', '[AKA]*Cpl*Maddog']
-- `=OSB=` (start): 1 demos, 8 members, e.g. ['=OSB= Deathrider', '=OSB= Dr. Fred', '=OSB= IceT']
-- `(KRS)` (end): 1 demos, 2 members, e.g. ['Mika(KRS)', 'Walker(KRS)']
-- `]-n3gative` (end): 1 demos, 2 members, e.g. ['[1L]-n3gative', '[IL]-n3gative']
-- `[meph]` (start): 1 demos, 3 members, e.g. ['[meph]DarkDonut', '[meph]KryP', '[meph]Longbow*!*']
-- `[AnGeL]` (start): 1 demos, 2 members, e.g. ['[AnGeL] Buffy', '[AnGeL]Wedge']
-- `[E5] Gay-` (start): 1 demos, 2 members, e.g. ['[E5] Gay-bur', '[E5] Gay-tor']
 - `[SS-02]` (start): 1 demos, 3 members, e.g. ['[SS-02] I}eowulf', '[SS-02]Matrix', '[SS-02]Serpent']
-- `[WTc]=` (start): 1 demos, 2 members, e.g. ['[WTc]=Cop=', '[WTc]=|Guigsy|=']
-- `{ASK}$` (start): 1 demos, 2 members, e.g. ['{ASK}$hanK', '{ASK}$keptic']
-- `{420} ` (start): 1 demos, 4 members, e.g. ['{420} Big Mike', '{420} Bubbl3R', '{420} DingoDog']
+- `bwt.` (start): 1 demos, 7 members, e.g. ['bwt.ArsoN', 'bwt.Asharru', 'bwt.MoX']
+- `[TXT] ` (start): 1 demos, 2 members, e.g. ['[TXT] JackDupp', '[TXT] Jazmine']
+- `|HOT|` (start): 1 demos, 10 members, e.g. ['|HOT| Batman', '|HOT| Korn', '|HOT| Legion']
 - `[SDB]` (end): 1 demos, 2 members, e.g. ["APOL'LYON [SDB]", 'ZAHADUM[SDB]']
-- `[CETKWNROH]` (start): 1 demos, 5 members, e.g. ['[CETKWNROH]BJ', '[CETKWNROH]Degen', '[CETKWNROH]F4Z3']
-- `-K2-Gangstah-` (start): 1 demos, 2 members, e.g. ['-K2-Gangstah-elm', '-K2-Gangstah-hjO']
-- `[RoF] ` (start): 1 demos, 2 members, e.g. ['[RoF] Jagmas', '[RoF] Wolverine']
-- `=PuV=` (start): 1 demos, 2 members, e.g. ['=PuV=teknalB ceS', '=PuV=yadilloHcoD']
-- `[SS-17]` (start): 1 demos, 4 members, e.g. ['[SS-17] Ramirez', '[SS-17]DEbig3', '[SS-17]Psycho']
-- `OGL-` (start): 1 demos, 2 members, e.g. ['OGL-Fagrom', 'OGL-Whoreden']
-- `[TFC]` (start): 1 demos, 2 members, e.g. ['[TFC]Apocalypse', '[TFC]decadent']
-- `-TuD-)` (end): 1 demos, 5 members, e.g. ['(Aldo-TuD-)', '(Dalty-TuD-)', '(Elmo-TuD-)']
-- `|TSB|` (start): 1 demos, 10 members, e.g. ['|TSB| CptHowdy', '|TSB| LoOnY', '|TSB|*chump']
-- `TKB|` (start): 1 demos, 11 members, e.g. ['TKB|Chak', 'TKB|Freebird', 'TKB|G-spOT']
-- `[ether]` (start): 1 demos, 2 members, e.g. ['[ether]-Zombie-', '[ether]fuzzytwit']
-- `[-PoP-]` (start): 1 demos, 6 members, e.g. ['[-PoP-] Servo', '[-PoP-]C-I-A', '[-PoP-]Hamburger']
-- `Void| ` (start): 1 demos, 2 members, e.g. ['Void| Sal T Nutz', 'Void| Twelve']
-- `.enD|DTM` (end): 1 demos, 2 members, e.g. ['Dionysus.enD|DTM', 'Dojo.enD|DTM']
-- `[SOO-p]` (start): 1 demos, 2 members, e.g. ['[SOO-p] Pilgrim', '[SOO-p]Gizmo']
-- `{Zulu}` (start): 1 demos, 11 members, e.g. ['{Zulu}Ash', '{Zulu}B-Zotch', '{Zulu}Bacardi']
-- `[CyP]` (start): 1 demos, 4 members, e.g. ['[CyP]Gilbert', '[CyP]Karna', '[CyP]Knowitall']
-- `{Y2K}` (start): 1 demos, 9 members, e.g. ['{Y2K}LiquidSnake', '{Y2K}Phar||Side', '{Y2K}Skrati']
-- `<CoW>` (start): 1 demos, 3 members, e.g. ["<CoW>L0(K0U']['%", '<CoW>SAvED{#}', '<CoW>n4p4Lm{!}']
-- `|TsK|` (start): 1 demos, 3 members, e.g. ['|TsK|Lebeck', '|TsK|Maex', '|TsK|Silvy']
-- `*NuTz|` (start): 1 demos, 2 members, e.g. ['*NuTz|Bomba', '*NuTz|Mor-i-turi']
-- `[smile]` (end): 1 demos, 11 members, e.g. ['!TheNINO![smile]', 'Blade[smile]', 'DarkRebel[smile]']
-- `[TXT]` (start): 1 demos, 8 members, e.g. ['[TXT] JackDupp', '[TXT] Jazmine', '[TXT]Deathbringe']
-- `[SOO]` (start): 1 demos, 6 members, e.g. ['[SOO]Damrod', '[SOO]Elder', '[SOO]Hel']
-- `[demo] ` (start): 1 demos, 2 members, e.g. ['[demo] Mercurawr', '[demo] eeltonj']
-- `{DPG}$` (start): 1 demos, 2 members, e.g. ['{DPG}$hitHeaD', '{DPG}$mokingMan']
-- `Drink?` (start): 1 demos, 3 members, e.g. ['Drink?Al_Slammer', 'Drink?CrownRoyal', 'Drink?MoonShine']
-- `^virus` (end): 1 demos, 2 members, e.g. ['Epic^virus', 'Kaoz^virus']
-- `[SS-18]` (start): 1 demos, 3 members, e.g. ['[SS-18] Avox', '[SS-18]Groo', '[SS-18]Silver']
-- `[RoE]` (start): 1 demos, 10 members, e.g. ['[RoE] Cayne', '[RoE] Froggy', '[RoE] Pyro']
-- `-=PuV=-` (start): 1 demos, 7 members, e.g. ['-=PuV=-     dez', '-=PuV=-arboC', '-=PuV=-ekans']
+- `[AKA]*Pvt*` (start): 1 demos, 2 members, e.g. ['[AKA]*Pvt*PhunK', '[AKA]*Pvt*Radic']
+- `NOVA|` (start): 1 demos, 4 members, e.g. ['NOVA|Ass Goblin', 'NOVA|Bounty', 'NOVA|BriDuDE|']
+- `zoe||` (start): 1 demos, 2 members, e.g. ['zoe||harmony', 'zoe||trinity']
+- `{OTS} ` (start): 1 demos, 2 members, e.g. ['{OTS} Cartman', '{OTS} Pol@LCG']
+- `[LMS]` (start): 1 demos, 8 members, e.g. ['[LMS]CARNAGE', '[LMS]Cytroxian', '[LMS]Enthnal']
+- `|Elite` (end): 1 demos, 3 members, e.g. ['[HPB]KirbZ|Elite', '[HPB]Syrup|Elite', '[HPB]WiZ|Elite']
+- `[Team1] ` (start): 1 demos, 5 members, e.g. ['[Team1] DJ-Nike', '[Team1] Lehma', '[Team1] MrTicky']
+- `]NaWT[ ` (start): 1 demos, 4 members, e.g. [']NaWT[ Bounty', ']NaWT[ Chobe', ']NaWT[ Lark']
+- `[ether]` (end): 1 demos, 3 members, e.g. ['Soul[ether]', 'hamster[ether]', 'holes[ether]']
+- `|rc23|` (start): 1 demos, 6 members, e.g. ['|rc23| Bootdisk', '|rc23| Fatal OE', '|rc23|MasterBeta']
+- `=PING= ` (start): 1 demos, 3 members, e.g. ['=PING= Belmont', '=PING= MiSTaH', '=PING= Trunks']
 - `{RSDM}` (start): 1 demos, 2 members, e.g. ['{RSDM}$tone_D.', '{RSDM}Robbie Rob']
-- `435_` (start): 1 demos, 9 members, e.g. ['435_Aiee', '435_BeerBoy', '435_God']
+- `[AKA]*Cpl*` (start): 1 demos, 2 members, e.g. ['[AKA]*Cpl*I-Oats', '[AKA]*Cpl*Maddog']
+- `[E5] Gay-` (start): 1 demos, 2 members, e.g. ['[E5] Gay-bur', '[E5] Gay-tor']
+- `[tSr]` (end): 1 demos, 2 members, e.g. ['ChimChim[tSr]', 'Racer-X[tSr]']
+- `(KRS)` (end): 1 demos, 2 members, e.g. ['Mika(KRS)', 'Walker(KRS)']
+- `GFA|` (start): 1 demos, 9 members, e.g. ['GFA| Abu', 'GFA| Doc', 'GFA| jasmine']
+- `TKB|` (start): 1 demos, 11 members, e.g. ['TKB|Chak', 'TKB|Freebird', 'TKB|G-spOT']
+- `OGL-` (start): 1 demos, 2 members, e.g. ['OGL-Fagrom', 'OGL-Whoreden']
+- `[smile]` (end): 1 demos, 11 members, e.g. ['!TheNINO![smile]', 'Blade[smile]', 'DarkRebel[smile]']
+- `[cnlm]` (end): 1 demos, 11 members, e.g. ['CelticOne[cnlm]', 'Doris[cnlm]', 'Frontal[cnlm]']
 - `|T4G|` (start): 1 demos, 12 members, e.g. ['|T4G|Beta', '|T4G|Delta', '|T4G|DemoSAnmolS']
 - ` *DiF*` (end): 1 demos, 9 members, e.g. ['ATaRiMae *DiF*', 'At0MiC *DiF*', 'AuntieJ *DiF*']
-- `]NaWT[` (start): 1 demos, 9 members, e.g. [']NaWT[ Bounty', ']NaWT[ Chobe', ']NaWT[ Lark']
-- ` [tNt]` (end): 1 demos, 3 members, e.g. ['Dakota [tNt]', 'DeathPig [tNt]', 'Zero [tNt]']
-- `team2.` (start): 1 demos, 8 members, e.g. ['team2.Anubis', 'team2.Gon', 'team2.Kenny']
-- `(DMoT)` (start): 1 demos, 4 members, e.g. ['(DMoT) X', '(DMoT)NoSkillz', '(DMoT)]-[iTM@n']
-- `[nWa]` (start): 1 demos, 10 members, e.g. ['[nWa]ALpHiaX', '[nWa]BaronKarza', '[nWa]ES GATO!']
-- `)KoTC(` (start): 1 demos, 10 members, e.g. [')KoTC( Aiden', ')KoTC( Diablo', ')KoTC( Syndra']
-- `{DPG}` (start): 1 demos, 10 members, e.g. ['{DPG}$hitHeaD', '{DPG}$mokingMan', '{DPG}DaBomb']
-- `=IRA=` (end): 1 demos, 12 members, e.g. ['Bagpipe=IRA=', 'Celtic=IRA=', 'Daithi=IRA=']
-- `|GBD-r|-` (start): 1 demos, 4 members, e.g. ['|GBD-r|-Beowulf', '|GBD-r|-Filter', '|GBD-r|-HazarD']
-- `(ELITE)` (end): 1 demos, 11 members, e.g. ['Aestis (ELITE)', 'BurnYaBad(ELITE)', 'CTD (ELITE)']
-- `=LsD-` (start): 1 demos, 3 members, e.g. ['=LsD-D*V', '=LsD-DRAMA', '=LsD-Firestorm']
-- `{TGO}` (start): 1 demos, 17 members, e.g. ['{TGO} Great One', '{TGO} Potato*Man', '{TGO} RuskieKiD']
-- `]NaWT[ ` (start): 1 demos, 4 members, e.g. [']NaWT[ Bounty', ']NaWT[ Chobe', ']NaWT[ Lark']
-- `-@SCS` (end): 1 demos, 2 members, e.g. ['-MoXon-@SCS', '-Sk0p3-@SCS']
-- `=JEW=` (start): 1 demos, 2 members, e.g. ['=JEW= jjwtay', '=JEW=Dugong']
-- `[RZA]` (start): 1 demos, 9 members, e.g. ['[RZA]-B r e a K', '[RZA]-DRAMA|SM', '[RZA]-Gemini']
-- `zZz|` (start): 1 demos, 3 members, e.g. ['zZz| DeeZ-NutZ', 'zZz|Fl!pper', 'zZz|Nihility']
-- `|FaTT|` (start): 1 demos, 2 members, e.g. ['|FaTT| SpEcTrE', '|FaTT|TeRRoR']
-- `[l337]` (end): 1 demos, 2 members, e.g. ['AiR [l337]', 'Atma[l337]']
-- `=PING= ` (start): 1 demos, 3 members, e.g. ['=PING= Belmont', '=PING= MiSTaH', '=PING= Trunks']
-- `LoS-` (start): 1 demos, 2 members, e.g. ['LoS-Lefurre{FF}', 'LoS-Redneck90']
-- `{TGO} ` (start): 1 demos, 4 members, e.g. ['{TGO} Great One', '{TGO} Potato*Man', '{TGO} RuskieKiD']
-- `GFA|` (start): 1 demos, 9 members, e.g. ['GFA| Abu', 'GFA| Doc', 'GFA| jasmine']
-- `=OSB= ` (start): 1 demos, 7 members, e.g. ['=OSB= Deathrider', '=OSB= Dr. Fred', '=OSB= IceT']
-- `[MERC]` (end): 1 demos, 5 members, e.g. ['CR-Itchy[MERC]', 'CR-Mowat[MERC]', 'CR:Sleeper[MERC]']
-- `=AoA=` (start): 1 demos, 9 members, e.g. ['=AoA= Goober', '=AoA=Captain', '=AoA=Cowgod']
-- `-TnT- ` (start): 1 demos, 2 members, e.g. ['-TnT- Dr.Evil', '-TnT- Rogue']
-- `{PSI}` (start): 1 demos, 2 members, e.g. ['{PSI} Siege', '{PSI}El Mariachi']
-- `-|WoLf|-` (end): 1 demos, 8 members, e.g. ['Arctic-|WoLf|-', 'Morbid-|WoLf|-', 'RaBiD-|WoLf|-']
-- `|rc23| ` (start): 1 demos, 2 members, e.g. ['|rc23| Bootdisk', '|rc23| Fatal OE']
-- `[CIR]` (start): 1 demos, 2 members, e.g. ['[CIR]Kamikazie', '[CIR]Mercenary']
-- `{F.U.2}` (start): 1 demos, 2 members, e.g. ['{F.U.2} Sauron', '{F.U.2}VERMIN']
-- `{FtP}` (start): 1 demos, 9 members, e.g. ['{FtP}C4', '{FtP}DeCoYbOy', '{FtP}DiSkEr']
-- `({SiR}` (start): 1 demos, 3 members, e.g. ['({SiR})Crillan', '({SiR})Ytsejam', '({SiR}Delbertdog']
-- `[cnlm]` (end): 1 demos, 11 members, e.g. ['CelticOne[cnlm]', 'Doris[cnlm]', 'Frontal[cnlm]']
-- `[SS-15]` (start): 1 demos, 2 members, e.g. ['[SS-15]Bijoux', '[SS-15]MadRabbit']
-- `[Team1] ` (start): 1 demos, 5 members, e.g. ['[Team1] DJ-Nike', '[Team1] Lehma', '[Team1] MrTicky']
-- `{CoM}` (start): 1 demos, 8 members, e.g. ['{CoM}AchillesDTM', '{CoM}CoDy', '{CoM}DarkSlayer']
-- `[tSr]` (end): 1 demos, 2 members, e.g. ['ChimChim[tSr]', 'Racer-X[tSr]']
-- `FeAr|` (start): 1 demos, 12 members, e.g. ['FeAr|Apollo', 'FeAr|Burch', "FeAr|D'Monix"]
-- `[HOD] ` (start): 1 demos, 2 members, e.g. ['[HOD] Casanova', '[HOD] KuuKunA']
-- `|HOT| ` (start): 1 demos, 7 members, e.g. ['|HOT| Batman', '|HOT| Korn', '|HOT| Legion']
-- `^DOM^` (start): 1 demos, 8 members, e.g. ['^DOM^Abe', '^DOM^CrazySkillz', '^DOM^Dirty30']
-- `{IC-R}` (start): 1 demos, 4 members, e.g. ['{IC-R}Alien', '{IC-R}BlinK', '{IC-R}Rastafari']
-- `va.T.` (start): 1 demos, 2 members, e.g. ['va.T.Donut[JAMZ]', 'va.T.Style[JAMZ]']
-- `rc23|` (start): 1 demos, 2 members, e.g. ['rc23|CallGenrata', 'rc23|beta3|']
-- ` *ftj*` (end): 1 demos, 3 members, e.g. ['figs  *ftj*', 'herbtown *ftj*', 'juji *ftj*']
-- `[ether]` (end): 1 demos, 3 members, e.g. ['Soul[ether]', 'hamster[ether]', 'holes[ether]']
-- `[SS-04]` (start): 1 demos, 4 members, e.g. ['[SS-04]Aeres', '[SS-04]Deimos', '[SS-04]Zork']
-- `[Team1]` (start): 1 demos, 8 members, e.g. ['[Team1] DJ-Nike', '[Team1] Lehma', '[Team1] MrTicky']
-- `=negro}` (end): 1 demos, 6 members, e.g. ['{Appolyon=negro}', '{Jamaul=negro}', '{Juzam=negro}']
-- `{FRAG}` (start): 1 demos, 3 members, e.g. ['{FRAG} dood', '{FRAG}Crash', '{FRAG}TheCrow']
-- `[POE]` (start): 1 demos, 11 members, e.g. ['[POE] ChimChim', '[POE]-BlackRain', '[POE]-JADGAR']
-- `[TNT] ` (start): 1 demos, 2 members, e.g. ['[TNT] Aly', '[TNT] _ZaRCoN']
-- `-PTK-PTT` (end): 1 demos, 2 members, e.g. ['AkaEnder-PTK-PTT', 'Quasipun-PTK-PTT']
-- `)KoTC( ` (start): 1 demos, 3 members, e.g. [')KoTC( Aiden', ')KoTC( Diablo', ')KoTC( Syndra']
-- `|MD =X=` (end): 1 demos, 2 members, e.g. ['GrayFox|MD =X=', 'Strscream|MD =X=']
-- `<AUST>` (start): 1 demos, 8 members, e.g. ['<AUST> GHoSTWoLF', '<AUST>Capt. Nemo', '<AUST>Chickenboo']
-- `[GDL]` (start): 1 demos, 7 members, e.g. ['[GDL] Pain', '[GDL]3BlindMice', '[GDL]BioHazard']
-- `{PIC}` (start): 1 demos, 2 members, e.g. ['{PIC}Androsynth', '{PIC}Incubus']
-- `=RSA=` (start): 1 demos, 6 members, e.g. ['=RSA=DustMan', '=RSA=Rastafari G', '=RSA=Rom']
-- `[LMS]` (start): 1 demos, 8 members, e.g. ['[LMS]CARNAGE', '[LMS]Cytroxian', '[LMS]Enthnal']
-- `[team1]` (start): 1 demos, 2 members, e.g. ['[team1] Tuska', '[team1]fluf']
-- `(MERC)` (end): 1 demos, 4 members, e.g. ['CR-Corsair(MERC)', 'CR-itzGman(MERC)', 'CR:Riddil(MERC)']
-- `[VvV]` (start): 1 demos, 3 members, e.g. ['[VvV]Jenny', '[VvV]Sweetie Poo', '[VvV]oo7|SteAltH']
-- `|CoS| ` (start): 1 demos, 10 members, e.g. ['|CoS| /2el@pse', '|CoS| AK-47', '|CoS| Capsican']
-- `|255` (end): 1 demos, 3 members, e.g. ['moonshine|255', 'nonreg|255', 'rtcll|255']
-- `[DMc]` (start): 1 demos, 3 members, e.g. ['[DMc] Prince', '[DMc] Rocket', '[DMc]Quasi_Anon']
-- `[FotP] ` (start): 1 demos, 10 members, e.g. ['[FotP] Crusher', '[FotP] DOEBOY', '[FotP] Fried']
-- `|DBC| ` (start): 1 demos, 2 members, e.g. ['|DBC| Clamsoda', '|DBC| REVIDFFUM']
-- `{*AkC*}` (start): 1 demos, 2 members, e.g. ['{*AkC*}BullDoG', '{*AkC*}PittBull']
-- `{KBD} ` (start): 1 demos, 2 members, e.g. ['{KBD} ArmStrong', '{KBD} Sarg']
-- `|URT` (end): 1 demos, 7 members, e.g. ['CrosSer|URT', 'Gargan|URT', 'HOSTILE|URT']
-- `bwt.` (start): 1 demos, 7 members, e.g. ['bwt.ArsoN', 'bwt.Asharru', 'bwt.MoX']
-- `[{STW}]` (start): 1 demos, 2 members, e.g. ['[{STW}]Hurk', '[{STW}]Killa']
-- `|rc23|` (start): 1 demos, 6 members, e.g. ['|rc23| Bootdisk', '|rc23| Fatal OE', '|rc23|MasterBeta']
-- `[lms]` (start): 1 demos, 2 members, e.g. ['[lms]DarkScythe', '[lms]Skaboy']
-- `MaD_` (start): 1 demos, 2 members, e.g. ['MaD_BoMbA|NuTz|', 'MaD_ReBeL|NuTz|']
-- `{CyP}` (start): 1 demos, 10 members, e.g. ['{CyP}4thHorseman', '{CyP}FireMage', '{CyP}LilGlover']
-- `_CMD_Male` (end): 1 demos, 3 members, e.g. ['Bones_Medic_CMD_Male', 'Ryker_Guard_CMD_Male', 'Spock_Guard_CMD_Male']
-- `@SCS*` (end): 1 demos, 2 members, e.g. ['*HipsterDf@SCS*', '*Necron99@SCS*']
-- `[AKA]*Pvt*` (start): 1 demos, 2 members, e.g. ['[AKA]*Pvt*PhunK', '[AKA]*Pvt*Radic']
-- `-=VuP*=-` (end): 1 demos, 2 members, e.g. ['Asharru-=VuP*=-', 'LeaF-=VuP*=-']
-- `@CsV@` (start): 1 demos, 2 members, e.g. ['@CsV@ Fettuccini', '@CsV@-non']
-- `||GDL` (end): 1 demos, 2 members, e.g. ['STiNGER|||GDL', 'fedelio||GDL']
-- `|JDi| ` (start): 1 demos, 2 members, e.g. ['|JDi| P!aceb0', '|JDi| SwErVe']
-- `[TXT] ` (start): 1 demos, 2 members, e.g. ['[TXT] JackDupp', '[TXT] Jazmine']
-- `[Slut]` (start): 1 demos, 3 members, e.g. ['[Slut]Alyssa', '[Slut]Julie', "[Slut]Mo'E-sha"]
-- `[ANGEL] ` (start): 1 demos, 2 members, e.g. ['[ANGEL] ChibiChn', '[ANGEL] sweeps']
-- `|POLICE|` (start): 1 demos, 9 members, e.g. ['|POLICE| BD ', '|POLICE|ACE', '|POLICE|BK']
-- `{MC}2` (end): 1 demos, 4 members, e.g. ['BlindOldMan{MC}2', 'CtrlAltDel{MC}2', 'M@rlborO{MC}2']
-- `_Roam_Male` (end): 1 demos, 3 members, e.g. ['Data_Sniper_Roam_Male', 'LaForge_Miner_Roam_Male', 'Sulu_Miner_Roam_Male']
-- `{WOP}` (end): 1 demos, 2 members, e.g. ['Fluff{WOP}', 'Princess{WOP}']
-- `{187}` (start): 1 demos, 11 members, e.g. ['{187} =X=', '{187} MrNuke', '{187}Deadman']
-- `-LoS-` (start): 1 demos, 7 members, e.g. ['-LoS-Anomaly', '-LoS-Dominator', '-LoS-DruMAX[DTM]']
-- `{420}` (start): 1 demos, 8 members, e.g. ['{420} Big Mike', '{420} Bubbl3R', '{420} DingoDog']
-- `[Angel]` (start): 1 demos, 3 members, e.g. ['[Angel]TinyTank', '[Angel]Vanguard', '[Angel]ravien']
-- `!AHD!` (start): 1 demos, 9 members, e.g. ['!AHD! Hopper', '!AHD!(i.Carveth)', '!AHD!BudSmoke']
-- `-ESA||` (start): 1 demos, 9 members, e.g. ['-ESA||*Chump-', '-ESA||.Flanetix.', '-ESA||Excelsior-']
-- `KoN:` (start): 1 demos, 3 members, e.g. ['KoN: Harry', 'KoN:.SmacKer', 'KoN::Swelter']
-- `[ANGEL]` (start): 1 demos, 4 members, e.g. ['[ANGEL] ChibiChn', '[ANGEL] sweeps', '[ANGEL]Crazybakr']
-- `.com` (end): 1 demos, 3 members, e.g. ['Bugger.com', 'DV8.com', 'badbear.com']
-- ` [sklaM]` (end): 1 demos, 3 members, e.g. ['R3J [sklaM]', 'dirtup [sklaM]', 'orceN [sklaM]']
-- `{DaH}` (start): 1 demos, 4 members, e.g. ['{DaH}=L+Stork=', '{DaH}DaJatt', '{DaH}FiFreeK']
-- `zoe||` (start): 1 demos, 2 members, e.g. ['zoe||harmony', 'zoe||trinity']
-- `you@` (start): 1 demos, 2 members, e.g. ['you@myflag.no', 'you@mymortar.yes']
-- `-TRU-` (start): 1 demos, 3 members, e.g. ['-TRU- Asmodann', '-TRU- max621', '-TRU-Gino3:16']
-- `{OTS} ` (start): 1 demos, 2 members, e.g. ['{OTS} Cartman', '{OTS} Pol@LCG']
-- `[DEV] ` (start): 1 demos, 2 members, e.g. ['[DEV] BigDevDawg', '[DEV] DrAwkward']
-- `GFA| ` (start): 1 demos, 3 members, e.g. ['GFA| Abu', 'GFA| Doc', 'GFA| jasmine']
-- `[DTM` (end): 1 demos, 2 members, e.g. ['[N]Hurricane[DTM', '[N]{striker}[DTM']
-- `ATF_` (start): 1 demos, 11 members, e.g. ['ATF_Cojaxx///', 'ATF_Fodder  **', 'ATF_Injun #9 |||']
-- `[MTW] ` (start): 1 demos, 9 members, e.g. ['[MTW] 187 Sniper', '[MTW] BROKE', '[MTW] Card']
-- `[E5*2] ` (start): 1 demos, 2 members, e.g. ['[E5*2] Barefoot', '[E5*2] Jugs']
-- `[TFM]` (start): 1 demos, 7 members, e.g. ['[TFM]Bofferoffer', '[TFM]Kelly', '[TFM]Magoo']
-- `|TSB| ` (start): 1 demos, 2 members, e.g. ['|TSB| CptHowdy', '|TSB| LoOnY']
-- `[RoE] ` (start): 1 demos, 3 members, e.g. ['[RoE] Cayne', '[RoE] Froggy', '[RoE] Pyro']
-- `[HPB]` (start): 1 demos, 3 members, e.g. ['[HPB]KirbZ|Elite', '[HPB]Syrup|Elite', '[HPB]WiZ|Elite']
 - `[Blue]` (start): 1 demos, 11 members, e.g. ['[Blue] Dr. Worm', '[Blue]-ClueS', '[Blue]-Dre@mS']
-- `|[ToV]` (start): 1 demos, 8 members, e.g. ['|[ToV]Anushka]|', '|[ToV]Hellkite]|', '|[ToV]Nemesis]|']
-- `_Female` (end): 0 demos, 2 members, e.g. ['Crusher_Medic_CMD_Female', 'Uhura_Sniper_Roam_Female']
-- `[dVs]` (start): 0 demos, 2 members, e.g. ['[dVs]Trinity', '[dVs]Wick']
-- `[E5] St.` (start): 0 demos, 2 members, e.g. ['[E5] St. John', '[E5] St.John']
-- `|GFN|` (start): 0 demos, 2 members, e.g. ['|GFN| Spike', '|GFN|Raptor']
-- `[DOM]` (start): 0 demos, 2 members, e.g. ['[DOM]BoPeep', '[DOM]Mordred']
-- `Anal|` (start): 0 demos, 2 members, e.g. ['Anal|Muffins', 'Anal|StickyBuns']
-- `{dHk} ` (start): 0 demos, 2 members, e.g. ['{dHk} Malice', '{dHk} RennySam']
-- `_Miner_Roam_Male` (end): 0 demos, 2 members, e.g. ['LaForge_Miner_Roam_Male', 'Sulu_Miner_Roam_Male']
-- `|WSBN` (end): 0 demos, 2 members, e.g. ['SuicideTaxi|WSBN', '[UPL]ath0-P|WSBN']
-- `[moop]` (start): 0 demos, 2 members, e.g. ['[moop]WckdClown', '[moop]nthrope']
+- `_CMD_Male` (end): 1 demos, 3 members, e.g. ['Bones_Medic_CMD_Male', 'Ryker_Guard_CMD_Male', 'Spock_Guard_CMD_Male']
+- `[VvV]` (start): 1 demos, 3 members, e.g. ['[VvV]Jenny', '[VvV]Sweetie Poo', '[VvV]oo7|SteAltH']
+- `{CoM}` (start): 1 demos, 8 members, e.g. ['{CoM}AchillesDTM', '{CoM}CoDy', '{CoM}DarkSlayer']
+- `|JDi| ` (start): 1 demos, 2 members, e.g. ['|JDi| P!aceb0', '|JDi| SwErVe']
+- `435_` (start): 1 demos, 9 members, e.g. ['435_Aiee', '435_BeerBoy', '435_God']
+- `Rev.` (start): 1 demos, 10 members, e.g. ['Rev.BL0nDeKiD', 'Rev.Fuji', 'Rev.Jabberwock']
+- `|HOT| ` (start): 1 demos, 7 members, e.g. ['|HOT| Batman', '|HOT| Korn', '|HOT| Legion']
+- `{DaH}` (start): 1 demos, 4 members, e.g. ['{DaH}=L+Stork=', '{DaH}DaJatt', '{DaH}FiFreeK']
+- `-TuD-)` (end): 1 demos, 5 members, e.g. ['(Aldo-TuD-)', '(Dalty-TuD-)', '(Elmo-TuD-)']
+- `-PTK-PTT` (end): 1 demos, 2 members, e.g. ['AkaEnder-PTK-PTT', 'Quasipun-PTK-PTT']
+- `[ether]` (start): 1 demos, 2 members, e.g. ['[ether]-Zombie-', '[ether]fuzzytwit']
+- `[ANGEL] ` (start): 1 demos, 2 members, e.g. ['[ANGEL] ChibiChn', '[ANGEL] sweeps']
+- `[CIR]` (start): 1 demos, 2 members, e.g. ['[CIR]Kamikazie', '[CIR]Mercenary']
+- `ATF_` (start): 1 demos, 11 members, e.g. ['ATF_Cojaxx///', 'ATF_Fodder  **', 'ATF_Injun #9 |||']
+- `[RoE]` (start): 1 demos, 10 members, e.g. ['[RoE] Cayne', '[RoE] Froggy', '[RoE] Pyro']
+- `{WOP}` (end): 1 demos, 2 members, e.g. ['Fluff{WOP}', 'Princess{WOP}']
+- `.com` (end): 1 demos, 3 members, e.g. ['Bugger.com', 'DV8.com', 'badbear.com']
+- `[ANGEL]` (start): 1 demos, 4 members, e.g. ['[ANGEL] ChibiChn', '[ANGEL] sweeps', '[ANGEL]Crazybakr']
+- `@CsV@` (start): 1 demos, 2 members, e.g. ['@CsV@ Fettuccini', '@CsV@-non']
+- `{187}` (start): 1 demos, 11 members, e.g. ['{187} =X=', '{187} MrNuke', '{187}Deadman']
+- ` [sklaM]` (end): 1 demos, 3 members, e.g. ['R3J [sklaM]', 'dirtup [sklaM]', 'orceN [sklaM]']
+- `(ELITE)` (end): 1 demos, 11 members, e.g. ['Aestis (ELITE)', 'BurnYaBad(ELITE)', 'CTD (ELITE)']
+- `({SiR}` (start): 1 demos, 3 members, e.g. ['({SiR})Crillan', '({SiR})Ytsejam', '({SiR}Delbertdog']
+- `[TXT]` (start): 1 demos, 8 members, e.g. ['[TXT] JackDupp', '[TXT] Jazmine', '[TXT]Deathbringe']
+- `[meph]` (start): 1 demos, 3 members, e.g. ['[meph]DarkDonut', '[meph]KryP', '[meph]Longbow*!*']
+- `=RSA=` (start): 1 demos, 6 members, e.g. ['=RSA=DustMan', '=RSA=Rastafari G', '=RSA=Rom']
+- `[lms]` (start): 1 demos, 2 members, e.g. ['[lms]DarkScythe', '[lms]Skaboy']
+- `[HOD] ` (start): 1 demos, 2 members, e.g. ['[HOD] Casanova', '[HOD] KuuKunA']
+- `^DOM^` (start): 1 demos, 8 members, e.g. ['^DOM^Abe', '^DOM^CrazySkillz', '^DOM^Dirty30']
+- ` [tNt]` (end): 1 demos, 3 members, e.g. ['Dakota [tNt]', 'DeathPig [tNt]', 'Zero [tNt]']
+- `[dMX]` (start): 1 demos, 3 members, e.g. ['[dMX]WhiteBoy', '[dMX]WidowMaker', '[dMX]locust']
+- `_Roam_Male` (end): 1 demos, 3 members, e.g. ['Data_Sniper_Roam_Male', 'LaForge_Miner_Roam_Male', 'Sulu_Miner_Roam_Male']
+- ` *ftj*` (end): 1 demos, 3 members, e.g. ['figs  *ftj*', 'herbtown *ftj*', 'juji *ftj*']
+- `[FotP] ` (start): 1 demos, 10 members, e.g. ['[FotP] Crusher', '[FotP] DOEBOY', '[FotP] Fried']
+- `hustler|` (start): 1 demos, 4 members, e.g. ['hustler|Midnj', 'hustler|dionysus', 'hustler|flyb']
+- `[Slut]` (start): 1 demos, 3 members, e.g. ['[Slut]Alyssa', '[Slut]Julie', "[Slut]Mo'E-sha"]
+- `|rc23| ` (start): 1 demos, 2 members, e.g. ['|rc23| Bootdisk', '|rc23| Fatal OE']
+- `Drink?` (start): 1 demos, 3 members, e.g. ['Drink?Al_Slammer', 'Drink?CrownRoyal', 'Drink?MoonShine']
+- `team2.` (start): 1 demos, 8 members, e.g. ['team2.Anubis', 'team2.Gon', 'team2.Kenny']
+- `[AnGeL]` (start): 1 demos, 2 members, e.g. ['[AnGeL] Buffy', '[AnGeL]Wedge']
+- `{KBD} ` (start): 1 demos, 2 members, e.g. ['{KBD} ArmStrong', '{KBD} Sarg']
+- `-@SCS` (end): 1 demos, 2 members, e.g. ['-MoXon-@SCS', '-Sk0p3-@SCS']
+- `[FotP]` (start): 1 demos, 11 members, e.g. ['[FotP] Crusher', '[FotP] DOEBOY', '[FotP] Fried']
+- `[SS-17]` (start): 1 demos, 4 members, e.g. ['[SS-17] Ramirez', '[SS-17]DEbig3', '[SS-17]Psycho']
+- `^virus` (end): 1 demos, 2 members, e.g. ['Epic^virus', 'Kaoz^virus']
+- `[CyP]` (start): 1 demos, 4 members, e.g. ['[CyP]Gilbert', '[CyP]Karna', '[CyP]Knowitall']
+- `KrAzY|` (start): 1 demos, 6 members, e.g. ['KrAzY|CaZzY||+||', 'KrAzY|Cruiser', 'KrAzY|Fu$ioN-T']
+- `[nWa]` (start): 1 demos, 10 members, e.g. ['[nWa]ALpHiaX', '[nWa]BaronKarza', '[nWa]ES GATO!']
+- `[SS-15]` (start): 1 demos, 2 members, e.g. ['[SS-15]Bijoux', '[SS-15]MadRabbit']
+- `a51|` (start): 1 demos, 3 members, e.g. ['a51|BaM', 'a51|Bean', 'a51|munch']
+- `<AUST>` (start): 1 demos, 8 members, e.g. ['<AUST> GHoSTWoLF', '<AUST>Capt. Nemo', '<AUST>Chickenboo']
+- `[RZA]` (start): 1 demos, 9 members, e.g. ['[RZA]-B r e a K', '[RZA]-DRAMA|SM', '[RZA]-Gemini']
+- `[WTc]=` (start): 1 demos, 2 members, e.g. ['[WTc]=Cop=', '[WTc]=|Guigsy|=']
+- `-K2-Gangstah-` (start): 1 demos, 2 members, e.g. ['-K2-Gangstah-elm', '-K2-Gangstah-hjO']
+- `|TSB|` (start): 1 demos, 10 members, e.g. ['|TSB| CptHowdy', '|TSB| LoOnY', '|TSB|*chump']
+- `)KoTC(` (start): 1 demos, 10 members, e.g. [')KoTC( Aiden', ')KoTC( Diablo', ')KoTC( Syndra']
+- `{DPG}$` (start): 1 demos, 2 members, e.g. ['{DPG}$hitHeaD', '{DPG}$mokingMan']
+- `-ESA||` (start): 1 demos, 9 members, e.g. ['-ESA||*Chump-', '-ESA||.Flanetix.', '-ESA||Excelsior-']
+- `FeAr|` (start): 1 demos, 12 members, e.g. ['FeAr|Apollo', 'FeAr|Burch', "FeAr|D'Monix"]
+- `[Angel]` (start): 1 demos, 3 members, e.g. ['[Angel]TinyTank', '[Angel]Vanguard', '[Angel]ravien']
+- `||GDL` (end): 1 demos, 2 members, e.g. ['STiNGER|||GDL', 'fedelio||GDL']
+- `<CoW>` (start): 1 demos, 3 members, e.g. ["<CoW>L0(K0U']['%", '<CoW>SAvED{#}', '<CoW>n4p4Lm{!}']
+- `w0n|` (start): 1 demos, 10 members, e.g. ['w0n|Bounty', 'w0n|Cheater', 'w0n|Dredd']
+- `KoN:` (start): 1 demos, 3 members, e.g. ['KoN: Harry', 'KoN:.SmacKer', 'KoN::Swelter']
+- `|TsK|` (start): 1 demos, 3 members, e.g. ['|TsK|Lebeck', '|TsK|Maex', '|TsK|Silvy']
+- `{F.U.2}` (start): 1 demos, 2 members, e.g. ['{F.U.2} Sauron', '{F.U.2}VERMIN']
+- `iBK-` (start): 1 demos, 2 members, e.g. ['iBK-Vizine', 'iBK-uncreative|E']
+- `*NuTz|` (start): 1 demos, 2 members, e.g. ['*NuTz|Bomba', '*NuTz|Mor-i-turi']
+- `=negro}` (end): 1 demos, 6 members, e.g. ['{Appolyon=negro}', '{Jamaul=negro}', '{Juzam=negro}']
+- `|255` (end): 1 demos, 3 members, e.g. ['moonshine|255', 'nonreg|255', 'rtcll|255']
+- `|MD =X=` (end): 1 demos, 2 members, e.g. ['GrayFox|MD =X=', 'Strscream|MD =X=']
+- `[STW]` (start): 1 demos, 9 members, e.g. ['[STW]AROD', '[STW]Autognosis', '[STW]Blaze']
+- `{ASK}$` (start): 1 demos, 2 members, e.g. ['{ASK}$hanK', '{ASK}$keptic']
+- `{DPG}` (start): 1 demos, 10 members, e.g. ['{DPG}$hitHeaD', '{DPG}$mokingMan', '{DPG}DaBomb']
+- `[OAG] ` (start): 1 demos, 2 members, e.g. ['[OAG] Aphrodite', '[OAG] Ull']
+- `MaD_` (start): 1 demos, 2 members, e.g. ['MaD_BoMbA|NuTz|', 'MaD_ReBeL|NuTz|']
+- `[AKA]*` (start): 1 demos, 10 members, e.g. ['[AKA]*Cpl*I-Oats', '[AKA]*Cpl*Maddog', '[AKA]*Gen*K-Dogg']
+- `[{STW}]` (start): 1 demos, 2 members, e.g. ['[{STW}]Hurk', '[{STW}]Killa']
+- `[DMc]` (start): 1 demos, 3 members, e.g. ['[DMc] Prince', '[DMc] Rocket', '[DMc]Quasi_Anon']
+- `{the}` (start): 1 demos, 2 members, e.g. ['{the}$LiPkNoT', '{the}Firewall']
+- `=VDI=|` (start): 1 demos, 2 members, e.g. ['=VDI=|Rednose|', '=VDI=|eXcess|']
+- `=OSB= ` (start): 1 demos, 7 members, e.g. ['=OSB= Deathrider', '=OSB= Dr. Fred', '=OSB= IceT']
+- `|TSB| ` (start): 1 demos, 2 members, e.g. ['|TSB| CptHowdy', '|TSB| LoOnY']
+- `[TNT] ` (start): 1 demos, 2 members, e.g. ['[TNT] Aly', '[TNT] _ZaRCoN']
+- `)KoTC( ` (start): 1 demos, 3 members, e.g. [')KoTC( Aiden', ')KoTC( Diablo', ')KoTC( Syndra']
+- `BOAT-` (start): 1 demos, 2 members, e.g. ['BOAT-$$$$gLare$$', 'BOAT-ares']
+- `[SS-04]` (start): 1 demos, 4 members, e.g. ['[SS-04]Aeres', '[SS-04]Deimos', '[SS-04]Zork']
+- `{IC-R}` (start): 1 demos, 4 members, e.g. ['{IC-R}Alien', '{IC-R}BlinK', '{IC-R}Rastafari']
+- `zZz|` (start): 1 demos, 3 members, e.g. ['zZz| DeeZ-NutZ', 'zZz|Fl!pper', 'zZz|Nihility']
+- `=JEW=` (start): 1 demos, 2 members, e.g. ['=JEW= jjwtay', '=JEW=Dugong']
+- `[MERC]` (end): 1 demos, 5 members, e.g. ['CR-Itchy[MERC]', 'CR-Mowat[MERC]', 'CR:Sleeper[MERC]']
+- `_Male` (end): 1 demos, 6 members, e.g. ['Bones_Medic_CMD_Male', 'Data_Sniper_Roam_Male', 'LaForge_Miner_Roam_Male']
+- `[AKA]*LCpl*` (start): 1 demos, 4 members, e.g. ['[AKA]*LCpl*008', '[AKA]*LCpl*Killa', '[AKA]*LCpl*RudyX']
+- `Void| ` (start): 1 demos, 2 members, e.g. ['Void| Sal T Nutz', 'Void| Twelve']
+- `[RoF]` (start): 1 demos, 4 members, e.g. ['[RoF] Jagmas', '[RoF] Wolverine', '[RoF]Havok_']
+- `.enD|DTM` (end): 1 demos, 2 members, e.g. ['Dionysus.enD|DTM', 'Dojo.enD|DTM']
+- `-Rev` (end): 1 demos, 2 members, e.g. ['PiNG|Cobol-Rev', 'Ping|JAVA-Rev']
+- `-TRU-` (start): 1 demos, 3 members, e.g. ['-TRU- Asmodann', '-TRU- max621', '-TRU-Gino3:16']
+- `{Y2K}` (start): 1 demos, 9 members, e.g. ['{Y2K}LiquidSnake', '{Y2K}Phar||Side', '{Y2K}Skrati']
+- `[vcs]` (start): 1 demos, 4 members, e.g. ['[vcs]Capt. Z', '[vcs]Kayless', '[vcs]LT K']
+- `!AHD!` (start): 1 demos, 9 members, e.g. ['!AHD! Hopper', '!AHD!(i.Carveth)', '!AHD!BudSmoke']
+- `=AoA=` (start): 1 demos, 9 members, e.g. ['=AoA= Goober', '=AoA=Captain', '=AoA=Cowgod']
 - `|RaiN|` (start): 0 demos, 11 members, e.g. ['|RaiN|Assassin', '|RaiN|Black1ce', '|RaiN|Cyric']
-- `_Guard_CMD_Male` (end): 0 demos, 2 members, e.g. ['Ryker_Guard_CMD_Male', 'Spock_Guard_CMD_Male']
-- `(USR)` (start): 0 demos, 2 members, e.g. ['(USR) Phssthpok', '(USR)Kon']
 - `.ca3` (end): 0 demos, 2 members, e.g. ['BloodyShark.ca3', 'ReZ|HK.ca3']
-- `[eTi]` (start): 0 demos, 2 members, e.g. ['[eTi]Brood', '[eTi]Dysfunction']
 - `-CDN-` (start): 0 demos, 2 members, e.g. ['-CDN-HockeyPuck', '-CDN-Igloo']
 - `-TRU- ` (start): 0 demos, 2 members, e.g. ['-TRU- Asmodann', '-TRU- max621']
+- `Anal|` (start): 0 demos, 2 members, e.g. ['Anal|Muffins', 'Anal|StickyBuns']
+- `(USR)` (start): 0 demos, 2 members, e.g. ['(USR) Phssthpok', '(USR)Kon']
+- `[E5] St.` (start): 0 demos, 2 members, e.g. ['[E5] St. John', '[E5] St.John']
+- `_Female` (end): 0 demos, 2 members, e.g. ['Crusher_Medic_CMD_Female', 'Uhura_Sniper_Roam_Female']
+- `{dHk} ` (start): 0 demos, 2 members, e.g. ['{dHk} Malice', '{dHk} RennySam']
+- `[eTi]` (start): 0 demos, 2 members, e.g. ['[eTi]Brood', '[eTi]Dysfunction']
+- `[dVs]` (start): 0 demos, 2 members, e.g. ['[dVs]Trinity', '[dVs]Wick']
 - `[DMc] ` (start): 0 demos, 2 members, e.g. ['[DMc] Prince', '[DMc] Rocket']
+- `[DOM]` (start): 0 demos, 2 members, e.g. ['[DOM]BoPeep', '[DOM]Mordred']
+- `|WSBN` (end): 0 demos, 2 members, e.g. ['SuicideTaxi|WSBN', '[UPL]ath0-P|WSBN']
+- `_Miner_Roam_Male` (end): 0 demos, 2 members, e.g. ['LaForge_Miner_Roam_Male', 'Sulu_Miner_Roam_Male']
+- `|GFN|` (start): 0 demos, 2 members, e.g. ['|GFN| Spike', '|GFN|Raptor']
+- `_Guard_CMD_Male` (end): 0 demos, 2 members, e.g. ['Ryker_Guard_CMD_Male', 'Spock_Guard_CMD_Male']
+- `[moop]` (start): 0 demos, 2 members, e.g. ['[moop]WckdClown', '[moop]nthrope']
 
 ## Learned name themes
 
@@ -25934,8 +25933,8 @@ A shared ending with no tag, a possible clan to name by hand: theme, demos, memb
 - `Nord`: 6 demos, 16 members, e.g. ['Borati af Nord', 'DemonYak af Nord', 'Ghost af Nord', 'Goa af Nord']
 - `Nose`: 4 demos, 4 members, e.g. [' })FA|YellowNose', '=S3= BlueNose', '=V= BlueNose', '})FA|RedNose']
 - `Bear`: 3 demos, 20 members, e.g. ['Grumpy Bear', 'Love-A-Lot Bear', "[GC]-'lil Bear", '[GC]-Bio Bear']
-- `Star`: 2 demos, 2 members, e.g. ['[VDI]PornStar', '[VDI]Star']
-- `Erik`: 2 demos, 2 members, e.g. ['Mort^Erik', 'Odin^Erik']
-- `Twig`: 2 demos, 2 members, e.g. ['BreadTwig', 'GlowTwig']
-- `Shun`: 2 demos, 10 members, e.g. ['CyberShun', 'DemoliShun', 'DominaShun', 'ErecShun']
 - `Claw`: 2 demos, 2 members, e.g. ['{USAF}Claw', '{USAF}RaptorClaw']
+- `Erik`: 2 demos, 2 members, e.g. ['Mort^Erik', 'Odin^Erik']
+- `Star`: 2 demos, 2 members, e.g. ['[VDI]PornStar', '[VDI]Star']
+- `Shun`: 2 demos, 10 members, e.g. ['CyberShun', 'DemoliShun', 'DominaShun', 'ErecShun']
+- `Twig`: 2 demos, 2 members, e.g. ['BreadTwig', 'GlowTwig']

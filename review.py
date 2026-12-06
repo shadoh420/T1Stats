@@ -183,7 +183,11 @@ def strip_tags(name):
 # One spelling per tag, so "[n202]" at the start and "[n202]" at the end, or "[pEw]" and "[pew]", compare equal.
 def norm_tag(t):  # and any run of 3+ dots is one dot tag: "Racerboy......." and "Darknight....."
     t = re.sub(r"\.{3,}", "...", t.strip()).replace("*|", "|")  # HF*|T is HF|T with a rank star
+    # A tag of symbols only is its shape: stripping its brackets left ":" of ":[Hazard]:", ":<Dman>:" and "(:SoftWear:)"
+    # alike (Charles, 2026-12-06). The end is the start mirrored, so ":[" and "]:" are one tag.
+    if not re.search(r"[0-9A-Za-z]", t): return min(t, t[::-1].translate(MIRROR))
     return t.strip("[](){}<>=|-^* ").lower() or t.lower()
+MIRROR = str.maketrans("[](){}<>", "][)(}{><")
 
 # A bare word that looks like a tag: digits, all capitals ("RT", "TF"), or a capital after the first letter ("sDt").
 def tag_like(w): return bool(re.search(r"\d", w) or (w.isupper() and w.isalpha()) or re.search(r"[A-Z]", w[1:]))
