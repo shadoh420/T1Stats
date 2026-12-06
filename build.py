@@ -620,6 +620,12 @@ search = [[display(k), page_id(k), len(players[k]["games"]), [x for x, _ in play
 <p class="lead">{len(kept):,} games and {len(players):,} players from {recordings:,} old demos
 (TribesArchive and the TribalWar demo archive). One game recorded by several people counts once.</p>
 <p><input id="q" type="search" placeholder="Find a player" autofocus></p><ul id="hits"></ul>
+<div id="report" class="report" data-search><p>One player listed under several entries? Tick them (ticks stay while you search
+again), then <input id="report-by" placeholder="Your name"> <input id="report-note" placeholder="How you know (optional)">
+<button type="button" id="same-save" disabled>Mark as the same player</button> <button type="button" id="same-clear" hidden>Clear ticks</button></p>
+<p id="same-picked" class="muted"></p><p id="report-status" class="muted"></p><p id="report-sent" hidden><span id="report-count"></span>
+<button type="button" id="report-download">Download them</button> and send the file in, as from the review page.</p></div>
+<script src="flags.js" defer></script>
 <h2>Most games played</h2><div class="tw"><table class="data">{head}{''.join(map(player_row, ranked[:25]))}</table></div>
 <script>
 let people = [];  // [shown name, page, games, names]
@@ -632,11 +638,13 @@ document.getElementById("q").oninput = e => {{
     .filter(Boolean).sort((a, b) => b.s - a.s || b.p[2] - a.p[2]).slice(0, 40);
   hits.replaceChildren(...found.map(({{ p, m }}) => {{
     const li = document.createElement("li"), a = document.createElement("a"), info = document.createElement("span");
+    const tick = Object.assign(document.createElement("input"), {{type: "checkbox", className: "same", value: p[0], title: "Tick to mark as the same player",
+                                                                  checked: !!(window.samePicked && window.samePicked.has(p[0]))}});
     a.href = "p/" + p[1] + ".html"; a.className = "name"; a.textContent = p[0];
     const also = p[3].filter(n => n !== p[0]);
     info.className = "muted";
     info.textContent = ` · ${{p[2]}} game${{p[2] === 1 ? "" : "s"}}` + (also.length ? ` · also ${{also.slice(0, 6).join(", ")}}${{also.length > 6 ? ` and ${{also.length - 6}} more` : ""}}` : "");
-    li.append(a, info); return li; }}));
+    li.append(tick, " ", a, info); return li; }}));
 }};
 </script>""", 0), encoding="utf-8")
 print(f"{len(kept)} games ({len(matches) - len(kept)} extra recordings counted once), {len(players)} players -> {SITE}")

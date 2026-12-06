@@ -142,6 +142,8 @@ class BuildTest(unittest.TestCase):
         self.assertIn('id="smurf-open"', page); self.assertIn('<script src="../flags.js" defer></script>', page)
         self.assertNotIn('class="flag"', self.player("Bo")[1])  # one name: nothing to flag, smurf report only
         self.assertTrue((self.out / "flags.js").exists())
+        home = (self.out / "index.html").read_text(encoding="utf-8")  # search: tick players, mark them as one
+        self.assertIn('id="same-save"', home); self.assertIn('className: "same"', home); self.assertIn('<script src="flags.js" defer>', home)
 
     def test_match_page(self):
         page = (self.out / "m" / "aaaaaaaaaaaa-0.html").read_text(encoding="utf-8")
