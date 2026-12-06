@@ -34,7 +34,7 @@ OTHER = {".txt", ".nfo", ".doc", ".rtf", ".htm", ".html", ".url", ".ini", ".cfg"
 here = Path(__file__).resolve().parent
 
 def fetch(url, timeout=120):
-    parts = urllib.parse.urlsplit(url)
+    parts = urllib.parse.urlsplit(url, allow_fragments=False)  # "#" is part of some file names ("tricked#2.zip")
     if parts.scheme in ("http", "https"):  # file names hold spaces, "&", "$" and literal "%"
         url = urllib.parse.urlunsplit(parts._replace(path=urllib.parse.quote(parts.path, safe="/")))
     return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": AGENT}), timeout=timeout)
@@ -145,8 +145,13 @@ def main():
                     if re.fullmatch(r"[0-9a-f]{32}", folder) and folder != md5:
                         raise ValueError(f"MD5 {md5} doesn't match the URL's {folder}")
                     if ext in ARCHIVES:
-                        if notes := extract(a.seven, target, work): row["notes"] = notes
-                        target.unlink()
+                        notes = extract(a.seven, target, work)
+                        if any("Is not archive" in n and target.name in n for n in notes):
+                            # A bare recording named .zip ("me-SS.zip"): read as a recording below; an error if it isn't.
+                            notes = [n for n in notes if target.name not in n]; row["not_archive"] = True
+                            target.rename(work / (Path(name).stem + ".rec"))
+                        else: target.unlink()
+                        if notes: row["notes"] = notes
                 except urllib.error.HTTPError as e:
                     # Only TribesArchive's links (in an MD5 folder) have demo pages to fall back on.
                     if e.code != 404 or not re.fullmatch(r"[0-9a-f]{32}", folder) \

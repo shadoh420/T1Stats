@@ -45,6 +45,8 @@ class PipelineTest(unittest.TestCase):
                                                               "katabatic.rec": t2,
                                                               "readme.txt": b"skipped", "notes": b"tried, not a recording"}))
                 put("demos-archive", "bad.rec", b, md5="0" * 32)
+                e = recording(2052)
+                put("demos-archive", "bare #1.zip", e)  # a recording named .zip, and a "#" in the name
                 put("demos-archive", "cast.mp3", b"ID3")
                 gone = put("demos-archive", "gone & lost.zip", None, md5="1" * 32)
                 c_link = put("demos-recs", "gone & lost.rec", c, listed=False)
@@ -58,7 +60,10 @@ class PipelineTest(unittest.TestCase):
                 run()
                 rows = [json.loads(l) for l in (tmp / "out/manifest.jsonl").read_text(encoding="utf-8").splitlines()]
                 self.assertEqual([(r["file"], r["status"]) for r in rows],
-                                 [("match one.zip", "ok"), ("bad.rec", "error"), ("cast.mp3", "skipped"), ("gone & lost.zip", "ok")], rows)
+                                 [("match one.zip", "ok"), ("bad.rec", "error"), ("bare #1.zip", "ok"), ("cast.mp3", "skipped"),
+                                  ("gone & lost.zip", "ok")], rows)
+                self.assertEqual(([r["status"] for r in rows[2]["recs"]], rows[2].get("not_archive")), (["ok"], True))
+                rows = rows[:2] + rows[3:]
                 self.assertEqual(sorted(r["status"] for r in rows[0]["recs"]), ["duplicate", "ok", "ok", "tribes2"])
                 self.assertTrue(all(r["parser"] for r in rows[0]["recs"] if r["status"] == "ok"))
                 self.assertEqual([Path(p).name for p in rows[0]["not_recs"]], ["notes"])
@@ -66,7 +71,7 @@ class PipelineTest(unittest.TestCase):
                 self.assertEqual(rows[3]["from"], [c_link])  # not the other demo page's recording
                 self.assertEqual([r["sha256"] for r in rows[3]["recs"]], [hashlib.sha256(c).hexdigest()])
                 facts = sorted(p.stem for p in (tmp / "out/facts").glob("*.json"))
-                self.assertEqual(facts, sorted(hashlib.sha256(x).hexdigest() for x in (a, b, c)))
+                self.assertEqual(facts, sorted(hashlib.sha256(x).hexdigest() for x in (a, b, c, e)))
                 self.assertFalse((tmp / "out/work").exists())
                 failed = (tmp / "out/failed.md").read_text(encoding="utf-8")
                 self.assertIn("| bad.rec | ValueError: MD5", failed); self.assertIn("1 failed.", failed)
