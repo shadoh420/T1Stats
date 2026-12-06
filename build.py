@@ -182,13 +182,26 @@ def clan_of(t):
     return t
 not_clan = {clan_of(d["clan"]) for d in clan_reports if d.get("not_clan")}
 not_member = {(clan_of(d["clan"]), d["not_member"]) for d in clan_reports if d.get("not_member")}
-tags_cache = {}
-def tags(name): return tags_cache.setdefault(name, r["tags_of"](name))
-def clan_teams(m):  # tag -> (team, names wearing it there)
+# A clan is its tag as written, brackets and all: "*S*", ">s<", "=s=", "[S]" and "|S" are five clans, though review.py
+# reads them all as "s" (right for telling players apart, wrong for clans: Choontak, 2026-12-06). Case, an edge "-",
+# "_", "." or "~" ("-=VuP=-" is "=VuP="), and side ("|S" at the end, "S|" at the start) don't count.
+def shape(name, t):  # -> (clan key, the tag as this name writes it)
+    if not re.search(r"[0-9A-Za-z]", t): return t, t  # symbols only: review.py keeps those as written already
+    word = ("(?<![0-9A-Za-z])" if t[0].isalnum() else "") + re.escape(t) + ("(?![0-9A-Za-z])" if t[-1].isalnum() else "")
+    hit = re.search(r"([^\w\s]*)(" + word + r")([^\w\s]*)", name, re.I)
+    if not hit: return t, t
+    pre, core, post = hit.group(1).lstrip("-_.~"), hit.group(2).lower(), hit.group(3).rstrip("-_.~")
+    def mirror(x): return x[::-1].translate(r["MIRROR"])
+    return min(pre + core + post, mirror(post) + core + mirror(pre)), hit.group(0)
+shapes_cache = {}
+def shapes(name):  # clan key -> as written
+    if name not in shapes_cache: shapes_cache[name] = dict(shape(name, t) for t in r["tags_of"](name))
+    return shapes_cache[name]
+def clan_teams(m):  # clan key -> (team, names wearing it there)
     sides = collections.defaultdict(lambda: collections.defaultdict(set))
     for row in m["rows"]:
         if person(row["Name"]) is not None:
-            for t in {clan_of(t) for t in tags(row["Name"])}:
+            for t in {clan_of(t) for t in shapes(row["Name"])}:
                 if t not in not_clan and (t, row["Name"]) not in not_member: sides[t][row["Team"]].add(row["Name"])
     out = {}
     for t, by_team in sides.items():
@@ -208,8 +221,8 @@ player_clans = collections.defaultdict(collections.Counter)  # person -> tag -> 
 for t, g in clans.items():
     for m, team, res, ns in g:
         for n in ns:
-            for raw in tags(n):  # a joined clan's other spellings count too
-                if clan_of(raw) == t and (hit := re.search(r"[^\w\s]*" + re.escape(raw) + r"[^\w\s]*", n, re.I)): spelled[t][hit.group(0)] += 1
+            for key, raw in shapes(n).items():  # a joined clan's other spellings count too
+                if clan_of(key) == t: spelled[t][raw] += 1
         for k in {person(n) for n in ns}: player_clans[k][t] += 1
 def clan_name(t): return spelled[t].most_common(1)[0][0] if spelled[t] else t
 
@@ -551,9 +564,9 @@ for t, g in clans.items():
 def clan_members(t): return len({person(n) for *_, ns in clans[t] for n in ns})
 def win_pct(c): return f'{100 * c["W"] / n:.0f}' if (n := c["W"] + c["L"] + c["T"]) else "–"  # ties count as games
 (out / "clans.html").write_text(page("Clans", f"<h1>Clans</h1><p>{len(clans)} clans with {CLAN_GAMES}+ clan games: games where 2 or "
-    "more players on one team wore the tag (and not 2 or more on the other team too). The team's result is the clan's. Tags "
-    "are read as on the review page, so a tag spelled two ways may show as two clans: report that, or a tag that "
-    "isn't a clan, on its page.</p>"
+    "more players on one team wore the tag (and not 2 or more on the other team too). The team's result is the clan's. A "
+    "tag is read as written, brackets and all, so [S] and *S* are two clans; one clan written two ways shows as two: report it "
+    "as a duplicate on its page, or report a tag that isn't a clan.</p>"
     '<div class="tw"><table class="data"><tr><th>Clan</th><th>Games</th><th>Won</th><th>Lost</th><th>Tied</th><th>Win %</th>'
     '<th>Members</th><th>Last seen</th></tr>' + "".join(
         f'<tr><td>{clan_html(t, 0)}</td><td>{len(g)}</td>{wlt_cells(c)}<td>{pct}</td><td>{clan_members(t)}</td>'

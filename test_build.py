@@ -31,8 +31,8 @@ FACTS = {
                                  {"Mission": "Practice", "Players": [row("Solo", 0, 0, 0)]}]},  # one player: left out
 }
 ANSWERS = [{"people": [["Ann", "Ann.x"]], "by": "me"}, {"people": [["Bo"], ["Bo2"]], "by": "me"},
-           {"clan": "e5m", "same_as": "e5", "by": "me"}, {"clan": "nova", "not_member": "[NoVA]Dee", "by": "me"},  # clan reports
-           {"clan": "x", "not_clan": True, "by": "me"}]
+           {"clan": "[e5m]", "same_as": "[e5]", "by": "me"}, {"clan": "[nova]", "not_member": "[NoVA]Dee", "by": "me"},  # clan reports
+           {"clan": "[x]", "not_clan": True, "by": "me"}]
 
 class BuildTest(unittest.TestCase):
     @classmethod
@@ -88,11 +88,14 @@ class BuildTest(unittest.TestCase):
                       row("[E5m] Hal", 0), row("[X]Ian", 0), row("[X]Jo", 0), row("[NOVA]Kim", 1)],
              "scores": {"0": 2, "1": 1}}
         teams = self.g["clan_teams"](m)
-        self.assertEqual((teams["e5"], teams["nova"]), ((0, {"[E5] Ann", "[E5] Bo", "[E5m] Hal"}), (1, {"[NOVA]Cy", "[NOVA]Kim"})))
-        self.assertNotIn("x", teams)  # reported: [E5m] is [E5], [NoVA]Dee isn't NoVA, [X] isn't a clan
+        self.assertEqual((teams["[e5]"], teams["[nova]"]), ((0, {"[E5] Ann", "[E5] Bo", "[E5m] Hal"}), (1, {"[NOVA]Cy", "[NOVA]Kim"})))
+        self.assertNotIn("[x]", teams)  # reported: [E5m] is [E5], [NoVA]Dee isn't NoVA, [X] isn't a clan
         self.assertEqual((self.g["result"](m, 0), self.g["result"](m, 1)), ("W", "L"))
         m["rows"] += [row("[E5] Gus", 1)]
-        self.assertNotIn("e5", self.g["clan_teams"](m))
+        self.assertNotIn("[e5]", self.g["clan_teams"](m))
+        shape = self.g["shape"]  # the tag as written: *S*, >s<, [S] and |S are four clans, whichever side |S is on
+        self.assertEqual([shape(n, "s")[0] for n in ("Lemon    *S*", ">s<-amoO!", "{KOI}Cain[S]", "|DBC|Froslappa|S", "S|Bob", "-=S=-Al")],
+                         ["*s*", ">s<", "[s]", "s|", "s|", "=s="])
         self.assertIn('href="clans.html"', (self.out / "clans.html").read_text(encoding="utf-8"))
 
     def test_glicko2(self):  # Glickman's worked example: 1464.06, 151.52, 0.05999 (his steps are rounded; unrounded it's 1464.05)
