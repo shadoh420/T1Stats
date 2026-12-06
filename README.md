@@ -20,8 +20,9 @@ people who were there to say yes or no. On the page:
 
 Splitting the work? Each person takes a range of letters with "Names from ... to ...".
 
-To save time, a group nobody has answered is assumed to be one person, unless two of its names played at the same
-time. Those groups are hidden; "Show: assumed one person" lists them to check or correct. "Show: review later" lists
+To save time, a group nobody has answered is assumed to be one person when every name is tied to the others by a
+strong clue (a reconnect, a clan switch, the same name and tag) and no two of them played at the same time. A matching
+name alone isn't enough. Those groups are hidden; "Show: assumed one person" lists them to check or correct. "Show: review later" lists
 groups answered as one person where two names still played at the same time (often an impostor: I, l and 1 look
 alike in the game's font).
 

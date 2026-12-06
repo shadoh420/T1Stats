@@ -289,10 +289,6 @@ conflicts = sorted((p, "answered different, but joined by other same answers") f
 recheck = sorted((p, f"answered same, but together for {together_min(p)} min in {len(overlap[p])} demos") for p, v in decided.items()
                  if v == "same" and overlap[p])
 def done(ns): return all(answer(p) for p in itertools.combinations(ns, 2))
-# Assumed one person (Charles, 2026-12-06): a group nobody has answered any pair of, with no two names playing at the
-# same time. Not a vote and not an answer: friends can still answer it, and then only their answers count.
-auto = {tuple(ns) for ns in cands if not any(p in reviewers or overlap[p] for p in itertools.combinations(ns, 2))}
-def assumed(ns): return tuple(sorted(ns)) in auto
 # Review later: answered same, though two of the names played at the same time (an impostor using I / l / 1 lookalikes,
 # or a second client).
 later = {p for p, _ in recheck}
@@ -331,6 +327,14 @@ def suggest(ns):
     for n in ns: people[top(n)].append(n)
     return sorted(people.values(), key=lambda g: ns.index(g[0]))
 
+# Assumed one person (Charles, 2026-12-06): a group nobody has answered any pair of, with no two names playing at the
+# same time, whose names the first guess joins into one person by same / likely-same clues alone. A name match by
+# itself doesn't count: Gotchyawallet split 475 of 1,377 such pairs, against 27 of 1,173 with a clue. Not a vote and not
+# an answer: friends can still answer it, and then only their answers count.
+auto = {tuple(ns) for ns in cands if not any(p in reviewers or overlap[p] for p in itertools.combinations(ns, 2))
+        and len(suggest(ns)) == 1}
+def assumed(ns): return tuple(sorted(ns)) in auto
+
 ORDER = {"mixed": 0, "different": 1, "likely same": 2, "open": 3, "same": 4}
 cands.sort(key=lambda ns: (ORDER[verdict(ns)[0]], -sum(len(names[n]["demos"]) for n in ns)))
 counts = collections.Counter(verdict(ns)[0] for ns in cands)
@@ -343,7 +347,7 @@ out = ["# Duplicate-name review", "", "Built by review.py from facts/. Candidate
        f"Name pairs in them: {dict(pair_counts)}.",
        f"Answered: {sum(map(done, cands))} groups fully, from {len(decided)} answered pairs "
        f"(from {ANSWERS.name}/ and {DECISIONS.name}; everyone counts the same).",
-       f"Assumed one person: {len(auto)} groups nobody has answered, with no two names playing at the same time.", ""]
+       f"Assumed one person: {len(auto)} groups nobody has answered, every name tied by a clue, none playing at the same time.", ""]
 if disagree:
     out += ["## People disagree", "", "The majority decides; a tie stays undecided. More answers settle it.", ""]
     out += [f"- `{a}` / `{b}`: {who}" for (a, b), who in disagree] + [""]

@@ -117,11 +117,13 @@ class ReviewTest(unittest.TestCase):
 
     def test_assumed_one_person(self):
         assumed, answer = self.g["assumed"], self.g["answer"]
-        self.assertTrue(assumed(["Pip", "[X]Pip"]))  # nobody answered, never playing at the same time
+        self.assertTrue(assumed(["Zed", "Zed.1"]))  # a reconnect, nobody answered, never playing at the same time
+        self.assertTrue(assumed(["[A]Kilo", "[B]Kilo"]))  # left as the other joined
+        self.assertFalse(assumed(["Pip", "[X]Pip"]))  # only the name matches: left for people
         self.assertFalse(assumed(["Moe", "[X]Moe"]))  # played at the same time: left for people
         self.assertFalse(assumed(["Uma", "[X]Uma", "Uma[Y]"]))  # someone answered part of it: only answers count
         self.assertIsNone(answer(("Uma", "Uma[Y]")))
-        self.assertEqual({g["label"] for g in self.page["groups"] if g["auto"]}, {"kilo", "pip", "rex", "zed"})
+        self.assertEqual({g["label"] for g in self.page["groups"] if g["auto"]}, {"kilo", "zed"})
 
     def test_friends_answers(self):
         answer = self.g["answer"]
