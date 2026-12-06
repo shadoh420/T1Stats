@@ -2,4 +2,3 @@ work/
 __pycache__/
 *.tmp
 list.txt
-candidates.json

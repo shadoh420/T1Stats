@@ -207,7 +207,8 @@ for ns in cands:
         elif tagset[a] and tagset[b] and not tagset[a] & tagset[b]:
             switch_of[p] = frozenset((tagset[a], tagset[b])); switched[switch_of[p]].add(core(a))
 switch = {p: k for p, k in switch_of.items() if len(switched[k]) >= MIN_SWITCH}
-def same_label(p): return "same tag, only spacing, case or its position differs" if tagset[p[0]] else "only spacing, case or punctuation differs"
+def same_label(p): return ("same name and clan tag: only spacing, capitals or where the tag sits differ" if tagset[p[0]]
+                           else "same name: only spacing, capitals or punctuation differ")
 
 def strength(p):
     s, d = bool(renames[p] or reconnect[p]), bool(overlap[p])
@@ -226,16 +227,28 @@ def label(ns):
 # line: {"people": [[name, ...], ...], "by": ..., "at": ..., "note": ...}. Names in one list are one person; names in
 # different lists of the same line are different people; names left out stay undecided. A later line overrides an
 # earlier one for the same pair. Names are exact: never trimmed ("TSI[tm] " and "TSI[tm]" are two names).
+# Friends' answers: files downloaded from the online page, dropped into answers/ as they are. Taken in time order;
+# your own decisions.jsonl comes after them, so your answer always wins. Where friends disagree on a pair you haven't
+# answered, it's listed for you to settle.
 DECISIONS = Path(os.environ.get("DECISIONS") or here / "decisions.jsonl")
-decided = {}  # (a, b) sorted -> "same" | "different"
-for line in DECISIONS.read_text(encoding="utf-8").splitlines() if DECISIONS.exists() else []:
-    if not line.strip(): continue
-    people = [sorted(set(p)) for p in json.loads(line)["people"]]
+ANSWERS = Path(os.environ.get("ANSWERS") or here / "answers")
+def read_lines(path): return [json.loads(l) for l in path.read_text(encoding="utf-8").splitlines() if l.strip()]
+def pairs_of(people):
+    people = [sorted(set(p)) for p in people]
     for i, person in enumerate(people):
-        for p in itertools.combinations(person, 2): decided[p] = "same"
+        for p in itertools.combinations(person, 2): yield p, "same"
         for other in people[i + 1:]:
             for a, b in itertools.product(person, other):
-                if a != b: decided[tuple(sorted((a, b)))] = "different"
+                if a != b: yield tuple(sorted((a, b))), "different"
+decided = {}  # (a, b) sorted -> "same" | "different"
+reviewers = collections.defaultdict(dict)  # pair -> friend -> their latest answer
+for d in sorted((d for f in sorted(ANSWERS.glob("*.jsonl")) for d in read_lines(f)), key=lambda d: str(d.get("at", ""))):
+    for p, v in pairs_of(d["people"]): decided[p] = v; reviewers[p][str(d.get("by", ""))] = v
+yours = set()
+for d in read_lines(DECISIONS) if DECISIONS.exists() else []:
+    for p, v in pairs_of(d["people"]): decided[p] = v; yours.add(p)
+disagree = sorted((p, ", ".join(f"{who or '?'}: {v}" for who, v in sorted(r.items())))
+                  for p, r in reviewers.items() if p not in yours and len(set(r.values())) > 1)
 person = {}  # "same" answers joined: A=B and B=C make A=C
 def person_of(x):
     while person.setdefault(x, x) != x: x = person[x]
@@ -251,17 +264,22 @@ recheck = sorted((p, f"answered same, but together in {len(overlap[p])} demos") 
                  if v == "same" and overlap[p])
 def done(ns): return all(answer(p) for p in itertools.combinations(ns, 2))
 
-def evidence(p):
+def evidence(p, ids=True):
+    """Why two names might, or might not, be one person, in plain words (with demo ids for duplicates.md)."""
+    def where(demos): return f" {sorted(demos)[:3]}" if ids else ""
+    def games(n): return f"{n} demo" + ("s" if n != 1 else "")
     bits = []
-    if renames[p]: bits.append(f"renamed {renames[p]}x")
-    if reconnect[p]: bits.append(f"reconnect in {len(reconnect[p])} demos {sorted(reconnect[p])[:3]}")
+    if renames[p]: bits.append(f"renamed in a game {renames[p]}x")
+    if reconnect[p]: bits.append(f"dropped and reconnected in the same game ({games(len(reconnect[p]))}){where(reconnect[p])}")
     if overlap[p]:
         obs = sum(any(d in names[n]["observer"] for n in p) for d in overlap[p])
-        bits.append(f"together in {len(overlap[p])} demos {sorted(overlap[p])[:3]}" + (f", one only observing in {obs}" if obs else ""))
+        bits.append(f"in the same game at the same time ({games(len(overlap[p]))}){where(overlap[p])}"
+                    + (f", one was only watching in {obs}" if obs else ""))
     if p in same_tag: bits.append(same_label(p))
     if p in switch:
-        bits.append(f"clan switch: {len(switched[switch[p]])} players under both "
-                    + " and ".join("/".join(sorted(t)) for t in sorted(switch[p], key=sorted)))
+        a, b = sorted(switch[p], key=sorted)
+        bits.append(f"{len(switched[switch[p]])} players went from {'/'.join(sorted(a))} to {'/'.join(sorted(b))} together "
+                    "(probably a clan that changed its tag)")
     return "; ".join(bits)
 
 def suggest(ns):
@@ -291,7 +309,11 @@ out = ["# Duplicate-name review", "", "Built by review.py from facts/. Candidate
        f"{len(learned)} clan tags learned from {len(rosters)} team rosters (seen on {MIN_TEAMS}+ demos).",
        f"{len(cands)} candidate groups ({sum(map(len, cands))} names): {dict(counts)}.",
        f"Name pairs in them: {dict(pair_counts)}.",
-       f"Answered: {sum(map(done, cands))} groups fully, from {len(decided)} answered pairs in {DECISIONS.name}.", ""]
+       f"Answered: {sum(map(done, cands))} groups fully, from {len(decided)} answered pairs "
+       f"({len(yours)} yours in {DECISIONS.name}, the rest from {ANSWERS.name}/).", ""]
+if disagree:
+    out += ["## Friends disagree", "", f"Settle these with your own answer (it goes in {DECISIONS.name} and always wins).", ""]
+    out += [f"- `{a}` / `{b}`: {who}" for (a, b), who in disagree] + [""]
 if conflicts:
     out += ["## Conflicting answers", "", "Fix these in decisions.jsonl (a later line overrides an earlier one).", ""]
     out += [f"- `{a}` / `{b}`: {why}" for (a, b), why in conflicts] + [""]
@@ -321,10 +343,12 @@ for t in sorted(themes, key=lambda t: -len(theme_seen[t])):
     out.append(f"- `{t}`: {len(theme_seen[t])} demos, {len(theme_members[t])} members, e.g. {sorted(theme_members[t])[:4]}")
 Path(os.environ.get("OUT") or here / "duplicates.md").write_text("\n".join(out) + "\n", encoding="utf-8")
 
-# candidates.json for the review page (review_server.py serves it; not committed: rebuild it with review.py).
-page = {"decisions": DECISIONS.name, "conflicts": [{"a": a, "b": b, "why": why} for (a, b), why in conflicts], "groups": []}
+# candidates.json for the review page (index.html). Committed, so the website has it: rerun review.py and commit it
+# again after adding answers, and friends see those groups as answered.
+page = {"decisions": DECISIONS.name, "conflicts": [{"a": a, "b": b, "why": why} for (a, b), why in conflicts + disagree],
+        "groups": []}
 for ns in cands:
-    pairs = [{"a": p[0], "b": p[1], "evidence": evidence(p), "together": bool(overlap[p]), "answer": answer(p)}
+    pairs = [{"a": p[0], "b": p[1], "evidence": evidence(p, ids=False), "together": bool(overlap[p]), "answer": answer(p)}
              for p in itertools.combinations(ns, 2) if evidence(p) or answer(p)]
     page["groups"].append({"label": label(ns), "verdict": verdict(ns)[0], "done": done(ns), "suggest": suggest(ns), "pairs": pairs,
                            "names": [{"name": n, "demos": len(names[n]["demos"]), "minutes": round(names[n]["ms"] / 60000),

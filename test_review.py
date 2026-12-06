@@ -51,13 +51,22 @@ ANSWERS = [  # decisions.jsonl lines, in order
     {"people": [["TSI[tm] ", "TSI[tm]"]]},  # exact names: the trailing space stays
 ]
 
+FRIENDS = {  # answers/ files downloaded from the online page
+    "ann.jsonl": [{"people": [["F", "G"]], "by": "ann", "at": "2026-12-01T00:00:00Z"},
+                  {"people": [["D", "E"]], "by": "ann", "at": "2026-12-01T00:00:00Z"}],  # yours says different: yours wins
+    "bob.jsonl": [{"people": [["F"], ["G"]], "by": "bob", "at": "2026-12-02T00:00:00Z"}],  # disagrees with ann on F / G
+}
+
 class ReviewTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         with tempfile.TemporaryDirectory() as tmp:
-            tmp = Path(tmp); (tmp / "facts").mkdir()
+            tmp = Path(tmp); (tmp / "facts").mkdir(); (tmp / "answers").mkdir()
             (tmp / "decisions.jsonl").write_text("".join(json.dumps(a) + "\n" for a in ANSWERS), encoding="utf-8")
-            env = {"FACTS": tmp / "facts", "OUT": tmp / "out.md", "DECISIONS": tmp / "decisions.jsonl", "CANDIDATES": tmp / "c.json"}
+            for name, lines in FRIENDS.items():
+                (tmp / "answers" / name).write_text("".join(json.dumps(a) + "\n" for a in lines), encoding="utf-8")
+            env = {"FACTS": tmp / "facts", "OUT": tmp / "out.md", "DECISIONS": tmp / "decisions.jsonl",
+                   "CANDIDATES": tmp / "c.json", "ANSWERS": tmp / "answers"}
             os.environ.update({k: str(v) for k, v in env.items()})
             try:
                 with redirect_stdout(io.StringIO()): cls.g = runpy.run_path(str(Path(__file__).with_name("review.py")))
@@ -82,6 +91,12 @@ class ReviewTest(unittest.TestCase):
         self.assertTrue(done(["A", "B"])); self.assertFalse(done(["A", "B", "D"]))
         self.assertEqual(suggest(["A", "B", "D", "E"]), [["A", "B"], ["D"], ["E"]])
 
+    def test_friends_answers(self):
+        answer = self.g["answer"]
+        self.assertEqual(answer(("D", "E")), "different")  # your answer beats ann's
+        self.assertEqual(answer(("F", "G")), "different")  # bob answered later
+        self.assertEqual(self.g["disagree"], [(("F", "G"), "ann: same, bob: different")])  # but it's listed for you
+
 class ServerTest(unittest.TestCase):
     def test_saves_answers_from_its_own_page_only(self):
         import http.server, threading, urllib.error, urllib.request
@@ -96,7 +111,7 @@ class ServerTest(unittest.TestCase):
                 try: return urllib.request.urlopen(req).status
                 except urllib.error.HTTPError as e: return e.code
             try:
-                self.assertIn(b"T1 name review", urllib.request.urlopen(root + "/").read())
+                self.assertIn(b"who's who", urllib.request.urlopen(root + "/").read())
                 self.assertEqual(urllib.request.urlopen(root + "/candidates.json").read(), b'{"groups": []}')
                 self.assertEqual(post({"people": [["A"]]}, origin="http://evil.example"), 403)
                 self.assertEqual(post({"people": "A"}), 400)

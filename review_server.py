@@ -19,7 +19,7 @@ def handler(candidates, decisions):
             self.send_header("Cache-Control", "no-store"); self.end_headers(); self.wfile.write(data)
 
         def do_GET(self):
-            if self.path == "/": self.send(200, (here / "review.html").read_bytes(), "text/html; charset=utf-8")
+            if self.path == "/": self.send(200, (here / "index.html").read_bytes(), "text/html; charset=utf-8")
             elif self.path == "/candidates.json": self.send(200, candidates.read_bytes())
             elif self.path == "/decisions.jsonl":  # answers since candidates.json was built, so the page can skip them
                 self.send(200, decisions.read_bytes() if decisions.exists() else b"", "text/plain; charset=utf-8")

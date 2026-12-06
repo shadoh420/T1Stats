@@ -1,30 +1,46 @@
 # T1Stats
 
-Historical Tribes 1 stats from the demos on [TribesArchive](https://tribesarchive.org/t1/), built with
-[T1DemoStudio](https://github.com/shadoh420/T1DemoStuff)'s `--facts` export.
+Stats from old Tribes 1 games, read out of the demo recordings on [TribesArchive](https://tribesarchive.org/t1/) by
+[T1DemoStudio](https://github.com/shadoh420/T1DemoStuff).
 
-- `pipeline.py`: downloads each file in TribesArchive's bulk list one at a time, extracts it, writes
-  `facts/<sha256>.json` for each recording, deletes the files and records the archive in `manifest.jsonl`. It resumes
-  where it stopped. About half the listed archives are gone (404); for those it downloads the recordings from their
-  demo pages' own links instead. Needs Python 3.9+, the .NET 8 runtime, 7-Zip and a Release build of T1DemoStuff next to this repo.
-- `facts/`: one JSON per distinct recording (schema in T1DemoStuff's `Program.cs`, `DemoFacts`).
-- `manifest.jsonl`: one line per archive: URL, MD5/SHA-256, status, and each recording's hash, status and parser
-  version. A retried URL gets a new line; its last line counts.
-- `failed.md`: the files that still fail (the error and a link), rebuilt after each run.
-- `review.py`: groups player names that may be one person (clan tags, spacing, case stripped) with the evidence for
-  each pair (reconnects, playing at the same time, clan switches), plus learned clan tags and name themes. Writes
-  `duplicates.md` and `candidates.json` (not committed); merges nothing. `test_review.py` pins its tag rules and how
-  answers apply.
-- `review_server.py` + `review.html`: the review page. Each group's names get letters (same letter, same person),
-  pre-filled from the evidence; Enter saves, S all one person, D all different, arrows skip. Answers are appended to
-  `decisions.jsonl`, which `review.py` applies on its next run (a later answer replaces an earlier one; conflicts are
-  listed). Add aliases no name rule finds by hand, as one line: ``{"people": [["av0n`", "justin`"]], "by": "...", "note": "..."}``.
+## Help sort out who's who
 
-```
-python -I review.py
-python -I review_server.py      # then open http://127.0.0.1:8765/
-```
+**[Open the review page](https://shadoh420.github.io/T1Stats/)**: no account or install needed.
 
-```
-python -I pipeline.py --limit 50
-```
+Back in the day the same player often went by several names: with a clan tag, without one, spaced out differently,
+or with a new tag after switching clans. The computer grouped names that *might* be the same person, but it needs
+people who were there to say yes or no. On the page:
+
+1. Type your name at the top.
+2. Each name has a letter. Same letter = same person, different letters = different people. The computer has filled
+   in its best guess.
+3. Guess right? Press Enter (or click Save). Wrong? Click a letter to change it. Not sure? Skip it.
+4. When you're done, click **Download my answers** and send the file to whoever sent you the link.
+
+Splitting the work? Each person takes a range of letters with "Names from ... to ...".
+
+## For whoever collects the answers
+
+- Put the answer files friends send you into the `answers/` folder, as they are.
+- Run `python -I review.py`, then commit `answers/`, `candidates.json` and `duplicates.md`. The page then shows those
+  groups as answered for everyone.
+- Your own answers go in `decisions.jsonl` and always beat a friend's. Where two friends disagree, `duplicates.md`
+  lists it under "Friends disagree" for you to settle. To answer on your own PC (saving straight into
+  `decisions.jsonl`), run `python -I review_server.py` and open http://127.0.0.1:8765/.
+- Aliases no name rule could find go in `decisions.jsonl` by hand, one line each:
+  ``{"people": [["av0n`", "justin`"]], "by": "your name", "note": "how you know"}``.
+
+## What's here
+
+- `facts/`: one file per distinct recording: players, teams, kills, flag caps, chat and so on (schema in
+  T1DemoStuff's `Program.cs`, `DemoFacts`).
+- `pipeline.py`: downloads every file in TribesArchive's bulk list one at a time, unpacks it, writes the facts and
+  deletes the download. It resumes where it stopped, and for archives that are gone from the server it fetches the
+  recordings from their demo pages. Needs Python 3.9+, the .NET 8 runtime, 7-Zip and a Release build of T1DemoStuff
+  next to this folder. `python -I pipeline.py --limit 50`
+- `manifest.jsonl`: one line per downloaded file and what came of it. `failed.md`: the files that still fail, with links.
+- `review.py`: finds names that may be one person and the clues for each pair (reconnects, playing at the same time,
+  clan switches), learns clan tags and name themes, and applies the answers. Writes `duplicates.md` (the full list)
+  and `candidates.json` (what the page shows). It never merges anything on its own.
+- `index.html`: the review page. `review_server.py`: the same page on your own PC, saving answers straight to the repo.
+- `test_pipeline.py`, `test_review.py`: checks, run with `python -m unittest`.

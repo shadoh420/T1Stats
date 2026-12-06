@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tribes 1: who's who</title>
+<style>
+  :root { color-scheme: light dark; --bg: #f6f6f4; --card: #fff; --ink: #1d1d1b; --muted: #6b6b66; --line: #ddddd8;
+          --accent: #2f6fd6; --warn: #b3261e; --ok: #1f7a3f; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #161615; --card: #20201e; --ink: #ececea; --muted: #9a9a94;
+          --line: #353532; --accent: #6ea0ff; --warn: #ff8a80; --ok: #6fcf8f; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, sans-serif; }
+  header { position: sticky; top: 0; z-index: 1; background: var(--card); border-bottom: 1px solid var(--line); padding: 10px 20px;
+           display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+  header h1 { font-size: 16px; margin: 0 8px 0 0; }
+  header label { color: var(--muted); font-size: 13px; display: flex; gap: 6px; align-items: center; }
+  input, select, button { font: inherit; color: inherit; }
+  input[type=text], select { background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 4px 8px; }
+  #progress { margin-left: auto; font-variant-numeric: tabular-nums; color: var(--muted); font-size: 13px; }
+  main { max-width: 980px; margin: 16px auto; padding: 0 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; margin-bottom: 14px; }
+  details.card summary { cursor: pointer; font-weight: 600; }
+  details.card ol { margin: 8px 0 0; padding-left: 20px; }
+  details.card li { margin: 4px 0; }
+  .title { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .title h2 { margin: 0; font-size: 20px; }
+  .badge { font-size: 12px; padding: 2px 8px; border-radius: 99px; border: 1px solid var(--line); color: var(--muted); }
+  .badge.done { color: var(--ok); border-color: var(--ok); }
+  .where { margin-left: auto; color: var(--muted); font-size: 13px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+  th { text-align: left; font-size: 12px; color: var(--muted); font-weight: 600; padding: 4px 8px; border-bottom: 1px solid var(--line); }
+  td { padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+  .name { white-space: pre; font-family: ui-monospace, Consolas, monospace; }
+  .edge { color: var(--muted); opacity: .6; }
+  .person { min-width: 38px; padding: 3px 8px; border-radius: 6px; border: 1px solid var(--line); cursor: pointer;
+            font-weight: 700; background: var(--bg); }
+  .tags { color: var(--muted); font-size: 13px; }
+  .warn { color: var(--warn); margin: 6px 0; }
+  .clues { margin: 4px 0 0; padding-left: 18px; color: var(--muted); font-size: 13px; }
+  .clues li { margin: 2px 0; }
+  .clues .name { color: var(--ink); }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; align-items: center; }
+  button.act { border: 1px solid var(--line); background: var(--bg); border-radius: 6px; padding: 6px 12px; cursor: pointer; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .actions input { flex: 1; min-width: 180px; }
+  kbd { font: 11px ui-monospace, monospace; border: 1px solid currentColor; border-radius: 3px; padding: 0 4px; margin-left: 6px; opacity: .7; }
+  .conflicts { border-color: var(--warn); }
+  #status { min-height: 1.4em; color: var(--muted); font-size: 13px; margin: 0 0 8px; }
+  #mine { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  #mine[hidden] { display: none; }
+  .muted { color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Tribes 1: who's who</h1>
+  <label>Your name <input type="text" id="by" size="12" placeholder="type it here"></label>
+  <label>Names from <select id="from"></select> to <select id="to"></select></label>
+  <label>Show <select id="filter">
+    <option value="all">every group</option>
+    <option value="open">computer isn't sure</option>
+    <option value="likely same">computer thinks: probably one person</option>
+    <option value="same">computer thinks: almost certainly one person</option>
+    <option value="different">some names were in a game together</option>
+    <option value="mixed">mixed clues</option>
+  </select></label>
+  <label><input type="checkbox" id="showDone"> include ones already answered</label>
+  <span id="progress"></span>
+</header>
+<main>
+  <details class="card" id="intro" open>
+    <summary>How this works (2 minutes to read)</summary>
+    <p>Back in the day the same player often went by several names: with a clan tag, without one, spaced out
+      differently, or with a new tag after switching clans. The computer went through every name in the old demos and
+      grouped names that <em>might</em> be one person. It can't be sure, so it needs people who were there.</p>
+    <ol>
+      <li><strong>Type your name</strong> at the top, so we know who answered.</li>
+      <li>Each name has a <strong>letter</strong>. Same letter = same person. Different letters = different people.
+        The computer has already filled in its best guess.</li>
+      <li>If the guess is right, press <strong>Enter</strong> (or click <strong>Save</strong>). The next group appears.</li>
+      <li>If it's wrong, <strong>click a letter</strong> to change it. Example: click a <strong>B</strong> until it
+        says <strong>A</strong> to put that name with the A's.</li>
+      <li><strong>Don't know?</strong> Click <strong>Skip</strong> (or press →). Skipping is better than guessing.</li>
+      <li id="step-send">When you're done (or need a break), click <strong>Download my answers</strong> and send the
+        file to the person who gave you this link. Your answers stay saved in this browser until then, even if you
+        close the page.</li>
+    </ol>
+    <p class="muted">Shortcuts: <kbd>Enter</kbd> save, <kbd>S</kbd> all the same person, <kbd>D</kbd> all different
+      people, <kbd>R</kbd> back to the computer's guess, <kbd>→</kbd> skip, <kbd>←</kbd> go back. Splitting the work
+      with friends? Each take a range of letters with "Names from ... to ...".</p>
+  </details>
+  <div class="card" id="mine" hidden>
+    <span id="mine-count"></span>
+    <button class="act primary" id="download">Download my answers</button>
+  </div>
+  <div id="conflicts"></div>
+  <div id="status"></div>
+  <div id="group" class="card">Loading…</div>
+</main>
+<script>
+"use strict";
+// On the PC running review_server.py, answers save straight into the repo. Anywhere else (the website), they're kept
+// in this browser and downloaded as a file to send in; review.py reads those files from answers/.
+const LOCAL = ["127.0.0.1", "localhost"].includes(location.hostname);
+const STORE = "t1review.answers.v1", SENT = "t1review.downloaded.v1";
+const VERDICT = {"same": "computer thinks: almost certainly one person", "likely same": "computer thinks: probably one person",
+                 "open": "computer isn't sure", "different": "some were in a game together", "mixed": "mixed clues"};
+const BUCKETS = ["0-9", ..."abcdefghijklmnopqrstuvwxyz"];
+let data = null, list = [], at = 0, people = [], noteText = "", saving = false;  // people[i]: letter number of names[i]
+const $ = id => document.getElementById(id);
+const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+const letter = i => i < 26 ? String.fromCharCode(65 + i) : String(i + 1);
+const mine = () => JSON.parse(localStorage.getItem(STORE) || "[]");
+
+// A name exactly as recorded: spaces kept and spaces at either end shown as dots. Always text, never HTML.
+function nameEl(name) {
+  const m = name.match(/^( *)(.*?)( *)$/s), span = el("span", {className: "name", title: JSON.stringify(name)});
+  if (m[1]) span.append(el("span", {className: "edge", textContent: "·".repeat(m[1].length)}));
+  span.append(m[2]);
+  if (m[3]) span.append(el("span", {className: "edge", textContent: "·".repeat(m[3].length)}));
+  return span;
+}
+
+function fromPartition(g, partition) {
+  const idx = new Map(g.names.map((n, i) => [n.name, i])), out = g.names.map((_, i) => i + partition.length);
+  partition.forEach((names, p) => names.forEach(n => { if (idx.has(n)) out[idx.get(n)] = p; }));
+  const seen = new Map(); return out.map(p => { if (!seen.has(p)) seen.set(p, seen.size); return seen.get(p); });
+}
+// Close gaps but keep each person's order, so a click never relabels the other rows.
+function compact(ps) { const v = [...new Set(ps)].sort((a, b) => a - b); return ps.map(p => v.indexOf(p)); }
+function partitionOf(g) { const out = []; people.forEach((p, i) => (out[p] ||= []).push(g.names[i].name)); return out.filter(Boolean); }
+const bucket = g => { const c = g.label[0]; return c >= "a" && c <= "z" ? BUCKETS.indexOf(c) : 0; };
+
+function refilter(keep) {
+  const f = $("filter").value, showDone = $("showDone").checked, lo = +$("from").value, hi = +$("to").value;
+  list = data.groups.map((g, i) => i).filter(i => {
+    const g = data.groups[i], b = bucket(g);
+    return (f === "all" || g.verdict === f) && (showDone || !g.done) && b >= Math.min(lo, hi) && b <= Math.max(lo, hi);
+  });
+  at = keep === undefined ? 0 : Math.max(0, list.findIndex(i => i >= keep));
+  show();
+}
+
+function progress() {
+  const done = data.groups.filter(g => g.done).length;
+  $("progress").textContent = `${done.toLocaleString()} of ${data.groups.length.toLocaleString()} groups answered · ${list.length.toLocaleString()} to go here`;
+  if (LOCAL) return;
+  const n = mine().length, unsent = n - +(localStorage.getItem(SENT) || 0);
+  $("mine").hidden = !n;
+  $("mine-count").textContent = `You've answered ${n} group${n === 1 ? "" : "s"} in this browser` +
+    (unsent > 0 ? ` (${unsent} not downloaded yet).` : ", all downloaded. Thanks!");
+}
+
+function show(reset) {
+  progress();
+  const box = $("group"); box.replaceChildren();
+  if (!list.length) { box.append("Nothing left here. Try another range or \"Show: every group\"."); return; }
+  const g = data.groups[list[at]];
+  if (reset !== false) { people = fromPartition(g, g.suggest); noteText = ""; }
+  const title = el("div", {className: "title"}, el("h2", {textContent: g.label}),
+    el("span", {className: "badge", textContent: VERDICT[g.verdict] || g.verdict}));
+  if (g.done) title.append(el("span", {className: "badge done", textContent: "answered"}));
+  title.append(el("span", {className: "where", textContent: `group ${at + 1} of ${list.length}`}));
+  box.append(title);
+
+  const rows = g.names.map((n, i) => {
+    const btn = el("button", {className: "person", textContent: letter(people[i]), title: "Click to change who this is"});
+    btn.onclick = () => { people[i] = (people[i] + 1) % (Math.max(...people) + 2); people = compact(people); show(false); };
+    const extra = [n.tags.length ? "clan tag: " + n.tags.join(" ") : "", n.themes.length ? "name theme: " + n.themes.join(" ") : ""];
+    return el("tr", {}, el("td", {}, btn), el("td", {}, nameEl(n.name)), el("td", {className: "num", textContent: n.demos}),
+      el("td", {className: "num", textContent: n.minutes}), el("td", {className: "tags", textContent: extra.filter(Boolean).join(" · ")}));
+  });
+  box.append(el("table", {}, el("thead", {}, el("tr", {}, ...["Who", "Name", "Demos", "Minutes", ""].map(t => el("th", {textContent: t})))),
+    el("tbody", {}, ...rows)));
+
+  const idx = new Map(g.names.map((n, i) => [n.name, i]));
+  for (const p of g.pairs) if (p.together && people[idx.get(p.a)] === people[idx.get(p.b)])
+    box.append(el("div", {className: "warn"}, "Careful: these two were in the same game at the same time, so they're probably two people: ",
+      nameEl(p.a), " and ", nameEl(p.b)));
+
+  const clues = g.pairs.filter(p => p.evidence || p.answer);
+  if (clues.length) box.append(el("div", {className: "muted", textContent: "Clues:"}), el("ul", {className: "clues"},
+    ...clues.map(p => el("li", {}, nameEl(p.a), " and ", nameEl(p.b), ": ",
+      [p.evidence, p.answer ? `already answered: ${p.answer === "same" ? "same person" : "different people"}` : ""].filter(Boolean).join("; ")))));
+
+  const note = el("input", {type: "text", id: "note", placeholder: "Note, if you like: how you know", value: noteText});
+  note.oninput = () => { noteText = note.value; };  // kept while you change letters
+  const button = (label, key, cls, fn) => { const b = el("button", {className: "act " + cls, textContent: label}); b.append(el("kbd", {textContent: key})); b.onclick = fn; return b; };
+  box.append(el("div", {className: "actions"},
+    button("Save", "Enter", "primary", submit),
+    button("All the same person", "S", "", () => { people = people.map(() => 0); show(false); }),
+    button("All different people", "D", "", () => { people = people.map((_, i) => i); show(false); }),
+    button("Skip", "→", "", () => move(1)), note));
+}
+
+function move(d) { if (!list.length) return; at = (at + d + list.length) % list.length; $("status").textContent = ""; show(); }
+
+async function submit() {
+  if (saving || !list.length) return;  // one save at a time: a double press must not answer the next group too
+  const g = data.groups[list[at]], partition = partitionOf(g);
+  const by = $("by").value.trim(); localStorage.setItem("reviewBy", by);
+  if (!by) { $("status").textContent = "Type your name at the top first: it's saved with each answer."; $("by").focus(); return; }
+  const line = {people: partition, by, note: noteText};
+  saving = true;
+  try {
+    if (LOCAL) {
+      const r = await fetch("decide", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(line)});
+      if (!r.ok) throw new Error((await r.json()).error || r.status);
+    } else {
+      localStorage.setItem(STORE, JSON.stringify([...mine(), {...line, at: new Date().toISOString()}]));
+    }
+  } catch (e) { $("status").textContent = "Not saved: " + e.message; return; }
+  finally { saving = false; }
+  g.done = true; g.suggest = partition; noteText = "";
+  $("status").textContent = `Saved "${g.label}": ${partition.length === 1 ? "one person" : partition.length + " different people"}.`;
+  const i = list[at];
+  if (!$("showDone").checked) { list.splice(at, 1); if (at >= list.length) at = 0; show(); }
+  else { at = list.indexOf(i); move(1); }
+}
+
+function download() {
+  const by = ($("by").value.trim() || "someone").replace(/[^A-Za-z0-9_-]+/g, "_"), answers = mine();
+  const blob = new Blob(answers.map(a => JSON.stringify(a) + "\n"), {type: "application/x-ndjson"});
+  const a = el("a", {href: URL.createObjectURL(blob), download: `t1-answers-${by}-${new Date().toISOString().slice(0, 10)}.jsonl`});
+  document.body.append(a); a.click(); a.remove(); URL.revokeObjectURL(a.href);
+  localStorage.setItem(SENT, String(answers.length)); progress();
+}
+
+// Answers given after candidates.json was built: a group whose names all appear in one answer counts as answered
+// and shows that answer. review.py's next run applies them properly.
+function applySaved(answers) {
+  for (const a of answers) {
+    const named = new Set(a.people.flat());
+    for (const g of data.groups) if (g.names.every(n => named.has(n.name))) { g.done = true; g.suggest = a.people; }
+  }
+}
+
+document.addEventListener("keydown", e => {
+  // A held key repeats: it must not save group after group nobody looked at. Leave Ctrl/Alt/Meta keys to the browser.
+  if (e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (["INPUT", "SELECT", "SUMMARY"].includes(e.target.tagName)) { if (e.key === "Enter" && e.target.id === "note") submit(); return; }
+  if (!list.length) return;
+  const k = e.key.toLowerCase();
+  if (k === "enter") submit();
+  else if (k === "s") { people = people.map(() => 0); show(false); }
+  else if (k === "d") { people = people.map((_, i) => i); show(false); }
+  else if (k === "r") show();
+  else if (k === "arrowright" || k === "n") move(1);
+  else if (k === "arrowleft" || k === "p") move(-1);
+  else return;
+  e.preventDefault();
+});
+for (const [id, i] of [["from", 0], ["to", BUCKETS.length - 1]]) {
+  $(id).append(...BUCKETS.map((b, n) => el("option", {value: n, textContent: b.toUpperCase()})));
+  $(id).value = localStorage.getItem("review." + id) ?? i;
+  $(id).onchange = () => { localStorage.setItem("review." + id, $(id).value); $(id).blur(); refilter(); };
+}
+// Let go of focus after a filter change, so the shortcut keys work straight away.
+$("filter").onchange = () => { $("filter").blur(); refilter(); };
+$("showDone").onchange = () => { $("showDone").blur(); refilter(list[at]); };
+$("by").value = localStorage.getItem("reviewBy") || "";
+$("download").onclick = download;
+if (LOCAL) { $("step-send").textContent = "Answers save straight into the repo's decisions.jsonl on this PC."; }
+
+const lines = text => text.split("\n").filter(l => l.trim()).map(l => JSON.parse(l));
+Promise.all([fetch("candidates.json").then(r => r.json()), fetch("decisions.jsonl").then(r => r.ok ? r.text() : "").catch(() => "")])
+.then(([d, saved]) => {
+  data = d; applySaved(lines(saved)); if (!LOCAL) applySaved(mine());
+  if (LOCAL && d.conflicts.length) $("conflicts").append(el("div", {className: "card conflicts"},
+    el("strong", {textContent: `${d.conflicts.length} answers to sort out`}), ` (see duplicates.md; fix in ${d.decisions}, then run review.py again):`,
+    el("ul", {}, ...d.conflicts.map(x => el("li", {}, nameEl(x.a), " / ", nameEl(x.b), ": " + x.why)))));
+  refilter();
+}).catch(e => { $("group").textContent = "Couldn't load the list of names (candidates.json). " + e.message; });
+</script>
+</body>
+</html>
