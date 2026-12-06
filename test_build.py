@@ -23,7 +23,7 @@ FACTS = {
                      "Events": joins("Ann.x", "Bo2", "Solo") + [  # Cy crashed and came back as Cy.1: assumed one person
                          {"Type": "join", "Client": 5, "Player": "Cyd", "Team": 0, "Ms": 0}, {"Type": "leave", "Client": 5, "Player": "Cyd", "Ms": 600_000},
                          {"Type": "join", "Client": 6, "Player": "Cyd.1", "Team": 0, "Ms": 500_000}, {"Type": "leave", "Client": 6, "Player": "Cyd.1", "Ms": 1_200_000}],
-                     "Matches": [{"Mission": "Bridge", "Type": "TRabbit", "Scores": {"0": 0, "1": 2},
+                     "Matches": [{"Mission": "Bridge", "Type": "TRabbit", "Scores": {"1": 2},  # team 0 never scored: left out
                                   "Players": [row("Ann.x", 0, 3, 1), row("Bo2", 1, 1, 3), row("Cyd", 0, 1, 0), row("Cyd.1", 0, 2, 1)]},
                                  {"Mission": "Practice", "Players": [row("Solo", 0, 0, 0)]}]},  # one player: left out
 }
@@ -38,7 +38,9 @@ class BuildTest(unittest.TestCase):
         (tmp / "manifest.jsonl").write_text(json.dumps({"file": "a #1 100%.zip", "url": "https://x.test/d/a #1 100%.zip",
                                                          "recs": [{"sha256": "cccccccccccc"}]}) + "\n", encoding="utf-8")
         (tmp / "decisions.jsonl").write_text("".join(json.dumps(a) + "\n" for a in ANSWERS), encoding="utf-8")
-        env = {"FACTS": tmp / "facts", "MANIFEST": tmp / "manifest.jsonl", "SITE": tmp / "site", "DECISIONS": tmp / "decisions.jsonl", "ANSWERS": tmp / "answers"}
+        (tmp / "dates.json").write_text(json.dumps({"bbbbbbbbbbbb": "2000-01-05", "cccccccccccc": "2000-03-01"}), encoding="utf-8")
+        env = {"FACTS": tmp / "facts", "MANIFEST": tmp / "manifest.jsonl", "SITE": tmp / "site", "DECISIONS": tmp / "decisions.jsonl",
+               "ANSWERS": tmp / "answers", "DATES": tmp / "dates.json"}
         os.environ.update({k: str(v) for k, v in env.items()})
         try:
             with redirect_stdout(io.StringIO()): cls.g = runpy.run_path(str(Path(__file__).with_name("build.py")))
@@ -75,6 +77,25 @@ class BuildTest(unittest.TestCase):
         self.assertEqual(dict((k, v["games"]) for k, v in self.player("Ann")[0]["bymod"].items()), {"Base": 1, "TR": 1})
         self.assertEqual(re.findall(r'html">(\w+)</a></td><td>1</td>', (self.out / "mods.html").read_text(encoding="utf-8")), ["Base", "TR"])
         self.assertEqual(len(list((self.out / "mod").glob("*.html"))), 2)
+
+    def test_glicko2(self):  # Glickman's worked example: 1464.06, 151.52, 0.05999 (his steps are rounded; unrounded it's 1464.05)
+        r, rd, vol = self.g["glicko2"](1500, 200, 0.06, [(1400, 30, 1), (1550, 100, 0), (1700, 300, 0)])
+        self.assertAlmostEqual(r, 1464.06, delta=0.015); self.assertAlmostEqual(rd, 151.52, delta=0.01); self.assertAlmostEqual(vol, 0.05999, delta=1e-5)
+
+    def test_ratings(self):
+        rating, ann = self.g["rating"], self.g["person"]("Ann")
+        self.assertEqual(self.g["kept"][0]["date"], "2000-01-05")  # the kept copy is undated; the other copy's date counts
+        self.assertGreater(rating[(ann, "Base")][0], 1500)  # won the Base game
+        self.assertLess(rating[(ann, "TR")][0], 1500)       # lost the TR game, rated apart
+        self.assertNotIn((self.g["person"]("Bo"), "TR"), rating)  # Bo2 is someone else
+        self.assertIn("Ratings", self.player("Ann")[1])
+
+    def test_match_page(self):
+        page = (self.out / "m" / "aaaaaaaaaaaa-0.html").read_text(encoding="utf-8")
+        self.assertIn('Blood Eagle <span class="won">Won 3–1</span>', page)
+        self.assertIn('Diamond Sword <span class="lost">Lost 1–3</span>', page)
+        self.assertIn('<tr class="total"><td>Team total</td><td>6</td><td>3</td>', page)  # Ann 5+1, Duck-3 1+1... kills 6, deaths 3
+        self.assertIn("<b>Blood Eagle 3</b> – Diamond Sword 1", page)
 
     def test_players(self):
         ann, page = self.player("Ann")

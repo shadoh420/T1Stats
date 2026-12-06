@@ -53,5 +53,8 @@ alike in the game's font).
 - `index.html`: the review page. `review_server.py`: the same page on your own PC, saving answers straight to the repo.
 - `build.py`: the stats site (`python -I build.py` writes `site/`, with the stats pages in `site/stats/` and the review
   page at the root). Names count as one player when answered same or assumed one person; one game recorded by several
-  people counts once; matches with fewer than two players on teams are left out. `stats.css`: its look.
+  people counts once; matches with fewer than two players on teams are left out. Glicko-2 ratings per mod, a month at
+  a time, from team results. `stats.css`: its look.
+- `dates.py`: when each recording was made, from TribesArchive's demo list or the file name, into `dates.json`
+  (`python -I dates.py` after new recordings; build.py only reads the file).
 - `test_pipeline.py`, `test_review.py`, `test_build.py`: checks, run with `python -m unittest`.
