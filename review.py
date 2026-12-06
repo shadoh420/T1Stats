@@ -352,7 +352,7 @@ def pairs_of(people):
 PUB_SPLITS = {"Gotchyawallet": "2026-12-07"}  # who -> answers before this date keep only "same"
 files = sorted(ANSWERS.glob("*.jsonl")) + ([DECISIONS] if DECISIONS.exists() else [])
 reviewers = collections.defaultdict(dict)  # pair -> person -> their latest answer
-for d in sorted((d for f in files for d in read_lines(f)), key=lambda d: str(d.get("at", ""))):
+for d in sorted((d for f in files for d in read_lines(f) if "people" in d), key=lambda d: str(d.get("at", ""))):  # not clan reports
     by = str(d.get("by", "")); pub = str(d.get("at", "")) < PUB_SPLITS.get(by, "")
     for p, v in pairs_of(d["people"]):
         if not (pub and v == "different"): reviewers[p][by] = v

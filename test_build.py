@@ -30,7 +30,9 @@ FACTS = {
                                               row("Cyd", 0, 1, 0), row("Cyd.1", 0, 2, 1)]},
                                  {"Mission": "Practice", "Players": [row("Solo", 0, 0, 0)]}]},  # one player: left out
 }
-ANSWERS = [{"people": [["Ann", "Ann.x"]], "by": "me"}, {"people": [["Bo"], ["Bo2"]], "by": "me"}]
+ANSWERS = [{"people": [["Ann", "Ann.x"]], "by": "me"}, {"people": [["Bo"], ["Bo2"]], "by": "me"},
+           {"clan": "e5m", "same_as": "e5", "by": "me"}, {"clan": "nova", "not_member": "[NoVA]Dee", "by": "me"},  # clan reports
+           {"clan": "x", "not_clan": True, "by": "me"}]
 
 class BuildTest(unittest.TestCase):
     @classmethod
@@ -82,10 +84,12 @@ class BuildTest(unittest.TestCase):
         self.assertEqual(len(list((self.out / "mod").glob("*.html"))), 2)
 
     def test_clans(self):  # 2+ wearing a tag on one team is a clan game; on both teams, it's nobody's
-        m = {"rows": [row("[E5] Ann", 0), row("[E5] Bo", 0), row("[NOVA]Cy", 1), row("[NoVA]Dee", 1), row("[E5] Eve", 1), row("x|Fay", 0)],
+        m = {"rows": [row("[E5] Ann", 0), row("[E5] Bo", 0), row("[NOVA]Cy", 1), row("[NoVA]Dee", 1), row("[E5] Eve", 1), row("x|Fay", 0),
+                      row("[E5m] Hal", 0), row("[X]Ian", 0), row("[X]Jo", 0), row("[NOVA]Kim", 1)],
              "scores": {"0": 2, "1": 1}}
         teams = self.g["clan_teams"](m)
-        self.assertEqual((teams["e5"], teams["nova"]), ((0, {"[E5] Ann", "[E5] Bo"}), (1, {"[NOVA]Cy", "[NoVA]Dee"})))
+        self.assertEqual((teams["e5"], teams["nova"]), ((0, {"[E5] Ann", "[E5] Bo", "[E5m] Hal"}), (1, {"[NOVA]Cy", "[NOVA]Kim"})))
+        self.assertNotIn("x", teams)  # reported: [E5m] is [E5], [NoVA]Dee isn't NoVA, [X] isn't a clan
         self.assertEqual((self.g["result"](m, 0), self.g["result"](m, 1)), ("W", "L"))
         m["rows"] += [row("[E5] Gus", 1)]
         self.assertNotIn("e5", self.g["clan_teams"](m))

@@ -171,13 +171,25 @@ def display(k): return players[k]["names"].most_common(1)[0][0]
 # Clans: a tag (as review.py reads tags: "[E5]", "NOVA|", "|5150|") worn by 2+ players on one team plays as the clan, and
 # the team's result is the clan's. Worn by 2+ on both teams (a clan split up in a pub) isn't a clan game for either.
 CLAN_GAMES = 3  # clan games before a tag gets a page
+# Reports from clan pages (flags.js), in the answers files: a tag that's the same clan as another joins it; one that
+# isn't a clan, or a name that isn't in it, is left out.
+# ponytail: every report counts and none can be taken back; votes like the name answers' if people start to disagree.
+clan_reports = [d for f in r["files"] for d in r["read_lines"](f) if "clan" in d]
+same_clan = {d["clan"]: d["same_as"] for d in clan_reports if d.get("same_as") and d["same_as"] != d["clan"]}
+def clan_of(t):
+    seen = set()
+    while t in same_clan and t not in seen: seen.add(t); t = same_clan[t]  # a loop of reports stops where it closes
+    return t
+not_clan = {clan_of(d["clan"]) for d in clan_reports if d.get("not_clan")}
+not_member = {(clan_of(d["clan"]), d["not_member"]) for d in clan_reports if d.get("not_member")}
 tags_cache = {}
 def tags(name): return tags_cache.setdefault(name, r["tags_of"](name))
 def clan_teams(m):  # tag -> (team, names wearing it there)
     sides = collections.defaultdict(lambda: collections.defaultdict(set))
     for row in m["rows"]:
         if person(row["Name"]) is not None:
-            for t in tags(row["Name"]): sides[t][row["Team"]].add(row["Name"])
+            for t in {clan_of(t) for t in tags(row["Name"])}:
+                if t not in not_clan and (t, row["Name"]) not in not_member: sides[t][row["Team"]].add(row["Name"])
     out = {}
     for t, by_team in sides.items():
         worn = [(team, ns) for team, ns in by_team.items() if len(ns) >= 2]
@@ -196,7 +208,8 @@ player_clans = collections.defaultdict(collections.Counter)  # person -> tag -> 
 for t, g in clans.items():
     for m, team, res, ns in g:
         for n in ns:
-            if hit := re.search(r"[^\w\s]*" + re.escape(t) + r"[^\w\s]*", n, re.I): spelled[t][hit.group(0)] += 1
+            for raw in tags(n):  # a joined clan's other spellings count too
+                if clan_of(raw) == t and (hit := re.search(r"[^\w\s]*" + re.escape(raw) + r"[^\w\s]*", n, re.I)): spelled[t][hit.group(0)] += 1
         for k in {person(n) for n in ns}: player_clans[k][t] += 1
 def clan_name(t): return spelled[t].most_common(1)[0][0] if spelled[t] else t
 
@@ -507,11 +520,21 @@ for t, g in clans.items():
     body = [f'<h1>{esc(clan_name(t))}</h1><p class="lead">{len(g)} clan game{"s" * (len(g) != 1)} · {c["W"]} won, {c["L"]} lost, '
             f'{c["T"]} tied · {len(who)} members' + (f' · {dates[0][:4]}–{dates[-1][:4]}' if dates else "") + "</p>"
             '<p class="muted">A clan game: 2 or more players wearing the tag on one team (not both). Members: everyone who '
-            'wore it in one. <a href="../clans.html">All clans</a>.</p>',
+            'wore it in one. <a href="../clans.html">All clans</a>. Wrong? Flag a name that isn\'t in this clan, or report it below.</p>'
+            # Reports (flags.js), saved with the review page's answers like a player page's.
+            f'<div id="report" class="report" data-clan="{esc(t)}" data-label="{esc(clan_name(t))}"><p>Know better? '
+            '<input id="report-by" placeholder="Your name"> <input id="report-note" placeholder="How you know (optional)"> '
+            '<button type="button" id="smurf-open">Report duplicate</button> <button type="button" id="not-clan">Not a clan</button></p>'
+            '<p id="smurf-form" hidden>The same clan as <input id="smurf-name" list="smurf-names" placeholder="the other tag">'
+            '<datalist id="smurf-names"></datalist> <button type="button" id="smurf-save">Report</button></p>'
+            '<p id="report-status" class="muted"></p><p id="report-sent" hidden><span id="report-count"></span> '
+            '<button type="button" id="report-download">Download them</button> and send the file in, as from the review page.</p></div>'
+            '<script src="../flags.js" defer></script>',
             '<h2>Members</h2><div class="tw"><table class="data"><tr><th>Player</th><th>Games</th><th>Won</th><th>Lost</th>'
             '<th>Tied</th><th>As</th></tr>' + "".join(
                 f'<tr><td>{name_html(display(k), 1)}</td><td>{w["games"]["games"]}</td>{wlt_cells(w["games"])}'
-                f'<td>{", ".join(esc(n) for n, _ in w["names"].most_common())}</td></tr>'
+                "<td>" + ", ".join(f'{esc(n)} <button type="button" class="flag" data-name="{esc(n)}" title="Report that this name '
+                                   f'isn\'t in this clan">not in clan</button>' for n, _ in w["names"].most_common()) + "</td></tr>"
                 for k, w in sorted(who.items(), key=lambda x: (-x[1]["games"]["games"], display(x[0]).lower()))) + "</table></div>",
             '<h2>By mod</h2><div class="tw"><table class="data"><tr><th>Mod</th><th>Games</th><th>Won</th><th>Lost</th><th>Tied</th></tr>'
             + "".join(f'<tr><td>{mod_html(mod, 1)}</td><td>{x["games"]}</td>{wlt_cells(x)}</tr>'
@@ -523,11 +546,14 @@ for t, g in clans.items():
                 f'<td><span class="{ {"W": "won", "L": "lost"}.get(res, "muted") }">{WORD[res]}</span></td><td>{result_of(m)}</td><td>{len(ns)}</td></tr>'
                 for m, team, res, ns in g) + "</table></div>"]
     (out / "c" / f"{server_id(t)}.html").write_text(page(clan_name(t), "".join(body), 1), encoding="utf-8")
+(out / "clans.json").write_text(json.dumps([[t, clan_name(t), len(g)] for t, g in sorted(clans.items(), key=lambda x: -len(x[1]))],
+                                           ensure_ascii=False), encoding="utf-8")  # for flags.js: [tag, shown name, games]
 def clan_members(t): return len({person(n) for *_, ns in clans[t] for n in ns})
 def win_pct(c): return f'{100 * c["W"] / n:.0f}' if (n := c["W"] + c["L"] + c["T"]) else "–"  # ties count as games
 (out / "clans.html").write_text(page("Clans", f"<h1>Clans</h1><p>{len(clans)} clans with {CLAN_GAMES}+ clan games: games where 2 or "
     "more players on one team wore the tag (and not 2 or more on the other team too). The team's result is the clan's. Tags "
-    "are read as on the review page, so a tag spelled two ways may show as two clans.</p>"
+    "are read as on the review page, so a tag spelled two ways may show as two clans: report that, or a tag that "
+    "isn't a clan, on its page.</p>"
     '<div class="tw"><table class="data"><tr><th>Clan</th><th>Games</th><th>Won</th><th>Lost</th><th>Tied</th><th>Win %</th>'
     '<th>Members</th><th>Last seen</th></tr>' + "".join(
         f'<tr><td>{clan_html(t, 0)}</td><td>{len(g)}</td>{wlt_cells(c)}<td>{pct}</td><td>{clan_members(t)}</td>'

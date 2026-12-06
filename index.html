@@ -251,6 +251,7 @@ function download() {
 // not-sure names stays open for others.
 function applySaved(answers) {
   for (const a of answers) {
+    if (!a.people) continue;  // a clan report, from a clan page
     const named = new Set([...a.people.flat(), ...(a.unsure || [])]);
     for (const g of data.groups) if (g.names.every(n => named.has(n.name))) { g.done = true; g.suggest = a.people; }
   }
