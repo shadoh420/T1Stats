@@ -6,6 +6,9 @@ Clan tags:
 - learned from teams: teammates in a match whose names share the same characters at the start or the end
   ("-mL- crisis", "-mL- danger"), up to a space or punctuation, are wearing a tag; a tag must be seen on at least
   MIN_TEAMS (demo, team) rosters, and needs a letter or digit or 2+ symbols (Crayons "())name))>", Arrows "--name-->");
+- learned from one demo: two names playing at the same time that share a start or end with 3+ letters or digits and
+  punctuation ("-K2-Gangstah-elm" / "-K2-Gangstah-hjO");
+- joined tags: of a name's two parts joined by "|" or "^", the side more names share ("NOVA|WC", "Epic^virus");
 - unlearned symbol tags: 2+ bracket, arrow or line characters at either end (supporting evidence only);
 - bracket-like groups anywhere: [..] (..) {..} <..> =..= |..|;
 - a short pipe tag at either end, joined by a space or punctuation: "E|C-Army", "Fury E|C";
@@ -92,6 +95,19 @@ for demo, n, team, ns in rosters:
         who = [x for x in ns if (x.startswith(t) if kind == "start" else x.endswith(t))]
         if len(who) >= 2: seen_on[(kind, t)].add((demo, team)); members[(kind, t)].update(who)
 learned = {k for k, v in seen_on.items() if len({d for d, _ in v}) >= MIN_TEAMS}
+# Also from one demo: two names playing at the same time (so two people, on any teams) that share a start or end with
+# 3+ letters or digits in it, and a name left on both: "-K2-Gangstah-elm" / "-K2-Gangstah-hjO",
+# "Ryker_Guard_CMD_Male" / "Spock_Guard_CMD_Male" (Charles, 2026-12-06).
+TOGETHER_MS = 60_000
+def alnum(s): return len(re.findall(r"[0-9A-Za-z]", s))
+for d in demos:
+    spans = [(unsuffix(n), a, b) for n, _, a, b in d[4]]
+    for (x, a1, b1), (y, a2, b2) in itertools.combinations(spans, 2):
+        if x == y or min(b1, b2) - max(a1, a2) < TOGETHER_MS: continue
+        for kind, t in (("start", common_start(x, y)), ("end", common_start(x[::-1], y[::-1])[::-1])):
+            # punctuation in it, so two players named "Magic Man" and "Magic Mike" don't make "Magic " a tag
+            if alnum(t) >= 3 and re.search(r"[^0-9A-Za-z\s]", t) and alnum(x) - alnum(t) >= 2 and alnum(y) - alnum(t) >= 2:
+                learned.add((kind, t)); members[(kind, t)].update((x, y))
 
 # Name themes: clans with no tag, only a shared ending (Sticks "AgnoStick", "PessimiStick"; Fish "SwordFish"). A
 # capitalised word of 4+ letters that teammates' names end in, joined or not. Only reported: names keep it.
@@ -110,9 +126,32 @@ def themes_of(name): return sorted(t for t in themes if unsuffix(name).endswith(
 starts = sorted((t for k, t in learned if k == "start"), key=len, reverse=True)
 ends = sorted((t for k, t in learned if k == "end"), key=len, reverse=True)
 
+# Joined tags: a name that is two parts joined by "|" or "^" ("NOVA|BriDuDE|", "NoVA|WC", "Epic^virus", "Skully|RT"). The
+# clan is the side more names share: "NOVA|" starts 6 different names, "|WC" ends 1 (Charles, 2026-12-06); "|RT" ends 5,
+# "Skully|" starts 3. Counted over every name, not only teammates, so a clan seen in one demo is found too.
+JOIN_START = re.compile(r"\s*([0-9A-Za-z]{2,8})[|^](?![|^])(.*[0-9A-Za-z].*)")
+JOIN_END = re.compile(r"(.*[0-9A-Za-z].*?)(?<![|^])[|^]([0-9A-Za-z]{2,8})\|?\s*")
+join_starts, join_ends = collections.defaultdict(set), collections.defaultdict(set)
+for n in {unsuffix(n) for d in demos for n, _, _ in d[2]}:
+    if (m := JOIN_START.fullmatch(n)) and m.group(2).strip(" |").lower() not in STATUS:
+        join_starts[m.group(1).lower()].add(m.group(2).strip(" |").lower())
+    if (m := JOIN_END.fullmatch(n)) and m.group(2).lower() not in STATUS:
+        join_ends[m.group(2).lower()].add(m.group(1).strip(" |").lower())
+def joined_tag(name):
+    """(tag as written, the rest) when one side of a joined name is a clan by that count, else None."""
+    s, e = JOIN_START.fullmatch(name), JOIN_END.fullmatch(name)
+    ns = len(join_starts[s.group(1).lower()]) if s else 0
+    ne = len(join_ends[e.group(2).lower()]) if e else 0
+    if ns >= 2 and ns > ne: return name[:s.start(2)], s.group(2)
+    if ne >= 2 and ne > ns: return name[e.end(1):], e.group(1)
+    return None
+
 def strip_tags(name):
     name, changed = unsuffix(name), True
+    joined = joined_tag(name)
+    if joined: name = joined[1].strip(" |")
     found = {m.group(0) for m in PIPE.finditer(name)}  # before learned tags, which may hold half of one ("|C")
+    if joined: found.add(joined[0])
     if found: name = PIPE.sub(" ", name).strip(" -_.")
     while changed:
         changed = False
@@ -377,7 +416,7 @@ pair_counts = collections.Counter(strength(p) for ns in cands for p in itertools
 
 out = ["# Duplicate-name review", "", "Built by review.py from facts/. Candidates only: nothing is merged.", "",
        f"{len(names)} distinct names in {len(demos)} demos; {sum(1 for n in names if n not in group_of)} too short to key.",
-       f"{len(learned)} clan tags learned from {len(rosters)} team rosters (seen on {MIN_TEAMS}+ demos).",
+       f"{len(learned)} clan tags learned from {len(rosters)} team rosters (seen on {MIN_TEAMS}+ demos) and names playing at the same time.",
        f"{len(cands)} candidate groups ({sum(map(len, cands))} names): {dict(counts)}.",
        f"Name pairs in them: {dict(pair_counts)}.",
        f"Answered: {sum(map(done, cands))} groups fully, from {len(decided)} answered pairs "

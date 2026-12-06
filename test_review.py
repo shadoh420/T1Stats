@@ -98,6 +98,18 @@ class ReviewTest(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertEqual((sorted(self.g["keys"](name)), sorted(self.g["tags_of"](name))), (keys, tags))
 
+    def test_joined_tags(self):  # the side of "|" or "^" that more names share is the clan (counts as if from other names)
+        starts, ends = self.g["join_starts"], self.g["join_ends"]
+        starts["nova"].update({"bridude", "wc", "bounty"}); ends["virus"].update({"epic", "kaoz"})
+        ends["rt"].update({"skully", "freak", "gargan"}); starts["skully"].update({"rt", "urt"})
+        try:
+            for name, keys, tags in [("NOVA|BriDuDE|", ["bridude"], ["nova"]), ("NoVA|WC", [], ["nova"]),
+                                     ("Epic^virus", ["epic"], ["virus"]), ("Skully|RT", ["skully"], ["rt"])]:
+                with self.subTest(name=name):
+                    self.assertEqual((sorted(self.g["keys"](name)), sorted(self.g["tags_of"](name))), (keys, tags))
+        finally:
+            for d in (starts, ends): d.clear()
+
     def test_answers(self):
         answer, done, suggest = self.g["answer"], self.g["done"], self.g["suggest"]
         self.assertEqual(answer(("A", "B")), "same")

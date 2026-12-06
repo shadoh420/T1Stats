@@ -108,7 +108,13 @@ class BuildTest(unittest.TestCase):
         self.assertNotIn((bo, "TR Team Rabbit"), rating)  # Bo2 is someone else
         self.assertNotIn((self.g["person"]("Duck-3"), "Base CTF"), rating)  # a bot
         perf = self.g["performance"]
-        self.assertEqual(perf("Team Rabbit", [{"Weapons": {"Disc": [2, 1], "Mortar": [1, 0]}, "FlagMs": 30_000, "Deaths": 9}]), 2 * 25 + 15 + 30)
+        self.assertAlmostEqual(perf("Team Rabbit", [{"Weapons": {"Disc": [2, 1], "Mortar": [1, 0]}, "FlagMs": 30_000, "Deaths": 9}]), (2 * 25 + 15) / 5 + 30)
+        self.assertEqual(perf("Duel", [{"DuelWins": 5, "DuelLosses": 2, "Kills": 0}]), 3)
+        mode_of = self.g["mode_of"]
+        self.assertEqual(mode_of({"type": "", "rows": [{"DuelWins": 1}]}), "Duel")  # DuelMOD recordings carry no type
+        self.assertEqual(mode_of({"type": "C&Hb", "rows": [{}]}), "C&H")
+        self.assertEqual(mode_of({"type": "CTF", "rows": [{}]}), "CTF")  # nobody touched a flag
+        self.assertIsNone(mode_of({"type": "", "rows": [{}]}))
         self.assertEqual(perf("Arena", [{"Weapons": {"Laser": [5, 0]}, "Deaths": 2, "Suicides": 1}]), 5 * 20 - 2 * 2 - 5)
         self.assertEqual(self.g["outcome"](100, 104), 0.5); self.assertEqual(self.g["outcome"](100, 120), 0)
         self.assertIn("Ratings", self.player("Ann")[1])

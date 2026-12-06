@@ -112,16 +112,26 @@ kept.sort(key=lambda m: (m["source"][0].lower(), m["id"]))
 # midairs are in the new stats but not in recordings this old, so nothing counts them.
 KILL_WEIGHT = {"CG": 25, "Disc": 25, "Plas": 15, "Laser": 20, "Mortar": 15, "Xplosv": 25, "ELF": 25, "Blaster": 5, "Impact": 25}
 MIN_GAME_MS = 10 * 60_000
-ACTIVE = ("Kills", "Deaths", "Grabs", "Returns", "FlagMs")
+ACTIVE = ("Kills", "Deaths", "Grabs", "Returns", "FlagMs", "DuelWins", "DuelLosses")
+TR_KILL_SHARE = 0.2  # Team Rabbit: a kill counts a fifth of its weight (a disc kill 5, as much as 5 s on the flag)
+OBJECTIVE = {"C&H": "C&H", "C&Hb": "C&H", "D&D": "D&D", "MT": "Multiple Team"}
+FFA = {"Duel"}  # everyone against everyone: no teams to compare across
 def mode_of(m):
     if m["type"] == "TRabbit": return "Team Rabbit"
     if m["type"] == "Arena": return "Arena"
-    if any(row.get("Grabs") or row.get("Pickups") for row in m["rows"]): return "CTF"  # CTF, CTFb, CTF+, LT Maps, Open Call...
-    return None  # C&H, D&D and the rest: not rated yet
+    # DuelMOD: a duel server, everyone on one team; each player's duels won and lost (untyped in most recordings)
+    if m["type"] == "Duel" or any(row.get("DuelWins") or row.get("DuelLosses") for row in m["rows"]): return "Duel"
+    if m["type"] in OBJECTIVE: return OBJECTIVE[m["type"]]
+    if any(row.get("Grabs") or row.get("Pickups") for row in m["rows"]) or "CTF" in m["type"] or m["type"] in ("Open Call", "LT Maps"):
+        return "CTF"  # CTF, CTFb, CTF+, LT Maps, Open Call..., and CTF games where nobody touched a flag
+    return None  # untyped without flags, DM, Rabbit and other one-offs
 def kill_points(row): return sum(KILL_WEIGHT.get(w, 0) * kd[0] for w, kd in (row.get("Weapons") or {}).items())
 def performance(mode, rows):
-    if mode == "CTF": return sum((row.get("Rating") or 0) + (row.get("FlagMs") or 0) / 1000 for row in rows)
-    if mode == "Team Rabbit": return sum(kill_points(row) + (row.get("FlagMs") or 0) / 1000 for row in rows)
+    # CTF and the objective modes: the stats scripts' rating. In C&H and D&D that is kills, deaths, suicides and team
+    # kills only: the recordings don't say who took a tower or blew up an objective.
+    if mode == "CTF" or mode in OBJECTIVE.values(): return sum((row.get("Rating") or 0) + (row.get("FlagMs") or 0) / 1000 for row in rows)
+    if mode == "Team Rabbit": return sum(TR_KILL_SHARE * kill_points(row) + (row.get("FlagMs") or 0) / 1000 for row in rows)
+    if mode == "Duel": return sum((row.get("DuelWins") or 0) - (row.get("DuelLosses") or 0) for row in rows)
     return sum(kill_points(row) - 2 * (row.get("Deaths") or 0) - 5 * ((row.get("Suicides") or 0) + (row.get("TeamKills") or 0)) for row in rows)
 
 # Players.
@@ -154,7 +164,7 @@ for m in kept:
         on_team = sum((row.get("TeamMs") or {}).get(str(team), 0) for row in rows)
         mode = mode_of(m)
         # Rated: a dated game of a rated mode, 10 minutes or more, on one team for half of it or more, and not idle.
-        if mode and m["date"] and m["ms"] >= MIN_GAME_MS and on_team * 2 >= m["ms"] and any(t[s] for s in ACTIVE):
+        if mode and m["date"] and m["ms"] >= MIN_GAME_MS and on_team * 2 >= m["ms"] and any(row.get(s) for row in rows for s in ACTIVE):
             m.setdefault("rated", {})[k] = (team, performance(mode, rows) * m["ms"] / on_team)
 def display(k): return players[k]["names"].most_common(1)[0][0]
 
@@ -191,7 +201,8 @@ rating = {}   # (person, pool) -> [rating, RD, volatility, last month played]
 history = collections.defaultdict(list)  # (person, pool) -> [(month, rating, RD, games that month)]
 periods = collections.defaultdict(list); pool_mod = {}
 for m in kept:
-    if len({team for team, _ in m.get("rated", {}).values()}) == 2:
+    m["ffa"] = mode_of(m) in FFA  # 2+ players for everyone against everyone, else 2+ teams
+    if len(m.get("rated", {})) >= 2 if m["ffa"] else len({team for team, _ in m.get("rated", {}).values()}) >= 2:
         m["pool"] = f'{m["mod"]} {mode_of(m)}'; pool_mod[m["pool"]] = m["mod"]
         periods[(m["pool"], month_of(m["date"]))].append(m)
 for (pool, month), ms in sorted(periods.items(), key=lambda x: x[0][1]):
@@ -203,7 +214,7 @@ for (pool, month), ms in sorted(periods.items(), key=lambda x: x[0][1]):
     for m in ms:
         for k, (team, perf) in m["rated"].items():
             played[k] += 1
-            opp = [(o, p) for o, (t, p) in m["rated"].items() if t != team]
+            opp = [(o, p) for o, (t, p) in m["rated"].items() if (o != k if m["ffa"] else t != team)]
             # Each opponent is 1/len(opp) of a result: the pairings in one game aren't independent evidence, so a game
             # counts once however many opponents there were (unweighted, 10 games of 5v5 left RD as low as 50 games would).
             results[k] += [(*pre[o][:2], outcome(perf, p), 1 / len(opp)) for o, p in opp]
@@ -252,7 +263,7 @@ def page(title, body, depth):
     return (f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
             f'<title>{esc(title)} · Tribes 1 stats</title><link rel="stylesheet" href="{up}stats.css"></head><body>'
             f'<header><a class="logo" href="{up}index.html">Tribes 1 stats</a><a href="{up}players.html">Players</a>'
-            f'<a href="{up}matches.html">Matches</a><a href="{up}servers.html">Servers</a><a href="{up}mods.html">Mods</a><a href="{up}ratings.html">Ratings</a><a href="{up}{"../" if STATS else ""}{REVIEW + "/" if REVIEW else ""}index.html">Help sort who\'s who</a></header>'
+            f'<a href="{up}matches.html">Matches</a><a href="{up}servers.html">Servers</a><a href="{up}mods.html">Mods</a><a href="{up}ratings.html">Ratings</a><a href="{up}ratings-25.html">Ratings 25+</a><a href="{up}{"../" if STATS else ""}{REVIEW + "/" if REVIEW else ""}index.html">Help sort who\'s who</a></header>'
             f'<main>{body}</main><script src="{up}sort.js" defer></script></body></html>\n')
 def name_html(n, depth):
     k = person(n); text = f'<span class="name">{esc(n)}</span>'
@@ -282,7 +293,12 @@ def rating_table(mod, depth, limit, least=MIN_RATED):  # both rankings; the "Ran
             '<div class="tw by-trueskill"><table class="data"><tr><th>#</th><th>Player</th><th>Skill (μ − 3σ)</th><th>μ</th><th>σ</th>'
             '<th>Games</th></tr>' + "".join(
                 f'<tr><td>{i}</td><td>{name_html(display(k), depth)}</td><td>{ts_skill(k, mod):.1f}</td><td>{ts[(k, mod)][0]:.1f}</td>'
-                f'<td>{ts[(k, mod)][1]:.1f}</td><td>{ts[(k, mod)][2]}</td></tr>' for i, k in enumerate(by_ts, 1)) + "</table></div>")
+                f'<td>{ts[(k, mod)][1]:.1f}</td><td>{ts[(k, mod)][2]}</td></tr>' for i, k in enumerate(by_ts, 1)) + "</table>"
+            + ("" if by_ts else '<p class="muted">No TrueSkill list here: it needs two teams and a result.</p>') + "</div>")
+def pool_list(pool, depth, limit):  # a pool where nobody has MIN_RATED games yet shows everyone rated, marked as such
+    if ranked_in(pool): return rating_table(pool, depth, limit)
+    return (f'<p class="muted">Nobody has {MIN_RATED} rated games here yet; everyone rated so far, so these ratings are '
+            'provisional:</p>' + rating_table(pool, depth, limit, 1))
 RANK_BY = ('<p class="rank-by">Rank by: <button type="button" data-pick="glicko">Glicko-2</button>'
            '<button type="button" data-pick="trueskill">TrueSkill</button></p>')
 def mins(ms): return f"{ms / 60000:.0f}"
@@ -413,10 +429,10 @@ for mod, ms in by_mod.items():
     (out / "mod" / f"{server_id(mod)}.html").write_text(page(mod,
         f'<h1>{esc(mod)}</h1><p class="lead">{len(ms)} game{"s" * (len(ms) != 1)} · {len(who)} players · '
         f'{mins(sum(m["ms"] for m in ms))} minutes</p><p>Most played maps: ' + ", ".join(f"{esc(k)} ({v})" for k, v in maps) + "</p>"
-        + (RANK_BY if any(pool_mod[p] == mod and ranked_in(p) for p in pool_mod) else "")
-        + "".join(f'<h2>{esc(pool[len(mod) + 1:])} ratings</h2><p class="muted">Players with {MIN_RATED}+ rated games, by Glicko-2 rating '
-                  f'minus twice the RD, or by TrueSkill μ − 3σ. <a href="../ratings.html">How ratings work</a>.</p>' + rating_table(pool, 1, 50)
-                  for pool in sorted(pool_mod) if pool_mod[pool] == mod and ranked_in(pool))
+        + (RANK_BY if mod in pool_mod.values() else "")
+        + "".join(f'<h2>{esc(pool[len(mod) + 1:])} ratings</h2><p class="muted">By Glicko-2 rating minus twice the RD, or by TrueSkill '
+                  f'μ − 3σ. <a href="../ratings.html">How ratings work</a>.</p>' + pool_list(pool, 1, 50)
+                  for pool in sorted(pool_mod) if pool_mod[pool] == mod)
         + '<h2>Players</h2><div class="tw"><table class="data"><tr><th>Player</th><th>Games</th><th>Won</th><th>Lost</th><th>Kills</th><th>Deaths</th><th>Caps</th></tr>'
         + "".join(f'<tr><td>{name_html(display(k), 1)}</td>' + "".join(f"<td>{players[k]['bymod'][mod][s]}</td>" for s in ("games", "W", "L", "Kills", "Deaths", "Caps"))
                   + "</tr>" for k in who[:50]) + "</table></div>"
@@ -441,8 +457,12 @@ weights = ", ".join(f"{w} kill {v}" for w, v in KILL_WEIGHT.items())
     f"<li><b>CTF</b> (CTF, CTFb, CTF+, LT and other flag games): the Tribes stats scripts' rating ($OldRatings): {weights}; "
     "carrier kill 45, cap 175, assist 125, grab, pickup and return 10, standoff return 25, death −2 (mortar death −1), "
     "suicide and team kill −5. Plus 1 a second carrying the flag.</li>"
-    f"<li><b>Team Rabbit</b>: kills ({weights}) plus 1 a second carrying the flag.</li>"
-    "<li><b>Arena</b>: kills as above, death −2, suicide and team kill −5.</li></ul>"
+    f"<li><b>Team Rabbit</b>: kills at a fifth of the weights above (a disc kill 5) plus 1 a second carrying the flag.</li>"
+    "<li><b>Arena</b>: kills as above, death −2, suicide and team kill −5.</li>"
+    "<li><b>C&amp;H, D&amp;D, Multiple Team</b>: the stats scripts' rating as for CTF. The recordings don't say who took a "
+    "tower or destroyed an objective, so this is kills, deaths, suicides and team kills only.</li>"
+    "<li><b>Duel</b> (DuelMOD servers): duels won minus duels lost. Everyone is compared with everyone else on the server, "
+    "as there are no teams; for the same reason there is no TrueSkill list.</li></ul>"
     "<p>The score is scaled up for time missed (a player there for 3/4 of the game has it multiplied by 4/3). A game counts "
     "when it has a date and lasted 10 minutes or more; a player counts when on one team for half of it or more and not idle. "
     "Damage and midairs count in the new stats scripts, but recordings this old don't carry them. RD is the uncertainty: "
@@ -453,11 +473,11 @@ weights = ", ".join(f"{w} kill {v}" for w, v in KILL_WEIGHT.items())
     "it rewards being on winning teams. μ is the skill estimate (25 to start), σ the uncertainty (8.3 to start); lists rank "
     f"by μ − 3σ, among players with {MIN_RATED}+ games that had a result.</p>"
     f'<p class="muted">{sum(rated_n.values()):,} of {len(kept):,} games rated; the rest have no date, are shorter than 10 '
-    "minutes, or are a mode not rated yet (C&amp;H, D&amp;D and others). Only recorded games count, and recordings are a "
+    "minutes, or are a mode not rated (deathmatch, Rabbit and other one-offs). Only recorded games count, and recordings are a "
     "small, uneven sample of what was played.</p>"
     f'<p>Top 10 with {MIN_RATED}+ games below; <a href="ratings-25.html">top 50 with {SEASONED}+ games</a> on its own page.</p>' + RANK_BY
-    + "".join(f'<h2>{pool_html(pool, 0)} <span class="muted">{rated_n[pool]} rated games</span></h2>' + rating_table(pool, 0, 10)
-              for pool in sorted(rated_n, key=lambda p: -rated_n[p]) if ranked_in(pool)), 0), encoding="utf-8")
+    + "".join(f'<h2>{pool_html(pool, 0)} <span class="muted">{rated_n[pool]} rated game{"s" * (rated_n[pool] != 1)}</span></h2>' + pool_list(pool, 0, 10)
+              for pool in sorted(rated_n, key=lambda p: -rated_n[p])), 0), encoding="utf-8")
 (out / "ratings-25.html").write_text(page(f"Ratings, {SEASONED}+ games", f"<h1>Ratings: {SEASONED}+ games</h1>"
     f'<p>The same ratings as on the <a href="ratings.html">Ratings page</a>, listing only players with {SEASONED} or more rated '
     "games in that mod and mode: top 50 by Glicko-2 rating minus twice the RD, or by TrueSkill μ − 3σ.</p>" + RANK_BY
