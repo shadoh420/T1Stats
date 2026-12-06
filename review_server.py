@@ -33,9 +33,12 @@ def handler(candidates, decisions):
                 people = body["people"]
                 if not (isinstance(people, list) and people and all(isinstance(p, list) and p and all(isinstance(n, str) for n in p) for p in people)):
                     raise ValueError("people must be a list of lists of names")
+                unsure = body.get("unsure", [])  # names left undecided, kept so the page knows they were seen
+                if not (isinstance(unsure, list) and all(isinstance(n, str) for n in unsure)):
+                    raise ValueError("unsure must be a list of names")
             except (ValueError, KeyError, TypeError) as e:
                 return self.send(400, {"error": str(e)})
-            line = {"people": people, "by": str(body.get("by", "")), "note": str(body.get("note", "")),
+            line = {"people": people, "unsure": unsure, "by": str(body.get("by", "")), "note": str(body.get("note", "")),
                     "at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")}
             with open(decisions, "a", encoding="utf-8") as f: f.write(json.dumps(line, ensure_ascii=False) + "\n")
             self.send(200, {"ok": True})

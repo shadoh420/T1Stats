@@ -55,6 +55,7 @@ FRIENDS = {  # answers/ files downloaded from the online page
     "ann.jsonl": [{"people": [["F", "G"]], "by": "ann", "at": "2026-12-01T00:00:00Z"},
                   {"people": [["D", "E"]], "by": "ann", "at": "2026-12-01T00:00:00Z"}],  # yours says different: yours wins
     "bob.jsonl": [{"people": [["F"], ["G"]], "by": "bob", "at": "2026-12-02T00:00:00Z"}],  # disagrees with ann on F / G
+    "cat.jsonl": [{"people": [["J", "K"]], "unsure": ["L"], "by": "cat", "at": "2026-12-03T00:00:00Z"}],  # L: not sure
 }
 
 class ReviewTest(unittest.TestCase):
@@ -96,6 +97,9 @@ class ReviewTest(unittest.TestCase):
         self.assertEqual(answer(("D", "E")), "different")  # your answer beats ann's
         self.assertEqual(answer(("F", "G")), "different")  # bob answered later
         self.assertEqual(self.g["disagree"], [(("F", "G"), "ann: same, bob: different")])  # but it's listed for you
+        self.assertEqual(answer(("J", "K")), "same")
+        self.assertIsNone(answer(("J", "L")))  # "not sure" leaves L open for someone else
+        self.assertFalse(self.g["done"](["J", "K", "L"]))
 
 class ServerTest(unittest.TestCase):
     def test_saves_answers_from_its_own_page_only(self):
@@ -115,9 +119,10 @@ class ServerTest(unittest.TestCase):
                 self.assertEqual(urllib.request.urlopen(root + "/candidates.json").read(), b'{"groups": []}')
                 self.assertEqual(post({"people": [["A"]]}, origin="http://evil.example"), 403)
                 self.assertEqual(post({"people": "A"}), 400)
-                self.assertEqual(post({"people": [["TSI[tm] ", "<AvA> \"x\""], ["B"]], "by": "me"}), 200)
+                self.assertEqual(post({"people": [["A", "B"]], "unsure": "C"}), 400)
+                self.assertEqual(post({"people": [["TSI[tm] ", "<AvA> \"x\""], ["B"]], "unsure": ["C"], "by": "me"}), 200)
                 saved = [json.loads(l) for l in urllib.request.urlopen(root + "/decisions.jsonl").read().decode().splitlines()]
-                self.assertEqual([(s["people"], s["by"]) for s in saved], [([["TSI[tm] ", "<AvA> \"x\""], ["B"]], "me")])
+                self.assertEqual([(s["people"], s["unsure"], s["by"]) for s in saved], [([["TSI[tm] ", "<AvA> \"x\""], ["B"]], ["C"], "me")])
             finally:
                 server.shutdown(); server.server_close()
 

@@ -14,7 +14,8 @@ people who were there to say yes or no. On the page:
 1. Type your name at the top.
 2. Each name has a letter. Same letter = same person, different letters = different people. The computer has filled
    in its best guess.
-3. Guess right? Press Enter (or click Save). Wrong? Click a letter to change it. Not sure? Skip it.
+3. Guess right? Press Enter (or click Save). Wrong? Click a letter and pick another. Don't know some of the names?
+   Set those to "? not sure" and save the rest. Don't know any? Skip it.
 4. When you're done, click **Download my answers** and send the file to whoever sent you the link.
 
 Splitting the work? Each person takes a range of letters with "Names from ... to ...".

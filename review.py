@@ -225,7 +225,8 @@ def label(ns):
 
 # Your answers, decisions.jsonl (written by review_server.py, or by hand for aliases no name rule finds). One JSON per
 # line: {"people": [[name, ...], ...], "by": ..., "at": ..., "note": ...}. Names in one list are one person; names in
-# different lists of the same line are different people; names left out stay undecided. A later line overrides an
+# different lists of the same line are different people; names left out (the page's "not sure", listed in "unsure")
+# stay undecided. A later line overrides an
 # earlier one for the same pair. Names are exact: never trimmed ("TSI[tm] " and "TSI[tm]" are two names).
 # Friends' answers: files downloaded from the online page, dropped into answers/ as they are. Taken in time order;
 # your own decisions.jsonl comes after them, so your answer always wins. Where friends disagree on a pair you haven't
