@@ -105,6 +105,25 @@ for g in games.values():
     matches[best]["date"] = min((matches[i]["date"] for i in g if matches[i]["date"]), default="")  # any copy's date
 kept.sort(key=lambda m: (m["source"][0].lower(), m["id"]))
 
+# Ratings, part 1: each player's performance in a game, by game mode (QLStats' method: qlstats.net, its gamerating.js).
+# Kill weights and the rest are the Tribes stats scripts' $OldRatings (config\Modules\Stats\OldRatings.acs.cs, old and
+# new stats alike), which the parser already sums into each sheet's Rating; flag time counts 1 a second, as in ltpub's
+# stats add-on. Team Rabbit counts kills and flag time (Charles, 2026-12-06); Arena counts kills and deaths. Damage and
+# midairs are in the new stats but not in recordings this old, so nothing counts them.
+KILL_WEIGHT = {"CG": 25, "Disc": 25, "Plas": 15, "Laser": 20, "Mortar": 15, "Xplosv": 25, "ELF": 25, "Blaster": 5, "Impact": 25}
+MIN_GAME_MS = 10 * 60_000
+ACTIVE = ("Kills", "Deaths", "Grabs", "Returns", "FlagMs")
+def mode_of(m):
+    if m["type"] == "TRabbit": return "Team Rabbit"
+    if m["type"] == "Arena": return "Arena"
+    if any(row.get("Grabs") or row.get("Pickups") for row in m["rows"]): return "CTF"  # CTF, CTFb, CTF+, LT Maps, Open Call...
+    return None  # C&H, D&D and the rest: not rated yet
+def kill_points(row): return sum(KILL_WEIGHT.get(w, 0) * kd[0] for w, kd in (row.get("Weapons") or {}).items())
+def performance(mode, rows):
+    if mode == "CTF": return sum((row.get("Rating") or 0) + (row.get("FlagMs") or 0) / 1000 for row in rows)
+    if mode == "Team Rabbit": return sum(kill_points(row) + (row.get("FlagMs") or 0) / 1000 for row in rows)
+    return sum(kill_points(row) - 2 * (row.get("Deaths") or 0) - 5 * ((row.get("Suicides") or 0) + (row.get("TeamKills") or 0)) for row in rows)
+
 # Players.
 def person(name): return None if BOT.match(name) else find(name)
 pid = {}
@@ -133,13 +152,15 @@ for m in kept:
         pl["tot"] += t; pl["games"].append((m, team, res, t))
         pl["bymod"][m["mod"]].update({"games": 1, "Kills": t["Kills"], "Deaths": t["Deaths"], "Caps": t["Caps"], res: 1})
         on_team = sum((row.get("TeamMs") or {}).get(str(team), 0) for row in rows)
-        if res and m["date"] and on_team * 2 >= m["ms"]:  # rated: a dated result, and on that team for half the game or more
-            m.setdefault("rated", {})[k] = (team, {"W": 1, "L": 0, "T": 0.5}[res])
+        mode = mode_of(m)
+        # Rated: a dated game of a rated mode, 10 minutes or more, on one team for half of it or more, and not idle.
+        if mode and m["date"] and m["ms"] >= MIN_GAME_MS and on_team * 2 >= m["ms"] and any(t[s] for s in ACTIVE):
+            m.setdefault("rated", {})[k] = (team, performance(mode, rows) * m["ms"] / on_team)
 def display(k): return players[k]["names"].most_common(1)[0][0]
 
-# Glicko-2 (Glickman, "Example of the Glicko-2 system"), one pool per mod, a calendar month per rating period.
-# A team game is one result per player against the other team as one opponent: its players' mean rating, and the root
-# mean square of their RDs, as they stood before the month. So it rates team results, not individual play.
+# Ratings, part 2: Glicko-2 (Glickman, "Example of the Glicko-2 system"), one pool per mod and mode ("Base CTF", "TR
+# Team Rabbit"), a calendar month per rating period. As in QLStats, every player meets every player of the other team
+# (not teammates): the higher performance wins, within 5% is a draw. The team's win or loss doesn't count by itself.
 TAU, SCALE, START = 0.5, 173.7178, (1500.0, 350.0, 0.06)
 def glicko2(r, rd, vol, results):
     """One rating period: results are (opponent rating, opponent RD, score 1/0.5/0). Returns (rating, RD, volatility)."""
@@ -163,26 +184,29 @@ def glicko2(r, rd, vol, results):
     mu += phi * phi * sum(gj * (s - e) for (gj, _, s), e in zip(gs, es))
     return 1500 + SCALE * mu, SCALE * phi, vol
 def month_of(date): return int(date[:4]) * 12 + int(date[5:7]) - 1
-rating = {}   # (person, mod) -> [rating, RD, volatility, last month played]
-history = collections.defaultdict(list)  # (person, mod) -> [(month, rating, RD, games that month)]
-periods = collections.defaultdict(list)
+def outcome(a, b): return 0.5 if abs(a - b) <= 0.05 * max(abs(a), abs(b)) else 1 if a > b else 0
+rating = {}   # (person, pool) -> [rating, RD, volatility, last month played]
+history = collections.defaultdict(list)  # (person, pool) -> [(month, rating, RD, games that month)]
+periods = collections.defaultdict(list); pool_mod = {}
 for m in kept:
-    if len({team for team, _ in m.get("rated", {}).values()}) == 2: periods[(m["mod"], month_of(m["date"]))].append(m)
-for (mod, month), ms in sorted(periods.items(), key=lambda x: x[0][1]):
+    if len({team for team, _ in m.get("rated", {}).values()}) == 2:
+        m["pool"] = f'{m["mod"]} {mode_of(m)}'; pool_mod[m["pool"]] = m["mod"]
+        periods[(m["pool"], month_of(m["date"]))].append(m)
+for (pool, month), ms in sorted(periods.items(), key=lambda x: x[0][1]):
     def before(k):  # as the month starts: RD grows by the volatility for each month not played, up to the start value
-        r, rd, vol, last = rating.get((k, mod), (*START, month - 1))
+        r, rd, vol, last = rating.get((k, pool), (*START, month - 1))
         return r, min(START[1], math.sqrt(rd * rd + (month - 1 - last) * vol * vol)), vol
     pre = {k: before(k) for m in ms for k in m["rated"]}
-    results = collections.defaultdict(list)
+    results = collections.defaultdict(list); played = collections.Counter()
     for m in ms:
-        for k, (team, s) in m["rated"].items():
-            opp = [pre[o] for o, (t, _) in m["rated"].items() if t != team]
-            results[k].append((sum(o[0] for o in opp) / len(opp), math.sqrt(sum(o[1] ** 2 for o in opp) / len(opp)), s))
+        for k, (team, perf) in m["rated"].items():
+            played[k] += 1
+            results[k] += [(*pre[o][:2], outcome(perf, p)) for o, (t, p) in m["rated"].items() if t != team]
     for k, got in results.items():
         nr, nrd, nvol = glicko2(*pre[k], got)
-        rating[(k, mod)] = [nr, nrd, nvol, month]; history[(k, mod)].append((month, nr, nrd, len(got)))
-rated_mods = collections.defaultdict(list)
-for k, mod in history: rated_mods[k].append(mod)
+        rating[(k, pool)] = [nr, nrd, nvol, month]; history[(k, pool)].append((month, nr, nrd, played[k]))
+rated_pools = collections.defaultdict(list)
+for k, pool in history: rated_pools[k].append(pool)
 
 # Pages.
 def page(title, body, depth):
@@ -200,8 +224,9 @@ def server_id(host): return hashlib.sha1(host.encode("utf-8")).hexdigest()[:10]
 def server_html(host, depth):
     return f'<a href="{"../" * depth}s/{server_id(host)}.html">{esc(host) or "?"}</a>'
 def mod_html(mod, depth): return f'<a href="{"../" * depth}mod/{server_id(mod)}.html">{esc(mod)}</a>'
+def pool_html(pool, depth): return mod_html(pool_mod[pool], depth) + " " + esc(pool[len(pool_mod[pool]) + 1:])
 def ym(month): return f"{month // 12}-{month % 12 + 1:02d}"
-MIN_RATED = 10  # rated games in a mod before a player is ranked in it
+MIN_RATED = 10  # rated games in a pool before a player is ranked in it
 def rated_games(k, mod): return sum(h[3] for h in history[(k, mod)])
 def peak(k, mod): return max(history[(k, mod)], key=lambda h: h[1])
 def ranked_in(mod):  # by rating minus twice the RD: a high rating from a few games doesn't top the list
@@ -242,11 +267,11 @@ for m in kept:
     for team in sorted({row["Team"] for row in m["rows"]}):
         rows = sorted((row for row in m["rows"] if row["Team"] == team), key=lambda row: -(row.get("Score") or 0))
         tname = m["teams"][team] if team < len(m["teams"]) else f"Team {team}"
-        outcome = ""
+        won_label = ""
         if len(m["scores"]) == 2 and str(team) in m["scores"]:
             a = m["scores"][str(team)]; b = next(v for kk, v in m["scores"].items() if kk != str(team))
-            outcome = f' <span class="{"won" if a > b else "lost" if a < b else "muted"}">{"Won" if a > b else "Lost" if a < b else "Tied"} {a}–{b}</span>'
-        body.append(f'<h2>{esc(tname)}{outcome}</h2><div class="tw"><table class="data"><tr><th>Player</th>'
+            won_label = f' <span class="{"won" if a > b else "lost" if a < b else "muted"}">{"Won" if a > b else "Lost" if a < b else "Tied"} {a}–{b}</span>'
+        body.append(f'<h2>{esc(tname)}{won_label}</h2><div class="tw"><table class="data"><tr><th>Player</th>'
                     + "".join(f"<th>{s}</th>" for s in STAT) + "<th>Flag min</th><th>Min</th></tr>")
         body += [f"<tr><td>{name_html(row['Name'], 1)}</td>" + "".join(f"<td>{row.get(s) or 0}</td>" for s in STAT)
                  + f"<td>{mins(row.get('FlagMs') or 0)}</td><td>{mins(sum((row.get('TeamMs') or {}).values()))}</td></tr>" for row in rows]
@@ -278,11 +303,11 @@ for k, pl in players.items():
                 "<th>Kills</th><th>Deaths</th><th>Caps</th></tr>"
                 + "".join(f'<tr><td>{mod_html(mod, 1)}</td>' + "".join(f"<td>{c[s]}</td>" for s in ("games", "W", "L", "T", "Kills", "Deaths", "Caps")) + "</tr>"
                           for mod, c in sorted(pl["bymod"].items(), key=lambda x: -x[1]["games"])) + "</table></div>")
-    mine = sorted(rated_mods[k], key=lambda mod: -rated_games(k, mod))
+    mine = sorted(rated_pools[k], key=lambda mod: -rated_games(k, mod))
     if mine:
-        body.append('<h2>Ratings</h2><p class="muted">Glicko-2, one per mod, from team results: see <a href="../ratings.html">how</a>.</p>'
+        body.append('<h2>Ratings</h2><p class="muted">Glicko-2, one per mod and game mode, from how each game went against every opponent: see <a href="../ratings.html">how</a>.</p>'
                     '<div class="tw"><table class="data"><tr><th>Mod</th><th>Rating</th><th>RD</th><th>Peak</th><th>Rated games</th><th>Last rated</th></tr>'
-                    + "".join(f'<tr><td>{mod_html(mod, 1)}</td><td>{rating[(k, mod)][0]:.0f}</td><td>{rating[(k, mod)][1]:.0f}</td>'
+                    + "".join(f'<tr><td>{pool_html(mod, 1)}</td><td>{rating[(k, mod)][0]:.0f}</td><td>{rating[(k, mod)][1]:.0f}</td>'
                               f'<td>{peak(k, mod)[1]:.0f} <span class="muted">({ym(peak(k, mod)[0])})</span></td><td>{rated_games(k, mod)}</td>'
                               f'<td>{ym(rating[(k, mod)][3])}</td></tr>' for mod in mine) + "</table></div>")
         for mod in mine:
@@ -337,8 +362,9 @@ for mod, ms in by_mod.items():
     (out / "mod" / f"{server_id(mod)}.html").write_text(page(mod,
         f'<h1>{esc(mod)}</h1><p class="lead">{len(ms)} game{"s" * (len(ms) != 1)} · {len(who)} players · '
         f'{mins(sum(m["ms"] for m in ms))} minutes</p><p>Most played maps: ' + ", ".join(f"{esc(k)} ({v})" for k, v in maps) + "</p>"
-        + (f'<h2>Ratings</h2><p class="muted">Players with {MIN_RATED}+ rated games here, by rating minus twice the RD. '
-           f'<a href="../ratings.html">How ratings work</a>.</p>' + rating_table(mod, 1, 50) if ranked_in(mod) else "")
+        + "".join(f'<h2>{esc(pool[len(mod) + 1:])} ratings</h2><p class="muted">Players with {MIN_RATED}+ rated games, by rating '
+                  f'minus twice the RD. <a href="../ratings.html">How ratings work</a>.</p>' + rating_table(pool, 1, 50)
+                  for pool in sorted(pool_mod) if pool_mod[pool] == mod and ranked_in(pool))
         + '<h2>Players</h2><div class="tw"><table class="data"><tr><th>Player</th><th>Games</th><th>Won</th><th>Lost</th><th>Kills</th><th>Deaths</th><th>Caps</th></tr>'
         + "".join(f'<tr><td>{name_html(display(k), 1)}</td>' + "".join(f"<td>{players[k]['bymod'][mod][s]}</td>" for s in ("games", "W", "L", "Kills", "Deaths", "Caps"))
                   + "</tr>" for k in who[:50]) + "</table></div>"
@@ -349,19 +375,30 @@ for mod, ms in by_mod.items():
     + "".join(f'<tr><td>{mod_html(mod, 0)}</td><td>{len(ms)}</td><td>{server_people(ms)}</td>'
               f'<td>{esc(collections.Counter(m["mission"] for m in ms).most_common(1)[0][0])}</td></tr>'
               for mod, ms in sorted(by_mod.items(), key=lambda x: (-len(x[1]), x[0].lower()))) + "</table></div>", 0), encoding="utf-8")
-rated_n = collections.Counter(m["mod"] for ms in periods.values() for m in ms)
+rated_n = collections.Counter(m["pool"] for ms in periods.values() for m in ms)
+weights = ", ".join(f"{w} kill {v}" for w, v in KILL_WEIGHT.items())
 (out / "ratings.html").write_text(page("Ratings", "<h1>Ratings</h1>"
-    "<p>Glicko-2 ratings, kept apart for each mod: a Base rating says nothing about TR. Games are taken in date order, a "
-    "calendar month at a time, so each player's rating has a history (on their page).</p>"
-    "<p>Tribes is a team game and Glicko-2 rates one-on-one, so each game counts as one result for each player against the "
-    "other team as a single opponent (its players' average rating). That rates <b>team results, not individual play</b>: "
-    "winning with strong teammates counts the same as carrying weak ones. A game counts when it has a date, a final score "
-    "for two teams, and the player was on one team for half of it or more. RD is the uncertainty: about ±2 RD around the "
-    "rating. Lists show players with " + str(MIN_RATED) + "+ rated games, ranked by rating minus twice the RD.</p>"
-    f'<p class="muted">{sum(rated_n.values()):,} of {len(kept):,} games rated; the rest have no date or no two-team score. '
-    "Only recorded games count, and recordings are a small, uneven sample of what was played.</p>"
-    + "".join(f'<h2>{mod_html(mod, 0)} <span class="muted">{rated_n[mod]} rated games</span></h2>' + rating_table(mod, 0, 10)
-              for mod in sorted(rated_n, key=lambda md: -rated_n[md]) if ranked_in(mod)), 0), encoding="utf-8")
+    "<p>Glicko-2 ratings, kept apart for each mod and game mode: Base CTF, LT CTF, TR Team Rabbit and so on. A Base CTF "
+    "rating says nothing about TR. Games are taken in date order, a calendar month at a time, so each player's rating has a "
+    "history (on their page). The method is QLStats': each player gets a performance score for the game, and is then "
+    "compared with every player on the other team, not with teammates. The higher score wins that pairing; within 5% "
+    "is a draw. So a great game on a losing team still raises a rating, and the team's win or loss doesn't count by itself.</p>"
+    "<h2>Performance score</h2><ul>"
+    f"<li><b>CTF</b> (CTF, CTFb, CTF+, LT and other flag games): the Tribes stats scripts' rating ($OldRatings): {weights}; "
+    "carrier kill 45, cap 175, assist 125, grab, pickup and return 10, standoff return 25, death −2 (mortar death −1), "
+    "suicide and team kill −5. Plus 1 a second carrying the flag.</li>"
+    f"<li><b>Team Rabbit</b>: kills ({weights}) plus 1 a second carrying the flag.</li>"
+    "<li><b>Arena</b>: kills as above, death −2, suicide and team kill −5.</li></ul>"
+    "<p>The score is scaled up for time missed (a player there for 3/4 of the game has it multiplied by 4/3). A game counts "
+    "when it has a date and lasted 10 minutes or more; a player counts when on one team for half of it or more and not idle. "
+    "Damage and midairs count in the new stats scripts, but recordings this old don't carry them. RD is the uncertainty: "
+    "about ±2 RD around the rating. Lists show players with " + str(MIN_RATED) + "+ rated games, ranked by rating minus "
+    "twice the RD.</p>"
+    f'<p class="muted">{sum(rated_n.values()):,} of {len(kept):,} games rated; the rest have no date, are shorter than 10 '
+    "minutes, or are a mode not rated yet (C&amp;H, D&amp;D and others). Only recorded games count, and recordings are a "
+    "small, uneven sample of what was played.</p>"
+    + "".join(f'<h2>{pool_html(pool, 0)} <span class="muted">{rated_n[pool]} rated games</span></h2>' + rating_table(pool, 0, 10)
+              for pool in sorted(rated_n, key=lambda p: -rated_n[p]) if ranked_in(pool)), 0), encoding="utf-8")
 # Search: one row per player, [shown name, page, games, all names (most used first)], most games first.
 search = [[display(k), page_id(k), len(players[k]["games"]), [x for x, _ in players[k]["names"].most_common()]] for k in ranked]
 (out / "names.json").write_text(json.dumps(search, ensure_ascii=False), encoding="utf-8")

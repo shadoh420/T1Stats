@@ -5,26 +5,29 @@ import io, json, os, re, runpy, tempfile, unittest
 from contextlib import redirect_stdout
 from pathlib import Path
 
-def row(name, team, kills=0, deaths=0, caps=0):
-    return {"Name": name, "Team": team, "TeamMs": {str(team): 600_000}, "Kills": kills, "Deaths": deaths, "Caps": caps, "Score": kills}
+def row(name, team, kills=0, deaths=0, caps=0, **more):
+    return {"Name": name, "Team": team, "TeamMs": {str(team): 600_000}, "Kills": kills, "Deaths": deaths, "Caps": caps, "Score": kills, **more}
+TEN_MIN = {"StartMs": 0, "EndMs": 600_000}  # long enough to rate
 def joins(*names): return [{"Type": "join", "Client": i, "Player": n, "Team": 0, "Ms": 0} for i, n in enumerate(names)]
 KILLS = [("Ann", "Bo", "Disc"), ("Bo", "Ann", "Chaingun"), ("Ann", "<b>Evil", "Disc"), ("Duck-3", "Bo", "Disc"),
          ("Ann", "Bo", "Grenade"), ("<b>Evil", "Ann", "Disc"), ("Ann", "Bo", "Disc"), ("Bo", "Duck-3", "Disc"), ("Ann", "<b>Evil", "Mortar")]
 def kills(n): return [{"Type": "kill", "Player": a, "Other": b, "Detail": w, "Match": 0, "Ms": 1000 * i} for i, (a, b, w) in enumerate(KILLS[:n])]
-GAME = [row("Ann", 0, 5, 2, 1), row("Duck-3", 0, 1, 1), row("Bo", 1, 2, 4), row("<b>Evil", 1, 1, 2)]
+# Ann's team wins, but both players on the losing team outperform her (the parser's Rating: $OldRatings points).
+GAME = [row("Ann", 0, 5, 2, 1, Grabs=1, Rating=100), row("Duck-3", 0, 1, 1), row("Bo", 1, 2, 4, Rating=300), row("<b>Evil", 1, 1, 2, Rating=200)]
 FACTS = {
     "aaaaaaaaaaaa": {"Recorder": "Ann", "Host": "Server A", "TeamNames": ["Blood Eagle", "Diamond Sword"],  # all 9 kills
                      "Events": joins("Ann", "Duck-3", "Bo", "<b>Evil") + kills(9),
-                     "Matches": [{"Mission": "Raindance", "Scores": {"0": 3, "1": 1}, "Players": GAME}]},
+                     "Matches": [{"Mission": "Raindance", "Scores": {"0": 3, "1": 1}, "Players": GAME, **TEN_MIN}]},
     "bbbbbbbbbbbb": {"Recorder": "Bo", "Host": "Server A", "TeamNames": ["Blood Eagle", "Diamond Sword"],  # the same game, joined late
                      "Events": joins("Ann", "Duck-3", "Bo", "<b>Evil") + kills(8),
-                     "Matches": [{"Mission": "Raindance", "Scores": {"0": 3, "1": 1}, "Players": GAME}]},
+                     "Matches": [{"Mission": "Raindance", "Scores": {"0": 3, "1": 1}, "Players": GAME, **TEN_MIN}]},
     "cccccccccccc": {"Host": "Server B", "Mods": "bwadmin base", "TeamNames": ["Blood Eagle", "Diamond Sword"],
                      "Events": joins("Ann.x", "Bo2", "Solo") + [  # Cy crashed and came back as Cy.1: assumed one person
                          {"Type": "join", "Client": 5, "Player": "Cyd", "Team": 0, "Ms": 0}, {"Type": "leave", "Client": 5, "Player": "Cyd", "Ms": 600_000},
                          {"Type": "join", "Client": 6, "Player": "Cyd.1", "Team": 0, "Ms": 500_000}, {"Type": "leave", "Client": 6, "Player": "Cyd.1", "Ms": 1_200_000}],
-                     "Matches": [{"Mission": "Bridge", "Type": "TRabbit", "Scores": {"1": 2},  # team 0 never scored: left out
-                                  "Players": [row("Ann.x", 0, 3, 1), row("Bo2", 1, 1, 3), row("Cyd", 0, 1, 0), row("Cyd.1", 0, 2, 1)]},
+                     "Matches": [{"Mission": "Bridge", "Type": "TRabbit", "Scores": {"1": 2}, **TEN_MIN,  # team 0 never scored: left out
+                                  "Players": [row("Ann.x", 0, 3, 1, Weapons={"Disc": [3, 0]}, FlagMs=60_000), row("Bo2", 1, 1, 3, Weapons={"Disc": [1, 0]}),
+                                              row("Cyd", 0, 1, 0), row("Cyd.1", 0, 2, 1)]},
                                  {"Mission": "Practice", "Players": [row("Solo", 0, 0, 0)]}]},  # one player: left out
 }
 ANSWERS = [{"people": [["Ann", "Ann.x"]], "by": "me"}, {"people": [["Bo"], ["Bo2"]], "by": "me"}]
@@ -85,9 +88,16 @@ class BuildTest(unittest.TestCase):
     def test_ratings(self):
         rating, ann = self.g["rating"], self.g["person"]("Ann")
         self.assertEqual(self.g["kept"][0]["date"], "2000-01-05")  # the kept copy is undated; the other copy's date counts
-        self.assertGreater(rating[(ann, "Base")][0], 1500)  # won the Base game
-        self.assertLess(rating[(ann, "TR")][0], 1500)       # lost the TR game, rated apart
-        self.assertNotIn((self.g["person"]("Bo"), "TR"), rating)  # Bo2 is someone else
+        bo = self.g["person"]("Bo")
+        self.assertLess(rating[(ann, "Base CTF")][0], 1500)    # her team won, but both opponents outplayed her
+        self.assertGreater(rating[(bo, "Base CTF")][0], 1500)  # lost, but outplayed Ann
+        self.assertGreater(rating[(ann, "TR Team Rabbit")][0], 1500)  # 3 disc kills and a minute on the flag beat Bo2's 1 kill
+        self.assertNotIn((bo, "TR Team Rabbit"), rating)  # Bo2 is someone else
+        self.assertNotIn((self.g["person"]("Duck-3"), "Base CTF"), rating)  # a bot
+        perf = self.g["performance"]
+        self.assertEqual(perf("Team Rabbit", [{"Weapons": {"Disc": [2, 1], "Mortar": [1, 0]}, "FlagMs": 30_000, "Deaths": 9}]), 2 * 25 + 15 + 30)
+        self.assertEqual(perf("Arena", [{"Weapons": {"Laser": [5, 0]}, "Deaths": 2, "Suicides": 1}]), 5 * 20 - 2 * 2 - 5)
+        self.assertEqual(self.g["outcome"](100, 104), 0.5); self.assertEqual(self.g["outcome"](100, 120), 0)
         self.assertIn("Ratings", self.player("Ann")[1])
 
     def test_match_page(self):
