@@ -19,7 +19,8 @@ Usage: python -I pipeline.py [--out .] [--limit N] [--cap-gb 2] [--pause 3] [--r
                              [--list URL-or-file] [--dll path] [--7z path]
 
 The second source, the TribalWar demo archive rehosted by groove (https://twdemos.iateyourbaby.com/demos/; he agreed
-to separate batches): --list tw-list.txt, its 544 files that TribesArchive lacks or holds at another size.
+to separate batches): --list tw-list.txt, its 548 files that TribesArchive lacks or holds at another size. The listing
+quotes links with ', so names holding an apostrophe were missed at first; the last 4 lines were added by hand (2026-12-06).
 """
 import argparse, datetime, hashlib, html, json, os, re, shutil, stat, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
