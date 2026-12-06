@@ -64,6 +64,8 @@
     <option value="same">computer thinks: almost certainly one person</option>
     <option value="different">some names were in a game together</option>
     <option value="mixed">mixed clues</option>
+    <option value="auto">assumed one person (nobody has checked)</option>
+    <option value="later">review later: answered same, but played at the same time</option>
   </select></label>
   <label><input type="checkbox" id="showDone"> include ones already answered</label>
   <span id="progress"></span>
@@ -74,6 +76,8 @@
     <p>Back in the day the same player often went by several names: with a clan tag, without one, spaced out
       differently, or with a new tag after switching clans. The computer went through every name in the old demos and
       grouped names that <em>might</em> be one person. It can't be sure, so it needs people who were there.</p>
+    <p>To save time, a group nobody has answered yet is <strong>assumed to be one person</strong> unless two of its
+      names played at the same time. Those are hidden. To check or correct them, pick "Show: assumed one person".</p>
     <ol>
       <li><strong>Type your name</strong> at the top, so we know who answered.</li>
       <li>Each name has a <strong>letter</strong>. Same letter = same person. Different letters = different people.
@@ -139,15 +143,19 @@ function refilter(keep) {
   const f = $("filter").value, showDone = $("showDone").checked, lo = +$("from").value, hi = +$("to").value;
   list = data.groups.map((g, i) => i).filter(i => {
     const g = data.groups[i], b = bucket(g);
-    return (f === "all" || g.verdict === f) && (showDone || !g.done) && b >= Math.min(lo, hi) && b <= Math.max(lo, hi);
+    // "assumed" and "review later" groups count as answered, so those two choices show them regardless of the tick box.
+    const pick = f === "auto" ? g.auto && !g.done : f === "later" ? g.later
+      : (f === "all" || g.verdict === f) && (showDone || !(g.done || g.auto));
+    return pick && b >= Math.min(lo, hi) && b <= Math.max(lo, hi);
   });
   at = keep === undefined ? 0 : Math.max(0, list.findIndex(i => i >= keep));
   show();
 }
 
 function progress() {
-  const done = data.groups.filter(g => g.done).length;
-  $("progress").textContent = `${done.toLocaleString()} of ${data.groups.length.toLocaleString()} groups answered · ${list.length.toLocaleString()} to go here`;
+  const done = data.groups.filter(g => g.done).length, auto = data.groups.filter(g => g.auto && !g.done).length;
+  $("progress").textContent = `${done.toLocaleString()} answered · ${auto.toLocaleString()} assumed one person · ` +
+    `${(data.groups.length - done - auto).toLocaleString()} left · ${list.length.toLocaleString()} shown`;
   if (LOCAL) return;
   const n = mine().length, unsent = n - +(localStorage.getItem(SENT) || 0);
   $("mine").hidden = !n;
@@ -164,6 +172,8 @@ function show(reset) {
   const title = el("div", {className: "title"}, el("h2", {textContent: g.label}),
     el("span", {className: "badge", textContent: VERDICT[g.verdict] || g.verdict}));
   if (g.done) title.append(el("span", {className: "badge done", textContent: "answered"}));
+  else if (g.auto) title.append(el("span", {className: "badge", textContent: "assumed one person · nobody has checked"}));
+  if (g.later) title.append(el("span", {className: "badge", textContent: "review later"}));
   title.append(el("span", {className: "where", textContent: `group ${at + 1} of ${list.length}`}));
   box.append(title);
 

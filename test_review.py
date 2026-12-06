@@ -57,6 +57,7 @@ FRIENDS = {  # answers/ files downloaded from the online page
     "bob.jsonl": [{"people": [["F"], ["G"]], "by": "bob", "at": "2026-12-02T00:00:00Z"}],  # disagrees with ann on F / G
     "dan.jsonl": [{"people": [["F"], ["G"]], "by": "dan", "at": "2026-11-30T00:00:00Z"}],  # sides with bob, earlier
     "cat.jsonl": [{"people": [["J", "K"]], "unsure": ["L"], "by": "cat", "at": "2026-12-03T00:00:00Z"}],  # L: not sure
+    "eve.jsonl": [{"people": [["Uma", "[X]Uma"]], "unsure": ["Uma[Y]"], "by": "eve"}],  # part of a group in the demo
 }
 
 def span(slot, name, a, b, team=0): return [{"Type": "join", "Client": slot, "Player": name, "Team": team, "Ms": a * 1000},
@@ -68,7 +69,8 @@ DEMO = {"Duration": 1_200_000, "Matches": [], "Players": [], "Events":  # one de
         + span(7, "Pip", 0, 1200) + span(8, "[X]Pip", 300, 360)         # on together for a minute: says nothing
         + span(9, "Rex", 0, 1200) + span(10, "[X]Rex", 60, 1200, -1)    # one only watching: says nothing
         + span(11, "Ivy", 0, 1200) + span(12, "[X]Ivy", 60, 1200, -1)   # watched, then joined a team at 600 s:
-        + [{"Type": "team", "Client": 12, "Player": "[X]Ivy", "Team": 1, "Ms": 600_000}]}  # 10 minutes playing
+        + [{"Type": "team", "Client": 12, "Player": "[X]Ivy", "Team": 1, "Ms": 600_000}]  # 10 minutes playing
+        + span(13, "Uma", 0, 100) + span(14, "[X]Uma", 200, 300) + span(15, "Uma[Y]", 400, 500)}  # never together
 
 class ReviewTest(unittest.TestCase):
     @classmethod
@@ -112,6 +114,14 @@ class ReviewTest(unittest.TestCase):
         self.assertEqual((strength(("Pip", "[X]Pip")), together(("Pip", "[X]Pip"))), ("open", 0))
         self.assertEqual((strength(("Rex", "[X]Rex")), together(("Rex", "[X]Rex"))), ("open", 0))
         self.assertEqual((strength(("Ivy", "[X]Ivy")), together(("Ivy", "[X]Ivy"))), ("different", 10))
+
+    def test_assumed_one_person(self):
+        assumed, answer = self.g["assumed"], self.g["answer"]
+        self.assertTrue(assumed(["Pip", "[X]Pip"]))  # nobody answered, never playing at the same time
+        self.assertFalse(assumed(["Moe", "[X]Moe"]))  # played at the same time: left for people
+        self.assertFalse(assumed(["Uma", "[X]Uma", "Uma[Y]"]))  # someone answered part of it: only answers count
+        self.assertIsNone(answer(("Uma", "Uma[Y]")))
+        self.assertEqual({g["label"] for g in self.page["groups"] if g["auto"]}, {"kilo", "pip", "rex", "zed"})
 
     def test_friends_answers(self):
         answer = self.g["answer"]

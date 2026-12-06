@@ -289,6 +289,13 @@ conflicts = sorted((p, "answered different, but joined by other same answers") f
 recheck = sorted((p, f"answered same, but together for {together_min(p)} min in {len(overlap[p])} demos") for p, v in decided.items()
                  if v == "same" and overlap[p])
 def done(ns): return all(answer(p) for p in itertools.combinations(ns, 2))
+# Assumed one person (Charles, 2026-12-06): a group nobody has answered any pair of, with no two names playing at the
+# same time. Not a vote and not an answer: friends can still answer it, and then only their answers count.
+auto = {tuple(ns) for ns in cands if not any(p in reviewers or overlap[p] for p in itertools.combinations(ns, 2))}
+def assumed(ns): return tuple(sorted(ns)) in auto
+# Review later: answered same, though two of the names played at the same time (an impostor using I / l / 1 lookalikes,
+# or a second client).
+later = {p for p, _ in recheck}
 
 def evidence(p, ids=True):
     """Why two names might, or might not, be one person, in plain words (with demo ids for duplicates.md)."""
@@ -335,7 +342,8 @@ out = ["# Duplicate-name review", "", "Built by review.py from facts/. Candidate
        f"{len(cands)} candidate groups ({sum(map(len, cands))} names): {dict(counts)}.",
        f"Name pairs in them: {dict(pair_counts)}.",
        f"Answered: {sum(map(done, cands))} groups fully, from {len(decided)} answered pairs "
-       f"(from {ANSWERS.name}/ and {DECISIONS.name}; everyone counts the same).", ""]
+       f"(from {ANSWERS.name}/ and {DECISIONS.name}; everyone counts the same).",
+       f"Assumed one person: {len(auto)} groups nobody has answered, with no two names playing at the same time.", ""]
 if disagree:
     out += ["## People disagree", "", "The majority decides; a tie stays undecided. More answers settle it.", ""]
     out += [f"- `{a}` / `{b}`: {who}" for (a, b), who in disagree] + [""]
@@ -343,11 +351,11 @@ if conflicts:
     out += ["## Conflicting answers", "", "Answered different, but joined by other \"same\" answers: one of them is wrong.", ""]
     out += [f"- `{a}` / `{b}`: {why}" for (a, b), why in conflicts] + [""]
 if recheck:
-    out += ["## Answers to double-check", "", "Same person, though on a server together: fine for a second client.", ""]
+    out += ["## Review later", "", "Answered same, though both names played at the same time: an impostor, or a second client.", ""]
     out += [f"- `{a}` / `{b}`: {why}" for (a, b), why in recheck] + [""]
 for ns in cands:
     v, same, diff, total = verdict(ns)
-    out.append(f"## `{label(ns)}`: {v} ({same} same, {diff} different, of {total} pairs)" + (" (answered)" if done(ns) else ""))
+    out.append(f"## `{label(ns)}`: {v} ({same} same, {diff} different, of {total} pairs)" + (" (answered)" if done(ns) else " (assumed one person)" if assumed(ns) else ""))
     tag_sets = [tags_of(n) for n in ns]
     for n, ts in zip(ns, tag_sets):
         r = names[n]
@@ -375,7 +383,8 @@ page = {"decisions": DECISIONS.name, "conflicts": [{"a": a, "b": b, "why": why} 
 for ns in cands:
     pairs = [{"a": p[0], "b": p[1], "evidence": evidence(p, ids=False), "together": together_min(p), "answer": answer(p)}
              for p in itertools.combinations(ns, 2) if evidence(p) or answer(p)]
-    page["groups"].append({"label": label(ns), "verdict": verdict(ns)[0], "done": done(ns), "suggest": suggest(ns), "pairs": pairs,
+    page["groups"].append({"label": label(ns), "verdict": verdict(ns)[0], "done": done(ns), "auto": assumed(ns),
+                           "later": any(p in later for p in itertools.combinations(ns, 2)), "suggest": suggest(ns), "pairs": pairs,
                            "names": [{"name": n, "demos": len(names[n]["demos"]), "minutes": round(names[n]["ms"] / 60000),
                                       "tags": sorted(tags_of(n)), "themes": themes_of(n)} for n in ns]})
 target = Path(os.environ.get("CANDIDATES") or here / "candidates.json")
