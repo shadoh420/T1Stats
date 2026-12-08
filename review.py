@@ -356,10 +356,13 @@ def pairs_of(people):
 PUB_SPLITS = {"Gotchyawallet": "2026-12-07"}  # who -> answers before this date keep only "same"
 files = sorted(ANSWERS.glob("*.jsonl")) + ([DECISIONS] if DECISIONS.exists() else [])
 reviewers = collections.defaultdict(dict)  # pair -> person -> their latest answer
+# Auto-sorted (Charles, 2026-12-08): answers with "auto": true were filled in as one person, unchecked, for every group
+# left with no two names playing at the same time. A later answer by hand replaces them like any other.
+auto_vote = collections.defaultdict(dict)  # pair -> person -> was their latest answer auto-sorted
 for d in sorted((d for f in files for d in read_lines(f) if "people" in d), key=lambda d: str(d.get("at", ""))):  # not clan reports
     by = str(d.get("by", "")); pub = str(d.get("at", "")) < PUB_SPLITS.get(by, "")
     for p, v in pairs_of(d["people"]):
-        if not (pub and v == "different"): reviewers[p][by] = v
+        if not (pub and v == "different"): reviewers[p][by] = v; auto_vote[p][by] = bool(d.get("auto"))
 decided = {}  # (a, b) sorted -> "same" | "different", by majority
 for p, r in reviewers.items():
     votes = collections.Counter(r.values())
@@ -380,6 +383,7 @@ conflicts = sorted((p, "answered different, but joined by other same answers") f
 recheck = sorted((p, f"answered same, but together for {together_min(p)} min in {len(overlap[p])} demos, {activity(p)}") for p, v in decided.items()
                  if v == "same" and overlap[p])
 def done(ns): return all(answer(p) for p in itertools.combinations(ns, 2))
+def autosorted(ns): return done(ns) and all(p in auto_vote and all(auto_vote[p].values()) for p in itertools.combinations(ns, 2))
 # Review later: answered same, though two of the names played at the same time (an impostor using I / l / 1 lookalikes,
 # or a second client).
 later = {p for p, _ in recheck}
@@ -455,7 +459,7 @@ if recheck:
     out += [f"- `{a}` / `{b}`: {why}" for (a, b), why in recheck] + [""]
 for ns in cands:
     v, same, diff, total = verdict(ns)
-    out.append(f"## `{label(ns)}`: {v} ({same} same, {diff} different, of {total} pairs)" + (" (answered)" if done(ns) else " (assumed one person)" if assumed(ns) else ""))
+    out.append(f"## `{label(ns)}`: {v} ({same} same, {diff} different, of {total} pairs)" + (" (auto-sorted)" if autosorted(ns) else " (answered)" if done(ns) else " (assumed one person)" if assumed(ns) else ""))
     tag_sets = [tags_of(n) for n in ns]
     for n, ts in zip(ns, tag_sets):
         r = names[n]
@@ -484,7 +488,7 @@ for ns in cands:
     pairs = [{"a": p[0], "b": p[1], "evidence": evidence(p, ids=False), "together": together_min(p),
               "playing": activity(p), "answer": answer(p)}
              for p in itertools.combinations(ns, 2) if evidence(p) or answer(p)]
-    page["groups"].append({"label": label(ns), "verdict": verdict(ns)[0], "done": done(ns), "auto": assumed(ns),
+    page["groups"].append({"label": label(ns), "verdict": verdict(ns)[0], "done": done(ns), "auto": assumed(ns), "autosorted": autosorted(ns),
                            "later": any(p in later for p in itertools.combinations(ns, 2)), "suggest": prefill(ns), "pairs": pairs,
                            "names": [{"name": n, "demos": len(names[n]["demos"]), "minutes": round(names[n]["ms"] / 60000),
                                       "tags": sorted(tags_of(n)), "themes": themes_of(n)} for n in ns]})

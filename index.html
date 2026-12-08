@@ -66,6 +66,7 @@
     <option value="mixed">mixed clues</option>
     <option value="auto">assumed one person (nobody has checked)</option>
     <option value="later">review later: answered same, but played at the same time</option>
+    <option value="autosorted">⚙ auto-sorted as one person (nobody has checked)</option>
   </select></label>
   <label><input type="checkbox" id="showDone"> include ones already answered</label>
   <span id="progress"></span>
@@ -145,7 +146,7 @@ function refilter(keep) {
   list = data.groups.map((g, i) => i).filter(i => {
     const g = data.groups[i], b = bucket(g);
     // "assumed" and "review later" groups count as answered, so those two choices show them regardless of the tick box.
-    const pick = f === "auto" ? g.auto && !g.done : f === "later" ? g.later
+    const pick = f === "auto" ? g.auto && !g.done : f === "later" ? g.later : f === "autosorted" ? g.autosorted
       : (f === "all" || g.verdict === f) && (showDone || !(g.done || g.auto));
     return pick && b >= Math.min(lo, hi) && b <= Math.max(lo, hi);
   });
@@ -172,7 +173,8 @@ function show(reset) {
   if (reset !== false) { people = fromPartition(g, g.suggest); noteText = ""; }
   const title = el("div", {className: "title"}, el("h2", {textContent: g.label}),
     el("span", {className: "badge", textContent: VERDICT[g.verdict] || g.verdict}));
-  if (g.done) title.append(el("span", {className: "badge done", textContent: "answered"}));
+  if (g.autosorted) title.append(el("span", {className: "badge", textContent: "⚙ auto-sorted · nobody has checked"}));
+  else if (g.done) title.append(el("span", {className: "badge done", textContent: "answered"}));
   else if (g.auto) title.append(el("span", {className: "badge", textContent: "assumed one person · nobody has checked"}));
   if (g.later) title.append(el("span", {className: "badge", textContent: "review later"}));
   title.append(el("span", {className: "where", textContent: `group ${at + 1} of ${list.length}`}));
@@ -230,7 +232,7 @@ async function submit() {
     }
   } catch (e) { $("status").textContent = "Not saved: " + e.message; return; }
   finally { saving = false; }
-  g.done = true; g.suggest = partition; noteText = "";
+  g.done = true; g.autosorted = false; g.suggest = partition; noteText = "";
   $("status").textContent = `Saved "${g.label}": ${partition.length === 1 ? "one person" : partition.length + " different people"}` +
     (unsure.length ? `, ${unsure.length} left for someone else.` : ".");
   const i = list[at];
@@ -253,7 +255,7 @@ function applySaved(answers) {
   for (const a of answers) {
     if (!a.people) continue;  // a clan report, from a clan page
     const named = new Set([...a.people.flat(), ...(a.unsure || [])]);
-    for (const g of data.groups) if (g.names.every(n => named.has(n.name))) { g.done = true; g.suggest = a.people; }
+    for (const g of data.groups) if (g.names.every(n => named.has(n.name))) { g.done = true; g.autosorted = false; g.suggest = a.people; }
   }
 }
 
