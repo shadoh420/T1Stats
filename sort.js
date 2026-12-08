@@ -1,4 +1,4 @@
-// The "Rank by" switch on rating lists: Glicko-2 or TrueSkill, remembered between pages.
+// The "Rank by" switch on rating lists: TrueSkill (the default) or Glicko-2, remembered between pages.
 (function () {
   var pick = function (r) { document.documentElement.dataset.rating = r; try { localStorage.rating = r; } catch (e) {} };
   try { if (localStorage.rating) pick(localStorage.rating); } catch (e) {}
